@@ -70,7 +70,9 @@ python3 tools/uq.py status --blind
 python3 tools/uq.py log --next
 ```
 
-With [Claude Code](https://claude.com/claude-code), open the repository and say what you want to work on, in any language. The agent reads [`CLAUDE.md`](CLAUDE.md) and follows the skills in `.claude/skills/`:
+Open the repository in [Codex](https://developers.openai.com/codex/) or [Claude Code](https://claude.com/claude-code) and describe the work in any language. Both use the same skills and contributor handles.
+
+In Codex, start at [`AGENTS.md`](AGENTS.md). You can name a skill with `$`, for example “Use `$start-session` with my handle and show me which records need verification.” Claude Code reads [`CLAUDE.md`](CLAUDE.md) directly. See [Contributing](CONTRIBUTING.md) for setup and independent reviews.
 
 | Skill | Use it to |
 |---|---|
@@ -91,7 +93,10 @@ Other agents can follow the same files: the skills are plain Markdown and the to
 
 ```
 CHARTER.md        what the project is for and what it will not claim
-CLAUDE.md         standing instructions for AI agents
+AGENTS.md         entry point for Codex and other agents
+CLAUDE.md         shared standing instructions for AI agents
+.claude/skills/   shared procedures, linked from .agents/skills for Codex
+.claude/agents/   review briefs used by Claude Code and the roles in .codex/agents/
 docs/             validation, questions, ledger schema, credences, evidence, workflow, failure modes
 questions/ claims/ arguments/ forecasts/ tasks/     the ledger
 assessments/ constraints/ sources/ log/             credences, logic, bibliography, session handoffs
@@ -108,4 +113,4 @@ It will not announce that it has proved or disproved the existence of God, the s
 
 ## Status of the tooling
 
-The validator, its 101 tests and the Lean build run locally and pass. The GitHub Actions workflows have not run yet, since they were written before the repository had a remote. Before the first commit an agent that had not seen the framework being built was asked to use it cold and to break it. What it found and what is still open is in [`docs/failure-modes.md`](docs/failure-modes.md). No licence has been chosen. Until one is added, others may read the repository but have no formal permission to reuse it.
+The validator, unit tests and Lean build run in [CI](.github/workflows/validate.yml). Before the first commit an agent that had not seen the framework being built was asked to use it cold and to break it. What it found and what is still open is in [`docs/failure-modes.md`](docs/failure-modes.md). No licence has been chosen. Until one is added, others may read the repository but have no formal permission to reuse it.

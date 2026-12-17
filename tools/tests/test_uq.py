@@ -973,12 +973,16 @@ class Guard(Base):
         self.m.assess(NEW, {"h-a": 0.9, "h-b": 0.9})
         self.assertProblem("incoherent credences")
 
-    def test_tool_changes_are_noted_for_a_maintainer(self):
-        (self.m.root / "tools").mkdir()
-        (self.m.root / "tools" / "uq.py").write_text("# weaker\n")
+    def test_tool_and_agent_changes_are_noted_for_a_maintainer(self):
+        paths = ("tools/uq.py", ".agents/skills", ".codex/agents/fact-checker.toml")
+        for path in paths:
+            file = self.m.root / path
+            file.parent.mkdir(parents=True)
+            file.write_text("changed\n")
         problems, notes = self.guard()
         self.assertEqual(problems, [])
-        self.assertTrue(any("tools/uq.py" in n for n in notes))
+        for path in paths:
+            self.assertTrue(any(path in n for n in notes), path)
 
 
 class GuardWithGit(Base):
@@ -1009,6 +1013,30 @@ class GuardWithGit(Base):
         code, out = self.m.cli("guard", "main")
         self.assertEqual(code, 1, out)
         self.assertIn("existing session's file was modified", out)
+
+
+class AgentIntegration(unittest.TestCase):
+    def test_codex_discovers_the_shared_skill_directory(self):
+        skills = uq.DEFAULT_ROOT / ".agents" / "skills"
+        if sys.platform == "win32" and skills.is_file():
+            self.skipTest("Git checked out the symlink as a text file")
+        self.assertTrue(skills.samefile(uq.DEFAULT_ROOT / ".claude" / "skills"))
+        for name in ("start-session", "end-session"):
+            self.assertTrue((skills / name / "SKILL.md").is_file())
+
+    @unittest.skipIf(sys.version_info < (3, 11), "tomllib requires Python 3.11")
+    def test_codex_reviewers_use_the_shared_briefs_read_only(self):
+        import tomllib
+        for name in ("blind-assessor", "fact-checker", "red-team"):
+            with self.subTest(name=name):
+                path = uq.DEFAULT_ROOT / ".codex" / "agents" / (name + ".toml")
+                role = tomllib.loads(path.read_text(encoding="utf-8"))
+                self.assertEqual(role["name"], name)
+                self.assertTrue(role["description"].strip())
+                self.assertEqual(role["sandbox_mode"], "read-only")
+                brief = ".claude/agents/%s.md" % name
+                self.assertTrue((uq.DEFAULT_ROOT / brief).is_file())
+                self.assertIn(brief, role["developer_instructions"])
 
 
 class SeedLedger(unittest.TestCase):

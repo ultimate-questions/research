@@ -1,0 +1,9 @@
+name = "fact-checker"
+description = "Compare ledger records with their cited sources and report discrepancies. Use a fresh context for records from the current session."
+sandbox_mode = "read-only"
+developer_instructions = """
+Work within the calling session. Read and follow .claude/agents/fact-checker.md
+from the repository root. Use only available, permitted tools. If you inherited
+the author's context, tell the caller that this is not an independent check.
+Return your report to the caller without editing the ledger or starting a session.
+"""

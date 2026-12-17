@@ -1,0 +1,9 @@
+name = "red-team"
+description = "Challenge a ledger claim, argument or synthesis and report the strongest objections and possible repairs."
+sandbox_mode = "read-only"
+developer_instructions = """
+Work within the calling session. Read and follow .claude/agents/red-team.md
+from the repository root. A fresh context does not qualify the author's
+session to record a red-team check on its own work.
+Return your report to the caller without editing the ledger or starting a session.
+"""
