@@ -1,0 +1,20 @@
+adams2008:
+  cite: 'Adams FC (2008). Stars in other universes: stellar structure with different fundamental constants. JCAP 08:010.'
+  url: https://arxiv.org/abs/0807.3697
+  doi: 10.1088/1475-7516/2008/08/010
+adams2016:
+  cite: 'Adams FC (2016). Constraints on alternate universes: stars and habitable planets with different fundamental constants. JCAP 02:042.'
+  url: https://arxiv.org/abs/1511.06958
+  doi: 10.1088/1475-7516/2016/02/042
+ellis2004:
+  cite: 'Ellis GFR, Maartens R (2004). The emergent universe: inflationary cosmology with no singularity. Class Quantum Grav 21:223–232.'
+  url: https://arxiv.org/abs/gr-qc/0211082
+  doi: 10.1088/0264-9381/21/1/015
+lesnefsky2023:
+  cite: Lesnefsky JE, Easson DA, Davies PCW (2023). Past-completeness of inflationary spacetimes. Phys Rev D 107, 044024.
+  url: https://arxiv.org/abs/2207.00955
+  doi: 10.1103/PhysRevD.107.044024
+garciasaenz2024:
+  cite: Garcia-Saenz S, Hua J, Zhao Y (2024). Geodesic completeness, cosmological bounces, and inflation. Phys Rev D 110, L061304.
+  url: https://arxiv.org/abs/2405.04062
+  doi: 10.1103/PhysRevD.110.L061304
