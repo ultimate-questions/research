@@ -26,15 +26,21 @@ python3 tools/uq.py session start --by <handle>
 git checkout -b s/<session-id>
 ... work ...
 python3 tools/uq.py validate --session <session-id>
-python3 tools/uq.py guard origin/main         # after committing: the rules CI will apply
 git add -A && git commit -m "session <session-id>: <what changed>"
+python3 tools/uq.py guard origin/main         # checks the committed change
 ```
 
 Checks and estimates are recorded with `uq.py check --write` and `uq.py assess`, not typed.
 
 Fill in `log/<session-id>.md` before you commit. It is what the next contributor reads.
 
-With Claude Code, say what you want to work on and the agent follows the skills under `.claude/skills/`. You can speak to it in any language. The ledger itself stays in English.
+## Using Codex or Claude Code
+
+Open the checkout at its root and tell the agent your contributor handle and what you want to work on. You can speak in any language. The ledger stays in English.
+
+Codex reads [`AGENTS.md`](AGENTS.md). In the Codex CLI, type `/skills` to check discovery or mention `$start-session` in a prompt. The Git symlink `.agents/skills` points to [`.claude/skills/`](.claude/skills/), so edits there reach both tools. If your checkout does not support symlinks, ask Codex to follow the Markdown files there directly.
+
+In a trusted project, Codex can load the read-only roles in `.codex/agents/`. They follow the same [review briefs](.claude/agents/) as Claude Code. The caller records the result. If a reviewer inherits the author's conversation, a check of the author's new record must wait for a fresh reviewer or another session. Each tool uses its own permissions.
 
 ## The most useful things to do first
 
@@ -55,7 +61,7 @@ With Claude Code, say what you want to work on and the agent follows the skills 
 
 ## Pull requests
 
-One per session. CI runs the validator, the tests, the Lean build and `uq.py guard`, which rejects rewritten history: changed logs or assessments, removed checks, edits to checked content without a `revisions` entry and work filed under someone else's session. Changes to `tools/`, `.github/`, `.claude/`, `docs/`, `constraints/`, `formal/`, `calc/` and `contributors/` are flagged for the owner to read, because they can change what every check means. A reviewer checks process, not conclusions: nobody's pull request is turned down for holding a different view. If you disagree with a credence, record your own.
+One per session. CI runs the validator, the tests, the Lean build and `uq.py guard`, which rejects rewritten history. This includes changed logs or assessments, removed checks, edits to checked content without a `revisions` entry and work filed under someone else's session. Changes to `tools/`, `.github/`, `.claude/`, `.agents/`, `.codex/`, `docs/`, `constraints/`, `formal/`, `calc/` and `contributors/` are flagged for the owner to read, because they can change what every check means. Reviewers check the process. Holding a different view is never grounds for rejection. If you disagree with a credence, record your own.
 
 ## Disagreements
 

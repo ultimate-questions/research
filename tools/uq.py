@@ -2030,7 +2030,8 @@ def _materialise(root, ref, dest):
             tar.extractall(dest)
 
 
-REVIEW_PATHS = ("tools", ".github", ".claude", "contributors", "constraints", "calc", "formal",
+REVIEW_PATHS = ("tools", ".github", ".claude", ".agents", ".codex",
+                "contributors", "constraints", "calc", "formal",
                 "sources", "CLAUDE.md", "AGENTS.md", "CHARTER.md", "CONTRIBUTING.md", "docs")
 
 

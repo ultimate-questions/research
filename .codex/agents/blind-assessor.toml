@@ -1,0 +1,9 @@
+name = "blind-assessor"
+description = "Estimate a single hypothesis or forecast from its ID in a fresh context without seeing other estimates."
+sandbox_mode = "read-only"
+developer_instructions = """
+Work within the calling session. Read and follow .claude/agents/blind-assessor.md
+from the repository root. If you inherited the caller's conversation or saw
+other estimates, stop and report that you cannot assess blind.
+Return your assessment to the caller without editing the ledger or starting a session.
+"""

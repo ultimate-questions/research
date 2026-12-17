@@ -95,5 +95,5 @@ Review checks process, not conclusions. A pull request is not rejected because a
 - Set priorities by editing `priority` on questions and tasks.
 - Invite contributors by adding `contributors/<handle>.yaml`, or let them add it in their first pull request.
 - Protect the default branch and require CI to pass. `.github/workflows/state.yml` regenerates `STATE.md` by pushing to the default branch as the Actions bot. Either let that bot bypass the protection or delete the workflow and run `python3 tools/uq.py status --write` yourself after merging.
-- Read every change to `tools/`, `.github/`, `.claude/`, `docs/` and the charter yourself. `guard` prints a note for each. These files decide what every check means.
+- Read every change to `tools/`, `.github/`, `.claude/`, `.agents/`, `.codex/`, `docs/`, the agent instructions and the charter yourself. `guard` prints a note for each. These files decide what every check means.
 - Read `log/` now and then. The **Found** sections are where the project's surprises are.
