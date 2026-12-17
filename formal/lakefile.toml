@@ -1,0 +1,6 @@
+name = "uq"
+version = "0.1.0"
+defaultTargets = ["UQ"]
+
+[[lean_lib]]
+name = "UQ"

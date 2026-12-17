@@ -1,0 +1,22 @@
+# Coherence constraints. See docs/credences.md.
+# implies and excludes can also be declared on a hypothesis itself.
+- type: partition
+  name: purpose-given-creator
+  given: h-creator-or-designer
+  members:
+  - h-purpose-curiosity-play-art
+  - h-purpose-emanation-or-unrelated
+  - h-purpose-relationship
+  - h-purpose-beyond-us
+  - h-purpose-limited-creator
+- type: chain
+  joint: h-creator-for-relationship
+  cond: h-purpose-relationship
+  given: h-creator-or-designer
+- type: partition
+  name: why-these-constants
+  members:
+  - h-laws-multiverse-selection
+  - h-laws-design
+  - h-laws-necessity
+  - h-laws-brute-fact

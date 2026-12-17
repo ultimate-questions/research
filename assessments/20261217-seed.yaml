@@ -1,0 +1,330 @@
+session: 20261217-seed
+by: founder
+date: '2026-12-17'
+method: Not blind. Credences carried over from the legacy report, or set while bootstrapping where marked. One assessor.
+entries:
+- claim: h-hot-big-bang
+  of: s787424775
+  p: 0.999
+  lo: 0.995
+  hi: 0.999
+  blind: false
+  rationale: 'Carried over from the legacy report, part 2. Three independent lines of evidence agree: the microwave background, primordial abundances and the expansion.'
+- claim: h-common-descent
+  of: s2968e8295
+  p: 0.999
+  lo: 0.995
+  hi: 0.999
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Supported by the shared genetic code, nested molecular phylogenies and the fossil record.
+- claim: h-standard-model-gr-everyday
+  of: s39fa36f86
+  p: 0.998
+  lo: 0.99
+  hi: 0.999
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Any new force strong enough to matter in a brain would already have shown up in precision experiments.
+- claim: h-mind-depends-on-brain
+  of: s4920445c5
+  p: 0.995
+  lo: 0.98
+  hi: 0.999
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Lesions, drugs, stimulation and anaesthesia alter every mental function studied, with no verified exception.
+- claim: h-universe-larger-than-observable
+  of: s164afb8db
+  p: 0.97
+  lo: 0.9
+  hi: 0.995
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Space is flat to within measurement error and shows no repeating patterns.
+- claim: h-inflation
+  of: s9324d77a0
+  p: 0.75
+  lo: 0.55
+  hi: 0.9
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Explains flatness, the horizon problem and the spectrum of fluctuations but its distinctive prediction is still unobserved.
+- claim: h-spacetime-emergent
+  of: sfbbd23cba
+  p: 0.7
+  lo: 0.5
+  hi: 0.85
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Black hole thermodynamics and holographic dualities point this way. No experiment has tested it.
+- claim: h-reality-is-relational
+  of: s91c86f12f
+  p: 0.6
+  lo: 0.4
+  hi: 0.8
+  blind: false
+  rationale: Carried over from the legacy report, part 2. A reading suggested by quantum theory and gauge symmetry. A judgment about interpretation, not a finding.
+- claim: h-something-before-big-bang
+  of: s78ab98406
+  p: 0.6
+  lo: 0.35
+  hi: 0.8
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Most models of the origin embed the hot big bang in something earlier but none is tested.
+- claim: h-universe-began-to-exist
+  of: s5e222df8e
+  p: 0.4
+  lo: 0.15
+  hi: 0.7
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Singularity theorems under classical assumptions favour a beginning. Quantum gravity may remove it.
+- claim: h-space-infinite
+  of: s71a35d6f5
+  p: 0.4
+  lo: 0.2
+  hi: 0.65
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Consistent with flatness but flat finite topologies are equally consistent.
+- claim: h-compact-extra-dimensions
+  of: sc8de7867e
+  p: 0.3
+  lo: 0.1
+  hi: 0.5
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Required by string theory, which is untested. Searches so far are null.
+- claim: h-other-universes
+  of: s65824a0f4
+  p: 0.5
+  lo: 0.3
+  hi: 0.7
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Follows from taking unitary quantum mechanics or eternal inflation at face value. Neither is established.
+- claim: h-consciousness-collapses-wavefunction
+  of: s79d1de0e6
+  p: 0.01
+  lo: 0.002
+  hi: 0.05
+  blind: false
+  rationale: Carried over from the legacy report, part 2. A minority interpretation with no experimental support. Decoherence explains the appearance of collapse without it.
+- claim: h-microbial-life-elsewhere-in-galaxy
+  of: s8c39a1608
+  p: 0.7
+  lo: 0.4
+  hi: 0.9
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Billions of habitable-zone planets and an early origin of life on Earth, against a sample of one.
+- claim: h-other-technological-civilization-now
+  of: s41fe9bf53
+  p: 0.1
+  lo: 0.02
+  hi: 0.35
+  blind: false
+  rationale: Carried over from the legacy report, part 2. No detection after decades of searching and intelligence arose once in four billion years here.
+- claim: h-physicalism-incomplete
+  of: s2c1ff107f
+  p: 0.3
+  lo: 0.15
+  hi: 0.5
+  blind: false
+  rationale: 'Carried over from the legacy report, part 1. The hard problem is unsolved and every correlate found so far is physical. Legacy panel of eight role-played judges in one session: median 28 percent, range 18 to 56 percent. Roles played inside one session count as one assessment.'
+- claim: h-quantum-effects-essential-to-consciousness
+  of: se50ea1404
+  p: 0.05
+  lo: 0.01
+  hi: 0.15
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Decoherence times in warm, wet tissue are far shorter than neural timescales.
+- claim: h-nonbiological-consciousness-possible
+  of: s6d70446fd
+  p: 0.55
+  lo: 0.3
+  hi: 0.75
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Most functionalist theories allow it. Theories tied to biology or to physical causal structure do not.
+- claim: h-self-is-pattern
+  of: sf06e4a7cf
+  p: 0.7
+  lo: 0.5
+  hi: 0.85
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Split-brain cases, dementia and anaesthesia show the self dividing, fading and switching off with the brain.
+- claim: h-natural-survival-any-form
+  of: s85a283e9b
+  p: 0.04
+  blind: false
+  rationale: 'Carried over from the legacy report, part 1. No controlled test has shown it but the decisive tests have barely been run. Legacy panel of eight role-played judges in one session: median 4.5 percent, range 2.5 to 25 percent.'
+- claim: h-natural-personal-survival
+  of: sd53f5970a
+  p: 0.015
+  lo: 0.005
+  hi: 0.05
+  blind: false
+  rationale: 'Carried over from the legacy report, part 1. Memory and character are altered by brain damage, which makes their survival of total brain loss unlikely. Legacy panel of eight role-played judges in one session: median 1.75 percent, range 1 to 14 percent.'
+- claim: h-experience-continues-after-death
+  of: s2c18e6546
+  p: 0.065
+  lo: 0.02
+  hi: 0.25
+  blind: false
+  rationale: Carried over from the legacy report, part 3. Roughly the sum of natural survival, a creator who intends an afterlife and a small share from simulation.
+- claim: h-veridical-perception-without-senses
+  of: sfaed4e15a
+  p: 0.03
+  blind: false
+  rationale: 'Carried over from the legacy report, part 1. Anecdotes are numerous but no hidden-target test has produced a hit and the largest study never got to run its test. Legacy panel of eight role-played judges in one session: median 2.75 percent, range 0.7 to 31 percent.'
+- claim: h-psi-real
+  of: sbcb7fa147
+  p: 0.04
+  blind: false
+  rationale: 'Carried over from the legacy report, part 1. Small positive meta-analytic effects have not survived the largest preregistered replication. Legacy panel of eight role-played judges in one session: median 4.5 percent, range 1.5 to 45 percent, the widest disagreement in that panel.'
+- claim: h-spirits-contact
+  of: s5d634995f
+  p: 0.015
+  blind: false
+  rationale: 'Carried over from the legacy report, part 1. The experiences are common and are reproduced by known sleep and perception mechanisms. No instrumented trace exists. Legacy panel of eight role-played judges in one session: median 1.25 percent, range 0.5 to 11 percent.'
+- claim: h-beings-in-other-dimensions
+  of: sf198ea95a
+  p: 0.001
+  lo: 0.001
+  hi: 0.005
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Any such interaction would violate conservation laws tested to high precision.
+- claim: h-creator-or-designer
+  of: sb5a60dbbf
+  p: 0.2
+  lo: 0.05
+  hi: 0.5
+  blind: false
+  rationale: Carried over from the legacy report, part 2. Fine-tuning has no agreed natural explanation but neither is there any positive sign of a designer.
+- claim: h-simulation
+  of: s01ace8e2b
+  p: 0.05
+  lo: 0.01
+  hi: 0.2
+  blind: false
+  rationale: Carried over from the legacy report, part 2. The simulation argument is valid in outline but its premises about future computing and motives are weak.
+- claim: h-omni-god-exists
+  of: sba2fb0300
+  p: 0.04
+  lo: 0.005
+  hi: 0.2
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. A strict subset of the creator hypotheses and the one that fits pre-human suffering worst.
+- claim: h-maximally-great-being-exists
+  of: s42a5c96dc
+  p: 0.03
+  lo: 0.005
+  hi: 0.15
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Stronger than h-omni-god-exists, so it cannot get more credence. The modal argument adds nothing without independent support for its possibility premise.
+- claim: h-greatness-entails-necessity
+  of: s8662098f6
+  p: 0.95
+  lo: 0.8
+  hi: 0.99
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. True by the definition of maximal greatness. The doubt left is about whether the definition is coherent.
+- claim: h-maximally-great-being-possible
+  of: s489ee9564
+  p: 0.05
+  lo: 0.01
+  hi: 0.3
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Given the other premises this is equivalent to the conclusion, so it cannot be granted merely because it is conceivable.
+- claim: h-maximally-great-being-possibly-absent
+  of: s3eeb239e4
+  p: 0.9
+  lo: 0.6
+  hi: 0.99
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Equally conceivable as its rival and given the other premises equivalent to the denial of the conclusion.
+- claim: h-metaphysical-modality-symmetric
+  of: s6a1c3022d
+  p: 0.75
+  lo: 0.5
+  hi: 0.95
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. S5 is the default logic for metaphysical modality but it is contested.
+- claim: h-metaphysical-modality-reflexive
+  of: s4894f46f7
+  p: 0.99
+  lo: 0.95
+  hi: 0.999
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Part of every standard account of necessity.
+- claim: h-whatever-begins-has-cause
+  of: sa6b7e3ccf
+  p: 0.6
+  lo: 0.3
+  hi: 0.9
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Holds within the universe as far as we can test. Extending it to the universe itself is the contested step.
+- claim: h-universe-has-cause
+  of: sffe74e9d7
+  p: 0.25
+  lo: 0.08
+  hi: 0.55
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. Wider than a creator, since the cause need not be a mind but both kalam premises are uncertain.
+- claim: h-evil-exists
+  of: sf1adc3610
+  p: 0.999
+  lo: 0.99
+  hi: 0.999
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. As certain as anything known from experience.
+- claim: h-omni-god-would-leave-no-evil
+  of: s5cfc55238
+  p: 0.1
+  lo: 0.02
+  hi: 0.3
+  blind: false
+  rationale: Bootstrap estimate made while writing the formalisation, not taken from the legacy report. The bridge premise of the logical problem of evil. Most philosophers on both sides have rejected it since the free will defence.
+- claim: h-creator-for-relationship
+  of: sbfc3b35cb
+  p: 0.05
+  lo: 0.01
+  hi: 0.2
+  blind: false
+  rationale: Carried over from the legacy report, part 3. The product of the credence in a creator and the conditional credence in the relationship family.
+- claim: h-purpose-curiosity-play-art
+  of: s18baf1dcb
+  p: 0.27
+  blind: false
+  rationale: 'Carried over from the legacy report, part 3. Fits every observed feature, which is also its weakness: it would fit any universe.'
+- claim: h-purpose-emanation-or-unrelated
+  of: sb0bbf11d6
+  p: 0.25
+  blind: false
+  rationale: Carried over from the legacy report, part 3. Indistinguishable from the inside from there being no creator.
+- claim: h-purpose-relationship
+  of: sdffa1aaf4
+  p: 0.23
+  blind: false
+  rationale: Carried over from the legacy report, part 3. Predicts lawfulness, hiddenness and moral agents but needs unverified auxiliary assumptions for animal suffering and for the scale of the cosmos.
+- claim: h-purpose-beyond-us
+  of: s211f00c48
+  p: 0.15
+  blind: false
+  rationale: Carried over from the legacy report, part 3. A mind that made a universe is at least as far from us as we are from an ant.
+- claim: h-purpose-limited-creator
+  of: sfd8da9c2a
+  p: 0.1
+  blind: false
+  rationale: Carried over from the legacy report, part 3. Explains hiddenness and non-intervention as inability, at the cost of a less simple creator.
+- forecast: fc-primordial-b-modes-2035
+  of: s0bb685e27
+  p: 0.1
+- forecast: fc-hidden-target-hit-2035
+  of: s22e146d58
+  p: 0.02
+- forecast: fc-psi-multilab-replication-2032
+  of: se3e6ccc3e
+  p: 0.03
+- forecast: fc-gravity-entanglement-2035
+  of: s62cf88b00
+  p: 0.12
+- forecast: fc-biosignature-accepted-2035
+  of: s7113c6bbd
+  p: 0.03
+- forecast: fc-neutron-star-above-2p5-2032
+  of: sd0f743f85
+  p: 0.08
+- forecast: fc-message-found-2035
+  of: sf52d84896
+  p: 0.002

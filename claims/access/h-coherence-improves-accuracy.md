@@ -1,0 +1,20 @@
+---
+id: h-coherence-improves-accuracy
+kind: hypothesis
+question: q-access-validation
+statement: Forcing a set of credences to satisfy logical and probabilistic consistency constraints makes them more accurate on average.
+evidence:
+- item: r-consistency-checks-2023
+  direction: context
+- item: r-unsupervised-elicitation-2025
+  direction: for
+cruxes:
+- A comparison, on questions that resolve, of credences before and after coherence repair.
+created:
+  session: 20261217-seed
+  by: founder
+  date: '2026-12-17'
+checks: []
+---
+
+

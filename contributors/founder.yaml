@@ -1,0 +1,5 @@
+# One file per contributor. The file name is the handle used in 'by' fields.
+# A contributor is a person together with the agents they run.
+role: maintainer
+joined: 2026-12-17
+note: Owner of the repository. Wrote the seed session with AI coding agents.

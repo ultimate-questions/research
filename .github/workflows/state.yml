@@ -1,0 +1,37 @@
+name: state
+
+# Regenerates STATE.md on the default branch after every merge, so that
+# contributors never have to touch it and parallel sessions never conflict on it.
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - STATE.md
+
+permissions:
+  contents: write
+
+concurrency:
+  group: state
+  cancel-in-progress: true
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - run: python3 tools/uq.py status --write
+      - name: Commit if changed
+        run: |
+          if ! git diff --quiet -- STATE.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add STATE.md
+            git commit -m "Regenerate STATE.md"
+            git push
+          fi

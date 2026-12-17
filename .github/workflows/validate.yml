@@ -1,0 +1,50 @@
+name: validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - name: Unit tests
+        run: python3 -m unittest discover -s tools/tests
+      - name: Validate the ledger
+        run: python3 tools/uq.py validate
+      # The guard runs from the base branch's copy of the tool, so that a change
+      # cannot weaken the check that is applied to it.
+      - name: Guard against rewritten history
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          git show "origin/$BASE_REF:tools/uq.py" > "$RUNNER_TEMP/uq_base.py"
+          python3 "$RUNNER_TEMP/uq_base.py" --root "$GITHUB_WORKSPACE" guard "origin/$BASE_REF"
+
+  formal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r tools/requirements.txt
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o elan-init.sh
+          sh elan-init.sh -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build the proofs and check which axioms they rest on
+        run: python3 tools/uq.py validate --lean

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/uq.py:*)",
+      "Bash(python3 -m unittest:*)",
+      "Bash(python3 calc/:*)",
+      "Bash(lake build:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ]
+  }
+}
