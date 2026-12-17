@@ -133,7 +133,7 @@ Informal statement, premise-to-hypothesis table, what the checker established, k
 
 Every premise and the conclusion are hypotheses in the ledger. The formal file is a `.lean` file under `formal/` that is imported from `formal/UQ.lean`. The tool confirms that the theorem exists outside comments and that neither the file nor anything it imports contains `sorry`, `admit`, an `axiom` or one of the other escape hatches listed in `failure-modes.md`. `uq.py validate --lean`, which CI runs, also builds the project and asks Lean which axioms the theorem rests on. Checks: `faithfulness`, `red-team`.
 
-An argument's stamp covers all the Lean code its theorem rests on. Changing that code, in any file the theorem's file imports, voids the faithfulness checks of every argument that depends on it and each of those arguments needs a `revisions` entry.
+An argument's stamp covers its prose, logic, linked proposition stamps, formal reference and detected local Lean dependencies. Changing that code, in any file the theorem's file imports, voids the faithfulness checks of every argument that depends on it and each of those arguments needs a `revisions` entry.
 
 ## Forecasts
 
@@ -155,7 +155,7 @@ created: {...}
 Resolution rules and edge cases.
 ```
 
-The statement and the date of a posted forecast are fixed. If one was badly posed, set it to `void` with a note and post a new one.
+A posted forecast fixes its statement, deadline, resolution source, body and hypothesis links. The guard also protects an outcome once recorded. If one was badly posed, set it to `void` with a note and post a new one.
 
 ## Assessments, constraints
 
@@ -193,7 +193,7 @@ revisions:
   - {session: 20270131-ab12cd, by: some-handle, date: 2027-01-31, note: Corrected the sample size from 1,802 to 1,201.}
 ```
 
-The stamp changes, so earlier checks and assessments stop counting. You join the item's authors, so your own later check on it counts for nothing. CI rejects a change of checked content without such an entry. The same holds when you change something the item rests on: the registry entry of a source a record cites, or Lean code an argument's theorem uses.
+Earlier checks and assessments stop counting when their respective stamps change. A hypothesis review also covers its case and evidence links, while estimates refer to the proposition and conditioning ID. See [validation](validation.md). You join the item's authors, so your own later check on it counts for nothing. CI rejects a change of checked content without such an entry. The same holds when you change something the item rests on: the registry entry of a source a record cites, or Lean code an argument's theorem uses.
 
 ## Sources
 
@@ -239,8 +239,9 @@ python3 tools/uq.py validate [--lean] [--session S] [--numbers]    check everyth
 python3 tools/uq.py status [--blind]      overview (--write regenerates STATE.md)
 python3 tools/uq.py gaps [--skill S] [--question Q] [--not-by HANDLE]
 python3 tools/uq.py log [--next] [-n N]   newest session logs, or only what they left to do
+python3 tools/uq.py compare Q             blind map of rival explanations, shared source keys and gaps
 python3 tools/uq.py brief ID              blind briefing for a hypothesis or forecast
-python3 tools/uq.py assess ID --session S --p P [--lo L --hi H] --rationale "..." [--method "..."]
+python3 tools/uq.py assess ID --session S --p P [--lo L --hi H] --rationale "..." [--method "..."] [--family FAMILY]
                                           [--not-blind] [--supersedes S0] [--replace]
 python3 tools/uq.py check ID --type T --result pass|fail --session S --note "..." [--fresh-context] --write
 python3 tools/uq.py stamp ID              content stamp

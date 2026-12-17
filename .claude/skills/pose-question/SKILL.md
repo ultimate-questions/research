@@ -24,7 +24,7 @@ Most of the difficulty in this project is in the questions. A question enters th
 
 7. **Split until every leaf is workable.** A leaf is workable when an agent could do something useful about it in one session: gather records, formalise an argument, register a forecast.
 
-8. **Enter the candidate answers** as hypotheses with the `add-claim` skill. If they are mutually exclusive and jointly exhaustive, declare a `partition` in `constraints/`. If you are not sure they are exhaustive, add an explicit "none of the above" member. A constraint binds every assessor from then on, so reviewers read every change under `constraints/`.
+8. **Enter the candidate answers** as hypotheses with the `add-claim` skill. Use `compare-explanations` to look for cases where two answers hold and cases where none do. Document why overlap is impossible and every case covered under the same condition before adding a `partition` in `constraints/`. “Other” cannot solve overlap. A constraint binds every assessor from then on, so reviewers read every change under `constraints/`.
 
 9. **Validate.** `python3 tools/uq.py validate --session <session-id>`
 

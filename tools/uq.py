@@ -6,6 +6,7 @@
   gaps       list what each item needs to reach its next validation level
   log        print the newest session logs (--next: only what they left to do)
   brief ID   print a blind briefing for a hypothesis or forecast
+  compare Q  map rival hypotheses, shared sources and missing tests without estimates
   assess ID  record a credence in assessments/<session>.yaml
   check ID   record a check, stamped with the item's current content
   stamp ID   print the content stamp of an item
@@ -72,7 +73,7 @@ SESSION_RE = re.compile(r"^\d{8}-[a-z0-9]{4,16}$")
 SOURCE_KEY_RE = re.compile(r"^[a-z0-9_]+$")
 HANDLE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9-]*$")
 
-LEVELS = ["stated", "supported", "checked", "challenged", "settled"]
+LEVELS = ["stated", "supported", "checked", "challenged", "converged"]
 CLAIM_KINDS = {"record": "r-", "computed": "c-", "hypothesis": "h-"}
 CHECKS_FOR = {
     "record": {"source-verified", "red-team"},
@@ -128,7 +129,7 @@ SUBKEYS = {
     "calc": {"script", "key", "value", "rel_tol"},
     "formal": {"file", "theorem"},
     "bears_on": {"claim", "if_yes"},
-    "assessment-file": {"session", "by", "date", "method", "entries"},
+    "assessment-file": {"session", "by", "date", "method", "family", "entries"},
     "assessment-entry": {"claim", "forecast", "of", "p", "lo", "hi", "blind", "rationale",
                          "supersedes"},
     "constraint": {"type", "name", "members", "given", "a", "b", "joint", "cond", "tol", "rel_tol"},
@@ -169,6 +170,12 @@ def as_date(value):
 def norm(text):
     """Collapse whitespace so that re-wrapping a line does not change a stamp."""
     return " ".join(str(text if text is not None else "").split())
+
+
+def content_hash(data):
+    text = json.dumps(data, sort_keys=True, ensure_ascii=False, default=str)
+    # The leading letter keeps YAML from reading an all-digit stamp as a number.
+    return "s" + hashlib.sha256(text.encode("utf-8")).hexdigest()[:9]
 
 
 def is_prob(x):
@@ -347,6 +354,7 @@ class Ledger:
                 script = self.root / str(calc.get("script", ""))
                 data["calc"] = [calc.get("script"), calc.get("key"), calc.get("value"),
                                 hashlib.sha256(script.read_bytes()).hexdigest() if script.is_file() else None]
+                data["inputs"] = [c.get("depends_on"), calc.get("rel_tol")]
             else:
                 data["given"] = c.get("given")
         elif iid in self.arguments:
@@ -359,15 +367,30 @@ class Ledger:
                     if isinstance(concl, dict) else concl,
                     "formal": [formal.get("file"), formal.get("theorem"),
                                self.lean_hash(formal.get("file"))] if formal else None}
+            # A proof review compares the actual propositions, not just their IDs.
+            refs = data["premises"] + ([data["conclusion"]] if isinstance(concl, dict) else [])
+            data["logic"] = norm(a.get("logic"))
+            data["prose"] = norm(a.get("_body"))
+            data["propositions"] = [self.stamp(cid) for cid, _ in refs
+                                    if self.kind_of(cid) == "hypothesis"]
         elif iid in self.forecasts:
             f = self.forecasts[iid]
             data = {"statement": norm(f.get("statement")), "resolves_by": str(f.get("resolves_by"))}
         else:
             return None
-        text = json.dumps(data, sort_keys=True, ensure_ascii=False, default=str)
-        # the leading letter keeps YAML from reading an all-digit stamp as a number
-        self._stamps[iid] = "s" + hashlib.sha256(text.encode("utf-8")).hexdigest()[:9]
+        self._stamps[iid] = content_hash(data)
         return self._stamps[iid]
+
+    def review_stamp(self, iid):
+        """A red team reviews the case for a hypothesis. An estimate concerns its wording."""
+        if self.kind_of(iid) != "hypothesis":
+            return self.stamp(iid)
+        c = self.claims[iid]
+        # Restrict to known fields so malformed input cannot break JSON key sorting.
+        links = [[norm(e.get(k)) for k in ("item", "direction", "note")]
+                 for e in c["evidence"] if isinstance(e, dict)]
+        return content_hash([self.stamp(iid), links, norm(c.get("_body")),
+                             [list(map(norm, c[k])) for k in ("cruxes", "implies", "excludes")]])
 
     # ------------------------------------------------------------ loading
     def _load_items(self, folder, store):
@@ -551,7 +574,7 @@ class Ledger:
                 self.err(where, "%s.fresh_context must be true or false" % label)
             if not isinstance(c.get("of"), str):
                 self.err(where, "%s.of is missing: record checks with 'uq.py check'" % label)
-            elif iid and c["of"] != self.stamp(iid):
+            elif iid and c["of"] != self.review_stamp(iid):
                 self.warn(where, "%s was made against an earlier version of this item "
                                  "and no longer counts" % label)
 
@@ -889,6 +912,7 @@ class Ledger:
 
     def _check_assessments(self):
         seen_sessions = set()
+        same_day = {}
         for af in self.assessment_files:
             where = af["_path"]
             self._keys({k: v for k, v in af.items() if not str(k).startswith("_")},
@@ -907,6 +931,10 @@ class Ledger:
             if not isinstance(af.get("method"), str) or len(af["method"].strip()) < 10:
                 self.err(where, "'method' must say how the estimates were made: blind or not, "
                                 "by a person or by which kind of agent")
+            family = af.get("family", "unknown")
+            if not isinstance(family, str) or not ID_RE.fullmatch(family):
+                self.err(where, "family must be a lower-case identifier, human or unknown")
+                af["family"] = "unknown"
             entries = af.get("entries")
             if not isinstance(entries, list):
                 self.err(where, "'entries' must be a list")
@@ -950,15 +978,26 @@ class Ledger:
                                      "which no longer counts" % (label, target))
                 sup = e.get("supersedes")
                 if sup is not None:
-                    earlier = [x for x in self.assessment_files
-                               if x.get("session") == sup and x is not af]
-                    if not isinstance(sup, str) or not sup < s or not earlier \
-                            or earlier[0].get("by") != af.get("by") or not any(
-                            isinstance(x, dict) and (x.get("claim") or x.get("forecast")) == target
-                            for x in earlier[0].get("entries") or []):
+                    earlier = next((x for x in self.assessment_files
+                                    if x.get("session") == sup and x is not af), {})
+                    prior = earlier.get("entries")
+                    if not isinstance(sup, str) or sup[:8] > s[:8] or sup == s \
+                            or earlier.get("by") != af.get("by") or not isinstance(prior, list) \
+                            or not any(isinstance(x, dict) and x.get(key) == target for x in prior):
                         self.err(where, "%s.supersedes must name an earlier session of yours "
                                         "that assessed %s" % (label, target))
                         e["supersedes"] = None
+                    elif sup[:8] == s[:8]:
+                        # Suffixes are random, so the explicit link orders same-day sessions.
+                        links = same_day.setdefault(target, {})
+                        ancestor = sup
+                        while ancestor != s and ancestor in links:
+                            ancestor = links[ancestor]
+                        if ancestor == s:
+                            self.err(where, "%s.supersedes creates a cycle for %s" % (label, target))
+                            e["supersedes"] = None
+                        else:
+                            links[s] = sup
                 p = e.get("p")
                 if not is_prob(p):
                     self.err(where, "%s.p must be a number strictly between 0 and 1, written like 0.1"
@@ -1006,6 +1045,25 @@ class Ledger:
                 if not isinstance(iid, str) or self.kind_of(iid) != "hypothesis":
                     self.err(where, "%s constraint refers to %r, which is not a hypothesis" % (t, iid))
                     c["_bad"] = True
+            if c.get("_bad"):
+                continue
+            if t == "partition":
+                if any(self.claims[m].get("given") != c.get("given") for m in members):
+                    self.err(where, "partition members must use the partition's conditioning event")
+                    c["_bad"] = True
+                statements = [norm(self.claims[m].get("statement")) for m in members]
+                if len(statements) != len(set(statements)):
+                    self.err(where, "partition contains identical statements under different IDs")
+                    c["_bad"] = True
+            elif t in ("implies", "excludes"):
+                if self.claims[c["a"]].get("given") != self.claims[c["b"]].get("given"):
+                    self.err(where, "%s requires the same conditioning event on both sides" % t)
+                    c["_bad"] = True
+            elif t == "chain":
+                if self.claims[c["cond"]].get("given") != c["given"] or any(
+                        self.claims[c[k]].get("given") for k in ("joint", "given")):
+                    self.err(where, "chain requires P(joint), P(cond | given) and P(given)")
+                    c["_bad"] = True
 
     # ------------------------------------------------------------ levels
     def active_assessments(self, target, key="claim"):
@@ -1025,11 +1083,23 @@ class Ledger:
             if (af.get("by"), af.get("session")) in dropped or e.get("of") != current:
                 continue
             out.append({"session": af.get("session"), "by": af.get("by"),
+                        "family": af.get("family", "unknown"), "date": str(af.get("date")),
                         "p": e["p"], "lo": e.get("lo", e["p"]), "hi": e.get("hi", e["p"]),
                         # an estimate made in a session that wrote the hypothesis is never blind
                         "blind": e.get("blind") is True and af.get("session") not in own,
                         "rationale": e.get("rationale", "")})
         return out
+
+    @staticmethod
+    def blind_diversity(rows):
+        """Two blind reports must differ in both person and declared origin.
+
+        Two unaided people count separately. Unknown provenance earns no diversity.
+        """
+        known = [x for x in rows if x["blind"] and x["family"] != "unknown"]
+        origins = {("human", x["by"]) if x["family"] == "human" else ("model", x["family"])
+                   for x in known}
+        return len(origins) >= 2 and len({x["by"] for x in known}) >= 2
 
     def pool(self, target, key="claim"):
         """One voice per contributor: the median over contributors of each one's median.
@@ -1047,6 +1117,7 @@ class Ledger:
                 "min": min(ps), "max": max(ps), "n": len(a),
                 "sessions": len({x["session"] for x in a}),
                 "contributors": len(voices),
+                "diverse": self.blind_diversity(a),
                 "blind": sum(1 for x in a if x["blind"])}
 
     def _tier(self, check, item):
@@ -1067,18 +1138,21 @@ class Ledger:
         Any fail blocks the item, whoever recorded it. Only a later pass from another
         session clears the block. Passes recorded before a fail stop counting.
         """
-        current = self.stamp(item.get("_id"))
+        current = self.review_stamp(item.get("_id"))
         best, blocked = -1, False
+        failures = set()
         for c in item.get("checks") or []:
             if not isinstance(c, dict) or c.get("type") != ctype or c.get("of") != current:
                 continue
             tier = self._tier(c, item)
             if c.get("result") == "fail":
                 best, blocked = -1, True
+                failures.add(c.get("session"))
             elif c.get("result") == "pass":
-                if blocked and tier < 2:
+                if blocked and (tier < 2 or c.get("session") in failures):
                     continue
                 best, blocked = max(best, tier), False
+                failures.clear()
         return best, blocked
 
     def run_calc_script(self, script):
@@ -1148,8 +1222,8 @@ class Ledger:
             self.err(c["_path"], "calc gives %r for %r but the claim states %r" % (got, calc["key"], want))
             return 1, "the script does not reproduce the stated value", "add-calc"
         rc, blocked = self._best(c, "recomputed")
-        if blocked:
-            return 1, "a failed recomputation is unresolved", "add-calc"
+        if blocked or self._best(c, "red-team")[1]:
+            return 1, "a failed recomputation or red-team check is unresolved", "add-calc"
         if rc < 2:
             return 2, "an independent recomputation from another session", "add-calc"
         deps_ok = all(self.levels.get(d, (0,))[0] >= 2 for d in c.get("depends_on") or []
@@ -1171,24 +1245,39 @@ class Ledger:
             return 1, "a failed red-team check is unresolved", "red-team"
         if len(sessions) < 2 or blind < 1:
             return 1, "a blind assessment from another session", "assess-blind"
-        if len(sessions) < 3 or len(contributors) < 2 or blind < 2 or rt < 2:
+        diverse = self.blind_diversity(a)
+        if len(sessions) < 3 or not diverse or rt < 2:
             need = []
             if len(sessions) < 3 or blind < 2:
                 need.append("more blind assessments (3 sessions, 2 of them blind)")
-            if len(contributors) < 2:
-                need.append("an assessment by a second contributor")
+            if not diverse:
+                need.append("blind assessments from different contributors using different "
+                            "model families or unaided human judgment")
             if rt < 2:
                 need.append("a red-team pass from another session")
-            return 2, "; ".join(need), "assess-blind" if len(need) > 1 or rt >= 2 else "red-team"
+            return 2, "; ".join(need), "assess-blind" if len(sessions) < 3 or not diverse else "red-team"
         ps = [x["p"] for x in a]
         same_side = all(p >= 0.95 for p in ps) or all(p <= 0.05 for p in ps)
         pooled = self.pool(c["_id"])["p"]
         extreme = pooled >= 0.99 or pooled <= 0.01
         if not (extreme and same_side and len(a) >= 5 and len(contributors) >= 3 and rt >= 3):
-            return 3, "settled needs 5 assessments from 3 contributors, all of them beyond 0.95 or " \
+            return 3, "convergence needs 5 assessments from 3 contributors, all of them beyond 0.95 or " \
                       "all below 0.05, pooled beyond 0.99 or 0.01 and a red-team pass by a " \
                       "different contributor", ""
-        return 4, "", ""
+        side = "for" if pooled > 0.5 else "against"
+        for e in c["evidence"]:
+            if not isinstance(e, dict) or e.get("direction") != side or not isinstance(e.get("item"), str):
+                continue
+            target = e["item"]
+            if self.levels.get(target, (0,))[0] < 3:
+                continue
+            if self.kind_of(target) == "record":
+                return 4, "", ""
+            conclusion = self.arguments.get(target, {}).get("conclusion")
+            if isinstance(conclusion, dict) and conclusion.get("claim") == c["_id"] and \
+                    bool(conclusion.get("negated")) == (side == "against"):
+                return 4, "", ""
+        return 3, "needs a challenged record or a reviewed argument bearing on the agreed side", "red-team"
 
     def _formal_ok(self, a):
         """Static check of the Lean text. The real check is 'validate --lean'."""
@@ -1302,6 +1391,10 @@ class Ledger:
         return result
 
     def _compute_levels(self):
+        # A hypothesis can depend on a reviewed argument, never on a vote for another hypothesis.
+        for aid, a in self.arguments.items():
+            a["_id"] = aid
+            self.levels[aid] = self._level_argument(a)
         order = sorted(self.claims, key=lambda k: {"record": 0, "computed": 1, "hypothesis": 2}
                        .get(self.claims[k]["kind"], 3))
         for cid in order:
@@ -1310,9 +1403,6 @@ class Ledger:
             fn = {"record": self._level_record, "computed": self._level_computed,
                   "hypothesis": self._level_hypothesis}[c["kind"]]
             self.levels[cid] = fn(c)
-        for aid, a in self.arguments.items():
-            a["_id"] = aid
-            self.levels[aid] = self._level_argument(a)
 
     # ------------------------------------------------------------ coherence
     def _coherence(self):
@@ -1341,12 +1431,25 @@ class Ledger:
                     continue
                 self.violations.append("session %s: %s" % (s, v["detail"]))
                 (self.err if strict else self.warn)(af["_path"], "incoherent credences: %s" % text)
+        # Session suffixes are random. For each contributor use the latest active
+        # day per claim, taking a median for ties. A composite is diagnostic only.
+        latest = {}
         pooled = {}
         for cid, c in self.claims.items():
             if c["kind"] == "hypothesis":
+                for row in self.active_assessments(cid):
+                    days = latest.setdefault(row["by"], {}).setdefault(cid, {})
+                    days.setdefault(row["date"], []).append(row)
                 pl = self.pool(cid)
-                if pl and pl["n"] > 1:
+                if pl:
                     pooled[cid] = pl["p"]
+        for by, claims in latest.items():
+            recent = {cid: days[max(days)] for cid, days in claims.items()}
+            if len({r["session"] for rows in recent.values() for r in rows}) < 2:
+                continue
+            cred = {cid: statistics.median(r["p"] for r in rows) for cid, rows in recent.items()}
+            for v in self._violations(cred):
+                self.warn("across sessions for %s" % by, v["detail"] if self.numbers else v["plain"])
         for v in self._violations(pooled):
             if not v["soft"]:
                 self.warn("pooled credences", v["detail"] if self.numbers else v["plain"])
@@ -1451,7 +1554,7 @@ class Ledger:
         add("")
         add("Generated by `python3 tools/uq.py status --write`. Do not edit by hand."
             if not blind else "Blind view: credences are hidden so that you can still assess blind.")
-        add("Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. "
+        add("Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. "
             "See [docs/validation.md](docs/validation.md).")
         add("")
         add("## Summary")
@@ -1523,7 +1626,8 @@ class Ledger:
 
         add("## Hypotheses")
         add("")
-        add("Pooled credence is the median over sessions. It is a summary of judgments, not a measurement.")
+        add("Pooled credence is the median of contributor medians. Levels here describe review "
+            "and agreement. Neither establishes truth. Blind counts refer to sessions.")
         add("")
         if blind:
             add("| Hypothesis | Level | Sessions | Contributors | Blind |")
@@ -1553,7 +1657,7 @@ class Ledger:
 
         add("## Arguments")
         add("")
-        add("| Argument | Conclusion | Machine-checked | Level |")
+        add("| Argument | Conclusion | Lean file | Level |")
         add("|---|---|---|---|")
         for aid in sorted(self.arguments):
             a = self.arguments[aid]
@@ -1564,7 +1668,10 @@ class Ledger:
                 ctext = ("not " if concl.get("negated") else "") + concl["claim"]
             lv = self.levels[aid][0]
             add("| [%s](%s) | %s | %s | L%d |" % (aid, self.paths[aid], ctext,
-                                                 "yes" if lv >= 2 else "no", lv))
+                                                 a["formal"]["file"] if a.get("formal") else "none", lv))
+        add("")
+        add("This report reads Lean files statically. Run `python3 tools/uq.py validate --lean` "
+            "to build the proofs and check their axioms.")
         add("")
 
         add("## Records and computed claims")
@@ -1582,10 +1689,10 @@ class Ledger:
             add("| Forecast | Resolves by | Pooled |")
             add("|---|---|---|")
             for fid in sorted(open_fc, key=lambda f: str(self.forecasts[f].get("resolves_by"))):
-                ps = [x["p"] for x in self.active_assessments(fid, "forecast")]
+                pl = self.pool(fid, "forecast")
                 add("| [%s](%s) | %s | %s |" % (fid, self.paths[fid], self.forecasts[fid].get("resolves_by"),
                                                "hidden" if blind else
-                                               fmt_p(statistics.median(ps)) if ps else ""))
+                                               fmt_p(pl["p"]) if pl else ""))
         else:
             add("None.")
         add("")
@@ -1613,8 +1720,8 @@ class Ledger:
             for v in self.violations:
                 add("- %s" % v)
         else:
-            add("No violations. Every session's credences satisfy the declared constraints "
-                "and the bounds implied by machine-checked arguments.")
+            add("No within-session violations detected where all terms were assessed. "
+                "Run `validate` for cross-session and pooled warnings.")
         add("")
 
         add("## What each item needs next")
@@ -1715,6 +1822,70 @@ def cmd_gaps(args):
     return 0
 
 
+def cmd_compare(args):
+    """Give a new investigation a reproducible starting point, without assessor judgments."""
+    led = Ledger(args.root, run_calc=False)
+    if led.errors:
+        print("Ledger errors. Run 'uq.py validate' before comparing hypotheses.")
+        return 1
+    qid = args.question
+    if qid not in led.questions:
+        print("unknown question %r" % qid)
+        return 1
+    q = led.questions[qid]
+    print("%s  %s\nResolution criterion: %s" % (qid, q["title"], norm(q["resolution"])))
+    print("Direct links only, including subquestions. Missing links are research gaps. "
+          "Link counts do not measure support.")
+    records, linked = {}, set()
+    scope = [cid for cid, c in sorted(led.claims.items()) if qid in led.question_chain(c["question"])]
+    hypotheses = [cid for cid in scope if led.kind_of(cid) == "hypothesis"]
+    for cid in hypotheses:
+        h = led.claims[cid]
+        print("\n%s  %s" % (cid, item_text(h)))
+        if h.get("given"):
+            print("  conditional on", h["given"])
+        for direction in ("for", "against", "context"):
+            links = []
+            for e in h["evidence"]:
+                if e["direction"] != direction:
+                    continue
+                ref = e["item"]
+                linked.add(ref)
+                kind = led.kind_of(ref)
+                item = led.claims.get(ref) or led.arguments[ref]
+                if any(led._best(item, check)[1] for check in CHECKS_FOR[kind]):
+                    label = "unresolved failure"
+                elif kind == "record":
+                    label = "source checked" if led._best(item, "source-verified")[0] >= 1 else "unchecked"
+                elif kind == "argument":
+                    label = "reviewed inference" if led.levels[ref][0] >= 3 else "unreviewed inference"
+                elif kind == "computed":
+                    label = "calculation, rerun separately"
+                else:
+                    label = "hypothesis"
+                if kind == "record":
+                    for ev in item["evidence"]:
+                        records.setdefault(ev["source"], set()).add((cid, ref))
+                links.append("%s (%s)" % (ref, label))
+            print("  %s: %s" % (direction, ", ".join(links) or "none linked"))
+        forecasts = [fid for fid, f in sorted(led.forecasts.items())
+                     if any(b["claim"] == cid for b in f["bears_on"])]
+        print("  forecasts:", ", ".join(forecasts) or "none linked")
+        print("  cruxes:", " / ".join(h["cruxes"]) or "none listed")
+    if not hypotheses:
+        print("No candidate hypotheses. Start with pose-question.")
+    print("\nSource keys behind direct records (check for reused data even across different keys)")
+    for key, uses in sorted(records.items()):
+        print("  %s%s: %s" % (key, " [shared]" if len(uses) > 1 else "",
+                               ", ".join("%s via %s" % pair for pair in sorted(uses))))
+    unlinked = [cid for cid in scope if cid not in linked and led.kind_of(cid) != "hypothesis"]
+    if unlinked:
+        print("Other records/calculations to inspect:", ", ".join(unlinked))
+    print("Next: compare-explanations. State a rival, a discriminating observation, "
+          "a null result and a stopping rule in the session log.")
+    return 0
+
+
 def cmd_brief(args):
     led = Ledger(args.root, run_calc=False)
     iid = args.id
@@ -1731,7 +1902,7 @@ def cmd_brief(args):
                 print("If it resolves yes, %s goes %s." % (b["claim"], b.get("if_yes")))
         print("\nRECORD YOUR ESTIMATE WITH")
         print("python3 tools/uq.py assess %s --session <your-session> --p <between 0 and 1>" % iid)
-        print("(content stamp %s; the first estimate of a session also needs --method)" % led.stamp(iid))
+        print("(content stamp %s; supply --method and --family on the first estimate)" % led.stamp(iid))
         return 0
     c = led.claims.get(iid)
     if not c or c.get("kind") != "hypothesis":
@@ -1785,7 +1956,7 @@ def cmd_brief(args):
             prem = ", ".join(("not " if p.get("negated") else "") + p["claim"] for p in a["premises"])
             lv = led.levels.get(aid, (0,))[0]
             print("- %s (L%d%s): %s => %s" % (
-                aid, lv, ", binds credences" if lv >= 3 else ", machine-checked, not yet binding"
+                aid, lv, ", binds credences" if lv >= 3 else ", static scan only, not yet binding"
                 if lv == 2 else "", prem, ctext))
         print()
     bearing = [(fid, b) for fid, f in led.forecasts.items() for b in f.get("bears_on") or []
@@ -1806,7 +1977,7 @@ def cmd_brief(args):
         print()
     together.discard(iid)
     if together:
-        print("ASSESS THESE IN THE SAME SESSION (coherence is checked within a session)")
+        print("ASSESS THESE IN THE SAME SESSION (coherence is enforced within a session)")
         print("  " + " ".join(sorted(together)) + "\n")
     print("CRUXES NAMED BY THE AUTHOR")
     for x in c.get("cruxes") or ["(none)"]:
@@ -1815,7 +1986,7 @@ def cmd_brief(args):
     print("python3 tools/uq.py assess %s --session <your-session> --p <between 0 and 1> "
           "--lo <low> --hi <high> \\\n    --rationale \"<your reasons, with the strongest case "
           "against your own number>\"" % iid)
-    print("(content stamp %s; the first estimate of a session also needs --method; "
+    print("(content stamp %s; supply --method and --family on the first estimate; "
           "add --not-blind if you have seen anyone else's number for this hypothesis)" % led.stamp(iid))
     return 0
 
@@ -1890,7 +2061,7 @@ def cmd_check(args):
         print("the note must say what was actually done (20+ characters)")
         return 1
     item = led.claims.get(iid) or led.arguments.get(iid)
-    entry = {"type": args.type, "result": args.result, "of": led.stamp(iid),
+    entry = {"type": args.type, "result": args.result, "of": led.review_stamp(iid),
              "session": args.session, "by": log.get("by"), "date": led.today.isoformat()}
     if args.fresh_context:
         entry["fresh_context"] = True
@@ -1945,7 +2116,7 @@ def cmd_assess(args):
                   "blind and who or what made them (a person, or an agent with a fresh context)")
             return 1
         data = {"session": sid, "by": log.get("by"), "date": str(log.get("date")),
-                "method": args.method.strip(), "entries": []}
+                "method": args.method.strip(), "family": args.family or "unknown", "entries": []}
     else:
         try:
             data = load_yaml(old_text)
@@ -1956,8 +2127,12 @@ def cmd_assess(args):
                 or not isinstance(data.get("entries"), list):
             print("%s is not a valid assessment file for this session" % led.rel(path))
             return 1
-        if args.method:
-            data["method"] = args.method.strip()
+        if args.family and args.family != data.get("family", "unknown"):
+            print("the assessor family is fixed for a session; start a new one to change it")
+            return 1
+        if args.method and args.method.strip() != data.get("method"):
+            print("the method is fixed for a session; start a new one to change it")
+            return 1
     mine = [e for e in data["entries"]
             if isinstance(e, dict) and iid in (e.get("claim"), e.get("forecast"))]
     if mine and not args.replace:
@@ -2001,7 +2176,16 @@ def cmd_assess(args):
 def cmd_log(args):
     """Print the newest session logs, or only their Next sections."""
     led = Ledger(args.root, run_calc=False)
-    stems = sorted(led.logs, key=lambda s: (str(as_date(led.logs[s].get("date")) or ""), s),
+    # Random suffixes do not order sessions on a busy day. First-parent history
+    # shows when each log reached this branch, including via merge commits.
+    try:
+        added = _git(led.root, "log", "--first-parent", "--format=", "--name-only",
+                     "--diff-filter=A", "--", "log").splitlines()
+    except (OSError, subprocess.CalledProcessError):
+        added = []  # source archive without Git history
+    order = {pathlib.PurePosixPath(path).stem: -i for i, path in enumerate(added)}
+    stems = sorted(led.logs, key=lambda s: (str(as_date(led.logs[s].get("date")) or ""),
+                                            order.get(s, 1), s),
                    reverse=True)[: max(args.n, 1)]
     for s in stems:
         meta = led.logs[s]
@@ -2041,6 +2225,8 @@ def guard_compare(base, head, changed, base_date, today):
     problems, notes = [], []
     new_sessions = {pathlib.PurePosixPath(p).stem for st, p in changed
                     if st == "A" and p.startswith("log/") and p.endswith(".md")}
+    if len(new_sessions) > 1:
+        problems.append("submit only one new session per change; review other sessions after merge")
     for st, path in changed:
         parts = pathlib.PurePosixPath(path).parts
         verb = {"A": "added", "D": "removed"}.get(st, "modified")
@@ -2080,7 +2266,10 @@ def guard_compare(base, head, changed, base_date, today):
     for name, checked in stores:
         old_store, new_store = getattr(base, name), getattr(head, name)
         for iid in sorted(set(old_store) - set(new_store)):
-            notes.append("%s was removed. Items are normally kept and corrected instead" % iid)
+            if checked or name == "forecasts":
+                problems.append("%s was removed. Preserve the history and correct or void the item" % iid)
+            else:
+                notes.append("%s was removed. Items are normally kept and corrected instead" % iid)
         for iid, item in sorted(new_store.items()):
             created = item.get("created") or {}
             if iid not in old_store:
@@ -2097,11 +2286,23 @@ def guard_compare(base, head, changed, base_date, today):
             old = old_store[iid]
             if (old.get("created") or {}) != created:
                 problems.append("%s: 'created' was changed; it is fixed once an item exists" % iid)
-            changed_stamp = base.stamp(iid) != head.stamp(iid)
+            changed_stamp = base.review_stamp(iid) != head.review_stamp(iid)
+            if name == "claims" and old.get("kind") == "hypothesis" and base.stamp(iid) != head.stamp(iid):
+                for child, h in old_store.items():
+                    if h.get("given") == iid and new_store.get(child, {}).get("given") == iid and \
+                            base.active_assessments(child):
+                        problems.append("%s conditions existing assessments of %s. Create a new "
+                                        "hypothesis ID for the new condition" % (iid, child))
             if not checked:
                 if name == "forecasts" and changed_stamp:
                     problems.append("%s: the statement or date of a posted forecast was changed. "
                                     "Void it and post a new one" % iid)
+                if name == "forecasts":
+                    if any(item.get(k) != old.get(k) for k in ("resolution_source", "_body", "bears_on")):
+                        problems.append("%s: posted resolution rules and links are fixed" % iid)
+                    if old.get("status") != "open" and any(item.get(k) != old.get(k)
+                            for k in ("status", "resolved_on", "resolution_note")):
+                        problems.append("%s: a recorded forecast outcome was changed" % iid)
                 continue
             new_revs = added(old.get("revisions"), item.get("revisions"), "revisions", iid)
             new_checks = added(old.get("checks"), item.get("checks"), "checks", iid)
@@ -2165,9 +2366,9 @@ def cmd_pool(args):
     for cid in sorted(c for c, v in led.claims.items() if v["kind"] == "hypothesis"):
         pl = led.pool(cid)
         if pl:
-            print("%-46s %7s  n=%d sessions=%d contributors=%d blind=%d  [%s .. %s]" % (
+            print("%-46s %7s  n=%d sessions=%d contributors=%d blind=%d  [%s .. %s] diverse_blind=%s" % (
                 cid, fmt_p(pl["p"]), pl["n"], pl["sessions"], pl["contributors"], pl["blind"],
-                fmt_p(pl["min"]), fmt_p(pl["max"])))
+                fmt_p(pl["min"]), fmt_p(pl["max"]), pl["diverse"]))
         else:
             print("%-46s not assessed" % cid)
     return 0
@@ -2181,18 +2382,24 @@ def cmd_score(args):
             continue
         outcome = 1.0 if f["status"] == "yes" else 0.0
         resolved = as_date(f.get("resolved_on"))
+        deadline = as_date(f.get("resolves_by"))
+        predictions = {}
         for af in led.assessment_files:
             made = as_date(af.get("date"))
-            if resolved and made and made >= resolved:
-                continue                    # made after the answer was known
+            if not made or not resolved or not deadline or made >= resolved or made > deadline:
+                continue
             for e in af.get("entries") or []:
                 if isinstance(e, dict) and e.get("forecast") == fid and e.get("p") is not None \
                         and e.get("of") == led.stamp(fid):
-                    scores.setdefault(af.get("by"), []).append((e["p"] - outcome) ** 2)
+                    predictions.setdefault(af.get("by"), {}).setdefault(made, []).append(e["p"])
+        # Score the original prediction once, even if the contributor revised it.
+        for by, days in predictions.items():
+            scores.setdefault(by, []).append((statistics.median(days[min(days)]) - outcome) ** 2)
     if not scores:
         print("No resolved forecasts yet. Nobody has a track record.")
         return 0
-    print("Brier score per contributor (0 is perfect, 0.25 is what always saying 50% earns)")
+    print("Brier score per contributor, one first-day median per forecast (0 is perfect, "
+          "0.25 is what always saying 50% earns)")
     for by, vals in sorted(scores.items(), key=lambda kv: statistics.mean(kv[1])):
         print("%-24s %.3f over %d forecasts" % (by, statistics.mean(vals), len(vals)))
     return 0
@@ -2431,6 +2638,10 @@ def main(argv=None):
     p.add_argument("--no-calc", action="store_true")
     p.set_defaults(fn=cmd_gaps)
 
+    p = sub.add_parser("compare", help="blind evidence map for a question and its subquestions")
+    p.add_argument("question")
+    p.set_defaults(fn=cmd_compare)
+
     p = sub.add_parser("brief", help="blind briefing for a hypothesis or forecast")
     p.add_argument("id")
     p.set_defaults(fn=cmd_brief)
@@ -2447,6 +2658,8 @@ def main(argv=None):
     p.add_argument("--supersedes", metavar="SESSION",
                    help="an earlier session of yours whose estimate this replaces")
     p.add_argument("--method", help="how this session's estimates are made (first estimate only)")
+    p.add_argument("--family", help="base model family, human for unaided people, or unknown "
+                   "(first estimate only, defaults to unknown)")
     p.add_argument("--replace", action="store_true",
                    help="replace this session's own estimate of the item (before it is merged)")
     p.set_defaults(fn=cmd_assess)

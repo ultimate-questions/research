@@ -19,6 +19,6 @@ Fine-tuning arguments are not deductive, so Lean is the wrong tool. They are cla
 
 ## Definition of done
 
-- A script in calc/ that takes priors over the four answers and likelihoods of the observed constants under each and returns posteriors.
+- A script in calc/ that compares explicit generative models, including mixed cases, and conditions on the same observer selection rule. Normalise only over disjoint and exhaustive model cases. Otherwise report pairwise likelihoods under stated assumptions.
 - Each likelihood entered as a hypothesis so it can be assessed and attacked separately.
 - A sensitivity table: which conclusions survive across the range of likelihoods assessors give.

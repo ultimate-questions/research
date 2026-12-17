@@ -82,7 +82,7 @@ class Mini:
 
     def add_check(self, folder, iid, ctype, result, session, fresh=False, stamp=None):
         meta, body = uq.read_item(self.path(folder, iid))
-        check = {"type": ctype, "result": result, "of": stamp or self.ledger().stamp(iid),
+        check = {"type": ctype, "result": result, "of": stamp or self.ledger().review_stamp(iid),
                  "session": session, "by": OWNER[session], "date": day(session), "note": NOTE}
         if fresh:
             check["fresh_context"] = True
@@ -180,6 +180,8 @@ class RecordLevels(Base):
         self.m.add_check("claims/test", "r-one", "source-verified", "pass", S2)
         self.m.add_check("claims/test", "r-one", "source-verified", "fail", S3)
         self.assertEqual(self.level("r-one"), 1)
+        self.m.add_check("claims/test", "r-one", "source-verified", "pass", S3)
+        self.assertEqual(self.level("r-one"), 1)
         self.m.add_check("claims/test", "r-one", "source-verified", "pass", S4)
         self.assertEqual(self.level("r-one"), 2)
 
@@ -266,6 +268,13 @@ class ComputedLevels(Base):
         self.computed(42)
         self.assertEqual(self.level("c-x"), 2)
 
+    def test_arithmetic_cannot_clear_a_failed_model_review(self):
+        self.computed(42)
+        self.m.add_check("claims/test", "c-x", "red-team", "fail", S3)
+        self.assertEqual(self.level("c-x"), 1)
+        self.m.add_check("claims/test", "c-x", "red-team", "pass", S4)
+        self.assertEqual(self.level("c-x"), 2)
+
     def test_mismatch_is_an_error(self):
         self.computed(41)
         led = self.m.ledger()
@@ -312,12 +321,49 @@ class HypothesisLevels(Base):
         self.assertEqual(self.level("h-a"), 0)
         self.m.assess(S1, {"h-a": 0.3})
         self.assertEqual(self.level("h-a"), 1)
-        self.m.assess(S2, {"h-a": {"p": 0.2, "blind": True}})
+        self.m.assess(S2, {"h-a": {"p": 0.2, "blind": True}}, family="human")
         self.assertEqual(self.level("h-a"), 2)
-        self.m.assess(S3, {"h-a": {"p": 0.25, "blind": True}})
+        self.m.assess(S3, {"h-a": {"p": 0.25, "blind": True}}, family="model-a")
         self.assertEqual(self.level("h-a"), 2)          # still needs a red-team pass
         self.m.add_check("claims/test", "h-a", "red-team", "pass", S4)
         self.assertEqual(self.level("h-a"), 3)
+
+    def test_repeated_models_and_unidentified_assessors_do_not_establish_diversity(self):
+        self.m.hyp("h-a")
+        self.m.add_check("claims/test", "h-a", "red-team", "pass", S4)
+        for session in (S1, S2, S3, S4, S5):
+            self.m.assess(session, {"h-a": {"p": 0.999, "blind": True}}, family="same-model")
+        self.assertEqual(self.level("h-a"), 2)
+        self.m.assess(S4, {"h-a": {"p": 0.999, "blind": True}})
+        self.assertEqual(self.level("h-a"), 2)
+        self.m.assess(S4, {"h-a": {"p": 0.999, "blind": True}}, family="another-model")
+        self.assertEqual(self.level("h-a"), 3)  # no challenged support
+        self.m.record()
+        self.m.add_check("claims/test", "r-one", "source-verified", "pass", S2)
+        self.m.add_check("claims/test", "r-one", "red-team", "pass", S3)
+        for direction, level in (("context", 3), ("against", 3), ("for", 4)):
+            self.m.update("claims/test", "h-a", evidence=[{"item": "r-one", "direction": direction}])
+            self.assertEqual(self.level("h-a"), 2)  # changed links require a new review
+            self.m.add_check("claims/test", "h-a", "red-team", "pass", S4)
+            self.assertEqual(self.level("h-a"), level)
+
+    def test_diversity_needs_two_blind_contributors(self):
+        self.m.hyp("h-a", session=S4)
+        for s, family in ((S1, "a"), (S2, "b")):
+            self.m.assess(s, {"h-a": {"p": 0.3, "blind": True}}, family=family)
+        self.m.assess(S3, {"h-a": 0.5}, family="human")
+        self.assertFalse(self.m.ledger().pool("h-a")["diverse"])
+        for s in (S1, S2, S3):
+            self.m.assess(s, {"h-a": {"p": 0.3, "blind": True}}, family="human")
+        self.assertTrue(self.m.ledger().pool("h-a")["diverse"])
+
+    def test_family_is_fixed_for_the_session(self):
+        self.m.hyp("h-a")
+        args = ("assess", "h-a", "--session", S3, "--p", "0.4", "--method", NOTE, "--rationale", NOTE)
+        self.assertEqual(self.m.cli(*args, "--family", "two words")[0], 1)
+        self.assertEqual(self.m.cli(*args, "--family", "gpt")[0], 0)
+        self.assertEqual(self.m.cli(*args, "--replace", "--family", "human")[0], 1)
+        self.assertEqual(self.m.ledger().active_assessments("h-a")[0]["family"], "gpt")
 
     def test_no_cruxes_stays_l0(self):
         self.m.hyp("h-a", cruxes=())
@@ -377,6 +423,19 @@ class HypothesisLevels(Base):
         self.m.assess(S3, {"h-a": {"p": 0.6, "supersedes": S1}})
         self.assertTrue(any("supersedes" in e for e in self.m.ledger().errors))
 
+    def test_same_day_updates_follow_explicit_links_and_reject_cycles(self):
+        sid = "20270101-0000"   # sorts before S1
+        OWNER[sid] = OWNER[S1]
+        self.addCleanup(OWNER.pop, sid)
+        self.m.start(sid)
+        self.m.hyp("h-a")
+        self.m.assess(S1, {"h-a": 0.3})
+        self.m.assess(sid, {"h-a": {"p": 0.4, "supersedes": S1}})
+        self.assertFalse(self.m.ledger().errors)
+        self.assertEqual(self.m.ledger().pool("h-a")["p"], 0.4)
+        self.m.assess(S1, {"h-a": {"p": 0.3, "supersedes": sid}})
+        self.assertTrue(any("cycle" in e for e in self.m.ledger().errors))
+
     def test_probability_must_be_open_interval(self):
         self.m.hyp("h-a")
         self.m.assess(S1, {"h-a": 1.0})
@@ -418,11 +477,53 @@ class Coherence(Base):
     def test_chain(self):
         for h in ("h-joint", "h-cond", "h-given"):
             self.m.hyp(h)
+        self.m.update("claims/test", "h-cond", given="h-given")
         self.m.constraints([{"type": "chain", "joint": "h-joint", "cond": "h-cond", "given": "h-given"}])
         self.m.assess(S1, {"h-joint": 0.5, "h-cond": 0.5, "h-given": 0.2})
         self.assertTrue(self.violations())
         self.m.assess(S1, {"h-joint": 0.1, "h-cond": 0.5, "h-given": 0.2})
         self.assertEqual(self.violations(), [])
+
+    def test_constraints_cannot_mix_conditioning_events(self):
+        self.m.hyp("h-a")
+        self.m.hyp("h-b", given="h-a")
+        self.m.hyp("h-c")
+        self.m.constraints([{"type": "partition", "name": "bc", "members": ["h-b", "h-c"]},
+                            {"type": "implies", "a": "h-b", "b": "h-c"},
+                            {"type": "chain", "joint": "h-a", "cond": "h-b", "given": "h-c"}])
+        self.assertEqual(len(self.m.ledger().errors), 3)
+
+    def test_duplicate_wording_is_not_a_partition(self):
+        for h in ("h-a", "h-b"):
+            self.m.hyp(h, statement="Same proposition.")
+        self.m.constraints([{"type": "partition", "name": "ab", "members": ["h-a", "h-b"]}])
+        self.assertIn("identical statements", self.m.ledger().errors[0])
+
+    def test_cross_session_warning_respects_blindness_and_replacements(self):
+        self.m.hyp("h-a", implies=["h-b"])
+        self.m.hyp("h-b")
+        self.m.assess(S1, {"h-a": 0.73})
+        self.m.assess(S2, {"h-b": 0.5})
+        led = self.m.ledger(strict_sessions=[S2])
+        self.assertFalse(led.errors)
+        self.assertTrue(any("across sessions for alice" in w for w in led.warnings))
+        self.assertNotIn("0.73", str(led.warnings))
+        OWNER["20270106-aaaa"] = "alice"
+        self.addCleanup(OWNER.pop, "20270106-aaaa")
+        self.m.start("20270106-aaaa")
+        self.m.assess("20270106-aaaa", {"h-a": {"p": 0.4, "supersedes": S1}})
+        self.assertFalse(self.m.ledger().warnings)
+
+    def test_review_tracks_both_ends_of_an_argument(self):
+        self.m.hyp("h-a")
+        self.m.hyp("h-b")
+        self.m.lean("theorem t (P Q : Prop) (h : P ∧ Q) : Q := h.2\n")
+        self.m.argument("arg-x", ["h-a"], {"claim": "h-b"})
+        for h in ("h-a", "h-b"):
+            self.m.add_check("arguments", "arg-x", "faithfulness", "pass", S3)
+            self.assertEqual(self.level("arg-x"), 4)
+            self.m.update("claims/test", h, statement="Changed wording.")
+            self.assertEqual(self.level("arg-x"), 2)
 
     def test_valid_argument_bounds_its_conclusion(self):
         for h in ("h-p1", "h-p2", "h-c"):
@@ -611,8 +712,40 @@ class Forecasts(Base):
         self.assertEqual(led.errors, [])
         self.assertEqual(led.forecasts["fc-x"]["status"], "yes")
 
+    def test_score_is_once_per_person_and_forecast_before_cutoff(self):
+        self.forecast(resolves_by="2027-01-03")
+        self.m.assess(S1, {"fc-x": 0.3})
+        self.m.assess(S2, {"fc-x": {"p": 0.8, "supersedes": S1}})
+        self.m.assess(S4, {"fc-x": 0.99})
+        self.forecast(status="yes", resolves_by="2027-01-03", resolved_on="2027-01-05",
+                      resolution_note="Public report on the fifth.")
+        code, out = self.m.cli("score")
+        self.assertEqual(code, 0)
+        self.assertIn("0.490 over 1 forecast", out)
+        self.assertNotIn("carol", out)
+
+    def test_forecast_pool_uses_one_voice_per_person(self):
+        self.forecast()
+        for s, p in ((S1, 0.1), (S2, 0.1), (S3, 0.9)):
+            self.m.assess(s, {"fc-x": p})
+        self.assertIn("50%", self.m.ledger().render_state())
+
 
 class Reports(Base):
+    def test_compare_shows_shared_sources_and_fails_without_estimates(self):
+        self.m.record()
+        self.m.add_check("claims/test", "r-one", "source-verified", "fail", S3)
+        for cid in ("h-a", "h-b"):
+            self.m.hyp(cid, evidence=[{"item": "r-one", "direction": "against"}])
+        self.m.assess(S1, {"h-a": 0.37})
+        code, out = self.m.cli("compare", "q-test")
+        self.assertEqual(code, 0)
+        for phrase in ("paper1 [shared]", "against: r-one (unresolved failure)", "for: none linked"):
+            self.assertIn(phrase, out)
+        for phrase in ("37%", "0.37", "alice", "A reason"):
+            self.assertNotIn(phrase, out)
+        self.assertEqual(self.m.cli("compare", "q-unknown")[0], 1)
+
     def test_blind_status_hides_credences(self):
         self.m.hyp("h-a")
         self.m.assess(S1, {"h-a": 0.37})
@@ -958,6 +1091,29 @@ class Guard(Base):
         self.m.update("forecasts", "fc-x", statement="By then Y.")
         self.assertProblem("posted forecast was changed")
 
+    def test_forecast_resolution_rules_are_frozen(self):
+        self.m.update("forecasts", "fc-x", resolution_source="A different panel.")
+        self.assertProblem("resolution rules")
+
+    def test_resolved_event_cannot_be_rescored_by_reversing_its_outcome(self):
+        self.m.update("forecasts", "fc-x", status="yes", resolved_on="2027-01-09",
+                      resolution_note="Event reported.")
+        file = self.m.path("forecasts", "fc-x")
+        shutil.copyfile(file, self.base / "r" / "forecasts" / file.name)
+        self.m.update("forecasts", "fc-x", status="no")
+        self.assertProblem("forecast outcome")
+
+    def test_removing_an_item_cannot_bypass_append_only_history(self):
+        self.m.path("claims/test", "r-one").unlink()
+        self.assertProblem("r-one was removed")
+
+    def test_cannot_supply_one_session_and_its_own_second_review(self):
+        extra = "20270110-eeee"
+        OWNER[extra] = "alice"
+        self.addCleanup(OWNER.pop, extra)
+        self.m.start(extra)
+        self.assertProblem("only one new session")
+
     def test_state_file_is_off_limits(self):
         (self.m.root / "STATE.md").write_text("# hand-made\n")
         self.assertProblem("STATE.md")
@@ -986,6 +1142,24 @@ class Guard(Base):
 
 
 class GuardWithGit(Base):
+    @unittest.skipUnless(shutil.which("git"), "git is not installed")
+    def test_same_day_handoffs_use_commit_order(self):
+        def git(*argv):
+            subprocess.run(["git", "-c", "user.name=test", "-c", "user.email=test@example.invalid",
+                            "-c", "commit.gpgsign=false", *argv], cwd=self.m.root, check=True,
+                           capture_output=True)
+        git("init", "-q", "-b", "main")
+        for sid in ("20270401-zzzz", "20270401-aaaa"):
+            OWNER[sid] = "bob"
+            self.addCleanup(OWNER.pop, sid)
+            self.m.start(sid, body="## Next\n\nFollow up " + sid)
+            git("add", "-A")
+            git("commit", "-qm", sid)
+        code, out = self.m.cli("log", "--next", "-n", "1")
+        self.assertEqual(code, 0)
+        self.assertIn("Follow up 20270401-aaaa", out)
+        self.assertNotIn("zzzz", out)
+
     def test_end_to_end(self):
         if not shutil.which("git"):
             self.skipTest("git is not installed")

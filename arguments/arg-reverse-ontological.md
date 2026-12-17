@@ -17,7 +17,14 @@ created:
   session: 20261217-seed
   by: founder
   date: '2026-12-17'
-checks: []
+checks:
+  - type: faithfulness
+    result: pass
+    of: s39eac786e
+    session: 20261217-30d7f4
+    by: founder
+    date: '2026-12-17'
+    note: 'Lean 4.37.0, #check @UQ.reverse_ontological. hT instantiates the nested necessity at the actual world. G there would force G at the accessible witness of possible absence, giving exactly the negated goal. One reflexive world with G false satisfies the premises. Reads G propositionally, with no identity across worlds inferred. No axioms reported.'
 ---
 
 ## Informal statement

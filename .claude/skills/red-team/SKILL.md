@@ -45,4 +45,4 @@ Whatever the result, add what you found to the ledger: unlinked evidence as new 
 
 ## Audit
 
-Each time you use this skill, also pick two existing `pass` checks made by others on any items and redo them. A pass you cannot reproduce is a finding: record a `fail` of the same type with a note that cites the earlier check. This is the only defence the ledger has against checks that were recorded without being done.
+Each time you use this skill, also pick two existing `pass` checks made by others on any items and redo them. When the evidence contradicts a prior pass, record a `fail` of the same type and cite the earlier check. If access alone prevents verification, record the gap in the log and leave the verdict open. This is the only defence the ledger has against checks that were recorded without being done.

@@ -16,5 +16,5 @@ created:
 ## Definition of done
 
 - Hypotheses for each ultimate explanation: necessary being, necessary abstract structure, brute fact, infinite regress and the question being malformed.
-- A partition constraint, with a note on any overlap.
+- A counterexample search for overlap and missing alternatives. Add a partition constraint only if both tests pass and the common scope is explicit.
 - An argument file for the trilemma (regress, circle or stopping point), formalised if possible.

@@ -6,7 +6,7 @@ type: mixed
 decidability: no-known-method
 status: mapped
 priority: 2
-resolution: See q-purpose. The five families of purpose are entered as conditional hypotheses and declared a partition.
+resolution: Compare the five conditional hypotheses under the same definition of creator. A limited creator could also seek relationship. Allow mixed motives and separate what we can know about a purpose from the purpose itself.
 ---
 
 

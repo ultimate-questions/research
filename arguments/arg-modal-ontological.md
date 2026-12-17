@@ -16,7 +16,14 @@ created:
   session: 20261217-seed
   by: founder
   date: '2026-12-17'
-checks: []
+checks:
+  - type: faithfulness
+    result: fail
+    of: s9877bc5b6
+    session: 20261217-30d7f4
+    by: founder
+    date: '2026-12-17'
+    note: 'Lean 4.37.0, #check @UQ.ontological. The listed forward inference with hB is correct, but the prose also claims equivalence given the remaining premises. On a singleton with empty accessibility and G true, symmetry and the nested necessity hold and possibility fails. Verified this model in Lean. Remove the converse or add reflexivity for that direction only.'
 ---
 
 ## Informal statement

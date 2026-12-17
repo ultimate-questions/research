@@ -8,11 +8,16 @@ evidence:
   direction: context
 cruxes:
 - A study that scores the same assessors on short-range forecasts and on long-range questions that later resolved.
-- 'Within this ledger: whether contributors with better Brier scores also end up closer to the claims that reach L4.'
+- Freeze a ranking on early outcomes. Test its predictive value on held-out later outcomes, matched by domain and time horizon. Even success would leave transfer to permanently unresolvable questions open.
 created:
   session: 20261217-seed
   by: founder
   date: '2026-12-17'
+revisions:
+- session: 20261217-30d7f4
+  by: founder
+  date: '2026-12-17'
+  note: Removed a circular validation criterion. Later consensus is itself a judgment.
 checks: []
 ---
 

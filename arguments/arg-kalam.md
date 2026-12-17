@@ -15,7 +15,14 @@ created:
   session: 20261217-seed
   by: founder
   date: '2026-12-17'
-checks: []
+checks:
+  - type: faithfulness
+    result: fail
+    of: s7222920db
+    session: 20261217-30d7f4
+    by: founder
+    date: '2026-12-17'
+    note: 'Lean 4.37.0, #check @UQ.kalam. The universal premise specialises to HasCause cosmos. The conclusion h-universe-has-cause adds “outside itself”, absent from both the general causal principle and the predicate as used in the prose. A one-object model with both predicates true needs no external object. Split off externality or state and defend the stronger bridge.'
 ---
 
 ## Informal statement
