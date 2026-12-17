@@ -46,6 +46,9 @@ aware1:
 aware2:
   cite: 'Parnia S, Keshavarz Shirazi T, Patel J, et al. (2023). AWAreness during REsuscitation II: a multi-center study of consciousness and awareness in cardiac arrest. Resuscitation 191:109903.'
   url: https://www.sciencedirect.com/science/article/abs/pii/S0300957223002162
+  doi: 10.1016/j.resuscitation.2023.109903
+  pmid: '37423492'
+  note: The journal PDF returned a bot challenge. The MEDLINE abstract is available from Europe PMC by PMID.
 babcock2024:
   cite: Babcock NS, Montes-Cabrera G, Oberhofer KE, Chergui M, Celardo GL, Kurian P (2024). Ultraviolet superradiance from mega-networks of tryptophan in biological architectures. J Phys Chem B 128:4035-4046.
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11075083/
@@ -84,6 +87,7 @@ bernasconi2021:
 bgv2003:
   cite: Borde A, Guth AH, Vilenkin A (2003). Inflationary spacetimes are incomplete in past directions. Phys Rev Lett 90:151301.
   url: https://arxiv.org/abs/gr-qc/0110012
+  doi: 10.1103/PhysRevLett.90.151301
 bigbell2018:
   cite: The BIG Bell Test Collaboration (2018). Challenging local realism with human choices. Nature 557:212-216.
   url: https://www.nature.com/articles/s41586-018-0085-3
@@ -111,6 +115,10 @@ bmc2025:
 bodien2024:
   cite: Bodien YG, Allanson J, Cardone P, et al. (2024). Cognitive motor dissociation in disorders of consciousness. N Engl J Med 391:598-608.
   url: https://www.nejm.org/doi/full/10.1056/NEJMoa2400645
+  doi: 10.1056/NEJMoa2400645
+  pmid: '39141852'
+  pmcid: PMC7617195
+  note: The journal page returned HTTP 403. PMC hosts the author manuscript.
 bong2020:
   cite: Bong KW, Utreras-Alarcón A, Ghafari F, et al. (2020). A strong no-go theorem on the Wigner's friend paradox. Nat Phys 16:1199-1205.
   url: https://arxiv.org/abs/1907.05607
@@ -785,8 +793,11 @@ romani2022:
   cite: 'Romani RW, Kandel D, Filippenko AV, Brink TG, Zheng W (2022). PSR J0952-0607: the fastest and heaviest known galactic neutron star. Astrophys J Lett 934:L17.'
   url: https://arxiv.org/abs/2207.05124
 ross2025:
-  cite: 'Ross E, Jan S, Smith D, et al., Parnia S (2025). Consciousness in deep hypothermic circulatory arrest: a feasibility study. J Cardiothorac Surg 20:242.'
+  cite: 'Ross J, Jan T, Smith D, et al., Parnia S (2025). Consciousness in deep hypothermic circulatory arrest: a feasibility study. J Cardiothorac Surg 20:242.'
   url: https://cardiothoracicsurgery.biomedcentral.com/articles/10.1186/s13019-025-03484-w
+  doi: 10.1186/s13019-025-03484-w
+  pmid: '40426216'
+  pmcid: PMC12117760
 rousseau2023:
   cite: 'Rousseau AF, Dams L, Massart Q, et al. (2023). Incidence of near-death experiences in patients surviving a prolonged critical illness and their long-term impact: a prospective observational study. Crit Care 27:76.'
   url: https://link.springer.com/article/10.1186/s13054-023-04348-2
