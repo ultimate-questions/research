@@ -280,6 +280,19 @@ class ComputedLevels(Base):
         self.assertEqual(self.level("c-x"), 2)
 
 
+    def test_recomputation_tracks_input_list_and_tolerance(self):
+        self.computed(42)
+        self.m.record()
+        self.m.add_check("claims/test", "c-x", "recomputed", "pass", S2)
+        self.assertEqual(self.level("c-x"), 3)
+        self.m.update("claims/test", "c-x", depends_on=["r-one"])
+        self.assertEqual(self.level("c-x"), 2)
+        self.m.add_check("claims/test", "c-x", "recomputed", "pass", S3)
+        self.assertEqual(self.level("c-x"), 3)
+        self.m.update("claims/test", "c-x",
+                      calc={"script": "calc/x.py", "key": "x", "value": 42, "rel_tol": 0.1})
+        self.assertEqual(self.level("c-x"), 2)
+
     def test_nan_does_not_match(self):
         (self.m.root / "calc" / "x.py").write_text('print("{\\"x\\": NaN}")\n')
         self.computed(42)
@@ -493,6 +506,32 @@ class Coherence(Base):
         self.m.assess(S2, {"h-a": {"p": 0.7, "supersedes": S1}, "h-b": {"p": 0.3, "supersedes": S1}})
         led = self.m.ledger()
         self.assertEqual(led.violations, [])
+
+
+class ArgumentReviewInputs(Base):
+    def test_changing_the_translation_invalidates_a_proof_review(self):
+        self.m.hyp("h-p")
+        self.m.hyp("h-q")
+        self.m.lean("theorem t (P Q : Prop) (h : P ∧ Q) : Q := h.2\n")
+        self.m.argument("arg-review", ["h-p"], {"claim": "h-q"})
+
+        def reviewed():
+            self.m.add_check("arguments", "arg-review", "faithfulness", "pass", S2)
+            self.assertEqual(self.level("arg-review"), 3)
+
+        reviewed()
+        self.m.update("claims/test", "h-p", statement="Reworded premise.")
+        self.assertEqual(self.level("arg-review"), 2)
+        reviewed()
+        self.m.update("claims/test", "h-q", statement="Reworded conclusion.")
+        self.assertEqual(self.level("arg-review"), 2)
+        reviewed()
+        self.m.update("arguments", "arg-review", logic="Another logic.")
+        self.assertEqual(self.level("arg-review"), 2)
+        reviewed()
+        meta, _ = uq.read_item(self.m.path("arguments", "arg-review"))
+        self.m.item("arguments", meta, "Changed interpretation of the symbols.")
+        self.assertEqual(self.level("arg-review"), 2)
 
 
 class Arguments(Base):
