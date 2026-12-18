@@ -19,6 +19,20 @@ checks:
     date: '2026-12-17'
     fresh_context: true
     note: Fresh reviewer opened arXiv:gr-qc/0110012v2 PDF and TeX. Eq. (4) gives 1 − a(t_i)/a(t_f) ≤ 1. Eq. (11) and the next two paragraphs confirm the normalization and null or noncomoving timelike scope. Crossref, OpenAlex and INSPIRE revealed no withdrawal or correction. Garcia-Saenz et al. (2405.04062) address the averaging condition.
+  - type: source-verified
+    result: pass
+    of: safda9cab3
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Reopened arXiv:gr-qc/0110012v2 pp. 2–3. Eq. (4) gives 1 − aᵢ/a_f ≤ 1 with the stated normalization. Eq. (11) gives F at the endpoint as the general upper bound. Both following paragraphs match the normalized null and noncomoving timelike scope. Searched, no correction found. See 2207.00955 and 2405.04062 on averaging.
+  - type: red-team
+    result: pass
+    of: safda9cab3
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Rescaling the null affine parameter changes the bound of one. Positive means on arbitrarily long finite intervals can also tend to zero, as in arXiv:2405.04062v2 (11). The record specifies normalization and reports the authors’ conclusion. No positive floor or absolute beginning is inferred.
 ---
 
 [Borde, Guth and Vilenkin](https://arxiv.org/pdf/gr-qc/0110012) use an affine parameter along a light ray, a parameter with a scale fixed by normalization at the endpoint. In §II the integral of the expansion rate H over the parameter interval is bounded above by one. Equation (11) generalizes the argument using the relative motion of a family of test particles. The timelike case has a different bound and excludes the comoving case.

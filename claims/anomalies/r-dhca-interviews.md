@@ -19,6 +19,20 @@ checks:
     date: '2026-12-17'
     fresh_context: true
     note: Fresh reviewer opened PMC12117760 paragraphs 11, 23 and 24 and Europe PMC PMID 40426216. Results say 29/36, 35/36, no explicit recall and 3/35. The printed 86% for 29/36 disagrees with arithmetic and the abstract's 81%. Abstract uses 3/36. No correction or retraction found in limited MEDLINE, Crossref and OpenAlex searches.
+  - type: source-verified
+    result: pass
+    of: sc04abad34
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Rechecked the earlier pass in PMC12117760.1 Methods and both named Results paragraphs. The latter give 29/36, 35/36, no explicit recall and 3/35 correct fruit guesses. The printed 86% for 29/36 conflicts with the abstract’s 81% and the abstract uses 3/36. Checked MEDLINE 40426216 and correction links, none found.
+  - type: red-team
+    result: pass
+    of: sc04abad34
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Compared the conflicting abstract and Results, device failures in Table 2 and the guessing prompts in Supplement 1 Fig. S1 §11.3. The image bank has yes/no boxes. Free fruit guesses after scheduled audio cannot inherit one-in-ten odds. The record restricts itself to feasibility counts and preserves that distinction.
 ---
 
 [Ross and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC12117760/) studied elective surgery. The abstract mentions ten hospitals and 3/36 correct guesses. Methods lists six enrolling sites. Results uses 3/35 among interviewees. The abstract prints 81% for 29/36 and Results prints 86% for the same count. Keep the two denominators visible and use the Results counts for [the overlap calculation](c-dhca-overlap.md).

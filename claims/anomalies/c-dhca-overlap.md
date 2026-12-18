@@ -14,7 +14,14 @@ created:
   session: 20261217-6fe917
   by: founder
   date: 2026-12-17
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: sbd4678565
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Independent inclusion-exclusion on the Results counts. Lower bound 35 + 29 − 36 = 28 and upper bound min(35,29) = 29. The three matching guesses fit at either endpoint. Confirmed by inspecting and running the allocation script.
 ---
 
 Run `python3 calc/dhca_overlap.py`. [The Results](r-dhca-interviews.md) give 36 people, 35 interviews and 29 tablet successes. If the one person without an interview had a successful tablet, 28 successes remain among interviewees. Otherwise all 29 remain. The script enumerates both possibilities while also respecting the three correct guesses.

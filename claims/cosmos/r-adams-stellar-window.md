@@ -19,6 +19,20 @@ checks:
     date: '2026-12-17'
     fresh_context: true
     note: Fresh reviewer opened arXiv:0807.3697v1, rendered Fig. 5 p. 18 and compared §3.5 p. 19. Both log axes run from −10 to 10 despite the stated span of 10 orders and roughly one fourth. Standard burning is the solid line. Barnes (1112.4647v2 §4.7.1) critiques limits and measure. Crossref, OpenAlex and INSPIRE searches found no retraction or correction.
+  - type: source-verified
+    result: pass
+    of: s09792840a
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Reopened arXiv:0807.3697v1 Fig. 5 p. 18 and §3.5 p. 19. The caption puts stars below the curves with standard p–p burning solid. Both log axes show −10 through +10. The prose specifies ten orders and about one fourth. Searched, no correction found. Barnes 1112.4647v2 §4.7.1 challenges the measure.
+  - type: red-team
+    result: pass
+    of: s09792840a
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Retried the solid line with a separate extraction. Its area falls short of one quarter in the visible square. The prose width also differs from the tick span. The statement faithfully preserves both source claims without attributing the rough estimate exclusively to the solid line.
 ---
 
 [Adams](https://arxiv.org/pdf/0807.3697) uses a simplified stellar structure model. Sections 1 and 3.5 describe polytropes, fixed particle masses, opacity scaling and a composite nuclear burning parameter C. The axes are x = log₁₀(α/α₀) for the fine structure constant and y = log₁₀(G/G₀) for gravity. The caption gives standard C for the solid line, 100 times standard for the dashed line and 0.01 times standard for the dotted line.

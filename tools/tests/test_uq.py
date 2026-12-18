@@ -279,7 +279,6 @@ class ComputedLevels(Base):
         (self.m.root / "calc" / "x.py").write_text('import json\nprint(json.dumps({"x": 42.00001}))\n')
         self.assertEqual(self.level("c-x"), 2)
 
-
     def test_recomputation_tracks_input_list_and_tolerance(self):
         self.computed(42)
         self.m.record()

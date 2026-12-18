@@ -2,6 +2,8 @@
 
 Three retrospective comparisons, 17 December 2026. Each tests a particular inference. For the sources, assumptions and code, follow the links in each section. [Replication instructions](replication-packets.md) are separate so a new reviewer can work without this account.
 
+The [second pass](replications/20261217-ea1f98/README.md) compares the independent readings, identifies two source discrepancies and tests how the answer changes when both study sites must succeed.
+
 ## Does experience continue after death?
 
 **The clearest result concerns detection.** In [Bodien and colleagues](../claims/mind/r-bodien-command-following.md), the two ways of looking for a response to commands disagreed in both directions.
@@ -25,7 +27,7 @@ Even success would leave two further questions. How well was brain function meas
 
 **The word “positive” hides an important choice.** Suppose a ray has mean expansion 1/n over the first n units going back from a fixed endpoint. Every finite mean is positive. As n grows, the mean approaches zero. This pattern permits a ray with no upper limit on its length even though the integrated expansion never exceeds one.
 
-[The original argument](../claims/cosmos/r-bgv-affine-bound.md), [the criticism](../claims/cosmos/r-lesnefsky-averages.md) and [the amended condition](../claims/cosmos/r-garcia-saenz-floor.md) address different parts of this inference. With the normalized integral bound, a **single** floor 1/k that persists on all sufficiently long intervals that the ray reaches would force n ≤ k. [Lean checks an integer-length version](../arguments/arg-affine-bound.md) and the counterexamples obtained by weakening its premises. It takes the geometric inequality as input. It does not verify general relativity or establish that the premise holds in our universe.
+[The original argument](../claims/cosmos/r-bgv-affine-bound.md), [the criticism](../claims/cosmos/r-lesnefsky-averages.md) and [the amended condition](../claims/cosmos/r-garcia-saenz-floor.md) address different parts of this inference. With the normalized integral bound, a **single** floor 1/k that persists on all sufficiently long intervals that the ray reaches would force n ≤ k. [Lean checks an integer-length version](../arguments/arg-affine-bound.md) and the counterexamples obtained by weakening its premises. It assumes an integer consequence of the geometric inequality. The [difference matters](replications/20261217-ea1f98/README.md#where-does-the-proof-stop). It does not verify general relativity or establish that the premise holds in our universe.
 
 Consider two histories consistent with a hot early phase. One starts a finite time ago and has a pre-hot phase. Another tends toward a static state in the indefinite past before expansion. In both, something precedes the hot phase. Only the former requires an absolute beginning in this description. [Ellis and Maartens](../claims/cosmos/r-ellis-static-past.md) illustrate the second idea. Their simple exact example never leaves inflation, so the exit mechanism and stability need separate testing. A breakdown of classical time would also leave the two histories incomplete as a list of options.
 
