@@ -509,8 +509,8 @@ class Coherence(Base):
 
 class ArgumentReviewInputs(Base):
     def test_changing_the_translation_invalidates_a_proof_review(self):
-        self.m.hyp("h-p")
-        self.m.hyp("h-q")
+        self.m.hyp("h-p", statement="P and Q hold.")
+        self.m.hyp("h-q", statement="Q holds.")
         self.m.lean("theorem t (P Q : Prop) (h : P ∧ Q) : Q := h.2\n")
         self.m.argument("arg-review", ["h-p"], {"claim": "h-q"})
 

@@ -46,6 +46,21 @@ class TargetReplicationTests(unittest.TestCase):
         self.assertLessEqual(1 - cumulative[k - 1], target_design.SIZE)
         self.assertEqual(target_benchmark.cutoff(1, target_design.CHANCE), 2)
 
+    def test_switching_the_null_changes_the_design(self):
+        # The packet also tested the weaker rule that only guards against
+        # two guessing sites. This can fail with just one guessing site.
+        rows = target_benchmark.results()["sensitivity"]
+        for rate, strong, weak in (("0.15", (466, 58), (258, 30)),
+                                   ("0.2", (135, 20), (75, 10)),
+                                   ("0.25", (69, 12), (39, 6))):
+            row = rows[rate]
+            self.assertEqual((row["per_site"], row["cutoff"]), strong)
+            self.assertEqual((row["joint_null_only_per_site"],
+                              row["joint_null_only_cutoff"]), weak)
+            chance = row["joint_null_only_single_site_size"]
+            self.assertGreater(chance, 0.05)
+            self.assertLessEqual(chance**2, 0.05)
+
     def test_joint_minimum(self):
         # Test every attainable cutoff at every equal sample size through 135.
         feasible = []
