@@ -347,6 +347,7 @@ class Ledger:
                 script = self.root / str(calc.get("script", ""))
                 data["calc"] = [calc.get("script"), calc.get("key"), calc.get("value"),
                                 hashlib.sha256(script.read_bytes()).hexdigest() if script.is_file() else None]
+                data["inputs"] = [c.get("depends_on"), calc.get("rel_tol")]
             else:
                 data["given"] = c.get("given")
         elif iid in self.arguments:
@@ -359,6 +360,12 @@ class Ledger:
                     if isinstance(concl, dict) else concl,
                     "formal": [formal.get("file"), formal.get("theorem"),
                                self.lean_hash(formal.get("file"))] if formal else None}
+            # A proof review compares the actual propositions, not just their IDs.
+            refs = data["premises"] + ([data["conclusion"]] if isinstance(concl, dict) else [])
+            data["logic"] = norm(a.get("logic"))
+            data["prose"] = norm(a.get("_body"))
+            data["propositions"] = [self.stamp(cid) for cid, _ in refs
+                                    if self.kind_of(cid) == "hypothesis"]
         elif iid in self.forecasts:
             f = self.forecasts[iid]
             data = {"statement": norm(f.get("statement")), "resolves_by": str(f.get("resolves_by"))}

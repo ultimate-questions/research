@@ -12,7 +12,21 @@ formal:
   file: formal/UQ/AffineBound.lean
   theorem: UQ.affine_bound
 created: {session: 20261217-6fe917, by: founder, date: 2026-12-17}
-checks: []
+checks:
+  - type: faithfulness
+    result: pass
+    of: s21f8a6d14
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Compared the frozen Lean-first translation in packet B with both linked hypotheses and conclusion. Printed @UQ.affine_bound and definitions and rebuilt in Lean 4.37.0. Positive s and k, one ray and k for every reached n ≥ s, and the existential natural bound match. Finite examples satisfy both premises. No axioms.
+  - type: red-team
+    result: pass
+    of: s21f8a6d14
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Tested empty and singleton samples, dropping either premise, changing k with n and the converse. The reached s prevents an empty witness. A mean 0.75 at n = 2 can satisfy the integer test yet violate the integral bound. Only the integer implication is claimed. The proof leaves maximality, geometry and extensions external.
 ---
 
 ## Informal statement

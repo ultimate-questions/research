@@ -82,6 +82,8 @@ checks: []
 
 The script is a `.py` file under `calc/` that uses only the standard library and prints one JSON object. The tool runs it twice in Python's isolated mode, requires the same output both times and compares `key` with `value` within `rel_tol` (default 0.01, at most 0.1). A mismatch is an error. Checks: `recomputed`, `red-team`.
 
+A calculation review covers the statement, script path and contents, output key, expected value, tolerance and list of input IDs. Changing any of these requires a revision and a new review. The stamp tracks the IDs only. Check each underlying source and rerun affected calculations whenever its data change.
+
 ### Hypothesis
 
 A proposition that gets credences.
@@ -133,7 +135,7 @@ Informal statement, premise-to-hypothesis table, what the checker established, k
 
 Every premise and the conclusion are hypotheses in the ledger. The formal file is a `.lean` file under `formal/` that is imported from `formal/UQ.lean`. The tool confirms that the theorem exists outside comments and that neither the file nor anything it imports contains `sorry`, `admit`, an `axiom` or one of the other escape hatches listed in `failure-modes.md`. `uq.py validate --lean`, which CI runs, also builds the project and asks Lean which axioms the theorem rests on. Checks: `faithfulness`, `red-team`.
 
-An argument's stamp covers all the Lean code its theorem rests on. Changing that code, in any file the theorem's file imports, voids the faithfulness checks of every argument that depends on it and each of those arguments needs a `revisions` entry.
+An argument's stamp covers its prose, logic, linked proposition stamps, formal reference and detected local Lean dependencies. Changing that code, in any file the theorem's file imports, voids the faithfulness checks of every argument that depends on it and each of those arguments needs a `revisions` entry.
 
 ## Forecasts
 

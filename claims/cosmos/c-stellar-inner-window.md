@@ -14,7 +14,14 @@ created:
   session: 20261217-6fe917
   by: founder
   date: 2026-12-17
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s292663b64
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Clipped the ledger polygon to ±5 before applying shoelace area divided by 100. Got 0.3822650768. The 174-point trace gives 0.3822608030. Cross-running both codes agrees on each trace. The input change exceeds the script tolerance but preserves the stated 0.382.
 ---
 
 Run `python3 calc/stellar_window.py`. Use the [same digitization and logarithmic measure](c-stellar-window.md). For each segment, clip its x range, split at crossings with the upper and lower y limits and sum the resulting trapezoid areas. Divide by the area of the smaller square. The new range tests a centered width of ten orders on each axis. It is an analyst's choice. The paper does not say to center such a range.

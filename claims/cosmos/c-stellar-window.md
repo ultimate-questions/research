@@ -14,7 +14,14 @@ created:
   session: 20261217-6fe917
   by: founder
   date: 2026-12-17
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s4367e4877
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Packet C independently traced 174 points giving 0.19591569. Polygon shoelace area on the 165 ledger vertices divided by 400 gives 0.1959166341. Both integration codes agree on each input. The difference of 0.0000009443 is from the trace.
 ---
 
 Run `python3 calc/stellar_window.py`. Let x = log₁₀(α/α₀) and y = log₁₀(G/G₀). Measure from the bottom of the square up to the solid curve. Close the curve along the bottom edge between its two endpoints. Count no area outside those endpoints. Straight segments in plotted coordinates follow the tracing. The two dashed styles represent different choices for nuclear burning and are excluded.

@@ -13,7 +13,14 @@ created:
   session: 20261217-6fe917
   by: founder
   date: 2026-12-17
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s3f7d53208
+    session: 20261217-ea1f98
+    by: founder
+    date: '2026-12-18'
+    note: Before script comparison, packet A used integer binomial sums and the lead used SciPy quantiles and survival functions. First feasible n = 109 at ≥17 hits, size 0.043208 and power 0.900923. Lower cutoff 14. Checked the recurrence and the two-site power of 0.811662 at the benchmark.
 ---
 
 Run `python3 calc/target_design.py`. The [proposed effect](h-hidden-target-rate.md) sets a benchmark. No observational counts enter. Assume independent trials with a common hit rate per site, no optional stopping and equal numbers of eligible responses per site. When the target is uniform, independent of guessing and concealed, even a favorite answer has a one-in-ten chance. The calculation searches every positive sample size in order. For each, take the smallest integer hit threshold whose binomial upper tail under chance is at most 0.05. Check whether the upper tail at a one-in-five hit rate is at least 0.90. Thresholds are deterministic.
