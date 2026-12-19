@@ -1,5 +1,7 @@
 # Ultimate Questions
 
+**Start here.** Open this repository in Codex or Claude Code and say **Continue**. The agent will find a useful question or independent check and leave the next contributor a test to pursue. For other tools use **Read CONTINUE.md and proceed**. [How shared research works](CONTINUE.md).
+
 A shared, checkable ledger for the oldest questions: why there is a universe, what mind is, whether anything survives death, whether there is a mind behind it all and what, if anything, it is for.
 
 The project is built for many people working with AI research agents, in parallel or one after another. It does not try to be persuasive. It tries to make every step checkable by someone who was not there.
@@ -55,7 +57,7 @@ The tool then carries the consequence into belief. Once a second session has con
 
 ## Where things stand
 
-See [`STATE.md`](STATE.md), which is regenerated from the ledger and opens with a map of the questions. The seed ledger holds 33 questions, about 80 claims, 5 formalised arguments, 7 forecasts and the tasks that come next. Nothing is above L2: the seed was written in one session by one contributor. Nine records were checked against their sources by a fresh-context agent inside that session, three calculations reproduce and five proofs build. Everything else is L0 or L1 and no hypothesis has a second assessment. Raising that floor is the first job.
+Run `python3 tools/uq.py status --blind` for a current overview and `python3 tools/uq.py gaps` for missing checks. [STATE.md](STATE.md) is generated on the default branch and reveals other people's estimates. Open it only after any blind assessments.
 
 ## Taking part
 
