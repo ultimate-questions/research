@@ -1,0 +1,53 @@
+# Sources on covert command-following and the false-positive rate of its tests.
+# Added in session 20261219-531e56. Open copies come from the PMC open-data mirror
+# (pmc-oa-opendata.s3.amazonaws.com); abstracts from the Europe PMC REST service.
+noirhomme2014:
+  cite: Noirhomme Q, Lesenfants D, Gomez F, et al. (2014). Biased binomial assessment of cross-validated estimation of classification accuracies illustrated in diagnosis predictions. NeuroImage Clin 4:687-694.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC4053638.1/PMC4053638.1.txt
+  doi: 10.1016/j.nicl.2014.04.004
+  pmid: '24936420'
+  pmcid: PMC4053638
+goldfine2013:
+  cite: Goldfine AM, Bardin JC, Noirhomme Q, et al. (2013). Reanalysis of "Bedside detection of awareness in the vegetative state - a cohort study". Lancet 381:289-291.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC3641526.1/PMC3641526.1.txt
+  doi: 10.1016/S0140-6736(13)60125-7
+  pmid: '23351802'
+  pmcid: PMC3641526
+  note: Author manuscript. The web appendix and the original authors' reply (PMID 23351803) were not reachable.
+cruse2011:
+  cite: Cruse D, Chennu S, Chatelle C, et al. (2011). Bedside detection of awareness in the vegetative state - a cohort study. Lancet 378:2088-2094.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:22078855%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1016/S0140-6736(11)61224-5
+  pmid: '22078855'
+  note: Abstract only. No open full text. The publisher site was not reachable.
+cruse2012:
+  cite: Cruse D, Chennu S, Fernandez-Espejo D, et al. (2012). Detecting awareness in the vegetative state - electroencephalographic evidence for attempted movements to command. PLoS One 7:e49933.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC3503880.1/PMC3503880.1.txt
+  doi: 10.1371/journal.pone.0049933
+  pmid: '23185489'
+  pmcid: PMC3503880
+olszowy2019:
+  cite: Olszowy W, Aston J, Rua C, et al. (2019). Accurate autocorrelation modeling substantially improves fMRI reliability. Nat Commun 10:1220.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC6428826.1/PMC6428826.1.txt
+  doi: 10.1038/s41467-019-09230-w
+  pmid: '30899012'
+  pmcid: PMC6428826
+jain2023:
+  cite: Jain P, Conte MM, Voss HU, et al. (2023). Low-level language processing in brain-injured patients. Brain Commun 5:fcad094.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC10088487.1/PMC10088487.1.xml
+  doi: 10.1093/braincomms/fcad094
+  pmid: '37056480'
+  pmcid: PMC10088487
+young2026:
+  cite: Young MJ, Nagel T, Mudrik L, et al. (2026). Covert consciousness - epistemic limits of its definition and detection. Neurocrit Care 44:506-517.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC13276824.1/PMC13276824.1.txt
+  doi: 10.1007/s12028-025-02399-7
+  pmid: '41168613'
+  pmcid: PMC13276824
+  note: Author manuscript.
+claassen2019:
+  cite: Claassen J, Doyle K, Matory A, et al. (2019). Detection of brain activation in unresponsive patients with acute brain injury. N Engl J Med 380:2497-2505.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31242361%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1056/NEJMoa1812757
+  pmid: '31242361'
+  note: Abstract only. No open full text. The publisher site was not reachable.
