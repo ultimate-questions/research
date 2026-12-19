@@ -1,0 +1,395 @@
+==============================================================================
+A. Assumptions
+==============================================================================
+A1. 'alpha' is the probability that ONE test (one paradigm analysed once, in one
+    session) is called positive when no response is possible.
+A2. A person receives T = k * m tests: k paradigms per session (Table S3) times m sessions.
+A3. Rule 'any': the person is positive if at least one of the T tests is positive.
+    This is the pooled study's definition ('a positive response to at least one
+    task-based fMRI and/or EEG paradigm', Methods/Analysis) combined with 'best
+    performance' (Methods/Procedures; Discussion limitations).
+A4. Independence between the T tests gives P = 1-(1-alpha)^T. Without independence
+    the value lies between alpha (tests perfectly dependent) and min(1, T*alpha).
+A5. Rule 'replicate r': positive only if at least r of the T tests are positive
+    (independent tests).
+A6. If p-values are valid and Benjamini-Hochberg at level q is applied across a
+    person's T tests, then under the null for all T tests P(any positive) <= q.
+A7. Per-site N is everyone without observable command-following (Table S7). The
+    appendix does not say how many of them had EEG at the four sites that also
+    list fMRI paradigms, so for those four sites the numbers are upper limits on
+    what EEG chance positives could contribute. Columbia and Paris list no fMRI
+    paradigm in Table S3, so for them N is taken to be the EEG-tested number.
+
+==============================================================================
+B. P(person positive by chance) for T tests, three dependence cases
+==============================================================================
+ alpha   T | dependent independent union bound |  >=2 of T
+  0.01   1 |     0.010       0.010       0.010 |       nan
+  0.01   2 |     0.010       0.020       0.020 |    0.0001
+  0.01   3 |     0.010       0.030       0.030 |    0.0003
+  0.01   4 |     0.010       0.039       0.040 |    0.0006
+  0.01   6 |     0.010       0.059       0.060 |    0.0015
+  0.01   8 |     0.010       0.077       0.080 |    0.0027
+  0.01  12 |     0.010       0.114       0.120 |    0.0062
+
+  0.02   1 |     0.020       0.020       0.020 |       nan
+  0.02   2 |     0.020       0.040       0.040 |    0.0004
+  0.02   3 |     0.020       0.059       0.060 |    0.0012
+  0.02   4 |     0.020       0.078       0.080 |    0.0023
+  0.02   6 |     0.020       0.114       0.120 |    0.0057
+  0.02   8 |     0.020       0.149       0.160 |    0.0103
+  0.02  12 |     0.020       0.215       0.240 |    0.0231
+
+  0.05   1 |     0.050       0.050       0.050 |       nan
+  0.05   2 |     0.050       0.098       0.100 |    0.0025
+  0.05   3 |     0.050       0.143       0.150 |    0.0073
+  0.05   4 |     0.050       0.185       0.200 |    0.0140
+  0.05   6 |     0.050       0.265       0.300 |    0.0328
+  0.05   8 |     0.050       0.337       0.400 |    0.0572
+  0.05  12 |     0.050       0.460       0.600 |    0.1184
+
+  0.08   1 |     0.080       0.080       0.080 |       nan
+  0.08   2 |     0.080       0.154       0.160 |    0.0064
+  0.08   3 |     0.080       0.221       0.240 |    0.0182
+  0.08   4 |     0.080       0.284       0.320 |    0.0344
+  0.08   6 |     0.080       0.394       0.480 |    0.0773
+  0.08   8 |     0.080       0.487       0.640 |    0.1298
+  0.08  12 |     0.080       0.632       0.960 |    0.2487
+
+  0.10   1 |     0.100       0.100       0.100 |       nan
+  0.10   2 |     0.100       0.190       0.200 |    0.0100
+  0.10   3 |     0.100       0.271       0.300 |    0.0280
+  0.10   4 |     0.100       0.344       0.400 |    0.0523
+  0.10   6 |     0.100       0.469       0.600 |    0.1143
+  0.10   8 |     0.100       0.570       0.800 |    0.1869
+  0.10  12 |     0.100       0.718       1.000 |    0.3410
+
+  0.13   1 |     0.130       0.130       0.130 |       nan
+  0.13   2 |     0.130       0.243       0.260 |    0.0169
+  0.13   3 |     0.130       0.341       0.390 |    0.0463
+  0.13   4 |     0.130       0.427       0.520 |    0.0847
+  0.13   6 |     0.130       0.566       0.780 |    0.1776
+  0.13   8 |     0.130       0.672       1.000 |    0.2794
+  0.13  12 |     0.130       0.812       1.000 |    0.4748
+
+==============================================================================
+C. Expected chance positives per site, rule 'any', independent tests
+   k = EEG paradigms per site from Table S3; m = sessions counted
+==============================================================================
+
+--- m = 1 session(s) per person ---
+site              N  k  T  obs(+fMRI or +EEG) |  a=0.01  a=0.02  a=0.05  a=0.08  a=0.10  a=0.13
+Weill Cornell    22  2  2                  10 |     0.4     0.9     2.1     3.4     4.2     5.3   (N includes fMRI-only people)
+Columbia         39  1  1                   6 |     0.4     0.8     2.0     3.1     3.9     5.1
+Mass. General    15  1  1                   5 |     0.2     0.3     0.8     1.2     1.5     2.0   (N includes fMRI-only people)
+Cambridge        70  2  2                  26 |     1.4     2.8     6.8    10.8    13.3    17.0   (N includes fMRI-only people)
+Liege            52  4  4                  12 |     2.0     4.0     9.6    14.7    17.9    22.2   (N includes fMRI-only people)
+Paris            43  1  1                   1 |     0.4     0.9     2.2     3.4     4.3     5.6
+all six sites   241                        60 |     4.8     9.6    23.5    36.6    45.1    57.2
+
+--- m = 2 session(s) per person ---
+site              N  k  T  obs(+fMRI or +EEG) |  a=0.01  a=0.02  a=0.05  a=0.08  a=0.10  a=0.13
+Weill Cornell    22  2  4                  10 |     0.9     1.7     4.1     6.2     7.6     9.4   (N includes fMRI-only people)
+Columbia         39  1  2                   6 |     0.8     1.5     3.8     6.0     7.4     9.5
+Mass. General    15  1  2                   5 |     0.3     0.6     1.5     2.3     2.8     3.6   (N includes fMRI-only people)
+Cambridge        70  2  4                  26 |     2.8     5.4    13.0    19.9    24.1    29.9   (N includes fMRI-only people)
+Liege            52  4  8                  12 |     4.0     7.8    17.5    25.3    29.6    34.9   (N includes fMRI-only people)
+Paris            43  1  2                   1 |     0.9     1.7     4.2     6.6     8.2    10.5
+all six sites   241                        60 |     9.6    18.7    44.0    66.3    79.7    97.8
+
+--- m = 3 session(s) per person ---
+site              N  k  T  obs(+fMRI or +EEG) |  a=0.01  a=0.02  a=0.05  a=0.08  a=0.10  a=0.13
+Weill Cornell    22  2  6                  10 |     1.3     2.5     5.8     8.7    10.3    12.5   (N includes fMRI-only people)
+Columbia         39  1  3                   6 |     1.2     2.3     5.6     8.6    10.6    13.3
+Mass. General    15  1  3                   5 |     0.4     0.9     2.1     3.3     4.1     5.1   (N includes fMRI-only people)
+Cambridge        70  2  6                  26 |     4.1     8.0    18.5    27.6    32.8    39.6   (N includes fMRI-only people)
+Liege            52  4 12                  12 |     5.9    11.2    23.9    32.9    37.3    42.2   (N includes fMRI-only people)
+Paris            43  1  3                   1 |     1.3     2.5     6.1     9.5    11.7    14.7
+all six sites   241                        60 |    14.2    27.4    62.1    90.6   106.7   127.5
+
+Pooled EEG, no observable command-following (Table S8): N=180, observed +EEG = 28
+  T |  a=0.01  a=0.02  a=0.05  a=0.08  a=0.10  a=0.13
+  1 |     1.8     3.6     9.0    14.4    18.0    23.4
+  2 |     3.6     7.1    17.6    27.6    34.2    43.8
+  3 |     5.3    10.6    25.7    39.8    48.8    61.5
+  4 |     7.1    14.0    33.4    51.0    61.9    76.9
+  6 |    10.5    20.5    47.7    70.9    84.3   101.9
+  8 |    13.9    26.9    60.6    87.6   102.5   120.9
+
+==============================================================================
+D. Break-even per-test false-positive rate: the alpha at which chance alone
+   reproduces the observed proportion (independent tests, rule 'any')
+==============================================================================
+group                                   obs |   T=1   T=2   T=3   T=4   T=6   T=8
+Pooled EEG, no command-following    28/180  |  0.156  0.081  0.055  0.041  0.028  0.021
+Pooled EEG-only, no cmd-following   13/101  |  0.129  0.067  0.045  0.034  0.023  0.017
+Columbia (EEG only site)             6/39   |  0.154  0.080  0.054  0.041  0.027  0.021
+Paris (EEG only site)                1/43   |  0.023  0.012  0.008  0.006  0.004  0.003
+
+==============================================================================
+E. What can be derived about EEG by site from the appendix
+==============================================================================
+Columbia + Paris (EEG only, same method reference): 7/82 = 0.085
+Other four sites, EEG-tested (180-82): 21/98 = 0.214
+  of which EEG-only (101-82): 6/19; with fMRI as well: 15/79 (Table S11b: 10+5)
+Columbia 6/39 vs Paris 1/43, Fisher exact two-sided p = 0.0494 (odds ratio 7.64)
+Columbia+Paris 7/82 vs other four sites 21/98, Fisher exact two-sided p = 0.0224 (odds ratio 0.34)
+
+==============================================================================
+F. Agreement between EEG and fMRI in the same people (Table S11)
+==============================================================================
+no observable command-following (S11b): N=79, +fMRI=26, +EEG=15, both positive observed=5, expected if independent=4.94
+    P(+EEG | +fMRI) = 5/26 = 0.192;  P(+EEG | -fMRI) = 10/53 = 0.189
+    odds ratio 1.02, Fisher exact two-sided p = 1.000, kappa recomputed = 0.004
+with observable command-following (S11c): N=43, +fMRI=16, +EEG=15, both positive observed=6, expected if independent=5.58
+    P(+EEG | +fMRI) = 6/16 = 0.375;  P(+EEG | -fMRI) = 9/27 = 0.333
+    odds ratio 1.20, Fisher exact two-sided p = 1.000, kappa recomputed = 0.042
+
+==============================================================================
+G. EEG positives with versus without bedside command-following (Tables S8/S9/S10c)
+==============================================================================
+with command-following 23/80 = 0.287; without 28/180 = 0.156
+odds ratio 2.19, Fisher exact two-sided p = 0.0176
+EEG negative in people who DO follow commands at the bedside: 57/80 = 0.713
+
+==============================================================================
+H. What a clean negative control of size n can and cannot exclude
+   (largest false-positive rate still compatible, at the 0.05 level, with 0 of n positive)
+==============================================================================
+0 of   6: rate up to 0.393 not excluded   [Cruse 2012 PLoS One, healthy told not to follow, persons]
+0 of  12: rate up to 0.221 not excluded   [Cruse 2012 PLoS One, same, comparisons (2 per person)]
+0 of  10: rate up to 0.259 not excluded   [Lesenfants 2018 abstract, VS/UWS patients (not a certain negative control)]
+0 of  20: rate up to 0.139 not excluded   [hypothetical control group]
+0 of  50: rate up to 0.058 not excluded   [hypothetical control group]
+0 of 100: rate up to 0.030 not excluded   [hypothetical control group]
+
+==============================================================================
+I. Plugging in the rates that were actually measured or simulated in opened sources
+==============================================================================
+Source values (per test):
+  nominal                                              0.05
+  Noirhomme 2014 Table 1, binomial test, LOO CV, random data            0.08-0.10
+  Noirhomme 2014 Table 1, binomial test, 10x10-fold CV, random data     0.07
+  Noirhomme 2014 Table 2, binomial test, linear SVM, LOO, 40 features   0.13
+  Noirhomme 2014 Table 1/3, permutation test, random data               0.04-0.05
+  Cruse 2012 PLoS One Table 2, healthy told not to follow               0/6 persons (upper limit 0.39)
+
+
+per-test rate 0.05  [nominal 0.05]
+  site              N  k  obs |     m=1    m=2    m=3   expected chance positives (rule any, independent)
+  Weill Cornell    22  2   10 |     2.1    4.1    5.8
+  Columbia         39  1    6 |     2.0    3.8    5.6
+  Mass. General    15  1    5 |     0.8    1.5    2.1
+  Cambridge        70  2   26 |     6.8   13.0   18.5
+  Liege            52  4   12 |     9.6   17.5   23.9
+  Paris            43  1    1 |     2.2    4.2    6.1
+  pooled EEG      180      28 | T=1:  9.0  T=2: 17.6  T=3: 25.7  T=4: 33.4
+
+per-test rate 0.04  [permutation, simulated 0.04]
+  site              N  k  obs |     m=1    m=2    m=3   expected chance positives (rule any, independent)
+  Weill Cornell    22  2   10 |     1.7    3.3    4.8
+  Columbia         39  1    6 |     1.6    3.1    4.5
+  Mass. General    15  1    5 |     0.6    1.2    1.7
+  Cambridge        70  2   26 |     5.5   10.5   15.2
+  Liege            52  4   12 |     7.8   14.5   20.1
+  Paris            43  1    1 |     1.7    3.4    5.0
+  pooled EEG      180      28 | T=1:  7.2  T=2: 14.1  T=3: 20.7  T=4: 27.1
+
+per-test rate 0.07  [binomial 10x10-fold, simulated 0.07]
+  site              N  k  obs |     m=1    m=2    m=3   expected chance positives (rule any, independent)
+  Weill Cornell    22  2   10 |     3.0    5.5    7.8
+  Columbia         39  1    6 |     2.7    5.3    7.6
+  Mass. General    15  1    5 |     1.1    2.0    2.9
+  Cambridge        70  2   26 |     9.5   17.6   24.7
+  Liege            52  4   12 |    13.1   22.9   30.2
+  Paris            43  1    1 |     3.0    5.8    8.4
+  pooled EEG      180      28 | T=1: 12.6  T=2: 24.3  T=3: 35.2  T=4: 45.4
+
+per-test rate 0.08  [binomial LOO, simulated 0.08]
+  site              N  k  obs |     m=1    m=2    m=3   expected chance positives (rule any, independent)
+  Weill Cornell    22  2   10 |     3.4    6.2    8.7
+  Columbia         39  1    6 |     3.1    6.0    8.6
+  Mass. General    15  1    5 |     1.2    2.3    3.3
+  Cambridge        70  2   26 |    10.8   19.9   27.6
+  Liege            52  4   12 |    14.7   25.3   32.9
+  Paris            43  1    1 |     3.4    6.6    9.5
+  pooled EEG      180      28 | T=1: 14.4  T=2: 27.6  T=3: 39.8  T=4: 51.0
+
+per-test rate 0.10  [binomial LOO, simulated 0.10]
+  site              N  k  obs |     m=1    m=2    m=3   expected chance positives (rule any, independent)
+  Weill Cornell    22  2   10 |     4.2    7.6   10.3
+  Columbia         39  1    6 |     3.9    7.4   10.6
+  Mass. General    15  1    5 |     1.5    2.8    4.1
+  Cambridge        70  2   26 |    13.3   24.1   32.8
+  Liege            52  4   12 |    17.9   29.6   37.3
+  Paris            43  1    1 |     4.3    8.2   11.7
+  pooled EEG      180      28 | T=1: 18.0  T=2: 34.2  T=3: 48.8  T=4: 61.9
+
+per-test rate 0.13  [binomial SVM LOO, simulated 0.13]
+  site              N  k  obs |     m=1    m=2    m=3   expected chance positives (rule any, independent)
+  Weill Cornell    22  2   10 |     5.3    9.4   12.5
+  Columbia         39  1    6 |     5.1    9.5   13.3
+  Mass. General    15  1    5 |     2.0    3.6    5.1
+  Cambridge        70  2   26 |    17.0   29.9   39.6
+  Liege            52  4   12 |    22.2   34.9   42.2
+  Paris            43  1    1 |     5.6   10.5   14.7
+  pooled EEG      180      28 | T=1: 23.4  T=2: 43.8  T=3: 61.5  T=4: 76.9
+
+==============================================================================
+J. Cruse 2011 cohort arithmetic (from Goldfine 2013 and Peterson 2015)
+==============================================================================
+16 patients, one test each, per-test rate 0.05: expected positives 0.80; P(at least 3 of 16) = 0.043; P(at least 1 of 16) = 0.560
+16 patients, one test each, per-test rate 0.08: expected positives 1.28; P(at least 3 of 16) = 0.131; P(at least 1 of 16) = 0.737
+16 patients, one test each, per-test rate 0.10: expected positives 1.60; P(at least 3 of 16) = 0.211; P(at least 1 of 16) = 0.815
+16 patients, one test each, per-test rate 0.13: expected positives 2.08; P(at least 3 of 16) = 0.346; P(at least 1 of 16) = 0.892
+Goldfine 2013 quotes 0.0286 as the lowest possible p-value with 4 blocks: C(8,4) = 70 ways to label 8 blocks 4/4; 2/70 = 1/35 = 0.0286
+
+==============================================================================
+K. The two EEG-only sites against a per-person chance rate (one test per person, T=1)
+==============================================================================
+Columbia  observed 6/39; per-person rate 0.05: expected  2.0; P(X >= 6) = 0.012; P(X <= 6) = 0.997
+Columbia  observed 6/39; per-person rate 0.08: expected  3.1; P(X >= 6) = 0.088; P(X <= 6) = 0.967
+Columbia  observed 6/39; per-person rate 0.10: expected  3.9; P(X >= 6) = 0.190; P(X <= 6) = 0.911
+Columbia  observed 6/39; per-person rate 0.13: expected  5.1; P(X >= 6) = 0.397; P(X <= 6) = 0.762
+Paris     observed 1/43; per-person rate 0.05: expected  2.1; P(X >= 1) = 0.890; P(X <= 1) = 0.360
+Paris     observed 1/43; per-person rate 0.08: expected  3.4; P(X >= 1) = 0.972; P(X <= 1) = 0.131
+Paris     observed 1/43; per-person rate 0.10: expected  4.3; P(X >= 1) = 0.989; P(X <= 1) = 0.062
+Paris     observed 1/43; per-person rate 0.13: expected  5.6; P(X >= 1) = 0.997; P(X <= 1) = 0.019
+
+==============================================================================
+L. Expected chance EEG positives among the 180 EEG-tested participants without
+   command-following, using the per-site paradigm counts (rule 'any', independent)
+==============================================================================
+Known: Columbia 39 and Paris 43 (no fMRI paradigm in Table S3, so all taken as EEG-tested, k=1).
+Unknown: how the other 98 EEG-tested people (180-82) split over Weill Cornell (<=22), Mass. General (<=15),
+Cambridge (<=70) and Liege (<=52). The expectation is therefore bracketed: 'low' puts as many as
+possible at the sites with the fewest tests per person, 'high' at the sites with the most.
+Two readings of Table S3 are shown: (i) every listed paradigm is a separate test (k = 2,1,1,2,4,1);
+(ii) 'Hand' and 'Toes' at Cambridge and Liege are ONE test (a hand-versus-toe classifier, as
+Goldfine 2013 describes the Cruse 2011 analysis), giving k = 2,1,1,1,3,1.
+
+(i) every listed paradigm a separate test; observed +EEG = 28 of 180
+  alpha |   m=1 low-high   m=2 low-high   m=3 low-high
+   0.02 |      5.2-  7.5     10.3- 14.6     15.2- 21.3
+   0.04 |     10.4- 14.7     20.1- 27.8     29.2- 39.6
+   0.05 |     12.9- 18.2     24.9- 34.0     35.8- 47.8
+   0.07 |     18.0- 25.1     34.0- 45.6     48.3- 62.5
+   0.08 |     20.5- 28.4     38.4- 51.0     54.1- 69.1
+   0.10 |     25.5- 34.8     47.0- 61.0     65.2- 81.1
+   0.13 |     32.8- 44.1     59.0- 74.5     80.1- 96.3
+
+(ii) hand-versus-toe counted as one test; observed +EEG = 28 of 180
+  alpha |   m=1 low-high   m=2 low-high   m=3 low-high
+   0.02 |      3.9-  6.0      7.6- 11.8     11.3- 17.4
+   0.04 |      7.7- 12.0     15.1- 22.9     22.1- 33.0
+   0.05 |      9.6- 14.9     18.7- 28.2     27.3- 40.2
+   0.07 |     13.4- 20.6     25.8- 38.2     37.3- 53.4
+   0.08 |     15.4- 23.4     29.3- 43.0     42.1- 59.6
+   0.10 |     19.2- 28.9     36.2- 52.1     51.3- 70.9
+   0.13 |     24.9- 36.9     46.2- 64.6     64.4- 85.8
+
+Tail probabilities for the pooled EEG count if every person had the same chance rate P:
+  per-person chance rate 0.050: expected   9.0; P(X >= 28 of 180) = 0.0000
+  per-person chance rate 0.098: expected  17.6; P(X >= 28 of 180) = 0.0091
+  per-person chance rate 0.100: expected  18.0; P(X >= 28 of 180) = 0.0126
+  per-person chance rate 0.120: expected  21.6; P(X >= 28 of 180) = 0.0912
+  per-person chance rate 0.143: expected  25.7; P(X >= 28 of 180) = 0.3459
+  per-person chance rate 0.156: expected  28.1; P(X >= 28 of 180) = 0.5381
+  per-person chance rate 0.185: expected  33.3; P(X >= 28 of 180) = 0.8685
+
+==============================================================================
+M. What each account predicts for a retest of the 28 EEG-positive people
+==============================================================================
+If a positive is a chance event with per-session probability P (same person, new session,
+independent of the first), the expected number positive again is 28*P. If positives reflect a
+stable ability detected with sensitivity S per session, it is 28*S. Sensitivity S in people who
+do follow commands at the bedside was 23/80 = 0.29 in the pooled study (Table S10c), and
+0.7-1.0 in healthy volunteers according to the pooled Methods.
+  chance, P = 0.05                                          : expected repeat positives   1.4 of 28
+  chance, P = 0.10                                          : expected repeat positives   2.8 of 28
+  chance, P = 0.156 (the observed base rate)                : expected repeat positives   4.4 of 28
+  ability, S = 0.29 (bedside followers in the pooled study) : expected repeat positives   8.0 of 28
+  ability, S = 0.70                                         : expected repeat positives  19.6 of 28
+  ability, S = 1.00                                         : expected repeat positives  28.0 of 28
+Note: with S = 0.29 the 'ability' account predicts about 8 of 28, with chance at the base rate about 4 of 28;
+a retest of 28 people separates these two only weakly. P(X >= 8 | n=28, p=0.156) = 0.059; P(X <= 4 | n=28, p=0.2875) = 0.063.
+
+==============================================================================
+N. Rule used in the Columbia method papers (as described in Egbebike 2022): positive on
+   'at least one recording', Benjamini-Hochberg across a patient's recordings
+==============================================================================
+If each recording's permutation p-value is valid and recordings are independent, then with all m
+recordings null, Benjamini-Hochberg at level q gives P(at least one recording called positive) <= q
+for every m (under the global null, BH controls the familywise rate at q). Without the correction it
+would be 1-(1-q)^m:
+  m = 1: with BH <= 0.050 ; without correction 0.050
+  m = 2: with BH <= 0.050 ; without correction 0.098
+  m = 3: with BH <= 0.050 ; without correction 0.143
+  m = 4: with BH <= 0.050 ; without correction 0.185
+  m = 6: with BH <= 0.050 ; without correction 0.265
+This protection holds only if the per-recording p-values are valid, i.e. if the labels are
+exchangeable when no command is followed. Two things can break that and no label shuffle removes
+them: (a) anything locked to the labels other than volition (the two spoken commands differ;
+command-locked reflex movement or artefact); (b) dependence between epochs that the shuffle does
+not respect. The opened text (Egbebike 2022) does not say which units were shuffled.
+
+==============================================================================
+O. How the split of the 28 EEG positives into chance and non-chance depends on the
+   per-person chance rate (a two-class model; every input is from Table S10c)
+==============================================================================
+Model: a fraction pi of the 180 EEG-tested people without bedside command-following can follow
+commands as well as the 80 EEG-tested people who do follow them at the bedside. People who can
+follow are positive with probability S = 23/80 (the rate seen in bedside followers, which already
+includes their chance positives); people who cannot are positive with the per-person chance rate P.
+Then 28/180 = pi*S + (1-pi)*P, so pi = (28/180 - P)/(S - P).
+Assumptions: the same S in both groups; the same P for everyone; P is per person, i.e. after all
+paradigms, sessions and the 'best performance' rule.
+       P |     pi  able among 180  chance positives among the 28  other positives
+   0.020 |  0.507            91.2                            1.8             26.2
+   0.050 |  0.444            80.0                            5.0             23.0
+   0.080 |  0.364            65.5                            9.2             18.8
+   0.100 |  0.296            53.3                           12.7             15.3
+   0.130 |  0.162            29.2                           19.6              8.4
+   0.150 |  0.040             7.3                           25.9              2.1
+   0.156 |  0.000             0.0                           28.0              0.0
+
+==============================================================================
+P. What agreement between EEG and fMRI the two-class model predicts (N = 79, Table S11b)
+==============================================================================
+If the two tests are independent given the class, E[both positive] =
+N * [P(E+)P(F+) + pi(1-pi)(S_E - a)(S_F - b)], with a, b the chance rates of EEG and fMRI.
+First term from the observed margins (15/79 and 26/79) = 4.94. Observed both positive = 5.
+
+  sensitivities as in bedside followers (EEG 23/80, fMRI 26/75); chance rates a = b = 0.05
+    pi = 0.1: expected both positive =  5.44
+    pi = 0.2: expected both positive =  5.83
+    pi = 0.3: expected both positive =  6.11
+    pi = 0.5: expected both positive =  6.33
+
+  sensitivities 0.70 for both (lower end of the healthy-volunteer range); chance rates a = b = 0.05
+    pi = 0.1: expected both positive =  7.94
+    pi = 0.2: expected both positive = 10.28
+    pi = 0.3: expected both positive = 11.95
+    pi = 0.5: expected both positive = 13.28
+
+==============================================================================
+Q. Exact one-sided binomial limits (0.05 level) for the per-person positive rate at the two EEG-only sites
+==============================================================================
+  Paris     1/43: rate at most 0.106 (upper limit), at least 0.001 (lower limit)
+  Columbia  6/39: rate at most 0.281 (upper limit), at least 0.069 (lower limit)
+The per-person positive rate is the sum of chance positives and any real ones, so the upper limit
+for Paris is also an upper limit on the per-person chance rate of the pipeline as run in Paris.
+
+==============================================================================
+R. Two-by-two tables quoted in abstracts that bear on 'chance alone' (Fisher exact, two-sided)
+==============================================================================
+  Claassen 2019 NEJM abstract: able to follow commands before discharge, 8 of 16 EEG-positive vs 23 of 88 EEG-negative
+      odds ratio 2.83, p = 0.075
+  Claassen 2019 NEJM abstract: GOS-E >= 4 at 12 months, 7 of 16 EEG-positive vs 12 of 84 EEG-negative
+      odds ratio 4.67, p = 0.012
+  Cruse 2012 Neurology abstract: EEG-positive, 5 of 15 traumatic vs 0 of 8 non-traumatic MCS patients
+      odds ratio inf, p = 0.122
+  Cruse 2011 Lancet abstract: EEG-positive, 2 of 5 traumatic vs 1 of 11 non-traumatic VS patients
+      odds ratio 6.67, p = 0.214
+A chance-only account predicts no association of EEG positivity with later outcome or with cause of
+injury. These tables are from abstracts only; the adjusted analyses of the papers were not opened.
