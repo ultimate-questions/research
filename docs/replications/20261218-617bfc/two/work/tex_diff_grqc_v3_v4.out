@@ -1,0 +1,16 @@
+[1] INSERT
+   old: non-singular inflation: Ellis and Maartens: % \documentclass[aps,prd,twocolumn]{revtex4} \usepackage{graphicx} \begin{document} \title{The Emergent Universe:\\
+   new: non-singular inflation: Ellis and Maartens: % revised version 17/10/03 \documentclass[aps,prd,twocolumn]{revtex4} \usepackage{graphicx} \begin{document} \title{The Emergent Universe:\\
+[2] REPLACE
+   old: other data~\cite{cmb} are not conclusive, but marginally prefer $K=+1$, with \begin{equation} \Omega _{0}=1.02\pm 0.02\,\,.
+   new: other data~\cite{cmb} are not conclusive, but include the possibility that $K=+1$, with \begin{equation} \Omega _{0}=1.02\pm 0.02\,\,.
+[3] INSERT
+   old: about the curvature of the universe. Current data mean that we should
+   new: about the curvature of the universe. (Note that the true global value of $\Omega_0$ and its observed value in the local Hubble volume may differ due to cosmological perturbations seeded by inflation.) Current data mean that we should
+[4] INSERT
+   old: without excessive fine-tuning (see also Ref.~\cite{ld}). For the models that we consider,
+   new: without excessive fine-tuning (see also Ref.~\cite{ld}). %* It is also true that fine-tuned initial conditions cannot be ruled out by purely scientific arguments, as we discuss below. For the models that we consider,
+[5] INSERT
+   old: standard models will be ruled out. ~\newline \textbf{Acknowledgements} We thank Anthony Aguirre,
+   new: standard models will be ruled out. However, if the Universe is in fact exactly flat, observations will not be able to rule out a very tiny positive curvature (and the existence of perturbations prevents a very accurate measurement). Thus if the standard is model is correct, the Emergent Universe with perturbatively small curvature cannot be falsified by observations, although it does produce a very different early universe. ~\newline \textbf{Acknowledgements} We thank Anthony Aguirre,
+total differing word runs: 5;  words old/new: 4413/4526

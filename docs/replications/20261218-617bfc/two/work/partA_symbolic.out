@@ -1,0 +1,74 @@
+=== 0. Field equations from the stated assumptions =====================
+  G_tt       = 3*(K + Derivative(a(t), t)**2)/a(t)**2
+  G^r_r      = (-K - 2*a(t)*Derivative(a(t), (t, 2)) - Derivative(a(t), t)**2)/a(t)**2
+  derived Friedmann: H^2 = (4*pi*G*(2*V(phi(t)) + 2*rho(t) + Derivative(phi(t), t)**2)*a(t)**2/3 - K)/a(t)**2
+  [OK] G_tt equals 3(H^2 + K/a^2)
+  [OK] Eq.(6) Friedmann  H^2 = (8piG/3)[rho + phidot^2/2 + V] - K/a^2
+  [OK] Eq.(5) Raychaudhuri  addot/a = -(8piG/3)[(1+3w)rho/2 + phidot^2 - V]
+=== 1. Conservation laws, Eqs.(3),(4), and 'first integral' claim ======
+  [OK] d/dt[(6)] with (3),(4) gives (5)  [Friedmann is a first integral]
+=== 2. Eq.(7): Hdot ====================================================
+  [OK] Eq.(7)  Hdot = -4piG[phidot^2 + (1+w)rho] + K/a^2
+=== 3. Eq.(8) inflation condition, Eq.(9) minimum condition ============
+  [OK] Eq.(8)  addot/a = (8piG/3)*(V - phidot^2 - (1+3w)rho/2)
+  [OK] Eq.(9)  H=0 <=> phidot^2/2 + V + rho = 3K/(8piG a^2)
+=== 4. Eq.(1): curvature parameter =====================================
+  [OK] Eq.(1)  Omega - 1 = K/(a^2 H^2)
+=== 5. Einstein static conditions, Eqs.(13),(14),(17),(18),(23) ========
+  [OK] Eq.(13)  (1-w_i)rho_i/2 + V_i = 1/(4piG a_i^2)
+  [OK] Eq.(14)  (1+w_i)rho_i + phidot_i^2 = 1/(4piG a_i^2)
+  [OK] Eq.(17)  rho_i=0: phidot_i^2/2 = V_i/2 = 1/(8piG a_i^2)
+  [OK] Eq.(17)  ... = 1/(8piG a_i^2)
+  [OK] Eq.(18)  Lambda_i = 8piG V_i = 2/a_i^2
+  [OK] Eq.(23)  phidot_i=0: V_i = (1+3w_i) rho_i/2
+     with phidot_i=0:  rho_i = 1/(4*pi*G*a_i**2*(w_i + 1))   V_i = (3*w_i + 1)/(8*pi*G*a_i**2*(w_i + 1))
+=== 6. Eq.(10): closed radiation + Lambda model ========================
+  Einstein-static tuning:  Lambda = 3/(2*a_i**2)    C = (8piG/3) rho a^4 = a_i**2/2
+  adot^2 = (a - a_i)**2*(a + a_i)**2/(2*a**2*a_i**2)
+  [OK] Eq.(10) satisfies Friedmann: adot^2 = Lambda a^2/3 + C/a^2 - 1
+  [OK] Eq.(10) satisfies Raychaudhuri: addot = Lambda a/3 - C/a^3
+  limit t->-inf of a/a_i      : 1
+  limit t->-inf of adot       : 0
+  adot  (X=e^{sqrt2 t/a_i})   : sqrt(2)*X/(2*sqrt(X + 1))   > 0 for all t
+  addot                        : X*(X + 2)/(2*a_i*(X + 1)**(3/2))   > 0 for all t
+  [OK] radiation ES: 8piG V_i = 3/(2 a_i^2) = Lambda
+  [OK] radiation ES: (8piG/3) rho_i a_i^4 = a_i^2/2 = C
+=== 7. Eq.(11): e-folds ================================================
+  N_e exact = (1/2) ln(1 + e^{sqrt2 t_e/a_i});  large-t expansion: N_e = t_e/(sqrt2 a_i) + (1/2)e^{-sqrt2 t_e/a_i} + ...
+  N_e - t_e/(sqrt2 a_i) = 0 + (1/2)ln(1+e^{-x})  -> 0   (x = sqrt2 t_e/a_i)
+=== 8. Eq.(12): curvature parameter at t_e =============================
+  Omega - 1 = 1/adot^2 = 2*(X + 1)/X**2     (X = e^{sqrt2 t/a_i})
+  in terms of N = ln(a/a_i):  Omega - 1 = 1/(2*sinh(N)**2)
+  [OK] Omega_e - 1 = 2 e^{2N}/(e^{2N}-1)^2 = 1/(2 sinh^2 N)  (exact)
+  limit N->inf of (Omega-1)/(2 e^{-2N}) = 1    <-- derived leading form: 2 e^{-2N}
+  limit N->inf of (Omega-1)/(2 e^{-N})  = 0    <-- printed Eq.(12) form 2 e^{-N} is NOT the asymptote
+  in terms of t_e:  Omega_e - 1 -> 2 exp(-sqrt2 t_e/a_i) = 2 exp(-2 N_e)
+  N     exact(Omega-1)     2e^{-2N}        2e^{-N} (printed)   printed/exact
+  1     3.620308e-01     2.706706e-01    7.357589e-01       2.032e+00
+  2     3.801091e-02     3.663128e-02    2.706706e-01       7.121e+00
+  5     9.080810e-05     9.079986e-05    1.347589e-02       1.484e+02
+  10    4.122307e-09     4.122307e-09    9.079986e-05       2.203e+04
+  30    1.751302e-26     1.751302e-26    1.871525e-13       1.069e+13
+  60    1.533530e-52     1.533530e-52    1.751302e-26       1.142e+26
+  e-folds needed to reach a target Omega_e-1 (inflating model (10) only):
+    target 1e-02:  exact N = 2.654;  from printed (12): N = ln(2/target) = 5.298  (ratio 1.996)
+    target 1e-10:  exact N = 11.859;  from printed (12): N = ln(2/target) = 23.719  (ratio 2.000)
+    target 1e-50:  exact N = 57.911;  from printed (12): N = ln(2/target) = 115.822  (ratio 2.000)
+=== 9. General de Sitter-like check of the exponent ====================
+  flat-like a=e^{Ht} with K=+1 term kept:  Omega-1 = K/adot^2 = exp(-2*H_c*t)/H_c**2
+  closed de Sitter a=cosh(Ht)/H:  Omega-1 = K/adot^2 = sinh(H_c*t)**(-2)
+  [OK] closed de Sitter a = cosh(Ht)/H solves adot^2 = H^2 a^2 - 1 (so 'a_i' = 1/H)
+=== 10. Pure scalar field on an exactly flat potential (rho=0, V=V_i) ===
+  ES tuning: Lambda_i = 2/a_i**2  (matches Eq.(18));  S = (8piG/3)(phidot^2/2) a^6 = a_i**4/3
+  adot^2 = (a - a_i)**2*(a + a_i)**2*(2*a**2 + a_i**2)/(3*a**4*a_i**2)
+  homogeneous instability rate of ES (delta a ~ e^{+-omega t}):  scalar/stiff: omega = 2/a_i ;  radiation: omega = sqrt(2)/a_i
+  (radiation value sqrt2/a_i agrees with the exponent of Eq.(10))
+=== 11. Energy conditions of the stated matter content ==================
+  rho_tot + p_tot       = w*rho(t) + rho(t) + Derivative(phi(t), t)**2   (>= 0 for rho>=0, w>=-1: NEC holds)
+  rho_tot + 3 p_tot     = 3*w*rho(t) - 2*V(phi(t)) + rho(t) + 2*Derivative(phi(t), t)**2   (= -(3/4piG) addot/a: SEC violated iff addot>0)
+  [OK] addot/a = -(4piG/3)(rho_tot + 3 p_tot)
+  -> in this model the weak/null energy conditions hold (rho_tot>=0, rho_tot+p_tot>=0 when V>=0);
+     what is violated while addot>0 is the STRONG energy condition; in the Einstein-static limit rho+3p -> 0.
+=== 12. Kretschmann scalar of FRW (for extendibility statements) ========
+  [OK] Kretschmann = 12[(addot/a)^2 + ((adot^2+K)/a^2)^2]
+  [OK] Ricci scalar = 6[addot/a + (adot^2+K)/a^2]

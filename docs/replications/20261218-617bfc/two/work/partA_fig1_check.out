@@ -1,0 +1,4 @@
+line segments of the form 'NP x y m x y l': 133 ; distinct end points: 200 ; coordinate ranges: [692. 500.] [6230. 4500.]
+  points within 0.01 of (e^x-1)^2: 69 of 200;  they span x in [-7.00, 0.70], value in [0.000, 1.028]
+  max residual among those: 0.0041
+  remaining points (axes and tick marks): distinct ordinates: [np.int64(500), np.int64(543), np.int64(560), np.int64(576), np.int64(726), np.int64(876), np.int64(1025), np.int64(1175), np.int64(1325), np.int64(1474), np.int64(1624), np.int64(1774)] ...

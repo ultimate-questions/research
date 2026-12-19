@@ -1,0 +1,7 @@
+  EMERGfin.tex vs v4.pdf: TeX body words (>=4 letters, maths removed) = 2270; matched in order in the PDF text = 2193; unmatched runs = 19, of which not found anywhere in the PDF text after allowing for reordering/hyphenation = 0
+  AmendedBGV_arxiv2.tex vs v2.pdf: TeX body words (>=4 letters, maths removed) = 1750; matched in order in the PDF text = 1552; unmatched runs = 19, of which not found anywhere in the PDF text after allowing for reordering/hyphenation = 2
+     not found: lemaitre
+     not found: lemaitre robertson walker
+  AmendedBGV.tex vs v1.pdf: TeX body words (>=4 letters, maths removed) = 1656; matched in order in the PDF text = 1463; unmatched runs = 18, of which not found anywhere in the PDF text after allowing for reordering/hyphenation = 2
+     not found: lemaitre
+     not found: lemaitre robertson

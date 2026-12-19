@@ -1,0 +1,77 @@
+=== (a) drop 'C is a geodesic': accelerated curve of constant gamma in flat-slicing de Sitter (H_dS = 1) ===
+  v.v = -1   (unit timelike)
+  gamma = -v.u = 1/sqrt(1 - beta**2)  (constant > 1);   H(lambda) from the paper's definition = 1
+  proper acceleration^2 = -beta**2/(beta**2 - 1)  (constant, bounded);   proper time back to t_0: (t_f - t_0)/gamma -> infinity as t_0 -> -infinity
+  => H_0^C = 1 for every tau_0 (hypothesis holds with Delta = 1) but the curve has infinite past proper length: conclusion FAILS.
+     Reason: d(gamma)/dtau = -v_mu v^nu nabla_nu u^mu - A.u ; the extra term -A.u breaks the identity H = dF/dtau.
+     check: -A.u = -beta**2/(beta**2 - 1)  = (gamma^2 - 1) H, exactly cancelling the first term (gamma stays constant).
+=== (b) drop 'non-comoving' (gamma > 1): members of the congruence =============================
+  For a comoving geodesic gamma = 1 identically: H is 0/0 and F = (1/2)log((gamma+1)/(gamma-1)) is infinite: hypothesis undefined.
+  With the natural limiting value H = adot/a the conclusion is false: in flat de Sitter (a = e^t) a comoving
+  worldline has H = 1 >= Delta and infinite past proper time (tau = t).  The bound of the theorem degenerates continuously:
+     c = momentum/mass at a_f = 1      past proper time = asinh(a_f/c) = F(lambda_f)/Delta
+     c = 1e+00                               0.8814   (numerical integral:     0.8814)
+     c = 1e-01                               2.9982   (numerical integral:     2.9982)
+     c = 1e-03                               7.6009   (numerical integral:     7.6009)
+     c = 1e-06                              14.5087   (numerical integral:    14.5087)
+     c = 1e-12                              28.3242   (numerical integral:    28.3242)
+  => every non-comoving timelike geodesic is past-incomplete in the patch, but there is no bound uniform in the geodesic.
+=== (c) drop 'affine parameter': null geodesic of flat de Sitter parametrised by cosmic time t ====
+  H(t) = 1, so (1/(t_f - t_0)) int H dt = 1 >= Delta for all t_0, while the parameter range is t in (-inf, t_f]: 'conclusion' fails.
+  With the affine parameter (dlambda = a dt): lambda_f - lambda_i = int_{-inf}^{t_f} e^t dt = 1.0000000000000002 (t_f = 0): finite.
+=== (d) drop 'u future-oriented': contracting de Sitter chart a = e^{-t} with u = -d/dt ==========
+  null vector norm: 0   geodesic equation residual: [0, 0]
+  u = +d/dt (future-oriented): gamma = exp(t),  H(lambda) = -1
+  u = -d/dt (past-oriented): gamma = -exp(t),  H(lambda) = 1
+  past affine length of the null geodesic: int_{-inf}^{t_f} e^{-t} dt = infinity (past-complete).
+  => with a past-oriented u the 'hypothesis' holds (H = +1) and the conclusion fails; then F = 1/gamma < 0 and the step F > 0 breaks.
+=== (e) weaken 'exists Delta > 0' to pointwise positivity of H_0^C (or of H) ====================
+  Counterexamples: the Emergent model A1 and the Easson-Lesnefsky model C8 in partB_models.out:
+  H(lambda) > 0 and H_0^C > 0 for every lambda_0, inf = 0, and both spacetimes are geodesically complete.
+  Delta = 0 allowed: Einstein static or Minkowski with a static congruence has H = 0 = H_0^C >= 0 and is complete.
+=== (f) weaken 'for all lambda_0' to 'for a sequence lambda_n -> lambda_i' (not needed in full) ===
+  Proof still works: H_0^C(lambda_n) >= Delta  =>  lambda_f - lambda_n < F(lambda_f)/Delta for all n  =>  lambda_i >= lambda_f - F(lambda_f)/Delta.
+  Example where the hypothesis of Theorem 3 FAILS for every lambda_f, yet the geodesic is past-incomplete and the
+  sequence version detects it:  a(t) = e^t + sum_n n exp(-((t+n)/w_n)^2),  w_n = e^{-n}/n^2  (smooth, positive).
+  total past null affine length from t_f = 0: 1.812941  (finite: sum_n sqrt(pi) e^(-n)/n converges) -> past-incomplete
+     t_0          a(t_0)        H_0^C(t_0; t_f=0)
+     -0.50        7.64199e-01   +0.57491
+     -1.00        1.36788e+00   -0.38332
+     -1.50        3.80798e-01   +0.43925
+     -2.00        2.13595e+00   -0.72011
+     -2.50        8.20851e-02   +0.54355
+     -5.00        5.00674e+00   -2.22077
+     -5.50        4.08677e-03   +0.55125
+     -20.00       2.00000e+01   -10.47987
+     -20.50       1.25015e-09   +0.55193
+  On the spikes (t_0 = -n, a = n + ...) H_0^C < 0 once n >= 2, and spike heights are unbounded, so for every t_f there are
+  earlier t_0 with H_0^C < 0: no Delta works.  Between spikes H_0^C -> a_f/L_total = 0.5519307705568601 > 0.
+=== (g) congruence not defined along the whole past of C: global de Sitter + flat-slicing congruence ===
+  null geodesic X(lambda) = P + lambda K:  P.P = 1.0  K.K = 0.0  P.K = 0.0
+     lambda = 0           on hyperboloid: True   global time T =    +0.0000   flat-chart t = +0.0000, 1/gamma = 1.0000
+     lambda = -0.5        on hyperboloid: True   global time T =    -0.4812   flat-chart t = -0.6931, 1/gamma = 0.5000
+     lambda = -0.9        on hyperboloid: True   global time T =    -0.8089   flat-chart t = -2.3026, 1/gamma = 0.1000
+     lambda = -0.999      on hyperboloid: True   global time T =    -0.8807   flat-chart t = -6.9078, 1/gamma = 0.0010
+     lambda = -1          on hyperboloid: True   global time T =    -0.8814   outside the flat chart (X0+X2 <= 0)
+     lambda = -2          on hyperboloid: True   global time T =    -1.4436   outside the flat chart (X0+X2 <= 0)
+     lambda = -10         on hyperboloid: True   global time T =    -2.9982   outside the flat chart (X0+X2 <= 0)
+     lambda = -1e+03      on hyperboloid: True   global time T =    -7.6009   outside the flat chart (X0+X2 <= 0)
+     lambda = -1e+06      on hyperboloid: True   global time T =   -14.5087   outside the flat chart (X0+X2 <= 0)
+  Inside the chart 1/gamma = X0+X2 = 1 + lambda, so H = d(1/gamma)/dlambda = 1 and H_0^C = 1 for all lambda_0 in (-1, 0):
+  the geodesic leaves the domain of the congruence at lambda = -1 (finite), and continues in global de Sitter to lambda -> -infinity.
+  timelike analogue: X0+X2 = cosh(tau) + cosh(theta) sinh(tau) vanishes at tau* = -atanh(1/cosh(theta)) = -1.08953 (theta = 0.7);
+  flat-chart formula asinh(a_f/c) with c = sinh(theta): 1.08953  (same number: the bound of Theorem 3 is the chart-exit time).
+=== (h) is 'u geodesic' needed?  is FLRW symmetry needed?  (see partB_identity.out) =============
+  The identity holds to ~1e-13 with a non-geodesic unit timelike u in Minkowski space, in Kasner and in Schwarzschild;
+  'u geodesic' only guarantees gamma > 1 along a non-member timelike geodesic.  No field equation enters anywhere.
+=== (i) spatial curvature and the step from 'region incomplete' to 'no extension' ==============
+  C1 flat de Sitter a=e^t (K=0), t->-inf               Kretschmann = 24   limit at past boundary: 24
+  C3 open de Sitter a=sinh t (K=-1), t->0              Kretschmann = 24   limit at past boundary: 24
+  C4 Milne a=t (K=-1), t->0                            Kretschmann = 0   limit at past boundary: 0
+  C5 flat radiation a=sqrt t (K=0), t->0+              Kretschmann = 3/(2*t**4)   limit at past boundary: oo
+  C6 closed radiation a=sqrt(t(2-t)) (K=+1), t->0+     Kretschmann = 24/(t**4*(t**4 - 8*t**3 + 24*t**2 - 32*t + 16))   limit at past boundary: oo
+  C9 a=(-1/t)^3 (K=0), t->-inf                         Kretschmann = 2700/t**4   limit at past boundary: 0
+  K=+1 with a=e^t (kinematic), t->-inf                 Kretschmann = 24 + 24*exp(-2*t) + 12*exp(-4*t)   limit at past boundary: oo
+  K=+1 with a=t (kinematic), t->0+                     Kretschmann = 48/t**4   limit at past boundary: oo
+  C9: R_{mu nu} k^mu k^nu along an affinely parametrised null geodesic (k^t = 1/a) = -2 Hdot/a^2 = -6*t**4 -> -infinity at the past boundary although all curvature scalars vanish there.
+  K=+1: (adot^2 + 1)^2/a^4 >= 1/a^4, so a -> 0 always gives a scalar curvature singularity; for K = 0, -1 it need not.

@@ -1,0 +1,30 @@
+Identity  int_{l0}^{l1} H dlam = F(l1) - F(l0)  checked by integrating geodesics from l0 = 0 towards the past (l1 < 0).
+1. closed FLRW with Eq.(10) scale factor; u = d/dt:  u.u = -1  u-acceleration = [0, 0, 0, 0]
+    null, non-radial                                             v^2: -2.78e-17 -> -4.03e-12  gamma: 0.8953 -> 2.0245 (min 0.8953)  int H dlam = -0.6229842114  F1-F0 = -0.6229842114  diff = 4.5e-14  
+    timelike, non-radial                                         v^2: -1.00e+00 -> -1.00e+00  gamma: 1.3422 -> 2.2580 (min 1.3422)  int H dlam = -0.4858980990  F1-F0 = -0.4858980990  diff = 3.6e-14  
+2. Milne (K=-1, a=t), u = d/dt
+    null, non-radial                                             v^2: -2.78e-17 -> +0.00e+00  gamma: 0.4775 -> 0.8964 (min 0.4775)  int H dlam = -0.9786784545  F1-F0 = -0.9786784545  diff = 4.7e-14  
+     (final t = 1.0654 > 0: still inside the Milne patch)
+    timelike, non-radial                                         v^2: -1.00e+00 -> -1.00e+00  gamma: 1.1082 -> 1.6148 (min 1.1082)  int H dlam = -0.7611522817  F1-F0 = -0.7611522817  diff = 1.5e-14  
+     (final t = 0.7532 > 0: still inside the Milne patch)
+3. de Sitter, flat slicing (H=1), u = d/dt
+    null                                                         v^2: +5.55e-17 -> +6.95e-14  gamma: 0.7000 -> 1.2069 (min 0.7000)  int H dlam = -0.6000000000  F1-F0 = -0.6000000000  diff = 7.4e-14  
+    timelike                                                     v^2: -1.00e+00 -> -1.00e+00  gamma: 1.2207 -> 4.0141 (min 1.2207)  int H dlam = -0.9000000000  F1-F0 = -0.9000000000  diff = 1.5e-13  
+4. Kasner p = (-1/3, 2/3, 2/3), u = d/dt  (inhomogeneity not needed; anisotropic: H depends on direction)
+    null, generic direction                                      v^2: -1.11e-16 -> +7.51e-14  gamma: 0.7071 -> 0.8051 (min 0.7071)  int H dlam = -0.1721115122  F1-F0 = -0.1721115122  diff = 2.5e-14  
+    timelike, generic direction                                  v^2: -1.00e+00 -> -1.00e+00  gamma: 1.2247 -> 1.4548 (min 1.2247)  int H dlam = -0.3032421553  F1-F0 = -0.3032421553  diff = 4.7e-14  
+    null along the contracting axis x (H = p1/t < 0)             v^2: +0.00e+00 -> +2.78e-17  gamma: 0.5000 -> 0.4564 (min 0.4564)  int H dlam = +0.1908902300  F1-F0 = +0.1908902300  diff = 5.1e-15  
+5. Schwarzschild (M=1), Painleve-Gullstrand; u = infalling 'rain' geodesics:  u.u = -1  u-acceleration = [0, 0, 0, 0]
+    outgoing radial null geodesic, traced to the past            v^2: +4.44e-16 -> -4.55e-10  gamma: 2.3660 -> 401.4994 (min 2.3660)  int H dlam = -0.4201590669  F1-F0 = -0.4201590669  diff = 6.4e-14  
+     r at lambda = -3.99: 2.010000  (r = r0 + lambda exactly; reaches the horizon r = 2M at lambda = -4: finite affine length in this patch)
+     closed form: H(lambda) = (1/2) sqrt(2M) r^(-3/2) > 0;  H_0^C = [sqrt(2M/r_0) - sqrt(2M/r_f)]/(r_f - r_0) >= H(r_f)
+    timelike, non-radial                                         v^2: -1.00e+00 -> -1.00e+00  gamma: 1.6154 -> 1.8999 (min 1.6154)  int H dlam = -0.1384206576  F1-F0 = -0.1384206576  diff = 1.9e-14  
+6. Minkowski 1+1 with accelerated unit field u = (cosh psi, sinh psi), psi = 0.3 sin x + 0.2 t:  u.u = -1
+     u-acceleration (non-zero => u is not geodesic): [3*cos(x)*cosh(2*t/5 + 3*sin(x)/5)/20 - 3*cos(x)/20 + sinh(2*t/5 + 3*sin(x)/5)/10, 3*cos(x)*sinh(2*t/5 + 3*sin(x)/5)/20 + cosh(2*t/5 + 3*sin(x)/5)/10 + 1/10]
+    null geodesic v = (1,1)                                      gamma: 1.0000 -> 3.0532 (min 1.0000)  int H dlam = -0.6724699101  F1-F0 = -0.6724699101  diff = 8.3e-15
+    timelike geodesic, rapidity 2.5 (never tangent to u here)    gamma: 6.1323 -> 198.9812 (min 6.1323)  int H dlam = -0.1595145749  F1-F0 = -0.1595145749  diff = 2.0e-14
+  -> the identity uses only that C is an affinely parametrised geodesic; geodesic motion of u is not used.
+     For timelike C it does require gamma > 1 all along C; a geodesic congruence guarantees this for any geodesic
+     C that is not a member (uniqueness of geodesics), a non-geodesic u does not.
+     example: the rapidity-0.1 geodesic through the origin: min(gamma - 1) = 2.1e-13 at lambda = 0.4328 (tangent to u there)
+              -> F = (1/2)log((gamma+1)/(gamma-1)) diverges and H ~ -1/(lambda - lambda*) is not integrable across that point.
