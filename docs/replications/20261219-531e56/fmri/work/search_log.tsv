@@ -1,0 +1,31 @@
+2026-12-19T17:58:14Z	TITLE:"Functional MRI motor imagery tasks to detect command following in traumatic disorders of consciousness"	1	q_eea3f6d895.json
+2026-12-19T17:58:16Z	TITLE:"Brain imaging reveals covert consciousness during behavioral unresponsiveness induced by propofol"	1	q_61cf188a46.json
+2026-12-19T17:58:17Z	TITLE:"clinical utility of fMRI for identifying covert awareness in the vegetative state"	1	q_f3c988626d.json
+2026-12-19T17:58:18Z	TITLE:"Cluster failure" AND AUTH:"Eklund"	3	q_52752967bd.json
+2026-12-19T17:58:18Z	TITLE:"Risk, diagnostic error, and the clinical science of consciousness"	1	q_b448f19cc9.json
+2026-12-19T17:58:22Z	TITLE:"Detecting awareness in the vegetative state"	5	q_9b22065681.json
+2026-12-19T17:58:23Z	TITLE:"Pattern classification of volitional functional magnetic resonance imaging responses"	1	q_0ae0de6a93.json
+2026-12-19T17:58:28Z	TITLE:"When thoughts become action"	1	q_7b1aa688dd.json
+2026-12-19T18:00:04Z	TITLE:"Preservation of electroencephalographic organization in patients with impaired consciousness"	1	q_86faa34b44.json
+2026-12-19T18:00:13Z	TITLE:"Low-level language processing in brain-injured patients"	1	q_c272dfbdaa.json
+2026-12-19T18:00:15Z	TITLE:"Characterization of EEG signals revealing covert cognition in the injured brain"	1	q_2a8cc651fa.json
+2026-12-19T18:00:16Z	TITLE:"Does parametric fMRI analysis with SPM yield valid results"	1	q_0428f18696.json
+2026-12-19T18:00:17Z	TITLE:"Diagnostic precision of PET imaging and functional MRI in disorders of consciousness"	1	q_a386c087a3.json
+2026-12-19T18:00:20Z	TITLE:"Response to Comments on" AND TITLE:"Detecting awareness in the vegetative state"	0	q_5de41fcb39.json
+2026-12-19T18:00:21Z	AUTH:"Owen AM" AND JOURNAL:"Science" AND PUB_YEAR:2007	0	q_647ab79788.json
+2026-12-19T18:01:09Z	DOI:"10.1126/science.1135583"	None	q_8431b46b61.json
+2026-12-19T18:01:13Z	AUTH:"Owen AM" AND TITLE:"Response to Comments"	0	q_14cc2074d7.json
+2026-12-19T18:01:15Z	EXT_ID:22507229 AND SRC:MED	1	q_fd2ec9a5ca.json
+2026-12-19T18:01:31Z	TITLE:"Accurate autocorrelation modeling substantially improves fMRI reliability"	3	q_1103ad216d.json
+2026-12-19T18:01:35Z	TITLE:"Cluster failure" AND TITLE:"spatial extent"	3	q_bdc8f53cd5.json
+2026-12-19T18:01:38Z	(TITLE:"false positive" OR TITLE:"false positives" OR TITLE:"false-positive") AND (ABSTRACT:"single-subject" OR ABSTRACT:"first level" OR ABSTRACT:"first-level" OR ABSTRACT:"single subject") AND ABSTRACT:"fMRI" AND (ABSTRACT:"resting" OR ABSTRACT:"null data")	0	q_90171bf784.json
+2026-12-19T18:03:30Z	("mental imagery" OR "motor imagery") AND fMRI AND ("disorders of consciousness" OR "vegetative state") AND ("false positive" OR "false positives" OR "false-positive" OR "specificity") AND OPEN_ACCESS:y	147	q_b34526e47a.json
+2026-12-19T18:03:59Z	CITES:21354974_MED AND OPEN_ACCESS:y AND (healthy OR "false positive" OR specificity) AND (fMRI)	49	q_347d544901.json
+2026-12-19T18:04:48Z	CITES:29050383_MED AND OPEN_ACCESS:y AND ("motor imagery") AND (fMRI) AND ("false positive" OR "false positives" OR "false-positive" OR "healthy subjects" OR "healthy controls" OR "healthy volunteers")	35	q_e53bf71aa2.json
+2026-12-19T18:05:07Z	("imagine playing tennis" OR "tennis imagery" OR "imagining playing tennis") AND fMRI AND ("did not follow" OR "not to follow" OR "uninstructed" OR "without instruction" OR "passively" OR "ignore the instructions" OR "mind wander" OR "negative control" OR "control condition") AND OPEN_ACCESS:y	64	q_a014463abe.json
+2026-12-19T18:05:10Z	("covert command following" OR "covert awareness" OR "cognitive motor dissociation") AND fMRI AND ("test-retest" OR "retest" OR "reproducibility" OR "repeated sessions" OR "repeat scan" OR "second scan") AND OPEN_ACCESS:y	63	q_d4d160a692.json
+2026-12-19T18:09:33Z	TITLE:"Willful modulation of brain activity in disorders of consciousness"	6	q_247e665e2a.json
+2026-12-19T18:09:34Z	CITES:20130250_MED AND (TITLE:"false positive" OR TITLE:"false positives" OR TITLE:"false-positive" OR TITLE:"specificity" OR TITLE:"test-retest" OR TITLE:"reproducibility" OR TITLE:"reliability" OR TITLE:"reanalysis" OR TITLE:"re-analysis")	1	q_4751f26e62.json
+2026-12-19T18:09:47Z	("mental imagery" OR "motor imagery") AND fMRI AND (propofol OR sevoflurane OR anesthesia OR anaesthesia OR sedation) AND "tennis" AND OPEN_ACCESS:y	60	q_7115dabc83.json
+2026-12-19T18:09:55Z	TITLE:"Cognitive Motor Dissociation in Disorders of Consciousness"	5	q_5ba9ae7026.json
+2026-12-19T18:10:07Z	CITES:39141852_MED AND ("false positive" OR "false positives" OR "false-positive" OR "specificity" OR "multiple comparisons" OR "chance") AND (fMRI OR EEG)	68	q_2d1704395f.json
