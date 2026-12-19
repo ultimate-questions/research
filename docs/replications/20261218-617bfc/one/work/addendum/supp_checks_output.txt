@@ -1,0 +1,387 @@
+====================================================================================================
+A. Figure 1 image (EMS197475-f001.jpg, version 1): printed percentages against counts
+  PASS  Figure 1 image, exclusion box: 61+43+16+5 = 125; 478-125 = 353
+  FAIL  Figure 1 image, box "353 (75%) with CRS-R and at least 1 interpretable fMRI or EEG": 353/478 = 73.85%; printed 75%
+  PASS  Figure 1 image, box 241 (68%) no observable: 241/353 = 68.27%; printed 68%
+  PASS  Figure 1 image, box 112 (32%) observable: 112/353 = 31.73%; printed 32%
+  PASS  Figure 1 image, box 60 (25%): 60/241 = 24.90%; printed 25%
+  PASS  Figure 1 image, box 181 (75%): 181/241 = 75.10%; printed 75%
+  PASS  Figure 1 image, box 43 (38%): 43/112 = 38.39%; printed 38%
+  PASS  Figure 1 image, box 69 (62%): 69/112 = 61.61%; printed 62%
+====================================================================================================
+B. Table S7 (page 15): cognitive motor dissociation by site
+  PASS  supp v1 p15 Table S7, column "All participants without observable command-following": site Ns sum to 241; header N=241
+  PASS  supp v1 p15 Table S7, column "+fMRI or +EEG": site counts sum to 60; Table 2 gives 60
+  PASS  supp v1 p15 Table S7, row Weill Cornell, N (%): 10/22 = 45.45%; printed 45%
+  PASS  supp v1 p15 Table S7, row Weill Cornell, [95% CI]: printed [25.07 - 67.32]; reproduced by: score with continuity correction. All methods: Wald 24.65-66.26; score (Wilson) 26.92-65.34; score with continuity correction 25.07-67.33; exact (Clopper-Pearson) 24.39-67.79; Agresti-Coull 26.91-65.35
+  PASS  supp v1 p15 Table S7, row Columbia, N (%): 6/39 = 15.38%; printed 15%
+  PASS  supp v1 p15 Table S7, row Columbia, [95% CI]: printed [6.41 - 31.20]; reproduced by: score with continuity correction. All methods: Wald 4.06-26.71; score (Wilson) 7.25-29.73; score with continuity correction 6.41-31.21; exact (Clopper-Pearson) 5.86-30.53; Agresti-Coull 6.86-30.11
+  PASS  supp v1 p15 Table S7, row Massachusetts General, N (%): 5/15 = 33.33%; printed 33%
+  PASS  supp v1 p15 Table S7, row Massachusetts General, [95% CI]: printed [12.99 - 61.31]; reproduced by: score with continuity correction. All methods: Wald 9.48-57.19; score (Wilson) 15.18-58.29; score with continuity correction 12.99-61.31; exact (Clopper-Pearson) 11.82-61.62; Agresti-Coull 14.96-58.50
+  PASS  supp v1 p15 Table S7, row Cambridge, N (%): 26/70 = 37.14%; printed 37%
+  PASS  supp v1 p15 Table S7, row Cambridge, [95% CI]: printed [26.13 - 49.57]; reproduced by: score with continuity correction. All methods: Wald 25.82-48.46; score (Wilson) 26.77-48.85; score with continuity correction 26.14-49.57; exact (Clopper-Pearson) 25.89-49.52; Agresti-Coull 26.75-48.87
+  PASS  supp v1 p15 Table S7, row Liege, N (%): 12/52 = 23.08%; printed 23%
+  PASS  supp v1 p15 Table S7, row Liege, [95% CI]: printed [12.98 - 37.18]; reproduced by: score with continuity correction. All methods: Wald 11.63-34.53; score (Wilson) 13.72-36.13; score with continuity correction 12.98-37.17; exact (Clopper-Pearson) 12.53-36.84; Agresti-Coull 13.58-36.28
+  PASS  supp v1 p15 Table S7, row Paris, N (%): 1/43 = 2.33%; printed 2%
+  FAIL  supp v1 p15 Table S7, row Paris, [95% CI]: printed [0.122 - 11.47]; reproduced by: NONE. All methods: Wald -2.18-6.83; score (Wilson) 0.41-12.06; score with continuity correction 0.12-13.80; exact (Clopper-Pearson) 0.06-12.29; Agresti-Coull -0.69-13.16
+  PASS  main text Discussion p4 (v2 L390) vs Table S7: site range 2% to 45%; text says 2 to 45%
+====================================================================================================
+C. Tables S8 (page 16) and S9 (page 17) against themselves and against main Tables 2 and 3
+  PASS  supp v1 p16 Table S8, column "All" (N=241): positive 60 + negative 181 = 241; column heading N=241
+  PASS  supp v1 p16 Table S8, column "All" (N=241), top row %: 60/241 = 24.9%; printed 25%
+  PASS  supp v1 p16 Table S8, column "All" (N=241), bottom row %: 181/241 = 75.1%; printed 75%
+  PASS  supp v1 p16 Table S8, column "All" (N=241), percentages: printed 25% + 75% = 100%
+  PASS  supp v1 p16 Table S8, column "All" (N=241) vs main-text table: supplement [241, 60, 181]; main text [241, 60, 181]
+  PASS  supp v1 p16 Table S8, column "Coma, vegetative state" (N=140): positive 28 + negative 112 = 140; column heading N=140
+  PASS  supp v1 p16 Table S8, column "Coma, vegetative state" (N=140), top row %: 28/140 = 20.0%; printed 20%
+  PASS  supp v1 p16 Table S8, column "Coma, vegetative state" (N=140), bottom row %: 112/140 = 80.0%; printed 80%
+  PASS  supp v1 p16 Table S8, column "Coma, vegetative state" (N=140), percentages: printed 20% + 80% = 100%
+  PASS  supp v1 p16 Table S8, column "Coma, vegetative state" (N=140) vs main-text table: supplement [140, 28, 112]; main text [140, 28, 112]
+  PASS  supp v1 p16 Table S8, column "Minimally conscious state minus" (N=101): positive 32 + negative 69 = 101; column heading N=101
+  PASS  supp v1 p16 Table S8, column "Minimally conscious state minus" (N=101), top row %: 32/101 = 31.7%; printed 32%
+  PASS  supp v1 p16 Table S8, column "Minimally conscious state minus" (N=101), bottom row %: 69/101 = 68.3%; printed 68%
+  PASS  supp v1 p16 Table S8, column "Minimally conscious state minus" (N=101), percentages: printed 32% + 68% = 100%
+  PASS  supp v1 p16 Table S8, column "Minimally conscious state minus" (N=101) vs main-text table: supplement [101, 32, 69]; main text [101, 32, 69]
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI" (N=140): positive 37 + negative 103 = 140; column heading N=140
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI" (N=140), top row %: 37/140 = 26.4%; printed 26%
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI" (N=140), bottom row %: 103/140 = 73.6%; printed 74%
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI" (N=140), percentages: printed 26% + 74% = 100%
+  PASS  supp v1 p16 Table S8, column "Assessed with EEG" (N=180): positive 28 + negative 152 = 180; column heading N=180
+  PASS  supp v1 p16 Table S8, column "Assessed with EEG" (N=180), top row %: 28/180 = 15.6%; printed 16%
+  PASS  supp v1 p16 Table S8, column "Assessed with EEG" (N=180), bottom row %: 152/180 = 84.4%; printed 84%
+  PASS  supp v1 p16 Table S8, column "Assessed with EEG" (N=180), percentages: printed 16% + 84% = 100%
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI and EEG" (N=79): positive 36 + negative 43 = 79; column heading N=79
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI and EEG" (N=79), top row %: 36/79 = 45.6%; printed 46%
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI and EEG" (N=79), bottom row %: 43/79 = 54.4%; printed 54%
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI and EEG" (N=79), percentages: printed 46% + 54% = 100%
+  PASS  supp v1 p16 Table S8, column "Assessed with fMRI and EEG" (N=79) vs main-text table: supplement [79, 36, 43]; main text [79, 36, 43]
+  PASS  supp v1 p16 Table S8, column "<28 days post injury" (N=72): positive 12 + negative 60 = 72; column heading N=72
+  PASS  supp v1 p16 Table S8, column "<28 days post injury" (N=72), top row %: 12/72 = 16.7%; printed 17%
+  PASS  supp v1 p16 Table S8, column "<28 days post injury" (N=72), bottom row %: 60/72 = 83.3%; printed 83%
+  PASS  supp v1 p16 Table S8, column "<28 days post injury" (N=72), percentages: printed 17% + 83% = 100%
+  PASS  supp v1 p16 Table S8, column "<28 days post injury" (N=72) vs main-text table: supplement [72, 12, 60]; main text [72, 12, 60]
+  PASS  supp v1 p16 Table S8, column ">=28 days post injury" (N=169): positive 48 + negative 121 = 169; column heading N=169
+  PASS  supp v1 p16 Table S8, column ">=28 days post injury" (N=169), top row %: 48/169 = 28.4%; printed 28%
+  PASS  supp v1 p16 Table S8, column ">=28 days post injury" (N=169), bottom row %: 121/169 = 71.6%; printed 72%
+  PASS  supp v1 p16 Table S8, column ">=28 days post injury" (N=169), percentages: printed 28% + 72% = 100%
+  PASS  supp v1 p16 Table S8, column ">=28 days post injury" (N=169) vs main-text table: supplement [169, 48, 121]; main text [169, 48, 121]
+  PASS  supp v1 p16 Table S8, column "TBI" (N=108): positive 39 + negative 69 = 108; column heading N=108
+  PASS  supp v1 p16 Table S8, column "TBI" (N=108), top row %: 39/108 = 36.1%; printed 36%
+  PASS  supp v1 p16 Table S8, column "TBI" (N=108), bottom row %: 69/108 = 63.9%; printed 64%
+  PASS  supp v1 p16 Table S8, column "TBI" (N=108), percentages: printed 36% + 64% = 100%
+  PASS  supp v1 p16 Table S8, column "TBI" (N=108) vs main-text table: supplement [108, 39, 69]; main text [108, 39, 69]
+  PASS  supp v1 p16 Table S8, column "Cardiac arrest/anoxia" (N=45): positive 4 + negative 41 = 45; column heading N=45
+  PASS  supp v1 p16 Table S8, column "Cardiac arrest/anoxia" (N=45), top row %: 4/45 = 8.9%; printed 9%
+  PASS  supp v1 p16 Table S8, column "Cardiac arrest/anoxia" (N=45), bottom row %: 41/45 = 91.1%; printed 91%
+  PASS  supp v1 p16 Table S8, column "Cardiac arrest/anoxia" (N=45), percentages: printed 9% + 91% = 100%
+  PASS  supp v1 p16 Table S8, column "Cardiac arrest/anoxia" (N=45) vs main-text table: supplement [45, 4, 41]; main text [45, 4, 41]
+  PASS  supp v1 p16 Table S8, column "Vascular stroke/SAH" (N=48): positive 9 + negative 39 = 48; column heading N=48
+  PASS  supp v1 p16 Table S8, column "Vascular stroke/SAH" (N=48), top row %: 9/48 = 18.8%; printed 19%
+  PASS  supp v1 p16 Table S8, column "Vascular stroke/SAH" (N=48), bottom row %: 39/48 = 81.2%; printed 81%
+  PASS  supp v1 p16 Table S8, column "Vascular stroke/SAH" (N=48), percentages: printed 19% + 81% = 100%
+  PASS  supp v1 p16 Table S8, column "Vascular stroke/SAH" (N=48) vs main-text table: supplement [48, 9, 39]; main text [48, 9, 39]
+  PASS  supp v1 p16 Table S8, column "Other" (N=40): positive 8 + negative 32 = 40; column heading N=40
+  PASS  supp v1 p16 Table S8, column "Other" (N=40), top row %: 8/40 = 20.0%; printed 20%
+  PASS  supp v1 p16 Table S8, column "Other" (N=40), bottom row %: 32/40 = 80.0%; printed 80%
+  PASS  supp v1 p16 Table S8, column "Other" (N=40), percentages: printed 20% + 80% = 100%
+  PASS  supp v1 p16 Table S8, column "Other" (N=40) vs main-text table: supplement [40, 8, 32]; main text [40, 8, 32]
+  PASS  supp v1 p17 Table S9, column "All" (N=112): positive 43 + negative 69 = 112; column heading N=112
+  PASS  supp v1 p17 Table S9, column "All" (N=112), top row %: 43/112 = 38.4%; printed 38%
+  PASS  supp v1 p17 Table S9, column "All" (N=112), bottom row %: 69/112 = 61.6%; printed 62%
+  PASS  supp v1 p17 Table S9, column "All" (N=112), percentages: printed 38% + 62% = 100%
+  PASS  supp v1 p17 Table S9, column "All" (N=112) vs main-text table: supplement [112, 43, 69]; main text [112, 43, 69]
+  PASS  supp v1 p17 Table S9, column "Minimally conscious state plus" (N=77): positive 26 + negative 51 = 77; column heading N=77
+  PASS  supp v1 p17 Table S9, column "Minimally conscious state plus" (N=77), top row %: 26/77 = 33.8%; printed 34%
+  PASS  supp v1 p17 Table S9, column "Minimally conscious state plus" (N=77), bottom row %: 51/77 = 66.2%; printed 66%
+  PASS  supp v1 p17 Table S9, column "Minimally conscious state plus" (N=77), percentages: printed 34% + 66% = 100%
+  PASS  supp v1 p17 Table S9, column "Minimally conscious state plus" (N=77) vs main-text table: supplement [77, 26, 51]; main text [77, 26, 51]
+  PASS  supp v1 p17 Table S9, column "Emerged from minimally conscious state" (N=35): positive 17 + negative 18 = 35; column heading N=35
+  PASS  supp v1 p17 Table S9, column "Emerged from minimally conscious state" (N=35), top row %: 17/35 = 48.6%; printed 49%
+  PASS  supp v1 p17 Table S9, column "Emerged from minimally conscious state" (N=35), bottom row %: 18/35 = 51.4%; printed 51%
+  PASS  supp v1 p17 Table S9, column "Emerged from minimally conscious state" (N=35), percentages: printed 49% + 51% = 100%
+  PASS  supp v1 p17 Table S9, column "Emerged from minimally conscious state" (N=35) vs main-text table: supplement [35, 17, 18]; main text [35, 17, 18]
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI" (N=75): positive 26 + negative 49 = 75; column heading N=75
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI" (N=75), top row %: 26/75 = 34.7%; printed 35%
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI" (N=75), bottom row %: 49/75 = 65.3%; printed 65%
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI" (N=75), percentages: printed 35% + 65% = 100%
+  FAIL  supp v1 p17 Table S9, column "Assessed with EEG" (N=80): positive 33 + negative 57 = 90; column heading N=80
+  PASS  supp v1 p17 Table S9, column "Assessed with EEG" (N=80), top row %: 33/80 = 41.2%; printed 41%
+  PASS  supp v1 p17 Table S9, column "Assessed with EEG" (N=80), bottom row %: 57/80 = 71.2%; printed 71%
+  FAIL  supp v1 p17 Table S9, column "Assessed with EEG" (N=80), percentages: printed 41% + 71% = 112%
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI and EEG" (N=43): positive 25 + negative 18 = 43; column heading N=43
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI and EEG" (N=43), top row %: 25/43 = 58.1%; printed 58%
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI and EEG" (N=43), bottom row %: 18/43 = 41.9%; printed 42%
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI and EEG" (N=43), percentages: printed 58% + 42% = 100%
+  PASS  supp v1 p17 Table S9, column "Assessed with fMRI and EEG" (N=43) vs main-text table: supplement [43, 25, 18]; main text [43, 25, 18]
+  PASS  supp v1 p17 Table S9, column "<28 days post injury" (N=18): positive 10 + negative 8 = 18; column heading N=18
+  PASS  supp v1 p17 Table S9, column "<28 days post injury" (N=18), top row %: 10/18 = 55.6%; printed 56%
+  PASS  supp v1 p17 Table S9, column "<28 days post injury" (N=18), bottom row %: 8/18 = 44.4%; printed 44%
+  PASS  supp v1 p17 Table S9, column "<28 days post injury" (N=18), percentages: printed 56% + 44% = 100%
+  PASS  supp v1 p17 Table S9, column "<28 days post injury" (N=18) vs main-text table: supplement [18, 10, 8]; main text [18, 10, 8]
+  PASS  supp v1 p17 Table S9, column ">=28 days post injury" (N=94): positive 33 + negative 61 = 94; column heading N=94
+  PASS  supp v1 p17 Table S9, column ">=28 days post injury" (N=94), top row %: 33/94 = 35.1%; printed 35%
+  PASS  supp v1 p17 Table S9, column ">=28 days post injury" (N=94), bottom row %: 61/94 = 64.9%; printed 65%
+  PASS  supp v1 p17 Table S9, column ">=28 days post injury" (N=94), percentages: printed 35% + 65% = 100%
+  PASS  supp v1 p17 Table S9, column ">=28 days post injury" (N=94) vs main-text table: supplement [94, 33, 61]; main text [94, 33, 61]
+  PASS  supp v1 p17 Table S9, column "TBI" (N=68): positive 30 + negative 38 = 68; column heading N=68
+  PASS  supp v1 p17 Table S9, column "TBI" (N=68), top row %: 30/68 = 44.1%; printed 44%
+  PASS  supp v1 p17 Table S9, column "TBI" (N=68), bottom row %: 38/68 = 55.9%; printed 56%
+  PASS  supp v1 p17 Table S9, column "TBI" (N=68), percentages: printed 44% + 56% = 100%
+  PASS  supp v1 p17 Table S9, column "TBI" (N=68) vs main-text table: supplement [68, 30, 38]; main text [68, 30, 38]
+  PASS  supp v1 p17 Table S9, column "Cardiac arrest/anoxia" (N=12): positive 1 + negative 11 = 12; column heading N=12
+  PASS  supp v1 p17 Table S9, column "Cardiac arrest/anoxia" (N=12), top row %: 1/12 = 8.3%; printed 8%
+  PASS  supp v1 p17 Table S9, column "Cardiac arrest/anoxia" (N=12), bottom row %: 11/12 = 91.7%; printed 92%
+  PASS  supp v1 p17 Table S9, column "Cardiac arrest/anoxia" (N=12), percentages: printed 8% + 92% = 100%
+  PASS  supp v1 p17 Table S9, column "Cardiac arrest/anoxia" (N=12) vs main-text table: supplement [12, 1, 11]; main text [12, 1, 11]
+  PASS  supp v1 p17 Table S9, column "Vascular stroke/SAH" (N=17): positive 9 + negative 8 = 17; column heading N=17
+  PASS  supp v1 p17 Table S9, column "Vascular stroke/SAH" (N=17), top row %: 9/17 = 52.9%; printed 53%
+  PASS  supp v1 p17 Table S9, column "Vascular stroke/SAH" (N=17), bottom row %: 8/17 = 47.1%; printed 47%
+  PASS  supp v1 p17 Table S9, column "Vascular stroke/SAH" (N=17), percentages: printed 53% + 47% = 100%
+  PASS  supp v1 p17 Table S9, column "Vascular stroke/SAH" (N=17) vs main-text table: supplement [17, 9, 8]; main text [17, 9, 8]
+  PASS  supp v1 p17 Table S9, column "Other" (N=15): positive 3 + negative 12 = 15; column heading N=15
+  PASS  supp v1 p17 Table S9, column "Other" (N=15), top row %: 3/15 = 20.0%; printed 20%
+  PASS  supp v1 p17 Table S9, column "Other" (N=15), bottom row %: 12/15 = 80.0%; printed 80%
+  PASS  supp v1 p17 Table S9, column "Other" (N=15), percentages: printed 20% + 80% = 100%
+  PASS  supp v1 p17 Table S9, column "Other" (N=15) vs main-text table: supplement [15, 3, 12]; main text [15, 3, 12]
+  FAIL  supp v1 p17 Table S9, footnote a ("44 (38%) demonstrated covert command-following"): footnote count 44; table cell and main Table 3 give 43
+  PASS  supp v1 p16 Table S8, "Assessed with fMRI" N: N=140; fMRI only 61 + both 79 = 140
+  PASS  supp v1 p16 Table S8, "Assessed with EEG" N: N=180; EEG only 101 + both 79 = 180
+  PASS  supp v1 p17 Table S9, "Assessed with fMRI" N: N=75; fMRI only 32 + both 43 = 75
+  PASS  supp v1 p17 Table S9, "Assessed with EEG" N: N=80; EEG only 37 + both 43 = 80
+====================================================================================================
+D. Table S10 (page 18): CRS-R by imaging result; sums, agreement with S8/S9, kappa
+  PASS  supp v1 p18 Table S10a (CRS-R vs fMRI or EEG): cells sum to 353; heading N=353
+  PASS  supp v1 p18 Table S10a (CRS-R vs fMRI or EEG), kappa: recomputed 0.1379 (observed agreement 0.635, chance agreement 0.576); printed 0.14
+  PASS  supp v1 p18 Table S10a (CRS-R vs fMRI or EEG), 95% CI of kappa: recomputed (large-sample SE 0.0547) 0.031 to 0.245; simple-SE version 0.019 to 0.256; printed 0.03 to 0.25
+  PASS  supp v1 p18 Table S10b (CRS-R vs fMRI): cells sum to 215; heading N=215
+  PASS  supp v1 p18 Table S10b (CRS-R vs fMRI), kappa: recomputed 0.0856 (observed agreement 0.600, chance agreement 0.563); printed 0.09
+  PASS  supp v1 p18 Table S10b (CRS-R vs fMRI), 95% CI of kappa: recomputed (large-sample SE 0.0689) -0.049 to 0.221; simple-SE version -0.064 to 0.235; printed -0.05 to 0.22
+  PASS  supp v1 p18 Table S10c (CRS-R vs EEG): cells sum to 260; heading N=260
+  PASS  supp v1 p18 Table S10c (CRS-R vs EEG), kappa: recomputed 0.1467 (observed agreement 0.673, chance agreement 0.617); printed 0.15
+  PASS  supp v1 p18 Table S10c (CRS-R vs EEG), 95% CI of kappa: recomputed (large-sample SE 0.0632) 0.023 to 0.271; simple-SE version -0.002 to 0.296; printed 0.02 to 0.27
+  PASS  supp v1 p18 Table S10a vs main Tables 2 and 3: S10a rows [181, 60], [69, 43]; main text [181, 60], [69, 43]
+  PASS  supp v1 p18 Table S10b N vs main text: N=215; main text 215 with fMRI
+  PASS  supp v1 p18 Table S10c N vs main text: N=260; main text 260 with EEG
+  PASS  supp v1 p18 Table S10b row "CRS-R NO" vs p16 Table S8 "Assessed with fMRI": S10b (-,+) = [103, 37]; S8 (-,+) = [103, 37]
+  PASS  supp v1 p18 Table S10b row "CRS-R YES" vs p17 Table S9 "Assessed with fMRI": S10b (-,+) = [49, 26]; S9 (-,+) = [49, 26]
+  PASS  supp v1 p18 Table S10c row "CRS-R NO" vs p16 Table S8 "Assessed with EEG": S10c (-,+) = [152, 28]; S8 (-,+) = [152, 28]
+  FAIL  supp v1 p18 Table S10c row "CRS-R YES" vs p17 Table S9 "Assessed with EEG" (top row "33 (41%)", bottom row "57 (71%)"): S10c (-,+) = [57, 23]; S9 (-,+) = [57, 33]; S9 column sums to 90 against N=80
+====================================================================================================
+E. Table S11 (page 19): fMRI by EEG in participants with both; sums, agreement with S8/S9/S10 and main text, kappa
+  PASS  supp v1 p19 Table S11a (all with both): cells sum to 122; heading N=122
+  PASS  supp v1 p19 Table S11a (all with both), kappa: recomputed 0.0262 (observed agreement 0.590, chance agreement 0.579); printed 0.03
+  PASS  supp v1 p19 Table S11a (all with both), 95% CI of kappa: recomputed (large-sample SE 0.0889) -0.148 to 0.200; simple-SE version -0.181 to 0.234; printed -0.15 to 0.20; midpoint of printed interval 0.025
+  PASS  supp v1 p19 Table S11b (no observable command-following): cells sum to 79; heading N=79
+  FAIL  supp v1 p19 Table S11b (no observable command-following), kappa: recomputed 0.0041 (observed agreement 0.608, chance agreement 0.606); printed 0.02
+  PASS  supp v1 p19 Table S11b (no observable command-following), 95% CI of kappa: recomputed (large-sample SE 0.1055) -0.203 to 0.211; simple-SE version -0.269 to 0.277; printed -0.20 to 0.21; midpoint of printed interval 0.005
+  PASS  supp v1 p19 Table S11c (observable command-following): cells sum to 43; heading N=43
+  PASS  supp v1 p19 Table S11c (observable command-following), kappa: recomputed 0.0422 (observed agreement 0.558, chance agreement 0.539); printed 0.04
+  PASS  supp v1 p19 Table S11c (observable command-following), 95% CI of kappa: recomputed (large-sample SE 0.1532) -0.258 to 0.342; simple-SE version -0.280 to 0.364; printed -0.26 to 0.34; midpoint of printed interval 0.040
+  PASS  supp v1 p19 Table S11a vs S11b + S11c, fMRI- row: b + c = [61, 19]; a = [61, 19]
+  PASS  supp v1 p19 Table S11a vs S11b + S11c, fMRI+ row: b + c = [31, 11]; a = [31, 11]
+  PASS  supp v1 p19 Table S11a N vs main text: N=122; main text 122 with both
+  PASS  supp v1 p19 Table S11b vs main Table (Table 2 both-technique row): double negative 43 (main 43); any positive 36 (main 36)
+  PASS  supp v1 p16 Table S8 "Assessed with fMRI" positives vs main fMRI-only positives + Table S11b fMRI+ row: S8 gives 37; 11 + 26 = 37
+  PASS  supp v1 p16 Table S8 "Assessed with EEG" positives vs main EEG-only positives + Table S11b EEG+ column: S8 gives 28; 13 + 15 = 28
+  PASS  supp v1 p16 Table S8 "Assessed with fMRI" negatives vs main fMRI-only negatives + Table S11b fMRI- row: S8 gives 103; 50 + 53 = 103
+  PASS  supp v1 p16 Table S8 "Assessed with EEG" negatives vs main EEG-only negatives + Table S11b EEG- column: S8 gives 152; 88 + 64 = 152
+  PASS  supp v1 p19 Table S11c vs main Table (Table 3 both-technique row): double negative 18 (main 18); any positive 25 (main 25)
+  PASS  supp v1 p17 Table S9 "Assessed with fMRI" positives vs main fMRI-only positives + Table S11c fMRI+ row: S9 gives 26; 10 + 16 = 26
+  FAIL  supp v1 p17 Table S9 "Assessed with EEG" positives vs main EEG-only positives + Table S11c EEG+ column: S9 gives 33; 8 + 15 = 23
+  PASS  supp v1 p17 Table S9 "Assessed with fMRI" negatives vs main fMRI-only negatives + Table S11c fMRI- row: S9 gives 49; 22 + 27 = 49
+  PASS  supp v1 p17 Table S9 "Assessed with EEG" negatives vs main EEG-only negatives + Table S11c EEG- column: S9 gives 57; 29 + 28 = 57
+  PASS  main text kappa range for CRS-R vs fMRI or EEG ("0.09 to 0.15"): recomputed S10b 0.086, S10c 0.147 (S10a, the pooled table, 0.138)
+  FAIL  main text kappa range for fMRI vs EEG ("0.02 to 0.04"): recomputed S11a 0.026, S11b 0.004, S11c 0.042; recomputed range 0.00 to 0.04
+====================================================================================================
+F. Table S6 (page 14): percentages by CRS-R total score; back-calculated counts, sums and intervals
+  PASS  supp v1 p14 Table S6, row CRS-R total 0, column A (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 0, column C (out of 250), [95% CI]: printed 2.4 [0.98, 5.40] (count 6); reproduced by: score with continuity correction; score with continuity correction gives 0.98-5.40
+  PASS  supp v1 p14 Table S6, row CRS-R total 1, column A (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 1, column C (out of 250), [95% CI]: printed 4.0 [2.05, 7.46] (count 10); reproduced by: score with continuity correction; score with continuity correction gives 2.05-7.46
+  PASS  supp v1 p14 Table S6, row CRS-R total 2, column A (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 2, column C (out of 250), [95% CI]: printed 2.4 [0.98, 5.40] (count 6); reproduced by: score with continuity correction; score with continuity correction gives 0.98-5.40
+  PASS  supp v1 p14 Table S6, row CRS-R total 3, column A (out of 103), [95% CI]: printed 7.8 [3.66, 15.2] (count 8); reproduced by: score with continuity correction; score with continuity correction gives 3.66-15.18
+  PASS  supp v1 p14 Table S6, row CRS-R total 3, column C (out of 250), [95% CI]: printed 4.8 [2.62,8.45] (count 12); reproduced by: score with continuity correction; score with continuity correction gives 2.62-8.45
+  PASS  supp v1 p14 Table S6, row CRS-R total 4, column A (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 4, column C (out of 250), [95% CI]: printed 4.4 [2.33, 7.95] (count 11); reproduced by: score with continuity correction; score with continuity correction gives 2.33-7.95
+  PASS  supp v1 p14 Table S6, row CRS-R total 5, column A (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 5, column B (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 5, column C (out of 250), [95% CI]: printed 7.6 [4.76, 11.80] (count 19); reproduced by: score with continuity correction; score with continuity correction gives 4.76-11.80
+  PASS  supp v1 p14 Table S6, row CRS-R total 6, column A (out of 103), [95% CI]: printed 4.9 [1.80, 11.50] (count 5); reproduced by: score with continuity correction; score with continuity correction gives 1.80-11.50
+  PASS  supp v1 p14 Table S6, row CRS-R total 6, column B (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 6, column C (out of 250), [95% CI]: printed 13.2 [9.39, 18.20] (count 33); reproduced by: score with continuity correction; score with continuity correction gives 9.39-18.18
+  PASS  supp v1 p14 Table S6, row CRS-R total 6, column D (out of 250), [95% CI]: printed 0.4 [0.02, 2.56] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.02-2.56
+  PASS  supp v1 p14 Table S6, row CRS-R total 7, column A (out of 103), [95% CI]: printed 9.7 [5.01, 17.50] (count 10); reproduced by: score with continuity correction; score with continuity correction gives 5.01-17.54
+  PASS  supp v1 p14 Table S6, row CRS-R total 7, column B (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  FAIL  supp v1 p14 Table S6, row CRS-R total 7, column C (out of 250), [95% CI]: printed 11.2 [11.0, 11.70] (count 28); reproduced by: NONE; score with continuity correction gives 7.70-15.94
+  PASS  supp v1 p14 Table S6, row CRS-R total 7, column D (out of 250), [95% CI]: printed 0.8 [0.14, 3.17] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.14-3.17
+  PASS  supp v1 p14 Table S6, row CRS-R total 8, column A (out of 103), [95% CI]: printed 4.9 [1.80, 11.50] (count 5); reproduced by: score with continuity correction; score with continuity correction gives 1.80-11.50
+  PASS  supp v1 p14 Table S6, row CRS-R total 8, column B (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 8, column C (out of 250), [95% CI]: printed 6.4 [3.82, 10.40] (count 16); reproduced by: score with continuity correction; score with continuity correction gives 3.82-10.38
+  PASS  supp v1 p14 Table S6, row CRS-R total 8, column D (out of 250), [95% CI]: printed 0.4 [0.02, 2.56] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.02-2.56
+  PASS  supp v1 p14 Table S6, row CRS-R total 9, column A (out of 103), [95% CI]: printed 8.7 [4.32, 16.40] (count 9); reproduced by: score with continuity correction; score with continuity correction gives 4.32-16.37
+  PASS  supp v1 p14 Table S6, row CRS-R total 9, column B (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 9, column C (out of 250), [95% CI]: printed 4.8 [2.62, 8.45] (count 12); reproduced by: score with continuity correction; score with continuity correction gives 2.62-8.45
+  PASS  supp v1 p14 Table S6, row CRS-R total 9, column D (out of 250), [95% CI]: printed 1.2 [0.31, 3.76] (count 3); reproduced by: score with continuity correction; score with continuity correction gives 0.31-3.76
+  PASS  supp v1 p14 Table S6, row CRS-R total 10, column A (out of 103), [95% CI]: printed 6.8 [3.01, 14] (count 7); reproduced by: score with continuity correction; score with continuity correction gives 3.01-13.98
+  PASS  supp v1 p14 Table S6, row CRS-R total 10, column B (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 10, column C (out of 250), [95% CI]: printed 4.8 [2.62, 8.45] (count 12); reproduced by: score with continuity correction; score with continuity correction gives 2.62-8.45
+  PASS  supp v1 p14 Table S6, row CRS-R total 10, column D (out of 250), [95% CI]: printed 2.8 [1.23, 5.93] (count 7); reproduced by: score with continuity correction; score with continuity correction gives 1.23-5.93
+  PASS  supp v1 p14 Table S6, row CRS-R total 11, column A (out of 103), [95% CI]: printed 3.9 [1.25, 10.20] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 1.25-10.22
+  PASS  supp v1 p14 Table S6, row CRS-R total 11, column B (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 11, column C (out of 250), [95% CI]: printed 3.2 [1.50, 6.44] (count 8); reproduced by: score with continuity correction; score with continuity correction gives 1.50-6.44
+  PASS  supp v1 p14 Table S6, row CRS-R total 11, column D (out of 250), [95% CI]: printed 2.4 [0.98, 5.40] (count 6); reproduced by: score with continuity correction; score with continuity correction gives 0.98-5.40
+  PASS  supp v1 p14 Table S6, row CRS-R total 12, column A (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 12, column B (out of 103), [95% CI]: printed 3.9 [1.25, 10.20] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 1.25-10.22
+  PASS  supp v1 p14 Table S6, row CRS-R total 12, column C (out of 250), [95% CI]: printed 1.6 [0.51, 4.32] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 0.51-4.32
+  PASS  supp v1 p14 Table S6, row CRS-R total 12, column D (out of 250), [95% CI]: printed 0.8 [0.14, 3.17] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.14-3.17
+  PASS  supp v1 p14 Table S6, row CRS-R total 13, column A (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 13, column B (out of 103), [95% CI]: printed 2.9 [0.76, 8.90] (count 3); reproduced by: score with continuity correction; score with continuity correction gives 0.76-8.90
+  PASS  supp v1 p14 Table S6, row CRS-R total 13, column C (out of 250), [95% CI]: printed 1.6 [0.51, 4.32] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 0.51-4.32
+  PASS  supp v1 p14 Table S6, row CRS-R total 13, column D (out of 250), [95% CI]: printed 3.6 [1.77, 6.95] (count 9); reproduced by: score with continuity correction; score with continuity correction gives 1.77-6.95
+  PASS  supp v1 p14 Table S6, row CRS-R total 14, column B (out of 103), [95% CI]: printed 3.9 [1.25, 10.20] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 1.25-10.22
+  PASS  supp v1 p14 Table S6, row CRS-R total 14, column D (out of 250), [95% CI]: printed 1.6 [0.51, 4.32] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 0.51-4.32
+  PASS  supp v1 p14 Table S6, row CRS-R total 15, column B (out of 103), [95% CI]: printed 3.9 [1.25, 10.20] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 1.25-10.22
+  PASS  supp v1 p14 Table S6, row CRS-R total 15, column D (out of 250), [95% CI]: printed 2.4 [0.98, 5.40] (count 6); reproduced by: score with continuity correction; score with continuity correction gives 0.98-5.40
+  PASS  supp v1 p14 Table S6, row CRS-R total 16, column B (out of 103), [95% CI]: printed 1.0 [0.05, 6.07] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.05-6.07
+  PASS  supp v1 p14 Table S6, row CRS-R total 16, column D (out of 250), [95% CI]: printed 2.4 [0.98, 5.40] (count 6); reproduced by: score with continuity correction; score with continuity correction gives 0.98-5.40
+  PASS  supp v1 p14 Table S6, row CRS-R total 17, column B (out of 103), [95% CI]: printed 2.9 [0.76, 8.90] (count 3); reproduced by: score with continuity correction; score with continuity correction gives 0.76-8.90
+  PASS  supp v1 p14 Table S6, row CRS-R total 17, column D (out of 250), [95% CI]: printed 1.6 [0.51, 4.32] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 0.51-4.32
+  PASS  supp v1 p14 Table S6, row CRS-R total 18, column B (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 18, column D (out of 250), [95% CI]: printed 2.0 [0.74, 4.87] (count 5); reproduced by: score with continuity correction; score with continuity correction gives 0.74-4.87
+  PASS  supp v1 p14 Table S6, row CRS-R total 19, column B (out of 103): printed "0" with no interval; count 0
+  PASS  supp v1 p14 Table S6, row CRS-R total 19, column D (out of 250), [95% CI]: printed 0.8 [0.14, 3.17] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.14-3.17
+  PASS  supp v1 p14 Table S6, row CRS-R total 20, column B (out of 103), [95% CI]: printed 3.9 [1.25, 10.20] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 1.25-10.22
+  PASS  supp v1 p14 Table S6, row CRS-R total 20, column D (out of 250), [95% CI]: printed 1.6 [0.51, 4.32] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 0.51-4.32
+  PASS  supp v1 p14 Table S6, row CRS-R total 21, column B (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 21, column D (out of 250), [95% CI]: printed 1.2 [0.31, 3.76] (count 3); reproduced by: score with continuity correction; score with continuity correction gives 0.31-3.76
+  PASS  supp v1 p14 Table S6, row CRS-R total 22, column B (out of 103), [95% CI]: printed 1.9 [0.34, 7.52] (count 2); reproduced by: score with continuity correction; score with continuity correction gives 0.34-7.52
+  PASS  supp v1 p14 Table S6, row CRS-R total 22, column D (out of 250), [95% CI]: printed 1.2 [0.31, 3.76] (count 3); reproduced by: score with continuity correction; score with continuity correction gives 0.31-3.76
+  PASS  supp v1 p14 Table S6, row CRS-R total 23, column B (out of 103), [95% CI]: printed 3.9 [1.25, 10.20] (count 4); reproduced by: score with continuity correction; score with continuity correction gives 1.25-10.22
+  PASS  supp v1 p14 Table S6, row CRS-R total 23, column D (out of 250), [95% CI]: printed 0.4 [0.02, 2.56] (count 1); reproduced by: score with continuity correction; score with continuity correction gives 0.02-2.56
+  interval methods that reproduce Table S6 cells (number of cells): {'score with continuity correction': 63}
+  how the bounds match the score interval with continuity correction, all tables so far (number of bounds): {'printed precision': 122, 'within 0.01': 4, 'three significant figures': 10}
+  PASS  supp v1 p14 Table S6, column A, sum of back-calculated counts: sum 60; expected 60 (Tables 2 and 3)
+  PASS  supp v1 p14 Table S6, column B, sum of back-calculated counts: sum 43; expected 43 (Tables 2 and 3)
+  PASS  supp v1 p14 Table S6, column C, sum of back-calculated counts: sum 181; expected 181 (Tables 2 and 3)
+  PASS  supp v1 p14 Table S6, column D, sum of back-calculated counts: sum 69; expected 69 (Tables 2 and 3)
+  PASS  supp v1 p14 Table S6, column headings "out of 103" and "out of 250": 60+43 = 103; 181+69 = 250
+  PASS  supp v1 p14 Table S6, footnote, group A, percentage of 353: 60/353 = 17.00%; printed 17.0
+  PASS  supp v1 p14 Table S6, footnote, group A, interval: printed 13.3 - 21.4; reproduced by: score with continuity correction
+  PASS  supp v1 p14 Table S6, footnote, group B, percentage of 353: 43/353 = 12.18%; printed 12.2
+  PASS  supp v1 p14 Table S6, footnote, group B, interval: printed 9.1 - 16.2; reproduced by: score with continuity correction
+  PASS  supp v1 p14 Table S6, footnote, group C, percentage of 353: 181/353 = 51.27%; printed 51.3
+  PASS  supp v1 p14 Table S6, footnote, group C, interval: printed 45.9 - 56.6; reproduced by: score with continuity correction, exact (Clopper-Pearson)
+  FAIL  supp v1 p14 Table S6, footnote, group D, percentage of 353: 69/353 = 19.55%; printed 19.6
+  PASS  supp v1 p14 Table S6, footnote, group D, interval: printed 15.6 - 24.1; reproduced by: score with continuity correction
+  PASS  supp v1 p6 Figure S4 (bar heights read from the image by eye) vs p14 Table S6 back-calculated totals per score: Table S6 totals [8, 11, 8, 20, 13, 22, 40, 42, 23, 25, 28, 20, 12, 17, 8, 10, 7, 7, 7, 2, 8, 5, 5, 5]; figure [8, 11, 8, 20, 13, 22, 40, 42, 23, 25, 28, 20, 12, 17, 8, 10, 7, 7, 7, 2, 8, 5, 5, 5]
+  PASS  supp v1 p14 Table S6, grand total: sum over all cells 353
+  back-calculated counts by CRS-R total score (blank = not printed in the source):
+   score   A:NOR+   B:OR+   C:NOR-   D:OR-   total   NOR rate (A/(A+C))
+       0      2        .       6        .       8     25.0% (2/8)
+       1      1        .      10        .      11      9.1% (1/11)
+       2      2        .       6        .       8     25.0% (2/8)
+       3      8        .      12        .      20     40.0% (8/20)
+       4      2        .      11        .      13     15.4% (2/13)
+       5      2        1      19        .      22      9.5% (2/21)
+       6      5        1      33        1      40     13.2% (5/38)
+       7     10        2      28        2      42     26.3% (10/38)
+       8      5        1      16        1      23     23.8% (5/21)
+       9      9        1      12        3      25     42.9% (9/21)
+      10      7        2      12        7      28     36.8% (7/19)
+      11      4        2       8        6      20     33.3% (4/12)
+      12      2        4       4        2      12     33.3% (2/6)
+      13      1        3       4        9      17     20.0% (1/5)
+      14      .        4       .        4       8    
+      15      .        4       .        6      10    
+      16      .        1       .        6       7    
+      17      .        3       .        4       7    
+      18      .        2       .        5       7    
+      19      .        0       .        2       2    
+      20      .        4       .        4       8    
+      21      .        2       .        3       5    
+      22      .        2       .        3       5    
+      23      .        4       .        1       5    
+  NOR group, CRS-R total 0-6: 22/119 = 18.5%; total 7-13: 38/122 = 31.1%
+  Figure S4 legend says CMD "most common ... in the 7-10 range": counts at 7-10 = 31 of 60; highest per-score rates are at scores with rate >= 35%: [3, 9, 10]
+====================================================================================================
+G. Figure S1 (page 3): site blocks, prior publication
+  PASS  supp v1 p3 Figure S1, site Weill Cornell, blocks vs site N: blocks sum to 49; site box N=49
+  FAIL  supp v1 p3 Figure S1, site Weill Cornell, block "convenience, chronic" (N=49): unpublished 1 + published [2, 1, 17, 19, 10] = 50
+  PASS  supp v1 p3 Figure S1, site Columbia, blocks vs site N: blocks sum to 39; site box N=39
+  PASS  supp v1 p3 Figure S1, site Columbia, block "consecutive, acute" (N=39): unpublished 11 + published [27, 1] = 39
+  PASS  supp v1 p3 Figure S1, site Massachusetts General, blocks vs site N: blocks sum to 27; site box N=27
+  PASS  supp v1 p3 Figure S1, site Massachusetts General, block "consecutive, acute" (N=15): unpublished 0 + published [15] = 15
+  PASS  supp v1 p3 Figure S1, site Massachusetts General, block "convenience, acute" (N=2): unpublished 0 + published [2] = 2
+  PASS  supp v1 p3 Figure S1, site Massachusetts General, block "convenience, chronic" (N=10): unpublished 6 + published [4] = 10
+  PASS  supp v1 p3 Figure S1, site Cambridge, blocks vs site N: blocks sum to 100; site box N=100
+  PASS  supp v1 p3 Figure S1, site Cambridge, block "convenience, chronic" (N=100): unpublished 39 + published [29, 9, 7, 16] = 100
+  PASS  supp v1 p3 Figure S1, site Liege, blocks vs site N: blocks sum to 84; site box N=84
+  PASS  supp v1 p3 Figure S1, site Liege, block "convenience, acute" (N=12): unpublished 3 + published [4, 2, 3] = 12
+  PASS  supp v1 p3 Figure S1, site Liege, block "convenience, chronic" (N=72): unpublished 16 + published [14, 24, 18] = 72
+  PASS  supp v1 p3 Figure S1, site Paris, blocks vs site N: blocks sum to 54; site box N=54
+  PASS  supp v1 p3 Figure S1, site Paris, block "consecutive, acute" (N=22): unpublished 22 + published [] = 22
+  PASS  supp v1 p3 Figure S1, site Paris, block "consecutive, chronic" (N=32): unpublished 32 + published [] = 32
+  PASS  supp v1 p3 Figure S1, bottom box: site Ns sum to 353; box says N=353
+  unpublished components sum to 130; published components sum to 224; total of components 354
+  353 - unpublished = 223 (63.2%); published components / 353 = 63.5%
+  FAIL  v1 main text Results p1 ("the 232 (66%) participants who were included in prior studies") vs Figure S1: text 232 (66%); Figure S1 gives 223 by subtraction and 224 by adding the published components; 232/353 = 65.7%
+  PASS  supp v1 p3 Figure S1, blocks labelled acute vs main Table 1 row "<28 days" (90) and Tables 2 + 3 (72 + 18): acute blocks sum to 90
+  enrolment labels in Figure S1: consecutive = Columbia 39, Massachusetts General 15, Paris 54 -> 108; convenience = 245
+====================================================================================================
+H. Table S3 (page 11) against Figure S1 (page 3) and Table S7 (page 15)
+  PASS  supp v1 p11 Table S3 "Patients (N)" vs p3 Figure S1, site Weill Cornell: Table S3 49; Figure S1 49
+  PASS  supp v1 p15 Table S7 vs p11 Table S3, site Weill Cornell: no observable command-following 22 of site total 49; observable (by subtraction) 27
+  PASS  supp v1 p11 Table S3 "Patients (N)" vs p3 Figure S1, site Columbia: Table S3 39; Figure S1 39
+  PASS  supp v1 p15 Table S7 vs p11 Table S3, site Columbia: no observable command-following 39 of site total 39; observable (by subtraction) 0
+  PASS  supp v1 p11 Table S3 "Patients (N)" vs p3 Figure S1, site Massachusetts General: Table S3 27; Figure S1 27
+  PASS  supp v1 p15 Table S7 vs p11 Table S3, site Massachusetts General: no observable command-following 15 of site total 27; observable (by subtraction) 12
+  PASS  supp v1 p11 Table S3 "Patients (N)" vs p3 Figure S1, site Cambridge: Table S3 100; Figure S1 100
+  PASS  supp v1 p15 Table S7 vs p11 Table S3, site Cambridge: no observable command-following 70 of site total 100; observable (by subtraction) 30
+  PASS  supp v1 p11 Table S3 "Patients (N)" vs p3 Figure S1, site Liege: Table S3 84; Figure S1 84
+  PASS  supp v1 p15 Table S7 vs p11 Table S3, site Liege: no observable command-following 52 of site total 84; observable (by subtraction) 32
+  PASS  supp v1 p11 Table S3 "Patients (N)" vs p3 Figure S1, site Paris: Table S3 54; Figure S1 54
+  PASS  supp v1 p15 Table S7 vs p11 Table S3, site Paris: no observable command-following 43 of site total 54; observable (by subtraction) 11
+  PASS  supp v1 p11 Table S3, sum of "Patients (N)": sum 353
+  PASS  derived observable-command-following counts by site: sum 112; main text 112
+====================================================================================================
+I. Main text, version 1 against version 2 and against the counts
+  FAIL  v1 Table 2, row "Age at injury", column "All N=241" (median [IQR] printed as 40.2 [15.0]) vs v2 Table 2 (25.2-57.2): v2 range width 32.0; v1 single IQR value 15.0
+  PASS  v1 Table 2, row "Age at injury", column "Responders N=60" (median [IQR] printed as 30.5 [20.4]) vs v2 Table 2 (22.6-43.0): v2 range width 20.4; v1 single IQR value 20.4
+  PASS  v1 Table 2, row "Age at injury", column "Non-responders N=181" (median [IQR] printed as 45.3 [32.6]) vs v2 Table 2 (26.7-59.3): v2 range width 32.6; v1 single IQR value 32.6
+  PASS  v1 Table 2, row "Months injury to CRS-R", column "All N=241" (median [IQR] printed as 6.3 [16.3]) vs v2 Table 2 (0.6-16.9): v2 range width 16.3; v1 single IQR value 16.3
+  PASS  v1 Table 2, row "Months injury to CRS-R", column "Responders N=60" (median [IQR] printed as 10.7 [20.6]) vs v2 Table 2 (3.7-24.3): v2 range width 20.6; v1 single IQR value 20.6
+  FAIL  v1 Table 2, row "Months injury to CRS-R", column "Non-responders N=181" (median [IQR] printed as 4.3 [13.8]) vs v2 Table 2 (0.6-14.2): v2 range width 13.6; v1 single IQR value 13.8
+  PASS  v1 Table 3, row "Age at injury", column "All N=112" (median [IQR] printed as 33.8 [32.4]) vs v2 Table 3 (22.1-54.5): v2 range width 32.4; v1 single IQR value 32.4
+  PASS  v1 Table 3, row "Age at injury", column "Responders N=43" (median [IQR] printed as 29.4 [24.7]) vs v2 Table 3 (21.9-46.6): v2 range width 24.7; v1 single IQR value 24.7
+  PASS  v1 Table 3, row "Age at injury", column "Non-responders N=69" (median [IQR] printed as 38.6 [33.0]) vs v2 Table 3 (22.3-55.3): v2 range width 33.0; v1 single IQR value 33.0
+  PASS  v1 Table 3, row "Months injury to CRS-R", column "All N=112" (median [IQR] printed as 12.9 [45.3]) vs v2 Table 3 (3.5-48.8): v2 range width 45.3; v1 single IQR value 45.3
+  PASS  v1 Table 3, row "Months injury to CRS-R", column "Responders N=43" (median [IQR] printed as 12.6 [51.9]) vs v2 Table 3 (5.5-57.4): v2 range width 51.9; v1 single IQR value 51.9
+  PASS  v1 Table 3, row "Months injury to CRS-R", column "Non-responders N=69" (median [IQR] printed as 12.9 [40.7]) vs v2 Table 3 (3.1-43.8): v2 range width 40.7; v1 single IQR value 40.7
+  v2 text gives 0.1 to 14.4 (width 14.3); v2 Table 2 gives 0.6-14.2 (width 13.6); v1 gives a single value 13.8; 14.4 - 0.6 = 13.8
+  FAIL  v1 Abstract > Methods ("Sixty-six percent of participants had only fMRI or EEG"): 231/353 = 65.4%; v1 prints 66%; v2 prints 65%
+  FAIL  v1 Abstract > Methods ("and 34% had both"): 122/353 = 34.6%; v1 prints 34%; v1 Results p1 prints 34.6%; v2 prints 35%
+  FAIL  v1 Discussion p2 ("in the 30% who had both assessments"): 122/353 = 34.6%; v1 prints 30%; the phrase is absent from v2
+  FAIL  v1 Abstract > Results ("26% within 28 days of injury"): 90/353 = 25.50%; v1 abstract 26%; v1 Table 1 25.5%; v2 Table 1 25
+====================================================================================================
+Interval bounds matched to the score interval with continuity correction, whole run (number of bounds by kind of match): {'printed precision': 128, 'within 0.01': 4, 'three significant figures': 10, 'within 0.05, one decimal printed': 2}
+SUMMARY: 294 checks passed, 19 failed
+  FAIL  1  Figure 1 image, box "353 (75%) with CRS-R and at least 1 interpretable fMRI or EEG": 353/478 = 73.85%; printed 75%
+  FAIL  2  supp v1 p15 Table S7, row Paris, [95% CI]: printed [0.122 - 11.47]; reproduced by: NONE. All methods: Wald -2.18-6.83; score (Wilson) 0.41-12.06; score with continuity correction 0.12-13.80; exact (Clopper-Pearson) 0.06-12.29; Agresti-Coull -0.69-13.16
+  FAIL  3  supp v1 p17 Table S9, column "Assessed with EEG" (N=80): positive 33 + negative 57 = 90; column heading N=80
+  FAIL  4  supp v1 p17 Table S9, column "Assessed with EEG" (N=80), percentages: printed 41% + 71% = 112%
+  FAIL  5  supp v1 p17 Table S9, footnote a ("44 (38%) demonstrated covert command-following"): footnote count 44; table cell and main Table 3 give 43
+  FAIL  6  supp v1 p18 Table S10c row "CRS-R YES" vs p17 Table S9 "Assessed with EEG" (top row "33 (41%)", bottom row "57 (71%)"): S10c (-,+) = [57, 23]; S9 (-,+) = [57, 33]; S9 column sums to 90 against N=80
+  FAIL  7  supp v1 p19 Table S11b (no observable command-following), kappa: recomputed 0.0041 (observed agreement 0.608, chance agreement 0.606); printed 0.02
+  FAIL  8  supp v1 p17 Table S9 "Assessed with EEG" positives vs main EEG-only positives + Table S11c EEG+ column: S9 gives 33; 8 + 15 = 23
+  FAIL  9  main text kappa range for fMRI vs EEG ("0.02 to 0.04"): recomputed S11a 0.026, S11b 0.004, S11c 0.042; recomputed range 0.00 to 0.04
+  FAIL 10  supp v1 p14 Table S6, row CRS-R total 7, column C (out of 250), [95% CI]: printed 11.2 [11.0, 11.70] (count 28); reproduced by: NONE; score with continuity correction gives 7.70-15.94
+  FAIL 11  supp v1 p14 Table S6, footnote, group D, percentage of 353: 69/353 = 19.55%; printed 19.6
+  FAIL 12  supp v1 p3 Figure S1, site Weill Cornell, block "convenience, chronic" (N=49): unpublished 1 + published [2, 1, 17, 19, 10] = 50
+  FAIL 13  v1 main text Results p1 ("the 232 (66%) participants who were included in prior studies") vs Figure S1: text 232 (66%); Figure S1 gives 223 by subtraction and 224 by adding the published components; 232/353 = 65.7%
+  FAIL 14  v1 Table 2, row "Age at injury", column "All N=241" (median [IQR] printed as 40.2 [15.0]) vs v2 Table 2 (25.2-57.2): v2 range width 32.0; v1 single IQR value 15.0
+  FAIL 15  v1 Table 2, row "Months injury to CRS-R", column "Non-responders N=181" (median [IQR] printed as 4.3 [13.8]) vs v2 Table 2 (0.6-14.2): v2 range width 13.6; v1 single IQR value 13.8
+  FAIL 16  v1 Abstract > Methods ("Sixty-six percent of participants had only fMRI or EEG"): 231/353 = 65.4%; v1 prints 66%; v2 prints 65%
+  FAIL 17  v1 Abstract > Methods ("and 34% had both"): 122/353 = 34.6%; v1 prints 34%; v1 Results p1 prints 34.6%; v2 prints 35%
+  FAIL 18  v1 Discussion p2 ("in the 30% who had both assessments"): 122/353 = 34.6%; v1 prints 30%; the phrase is absent from v2
+  FAIL 19  v1 Abstract > Results ("26% within 28 days of injury"): 90/353 = 25.50%; v1 abstract 26%; v1 Table 1 25.5%; v2 Table 1 25

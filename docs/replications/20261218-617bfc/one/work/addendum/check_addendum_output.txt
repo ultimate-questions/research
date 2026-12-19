@@ -1,0 +1,12 @@
+lines with an odd number of double quotation marks: none
+1. QUOTED PASSAGES (25 characters or more): 87
+   NOT FOUND: "No observable command-following, -fMRI or -EEG"
+   NOT FOUND: "rule out the reading 'specific tests detecting a minority who are covertly able'"
+   NOT FOUND: "The agreement data rule out the reading 'specific tests detecting a minority who are covertly able'"
+   NOT FOUND: "Had everyone been tested once at the single-technique rate the figure would be 14.8%, which is inside the '10 to 20%'"
+   NOT FOUND: "Can't revert non decrypt streams"
+   passages not found in any source text: 5
+2. TABLES
+   tables 25, rows 303, rows with a different number of cells: 0
+3. STYLE AND CONTENT SCANS (text outside quotation marks and code spans)
+   long dash 0; comma before and 0; comma before but 0
