@@ -1,0 +1,64 @@
+==============================================================================================================
+TASK 3a  OTHER TRUE RATES, AND UNEQUAL RATES AT THE TWO SITES
+==============================================================================================================
+
+1. Probability that ONE site passes, by true hit rate (designs fixed as derived for 1/5)
+   design (n/c)   p=0.100  p=0.125  p=0.150  p=0.175  p=0.200  p=0.250  p=0.300
+    109/17         0.0432   0.1992   0.4714   0.7366   0.9009   0.9936   0.9998
+    121/19         0.0321   0.1752   0.4528   0.7338   0.9056   0.9951   0.9999
+    135/20         0.0484   0.2418   0.5609   0.8243   0.9510   0.9986   1.0000
+    147/22         0.0363   0.2142   0.5399   0.8196   0.9525   0.9989   1.0000
+
+2. Sample size needed if the alternative of interest were 0.15, 0.20 or 0.25 (chance 1/10, exact)
+   'first' = smallest n meeting the requirement; 'stable' = smallest n from which it is met at every larger n
+   alternative requirement                                            first n (c)   stable n (c)  size / power at stable n
+   0.15        single site: size <= .05, power >= .90                  368 ( 47)      405 ( 52)   0.03777 / 0.90307   [scan to 2112, Hoeffding-complete]
+   0.15        two sites, both pass, each <= .05, joint power >= .90    466 ( 58)      496 ( 62)   0.04070 / 0.95040   [scan to 2388, Hoeffding-complete]
+   0.15        two sites, both pass, each <= .05 and power >= .95      474 ( 59)      504 ( 63)   0.03942 / 0.95166   [scan to 2398, Hoeffding-complete]
+   0.20        single site: size <= .05, power >= .90                  109 ( 17)      121 ( 19)   0.03205 / 0.90556   [scan to 529, Hoeffding-complete]
+   0.20        two sites, both pass, each <= .05, joint power >= .90    135 ( 20)      147 ( 22)   0.03627 / 0.95248   [scan to 598, Hoeffding-complete]
+   0.20        two sites, both pass, each <= .05 and power >= .95      135 ( 20)      147 ( 22)   0.03627 / 0.95248   [scan to 601, Hoeffding-complete]
+   0.25        single site: size <= .05, power >= .90                   55 ( 10)       59 ( 11)   0.03061 / 0.90280   [scan to 236, Hoeffding-complete]
+   0.25        two sites, both pass, each <= .05, joint power >= .90     69 ( 12)       74 ( 13)   0.03111 / 0.95106   [scan to 267, Hoeffding-complete]
+   0.25        two sites, both pass, each <= .05 and power >= .95       70 ( 12)       74 ( 13)   0.03111 / 0.95106   [scan to 268, Hoeffding-complete]
+   Pooled two-site analysis needs the single-site n in total (half per site, rounded up to an even total).
+   Ratio of the 0.15 requirement to the 0.20 requirement: 3.38 (single, first), 3.35 (single, stable), 3.43 (two-site rule, stable).
+
+3. Every two-site rule when BOTH sites share the true rate (exact probability of 'replicated')
+id    rule                                           p=0.15   p=0.20   p=0.25
+A1    both pass, 109/site, c=17                      0.2223   0.8117   0.9872
+A2    either passes, 109/site, c=17                  0.7206   0.9902   1.0000
+B     both pass, 75/site, c=10                       0.4972   0.9023   0.9913
+C=K   both pass, 135/site, c=20                      0.3146   0.9045   0.9972
+K'    both pass, 147/site, c=22                      0.2915   0.9072   0.9978
+D     either passes, 71/site, c=13                   0.4545   0.9007   0.9950
+E     pooled, 55/site, total>=17                     0.4875   0.9085   0.9944
+E'    pooled, 61/site, total>=19                     0.4680   0.9125   0.9957
+E2    pooled at .0025, 102/site, total>=34           0.2796   0.9016   0.9984
+F     Fisher chi2, 62/site                           0.4432   0.9009   0.9947
+Fx    Fisher exact-calibrated, 57/site               0.4856   0.9089   0.9946
+G     Stouffer, 61/site                              0.4549   0.9065   0.9952
+H     pooled + each above chance, 56/site            0.4943   0.9055   0.9926
+I2    two-stage pooled, 55/site, x1>4                0.4842   0.9062   0.9940
+J     site 1 passes, site 2 compatible, 109/site     0.4557   0.8841   0.9764
+J'    site 1 passes, site 2 compatible, 147/site     0.5229   0.9344   0.9806
+
+4. Unequal true rates at the two sites (site 1, site 2); exact probability of 'replicated'
+id    rule                                         (0.15,0.25) (0.25,0.15) (0.15,0.20) (0.20,0.15) (0.20,0.25) (0.25,0.20) (0.10,0.30) (0.30,0.10)
+A1    both pass, 109/site, c=17                         0.4684      0.4684      0.4247      0.4247      0.8951      0.8951      0.0432      0.0432
+A2    either passes, 109/site, c=17                     0.9966      0.9966      0.9476      0.9476      0.9994      0.9994      0.9998      0.9998
+B     both pass, 75/site, c=10                          0.7020      0.7020      0.6697      0.6697      0.9457      0.9457      0.2142      0.2142
+C=K   both pass, 135/site, c=20                         0.5601      0.5601      0.5334      0.5334      0.9497      0.9497      0.0484      0.0484
+K'    both pass, 147/site, c=22                         0.5393      0.5393      0.5142      0.5142      0.9514      0.9514      0.0363      0.0363
+D     either passes, 71/site, c=13                      0.9476      0.9476      0.7672      0.7672      0.9777      0.9777      0.9915      0.9915
+E     pooled, 55/site, total>=17                        0.9103      0.9103      0.7508      0.7508      0.9746      0.9746      0.9155      0.9155
+E'    pooled, 61/site, total>=19                        0.9143      0.9143      0.7474      0.7474      0.9778      0.9778      0.9194      0.9194
+E2    pooled at .0025, 102/site, total>=34              0.9033      0.9033      0.6515      0.6515      0.9839      0.9839      0.9087      0.9087
+F     Fisher chi2, 62/site                              0.9250      0.9250      0.7420      0.7420      0.9754      0.9754      0.9698      0.9698
+Fx    Fisher exact-calibrated, 57/site                  0.9286      0.9286      0.7635      0.7635      0.9763      0.9763      0.9676      0.9676
+G     Stouffer, 61/site                                 0.8945      0.8945      0.7279      0.7279      0.9746      0.9746      0.8611      0.8611
+H     pooled + each above chance, 56/site               0.8284      0.8284      0.7248      0.7248      0.9632      0.9632      0.4863      0.4863
+I2    two-stage pooled, 55/site, x1>4                   0.8697      0.9102      0.7333      0.7504      0.9694      0.9744      0.6344      0.9155
+J     site 1 passes, site 2 compatible, 109/site        0.4714      0.6010      0.4705      0.7784      0.8996      0.8860      0.0432      0.0460
+J'    site 1 passes, site 2 compatible, 147/site        0.5399      0.4762      0.5393      0.7885      0.9516      0.8565      0.0363      0.0099
+   Note: (0.15, 0.25) and (0.10, 0.30) have the same average rate, 0.20, as the design alternative.

@@ -1,0 +1,2 @@
+decimal numbers in report: 741; matched to script output (after rounding): 733
+not matched (review by hand): ['13.3', '13.8', '14.52', '1e-8', '4.1', '4.4', '4.5', '4.6']

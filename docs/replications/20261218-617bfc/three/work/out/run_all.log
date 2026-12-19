@@ -1,0 +1,15 @@
+running s1_single_site.py
+running s2_two_site.py
+running s3a_rates.py
+running s3b_chance_rate.py
+running s3c_dependence.py
+running s3d_stopping.py
+running s3e_enrollment.py
+running s4_evidence.py
+running s5_worst_cases.py
+running s6_transfer.py
+running s7_next_test.py
+running verify_headlines.py
+running fig_sawtooth.py
+running audit_report_numbers.py
+all scripts completed; outputs are in work/out/

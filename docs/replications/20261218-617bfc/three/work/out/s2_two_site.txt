@@ -1,0 +1,177 @@
+====================================================================================================
+TASK 2  TWO INDEPENDENT SITES: every reading, solved exactly
+====================================================================================================
+Joint size  = P(rule says 'replicated' | both sites at 1/10)   (the GLOBAL null)
+Joint power = P(rule says 'replicated' | both sites at 1/5)
+Per-site designs are 'n trials, pass when hits >= c'.
+
+--- Reading A: each site separately meets the single-site requirement (no joint calibration)
+  n=109/site, c=17 (smallest n): per-site size 0.043208, per-site power 0.900923
+     BOTH must pass : joint size 0.00186694  joint power 0.811662   -> power requirement NOT met
+     AT LEAST ONE   : joint size 0.084549  joint power 0.990184   -> size requirement NOT met
+  n=121/site, c=19 (stable n): per-site size 0.032051, per-site power 0.905561
+     BOTH must pass : joint size 0.00102730  joint power 0.820040   -> power requirement NOT met
+     AT LEAST ONE   : joint size 0.063076  joint power 0.991081   -> size requirement NOT met
+
+--- Reading B: BOTH must pass; joint size <= 0.05 under the global null; joint power >= 0.90
+    (per-site size <= sqrt(0.05) = 0.223607, per-site power >= sqrt(0.90) = 0.948683)
+  equal cutoffs: smallest n = 75/site, c = 10: per-site size 0.214239, per-site power 0.949871
+                 joint size 0.045899  joint power 0.902255
+                 always met from n = 88/site (c = 12; joint size 0.027906, joint power 0.909286); failures above 75: [76, 77, 78, 79, 80, 85, 86, 87]
+                 (Hoeffding guarantees every n >= 434.3; scanned to 700)
+  unequal cutoffs allowed (equal n, both cutoffs >= 1): smallest n = 75/site, cutoffs 10 & 10:
+                 per-site sizes 0.214239 & 0.214239; joint size 0.045899  joint power 0.902255
+                 (so allowing unequal cutoffs does not reduce the per-site sample)
+
+--- Reading C: BOTH must pass, EACH site at size <= 0.05; joint power >= 0.90
+    (per-site power >= sqrt(0.90) = 0.948683; joint size under the global null <= 0.0025;
+     size <= 0.05 whenever AT LEAST ONE site is at chance, whatever the other site does)
+  smallest n = 135/site, c = 20: per-site size 0.048355, per-site power 0.951032
+                 joint size (global null) 0.00233824  joint power 0.904463
+  always met from n = 147/site (c = 22; per-site size 0.036265, per-site power 0.952478;
+                 joint size 0.00131516, joint power 0.907214); failures above 135: [136, 137, 138, 139, 140, 144, 145, 146]
+                 (Hoeffding guarantees every n >= 596.5; scanned to 700)
+  saw-tooth for reading C near the answers:
+      n    c   per-site size  per-site power  joint power  meets?
+     127   19   0.049026       0.941360       0.886159    no
+     128   20   0.029787       0.914560       0.836420    no
+     129   20   0.032046       0.920854       0.847973    no
+     130   20   0.034430       0.926760       0.858883    no
+     131   20   0.036944       0.932292       0.869169    no
+     132   20   0.039590       0.937469       0.878849    no
+     133   20   0.042372       0.942308       0.887944    no
+     134   20   0.045292       0.946823       0.896474    no
+     135   20   0.048355       0.951032       0.904463    YES
+     136   21   0.029747       0.928302       0.861745    no
+     137   21   0.031929       0.933632       0.871669    no
+     138   21   0.034228       0.938625       0.881017    no
+     139   21   0.036648       0.943296       0.889807    no
+     140   21   0.039192       0.947661       0.898061    no
+     141   21   0.041863       0.951735       0.905799    YES
+     142   21   0.044664       0.955533       0.913043    YES
+     143   21   0.047599       0.959069       0.919814    YES
+     144   22   0.029614       0.939804       0.883232    no
+     145   22   0.031720       0.944315       0.891731    no
+     146   22   0.033936       0.948535       0.899718    no
+     147   22   0.036265       0.952478       0.907214    YES
+     148   22   0.038711       0.956158       0.914238    YES
+     149   22   0.041276       0.959589       0.920811    YES
+     150   22   0.043964       0.962784       0.926953    YES
+
+--- Reading K: BOTH must pass, each site with size <= 0.05 AND type II error <= 0.05
+    (per-site power >= 0.95 > sqrt(0.90), so joint power >= 0.9025; and a failing site
+     rejects the alternative 1/5 at the 0.05 level: no inconclusive zone)
+  smallest n = 135/site, c = 20: per-site size 0.048355, per-site power 0.951032; joint size 0.00233824, joint power 0.904463
+  always met from n = 147/site (c = 22; per-site size 0.036265, per-site power 0.952478; joint size 0.00131516, joint power 0.907214)
+  failures above 135: [136, 137, 138, 139, 140, 144, 145, 146]   (Hoeffding guarantees every n >= 599.1; scanned to 700)
+
+--- Reading D: AT LEAST ONE site passes; joint size <= 0.05; joint power >= 0.90
+    (per-site size <= 1 - sqrt(0.95) = 0.025321; per-site power >= 1 - sqrt(0.10) = 0.683772)
+  smallest n = 71/site, c = 13: per-site size 0.022822, per-site power 0.684842; joint size 0.045122, joint power 0.900676
+  always met from n = 82/site (c = 15; joint size 0.030471, joint power 0.905612); failures above 71: [72, 73, 74, 75, 76, 80, 81]
+
+--- Reading E: POOLED analysis, one binomial test on the total of both sites (equal n per site)
+  smallest n = 55/site (total 110), pooled cutoff 17: size 0.046521, power 0.908518
+  always met from n = 61/site (total 122), pooled cutoff 19: size 0.034523, power 0.912542; failures above 55: [56, 57, 60]
+                 (Hoeffding guarantees every total >= 527.6; scanned to total 700)
+  unequal split 55 + 54 = 109, pooled cutoff 17: size 0.043208, power 0.900923 (identical to the single-site design)
+  pooling two sites that are each sized for a per-site analysis (cutoff on the total, level 0.05):
+     109/site (total 218): pooled cutoff 30 (0.1376 of trials): size 0.045769, power 0.993492
+     147/site (total 294): pooled cutoff 39 (0.1327 of trials): size 0.042557, power 0.999024
+
+--- Reading E2: POOLED analysis held to the 'two significant studies' level 0.05^2 = 0.0025
+  smallest n = 102/site (total 204), pooled cutoff 34: size 0.00215473, power 0.901559
+  always met from n = 108/site, cutoff 36: size 0.00163317, power 0.907200; failures above 102: [103, 104, 107]
+                 (Hoeffding guarantees every total >= 786.1; scanned to total 800)
+
+--- Reading F: FISHER combination of the two exact one-sided p-values (replicated when p1*p2 <= kappa)
+    chi-square(4 df) 0.95 quantile = 9.487729 (mpmath root and scipy agree); kappa = exp(-q/2) = 0.00870494
+  chi-square reference: smallest n = 62/site: size 0.032585, power 0.900879
+  always met (within scan to 400/site) from n = 65/site: size 0.030976, power 0.910507; failures above 62: [63, 64]
+  exactly calibrated threshold: smallest n = 57/site, p1*p2 <= 0.01254601: size 0.047202, power 0.908884
+  always met (within scan to 130/site) from n = 57/site: size 0.047202, power 0.908884; failures above 57: []
+
+--- Reading G: STOUFFER (inverse-normal) combination, (z1 + z2)/sqrt(2) >= 1.644854
+  smallest n = 61/site: size 0.032408, power 0.906532 (failures above it within scan to 90: [63])
+  n in 30..90 where the nominal Stouffer rule has exact size ABOVE 0.05: []
+  always met (within scan to 90/site) from n = 64/site: size 0.029418, power 0.913387
+
+--- Reading H: POOLED test AND each site individually above chance (hits > n/10)
+  smallest n = 56/site: total >= 17 and each site >= 6: size 0.049516, power 0.905528; failures above it within scan to 90: [57, 61]
+  always met (within scan) from n = 62/site: total >= 19, each >= 7: size 0.036149, power 0.905615
+
+--- Reading I: ORIGINAL then REPLICATION (site 2 runs only if site 1 passes)
+    Error rates equal those of the matching 'both must pass' rule; what changes is the expected number of trials.
+      design                           joint size   joint power   E[trials | chance]   E[trials | 1/5]   max trials
+      A1 109/17 each                 0.00186694   0.811662          113.71            207.20      218
+      C  135/20 each                 0.00233824   0.904463          141.53            263.39      270
+      K  135/20 each                 0.00233824   0.904463          141.53            263.39      270
+      K' 147/22 each                 0.00131516   0.907214          152.33            287.01      294
+      B  75/10 each                  0.04589856   0.902255           91.07            146.24      150
+
+    Reading I2: site 1 is stage 1 with a futility stop; site 2 runs only if site 1 has more than r1 hits;
+    the final test is on the pooled total (equal n per site).  Size <= 0.05, power >= 0.90 for the whole procedure.
+      smallest n = 55/site; feasible futility bounds r1 at that n: [0, 1, 2, 3, 4]
+      chosen: stop after site 1 if hits <= 4; otherwise run site 2 and pass if total >= 17
+      size 0.046012, power 0.906227; P(stop after site 1 | chance) = 0.345148, P(stop after site 1 | 1/5) = 0.008651
+      E[trials | chance] = 91.02, E[trials | 1/5] = 109.52, max 110
+
+    Winner's curse: what the original site reports when it passes (n = 109, c = 17)
+      true rate   P(pass)    E[hit rate | pass]   P(a same-design replication passes)
+      0.10      0.043208      0.1654              0.043208
+      0.15      0.471434      0.1790              0.471434
+      0.20      0.900923      0.2072              0.900923
+      0.25      0.993580      0.2507              0.993580
+    If the replication is planned on the ORIGINAL's observed rate instead of on 1/5:
+      original 17/109 = 0.1560: same design passes with prob 0.5405 if that rate is true; smallest n for 0.05/0.90 against it = 305 (c = 40)
+      original 18/109 = 0.1651: same design passes with prob 0.6412 if that rate is true; smallest n for 0.05/0.90 against it = 228 (c = 31)
+      original 20/109 = 0.1835: same design passes with prob 0.8050 if that rate is true; smallest n for 0.05/0.90 against it = 150 (c = 22)
+      original 22/109 = 0.2018: same design passes with prob 0.9088 if that rate is true; smallest n for 0.05/0.90 against it = 108 (c = 17)
+
+--- Reading J: ORIGINAL passes; replication only has to be 'not significantly lower' than the original
+    (exact conditional test, one-sided 0.025; a weak compatibility reading that is sometimes used)
+  n=109/site, c=17: joint size 0.035420, joint power 0.884069, P('replicated' | site 1 at 1/5, site 2 at chance) = 0.429629
+  n=147/site, c=22: joint size 0.028865, joint power 0.934434, P('replicated' | site 1 at 1/5, site 2 at chance) = 0.334473
+  smallest n at which this rule NOMINALLY meets size <= 0.05 and power >= 0.90: 117/site (c = 18):
+     joint size 0.035801, joint power 0.900050, but P('replicated' | site 1 at 1/5, site 2 at chance) = 0.416855
+     (failures above it within scan to 160: [120, 121, 122, 128])
+
+====================================================================================================
+SUMMARY TABLE (exact; size at 1/10 & 1/10, power at 1/5 & 1/5)
+====================================================================================================
+id       n/site  cutoff rule                    joint size  joint power  size<=.05 pow>=.90  reading
+A1          109  17 & 17                        0.00186694     0.811662  yes       NO       Each site at single-site design (smallest n); both must pass [joint power below 0.90]
+A2          109  17 or 17                       0.08454921     0.990184  NO        yes      Each site at single-site design (smallest n); at least one passes [joint size above 0.05]
+A1'         121  19 & 19                        0.00102730     0.820040  yes       NO       Each site at single-site design (stable n); both must pass [joint power below 0.90]
+A2'         121  19 or 19                       0.06307561     0.991081  NO        yes      Each site at single-site design (stable n); at least one passes [joint size above 0.05]
+B            75  10 & 10                        0.04589856     0.902255  yes       yes      Both must pass; rule calibrated to the global null (equal cutoffs)
+B'           88  12 & 12                        0.02790608     0.909286  yes       yes      Same, smallest n from which always met
+C           135  20 & 20                        0.00233824     0.904463  yes       yes      Both must pass, each at size <= 0.05; joint power >= 0.90
+C'          147  22 & 22                        0.00131516     0.907214  yes       yes      Same, smallest n from which always met
+K           135  20 & 20                        0.00233824     0.904463  yes       yes      Both must pass, each at size <= 0.05 and power >= 0.95 [recommended]
+K'          147  22 & 22                        0.00131516     0.907214  yes       yes      Same, smallest n from which always met [recommended (robust)]
+D            71  13 or 13                       0.04512243     0.900676  yes       yes      At least one site passes; rule calibrated (Sidak)
+D'           82  15 or 15                       0.03047087     0.905612  yes       yes      Same, smallest n from which always met
+E            55  total >= 17                    0.04652099     0.908518  yes       yes      Pooled total, one test at 0.05
+E'           61  total >= 19                    0.03452349     0.912542  yes       yes      Same, smallest n from which always met
+E-u       55+54  total >= 17                    0.04320808     0.900923  yes       yes      Pooled total, split 55 + 54
+E-109       109  total >= 30                    0.04576924     0.993492  yes       yes      Pooled total of two 109-trial sites at 0.05 [passes at totals that favour chance]
+E-147       147  total >= 39                    0.04255662     0.999024  yes       yes      Pooled total of two 147-trial sites at 0.05 [passes at totals that favour chance]
+E2          102  total >= 34                    0.00215473     0.901559  yes       yes      Pooled total, one test at 0.0025
+E2'         108  total >= 36                    0.00163317     0.907200  yes       yes      Same, smallest n from which always met
+F            62  p1*p2 <= 0.008705              0.03258461     0.900879  yes       yes      Fisher combination, chi-square(4) critical value [conservative]
+F'           65  p1*p2 <= 0.008705              0.03097645     0.910507  yes       yes      Same, smallest n from which always met (scan to 400)
+Fx           57  p1*p2 <= 0.012546              0.04720196     0.908884  yes       yes      Fisher combination, exactly calibrated threshold
+Fx'          57  p1*p2 <= 0.012546              0.04720196     0.908884  yes       yes      Same, smallest n from which always met (scan to 130)
+G            61  (z1+z2)/sqrt2 >= 1.645         0.03240822     0.906532  yes       yes      Stouffer combination, normal critical value
+G'           64  (z1+z2)/sqrt2 >= 1.645         0.02941808     0.913387  yes       yes      Same, smallest n from which always met (scan to 90)
+H            56  total >= 17, each >= 6         0.04951631     0.905528  yes       yes      Pooled test + each site above chance
+H'           62  total >= 19, each >= 7         0.03614906     0.905615  yes       yes      Same, smallest n from which always met (scan to 90)
+I           109  17 then 17                     0.00186694     0.811662  yes       NO       Original then replication, each at single-site design (109, 17) [= A1; site 2 runs only if site 1 passes]
+I-K         147  22 then 22                     0.00131516     0.907214  yes       yes      Original then replication at the recommended per-site design [= K'; site 2 runs only if site 1 passes]
+I2           55  x1 > 4, total >= 17            0.04601190     0.906227  yes       yes      Site 1 = stage 1 with futility stop; pooled final test [two-stage]
+J           109  17; compat.                    0.03542033     0.884069  yes       NO       Original passes; replication 'not significantly lower' [P(repl | 1/5, chance) = 0.430]
+J'          147  22; compat.                    0.02886529     0.934434  yes       yes      Original passes; replication 'not significantly lower' [P(repl | 1/5, chance) = 0.334]
+J-min       117  18; compat.                    0.03580061     0.900050  yes       yes      Same rule at the smallest n that nominally meets 0.05 / 0.90 [P(repl | 1/5, chance) = 0.417]
+
+All rows verified: closed form == evaluator A == evaluator B (exact rational equality).
