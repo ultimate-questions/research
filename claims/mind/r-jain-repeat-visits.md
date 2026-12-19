@@ -8,7 +8,15 @@ evidence:
     locator: 'Table 1 "Subject details", columns "Bedside classification" and "Command-following" (EEG, fMRI), rows PS01, PS08, PS11, PS12, PS20 and PS23; quote from the table footnote.'
     quote: Patient subjects with multiple visits have multiple rows in the last four columns.
 created: {session: 20261219-531e56, by: founder, date: 2026-12-19}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s60fb87db6
+    session: 20261219-531e56
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Opened the PMC open-data XML PMC10088487.1.xml and parsed Table 1 ''Subject details''. All 14 visit cells in the body table for PS01, PS08, PS11, PS12, PS20 and PS23 match (bedside class, EEG, fMRI), and the footnote quote is word for word. Recounted: fMRI done at two or more visits in 5 patients (PS23 first fMRI ''not done''), none positive at every visit; EEG at two or more visits in 6, positive at every visit in PS08, PS11 and PS20, all MCS+ or eMCS at every visit. Body claims (fMRI never positive twice in one patient; no patient VS or MCS- at every visit) also hold.'
 ---
 
 Rows with more than one visit, in table order (bedside class; EEG; fMRI):

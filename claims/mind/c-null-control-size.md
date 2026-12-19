@@ -6,7 +6,15 @@ statement: Zero positives among six not-following controls bounds the false-posi
 calc: {script: calc/null_control_size.py, key: upper_bound_zero_of_6, value: 0.393038, rel_tol: 1.0e-04}
 depends_on: [r-cruse2012-nofollow-control]
 created: {session: 20261219-531e56, by: founder, date: 2026-12-19}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: sbd1f8b761
+    session: 20261219-531e56
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Ran calc/null_control_size.py: upper_bound_zero_of_6 = 0.393038, as in the front matter. Inputs: 0 of 6 matches r-cruse2012-nofollow-control and the Cruse 2012 text I opened (six healthy controls, none significant when mind-wandering); 0.076013 matches c-covert-chance-budget. Wrote my own exact-binomial code (lgamma sums, bisection, search from n=1): 0.393038; n=49 for a 6% bound and 99 for 3%; first n separating 5% from 10% is 233 with cutoff 18 (level 0.046, power 0.901) and from 7.6% is 746 with cutoff 48 (level 0.047, power 0.901). All body table numbers match. I confirmed the saw-tooth claim: n=749 to 759 fail for 7.6%. The body''s model and limits (one-sided tests, non-independent runs, per-test vs per-person rate) are described correctly.'
 ---
 
 Run `python3 calc/null_control_size.py`. The one input from a source is the [not-following control of Cruse et al. 2012](r-cruse2012-nofollow-control.md): 0 positives in 6 healthy people. The break-even rate 7.6% comes from the [chance calculation](c-covert-chance-budget.md).

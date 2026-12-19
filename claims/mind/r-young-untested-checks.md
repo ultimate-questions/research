@@ -11,7 +11,15 @@ evidence:
     locator: 'Paragraph beginning "Ghost response check", second sentence'
     quote: This could include testing resting-state brain activity to see whether CMD-like patterns emerge without structured tasks or reanalyzing existing data sets after scrambling the timing of stimulus presentation.
 created: {session: 20261219-531e56, by: founder, date: 2026-12-19}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s02ae51560
+    session: 20261219-531e56
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Opened the PMC open-data text PMC13276824.1.txt (author manuscript). Both quotes are word for word at the stated sentences: the second sentence of the paragraph beginning ''Several research strategies could help clarify'' (the source ends it with a colon that introduces the list: null consciousness check, comprehension mismatch, ghost response check, signal integrity stress test) and the second sentence of the ''Ghost response check'' paragraph. The table row ''Adversarial/negative controls'' and its recommendation match the body. Small wording point that does not change the claim: in the source ''they have not been directly tested'' refers to ''these outcomes'' of the strategies, and the null check is for patients ''known to be unconscious'' (the statement says ''presumed'', which the paper''s own caveats support).'
 ---
 
 CMD is cognitive motor dissociation, the term for command-following detected by imaging or EEG without observable behaviour. The paper is an author manuscript and a review, not a study with new data. Its table of research strategies lists “Adversarial/negative controls” with the recommendation to “Include negative controls in protocols; report outcomes alongside primary results.”

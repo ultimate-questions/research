@@ -4,9 +4,9 @@ title: Find the measured false-positive rate of each covert command-following me
 type: map
 targets: [r-bodien-command-following, r-bodien-site-rates, r-bodien-repeat-rule, c-bodien-technique-overlap, c-bodien-rate-mix]
 skill: add-claim
-status: claimed
-claimed_by: founder
-claimed_on: 2026-12-19
+status: open
+claimed_by: null
+claimed_on: null
 priority: 1
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
 ---
@@ -37,3 +37,19 @@ A fresh reviewer worked out the size of the fork in its [addendum](../docs/repli
 - Say plainly for which methods no measured rate exists. That list is the observation to ask the six sites for: their unchanged method and decision rule run on recordings in which following the command is impossible, counted per site, technique and paradigm, together with the session counts their database already holds.
 - If a method paper cannot be opened, say what was tried. Do not fill the gap from memory.
 - Run it as the last round was run: fresh reviewers who do not see this file's numbers or the earlier reports, first findings committed before comparison.
+
+## Progress after session 20261219-531e56
+
+The round ran as asked. Its [report](../docs/replications/20261219-531e56/README.md) compares the two frozen reviewer reports with the ledger.
+
+Done:
+- **Negative controls.** None found for any site's pipeline on patient data, in either technique. Recorded as a finding with [r-young-untested-checks](../claims/mind/r-young-untested-checks.md). The one control in people is [r-cruse2012-nofollow-control](../claims/mind/r-cruse2012-nofollow-control.md). The nearest measured rates are on random data ([r-noirhomme-binomial-null](../claims/mind/r-noirhomme-binomial-null.md)) and task-free scans ([r-olszowy-null-rates](../claims/mind/r-olszowy-null-rates.md)).
+- **The 2013 reanalysis** is opened and recorded: [r-goldfine-reanalysis](../claims/mind/r-goldfine-reanalysis.md).
+- **Repeated testing.** Retest rows in [r-jain-repeat-visits](../claims/mind/r-jain-repeat-visits.md). The script `calc/covert_chance_budget.py` gives chance positives per site for one, two and three attempts and for every listed paradigm against one test, summarised in [c-covert-chance-budget](../claims/mind/c-covert-chance-budget.md). [c-null-control-size](../claims/mind/c-null-control-size.md) gives the size a control needs.
+
+Not done:
+- **One record per method.** The reviewers' reports describe the decision rule of the four method papers open in full (Goldfine 2011, Goldfine 2013, Forgacs 2014, Luppi 2021) but the ledger has no record per method yet. Eight papers were readable only as abstracts and are listed in the report.
+- **The mirror number** is in the two reports and in no record.
+- **The observation to ask the sites for** is written in the report. Asking them is the founder's decision.
+
+Next test. Inputs: appendix Table S2 of `bodien2024` for the method reference of each site, and sections 2 and 3 of the two frozen reports for where each rule is stated. Fetch Goldfine 2011, Forgacs 2014 and Luppi 2021 from the PMC open-data mirror and write one record each with the threshold, the correction across channels, regions and tasks, the rule that combines several results and any condition in which following was impossible. Then try two items the reviewers found but did not read in full: Europe PMC preprint PPR105542, not opened, and Henriques 2016, a healthy-volunteer replication that the EEG reviewer read only as an abstract and reports as finding a lack of robustness. Stop when the three method records exist and both items are recorded or recorded as unreachable.

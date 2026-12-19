@@ -11,7 +11,15 @@ evidence:
     locator: Abstract, Findings
     quote: Three (19%) of 16 patients could repeatedly and reliably generate appropriate EEG responses to two distinct commands, despite being behaviourally entirely unresponsive (classification accuracy 61-78%).
 created: {session: 20261219-531e56, by: founder, date: 2026-12-19}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s7dea6e497
+    session: 20261219-531e56
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: Opened the PMC open-data text PMC3641526.1.txt (Goldfine 2013) and the Europe PMC REST record for PMID 22078855 (Cruse 2011 abstract). The Goldfine quote is word for word in the paragraph beginning 'We next show that when the SVM results are re-analyzed', which describes the permutation test that recognised the block design; the same paragraph ends with the FDR sentence quoted in the body. The 'In sum' quote and the cause named (correlations between nearby trials and blocks, likely from fluctuating artifact and arousal state) match. The Cruse quote is word for word in the abstract Findings, with 3 of 16 vegetative patients. Statement numbers (3 of 16, one patient P13 at p=0.0286, none after FDR) all match. No overreach found.
 ---
 
 The same paragraph ends: “normals remained significant but none of the patients were significant at p≤0·05” after false-discovery-rate correction. The authors conclude, in the paragraph beginning “In sum”: “the method of Cruse et al. is not valid because the patient data do not meet the assumptions of their statistical model.” They name correlations between nearby trials and blocks, from fluctuating artefact and arousal, as the cause.

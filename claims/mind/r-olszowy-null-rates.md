@@ -11,7 +11,15 @@ evidence:
     locator: 'Results, paragraph beginning "In order to investigate the impact of the whitening performance", sixth sentence'
     quote: Resting state data were used as null data.
 created: {session: 20261219-531e56, by: founder, date: 2026-12-19}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s1309edafa
+    session: 20261219-531e56
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: Opened the PMC open-data text PMC6428826.1.txt. The first quote is word for word the fourth sentence of the third Discussion paragraph (beginning 'Compared to FSL and SPM'), which also holds the 'substantial part of the autocorrelated noise' sentence quoted in the body. The second quote is the sixth sentence of the Results paragraph beginning 'In order to investigate the impact of the whitening performance'. Table 1 row CRIC, Resting state, Cambridge UK, 73 subjects, 3 T, TR 2 s matches; CRIC is expanded as Cambridge Research into Impaired Consciousness. Methods define the positive rate as the proportion of subjects with at least one significant cluster and describe 16 assumed boxcar designs; the 'Problematically' paragraph names the default mode network. The approximate figure readings in the body are labelled unverified and I did not check them.
 ---
 
 Table 1 lists the patient dataset as “CRIC, Resting state, Cambridge, UK”, 73 subjects, 3 T, repetition time 2 s. The same Discussion paragraph says that “FSL and SPM left a substantial part of the autocorrelated noise in the data and the statistics were biased.”

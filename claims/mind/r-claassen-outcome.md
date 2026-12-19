@@ -8,7 +8,15 @@ evidence:
     locator: Abstract, Results, third sentence
     quote: At 12 months, 7 of 16 patients (44%) with brain activation and 12 of 84 patients (14%) without brain activation had a GOS-E level of 4 or higher, denoting the ability to function independently for 8 hours (odds ratio, 4.6; 95% confidence interval, 1.2 to 17.1).
 created: {session: 20261219-531e56, by: founder, date: 2026-12-19}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s7efb085f8
+    session: 20261219-531e56
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Opened the Europe PMC REST record for PMID 31242361 (abstract only, as the record says). The quote is word for word the third sentence of the abstract Results. Statement numbers (16 of 104; 7 of 16 vs 12 of 84 at GOS-E 4 or higher; OR 4.6, 95% CI 1.2 to 17.1) match; the body''s 8 of 16 vs 23 of 88 following commands before discharge, consecutive series, single ICU and median 4 days also match the abstract. Not checked against this source: the body''s remark that most participants of the pooled study were tested later; Bodien Table S3 inclusion column (only Columbia is acute only) is consistent with it.'
 ---
 
 Only the abstract could be read this session. The abstract also reports that 8 of the 16 with activation and 23 of 88 without later followed commands before discharge. The design is a consecutive series in one intensive care unit, a median of 4 days after injury.
