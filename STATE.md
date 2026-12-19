@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 42 | 1 | 14 | 16 | 11 | 0 |
-| Computed | 19 | 1 | 0 | 9 | 9 | 0 |
+| Records | 50 | 1 | 14 | 24 | 11 | 0 |
+| Computed | 21 | 1 | 0 | 11 | 9 | 0 |
 | Hypotheses | 58 | 12 | 46 | 0 | 0 | 0 |
 | Arguments | 6 | 0 | 0 | 5 | 1 | 0 |
 
 - Questions: 33
-- Sources: 366
+- Sources: 374
 - Forecasts: 7 open, 0 resolved
 - Tasks: 23 open, 0 claimed
-- Sessions logged: 6, contributors: 1
+- Sessions logged: 7, contributors: 1
 - Coherence violations: 0
 
 ## Map
@@ -48,8 +48,8 @@ flowchart LR
     q_death["q-death<br/>mapped, 3 items"]
     q_ground["q-ground<br/>posed, 1 item"]
     q_ground_options["q-ground-options<br/>posed, 0 items"]
-    q_mind["q-mind<br/>mapped, 14 items"]
-    q_mind_physicalism["q-mind-physicalism<br/>mapped, 12 items"]
+    q_mind["q-mind<br/>mapped, 24 items"]
+    q_mind_physicalism["q-mind-physicalism<br/>mapped, 22 items"]
     q_mind_self["q-mind-self<br/>mapped, 1 item"]
     q_mind_substrate["q-mind-substrate<br/>posed, 1 item"]
     q_practice["q-practice<br/>posed, 0 items"]
@@ -118,8 +118,8 @@ flowchart LR
 - **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments)
 - **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments)
   - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; nothing recorded yet)
-- **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 14 more under its sub-questions)
-  - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 12 claims, 0 arguments)
+- **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 24 more under its sub-questions)
+  - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 22 claims, 0 arguments)
   - **q-mind-self** Is the self a persisting substance or a pattern the brain maintains? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
   - **q-mind-substrate** Can a non-biological system be conscious? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
 - **q-purpose** If there is a creator, what is the universe for and is there meaning that does not depend on us? (mixed; decidable: no-known-method; mapped; 14 more under its sub-questions)
@@ -211,6 +211,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [c-bodien-rate-mix](claims/mind/c-bodien-rate-mix.md) | computed | L2 |
 | [c-bodien-technique-overlap](claims/mind/c-bodien-technique-overlap.md) | computed | L2 |
 | [c-constants-message-capacity](claims/agency/c-constants-message-capacity.md) | computed | L0 |
+| [c-covert-chance-budget](claims/mind/c-covert-chance-budget.md) | computed | L2 |
 | [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L3 |
 | [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L3 |
 | [c-earth-mass-fraction](claims/cosmos/c-earth-mass-fraction.md) | computed | L2 |
@@ -219,6 +220,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [c-ellis-nec-hdot](claims/cosmos/c-ellis-nec-hdot.md) | computed | L2 |
 | [c-genetic-code-table-bits](claims/agency/c-genetic-code-table-bits.md) | computed | L2 |
 | [c-life-carbon-fraction](claims/cosmos/c-life-carbon-fraction.md) | computed | L2 |
+| [c-null-control-size](claims/mind/c-null-control-size.md) | computed | L2 |
 | [c-stellar-inner-window](claims/cosmos/c-stellar-inner-window.md) | computed | L3 |
 | [c-stellar-linear-window](claims/cosmos/c-stellar-linear-window.md) | computed | L3 |
 | [c-stellar-window](claims/cosmos/c-stellar-window.md) | computed | L3 |
@@ -241,9 +243,12 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-bodien-paired-techniques](claims/mind/r-bodien-paired-techniques.md) | record | L2 |
 | [r-bodien-repeat-rule](claims/mind/r-bodien-repeat-rule.md) | record | L2 |
 | [r-bodien-single-technique-counts](claims/mind/r-bodien-single-technique-counts.md) | record | L2 |
+| [r-bodien-site-paradigms](claims/mind/r-bodien-site-paradigms.md) | record | L2 |
 | [r-bodien-site-rates](claims/mind/r-bodien-site-rates.md) | record | L2 |
 | [r-chaisson-energy-rate-density](claims/purpose/r-chaisson-energy-rate-density.md) | record | L1 |
+| [r-claassen-outcome](claims/mind/r-claassen-outcome.md) | record | L2 |
 | [r-consistency-checks-2023](claims/access/r-consistency-checks-2023.md) | record | L2 |
+| [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L1 |
 | [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L3 |
 | [r-egan-entropy](claims/cosmos/r-egan-entropy.md) | record | L2 |
@@ -254,9 +259,13 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-garcia-saenz-floor](claims/cosmos/r-garcia-saenz-floor.md) | record | L3 |
 | [r-garcia-saenz-nec-claim](claims/cosmos/r-garcia-saenz-nec-claim.md) | record | L2 |
 | [r-godel-proof-automated](claims/agency/r-godel-proof-automated.md) | record | L2 |
+| [r-goldfine-reanalysis](claims/mind/r-goldfine-reanalysis.md) | record | L2 |
 | [r-hippke-cmb-search](claims/agency/r-hippke-cmb-search.md) | record | L1 |
 | [r-hsu-zee-cmb-capacity](claims/agency/r-hsu-zee-cmb-capacity.md) | record | L2 |
+| [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
 | [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
+| [r-noirhomme-binomial-null](claims/mind/r-noirhomme-binomial-null.md) | record | L2 |
+| [r-olszowy-null-rates](claims/mind/r-olszowy-null-rates.md) | record | L2 |
 | [r-philpapers-god](claims/agency/r-philpapers-god.md) | record | L1 |
 | [r-philpapers-meaning](claims/purpose/r-philpapers-meaning.md) | record | L1 |
 | [r-philpapers-mind](claims/mind/r-philpapers-mind.md) | record | L2 |
@@ -269,6 +278,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-step-prayer](claims/anomalies/r-step-prayer.md) | record | L1 |
 | [r-unsupervised-elicitation-2025](claims/access/r-unsupervised-elicitation-2025.md) | record | L1 |
 | [r-yokoo-oshima-search](claims/agency/r-yokoo-oshima-search.md) | record | L0 |
+| [r-young-untested-checks](claims/mind/r-young-untested-checks.md) | record | L2 |
 
 ## Open forecasts
 
@@ -325,8 +335,8 @@ Routine verification work is not written as tasks. It is computed from the ledge
 - **L1, 14 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 5 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
-- **L2, 15 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 9 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 11 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 1 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
