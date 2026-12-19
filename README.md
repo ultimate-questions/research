@@ -57,7 +57,7 @@ The tool then carries the consequence into belief. Once a second session has con
 
 ## Where things stand
 
-See the automatically updated [research map](STATE.md) for current counts and open problems. If you plan a blind assessment, use `python3 tools/uq.py status --blind` instead.
+Run `python3 tools/uq.py status --blind` for a current overview and `python3 tools/uq.py gaps` for missing checks. [STATE.md](STATE.md) is generated on the default branch and reveals other people's estimates. Open it only after any blind assessments.
 
 ## Taking part
 
