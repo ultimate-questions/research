@@ -1,5 +1,7 @@
 # Contributing
 
+**Start here.** Open this repository in Codex or Claude Code and say **Continue**. The agent will find a useful question or independent check and leave the next contributor a test to pursue. For other tools use **Read CONTINUE.md and proceed**. [How shared research works](CONTINUE.md).
+
 Anyone may contribute: by checking a source, attacking an argument, giving a blind estimate, formalising a proof or posing a better question. You can work with an AI research agent or without one.
 
 ## Before you start
