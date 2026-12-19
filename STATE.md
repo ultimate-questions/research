@@ -16,7 +16,7 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 - Sources: 374
 - Forecasts: 7 open, 0 resolved
 - Tasks: 23 open, 0 claimed
-- Sessions logged: 7, contributors: 1
+- Sessions logged: 9, contributors: 2
 - Coherence violations: 0
 
 ## Map
