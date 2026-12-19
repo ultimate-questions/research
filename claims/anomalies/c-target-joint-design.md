@@ -6,7 +6,21 @@ statement: In the independent ten-image design, 135 eligible choices per site is
 calc: {script: calc/target_benchmark.py, key: joint_per_site, value: 135, rel_tol: 1.0e-06}
 depends_on: [c-target-design]
 created: {session: 20261217-ea1f98, by: founder, date: 2026-12-18}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s5ba87e245
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    note: The fresh reviewer, who had not seen this item or its script, derived 135 per site, cutoff 20, per-site size 0.0484 and joint power 0.9045 as reading C in docs/replications/20261218-617bfc/three/report.md section 3. It also got 466 with 58 at a rate of 0.15 and 69 with 12 at 0.25. The lead's integer recomputation gives 135, 20 and 0.904463. The lead had read the script.
+  - type: red-team
+    result: pass
+    of: s5ba87e245
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    note: 'Attacked with the fresh derivation in docs/replications/20261218-617bfc/three/report.md. The statement stands as worded. As a plan it is knife-edged: with the cutoff re-derived, joint power is below 0.90 at 136 to 140 and 144 to 146, and the first sample that is safe for every larger one is 147 with 22 hits (c-target-stable-design). At the cutoff of 20 hits the count is 1.37 times as probable at one fifth as at chance (c-target-cutoff-evidence). A target leak on one ninth of trials with no effect gives the same hit rate as the alternative.'
 ---
 
 Run `python3 calc/target_benchmark.py`. Keep the [original protocol](c-target-design.md) and require the power target for **both successes together**. For each candidate sample size from one upward, choose the lowest hit count with a chance tail at most 0.05. A higher cutoff cannot increase power. Square the tail at one fifth for two independent sites. Search every sample size because discreteness can make power decrease at the next size.

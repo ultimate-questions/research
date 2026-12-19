@@ -21,6 +21,20 @@ checks:
     by: founder
     date: '2026-12-18'
     note: Before script comparison, packet A used integer binomial sums and the lead used SciPy quantiles and survival functions. First feasible n = 109 at ≥17 hits, size 0.043208 and power 0.900923. Lower cutoff 14. Checked the recurrence and the two-site power of 0.811662 at the benchmark.
+  - type: recomputed
+    result: pass
+    of: s3f7d53208
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    note: A fresh reviewer given only the protocol (ten images, chance 1/10, alternative 1/5, size 0.05, power 0.90) and no earlier result found 109 trials, cutoff 17, size 0.04321, power 0.90092 with two exact methods (docs/replications/20261218-617bfc/three/report.md section 2). The lead then recomputed with integer binomial weights and got the same, with lower cutoff 14. The lead had seen the earlier value.
+  - type: red-team
+    result: pass
+    of: s3f7d53208
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    note: 'Attacked through a fresh blind derivation and ten formal readings of a two-site rule. The statement stands: 109 is the smallest sample. Three weaknesses of using it as a plan: the requirement fails again at 111 to 114 and 120 (c-target-stable-design), a bare pass at 17 of 109 is only 2.58 times as probable at one fifth as at chance (c-target-cutoff-evidence), and counts of 15 or 16 reject neither rate. A normal approximation gives 102, which does not meet the requirement.'
 ---
 
 Run `python3 calc/target_design.py`. The [proposed effect](h-hidden-target-rate.md) sets a benchmark. No observational counts enter. Assume independent trials with a common hit rate per site, no optional stopping and equal numbers of eligible responses per site. When the target is uniform, independent of guessing and concealed, even a favorite answer has a one-in-ten chance. The calculation searches every positive sample size in order. For each, take the smallest integer hit threshold whose binomial upper tail under chance is at most 0.05. Check whether the upper tail at a one-in-five hit rate is at least 0.90. Thresholds are deterministic.
