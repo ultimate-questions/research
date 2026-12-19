@@ -1,0 +1,26 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 280' width='720' height='280' role='img' aria-label='A negative control has to be large to say anything'>
+<rect width='720' height='280' fill='#ffffff'/>
+<text x='24.0' y='30.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A negative control has to be large to say anything</text>
+<text x='24.0' y='50.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Exact binomial, one-sided. The published control had six healthy people.</text>
+<text x='24.0' y='76.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Independent null recordings needed</text>
+<line x1='250' x2='250' y1='92' y2='122' stroke='#e6e6e6' stroke-width='1'/>
+<path d='M250,96 h-1.0 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h--1.0 z' fill='#00b894'/>
+<text x='238.0' y='111.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Published not-following control</text>
+<text x='263.0' y='106.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>6</text>
+<text x='263.0' y='121.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0 positives: rate below 39%</text>
+<line x1='250' x2='250' y1='138' y2='168' stroke='#e6e6e6' stroke-width='1'/>
+<path d='M250,142 h17.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-17.4 z' fill='#257de0'/>
+<text x='238.0' y='157.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Bound the rate below 6%</text>
+<text x='281.4' y='152.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>49</text>
+<text x='281.4' y='167.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>if none is positive</text>
+<line x1='250' x2='250' y1='184' y2='214' stroke='#e6e6e6' stroke-width='1'/>
+<path d='M250,188 h97.9 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-97.9 z' fill='#257de0'/>
+<text x='238.0' y='203.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Tell 5% from 10%</text>
+<text x='361.9' y='198.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>233</text>
+<text x='361.9' y='213.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>5% error, 90% power</text>
+<line x1='250' x2='250' y1='230' y2='260' stroke='#e6e6e6' stroke-width='1'/>
+<path d='M250,234 h322.4 a4,4 0 0 1 4,4 v14 a4,4 0 0 1 -4,4 h-322.4 z' fill='#257de0'/>
+<text x='238.0' y='249.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Tell 5% from the break-even 7.6%</text>
+<text x='586.4' y='244.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>746</text>
+<text x='586.4' y='259.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>5% error, 90% power</text>
+</svg>
