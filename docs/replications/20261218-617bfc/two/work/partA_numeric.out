@@ -1,0 +1,75 @@
+=== (i) Eq.(10): radiation + Lambda, K=+1, a_i = 1 =====================
+  max relative deviation of ODE solution from printed Eq.(10) on [-12.0,30.0]: 4.54e-09
+  t_e     N_e=ln(a_e/a_i)   t_e/(sqrt2 a_i)   Omega_e-1 (=1/adot^2)   2e^(-2N_e)     2e^(-N_e) [printed (12)]
+  2       1.442926          1.414214          1.251985e-01            1.116144e-01   4.724710e-01
+  5       3.535958          3.535534          1.700094e-03            1.697210e-03   5.826165e-02
+  10      7.071068          7.071068          1.442709e-06            1.442707e-06   1.698651e-03
+  20      14.142136         14.142136         1.040704e-12            1.040704e-12   1.442708e-06
+  30      21.213203         21.213203         7.507159e-19            7.507159e-19   1.225329e-09
+  null-geodesic affine-averaged H_0^C(t_0; t_f=5) -> 0 as t_0 -> -inf  (Theorem-3 hypothesis fails):
+     t_0 = 0           affine length = 4.775222e+01    H_0^C = 6.892598e-01
+     t_0 = -10         affine length = 5.807181e+01    H_0^C = 5.739083e-01
+     t_0 = -100        affine length = 1.480718e+02    H_0^C = 2.250793e-01
+     t_0 = -1000       affine length = 1.048072e+03    H_0^C = 3.179925e-02
+     t_0 = -10000      affine length = 1.004807e+04    H_0^C = 3.316845e-03
+     t_0 = -1000000    affine length = 1.000048e+06    H_0^C = 3.332630e-05
+=== (ii) scalar field with the potential of Eq.(20) =====================
+  Linearisation about the Einstein static state (a = 1 + eps, phidot = sqrt(V_i) + psi, e^x = e^{x0 + kappa t}):
+    eps'' - omega^2 eps = dV(t),  omega = 2/a_i,  dV = -2 (V_i - V_f) e^{x0 + kappa t},  kappa = phidot_i/alpha
+    => eps = B e^{kappa t} + A e^{+omega t} (+ a decaying mode e^{-omega t}, which must vanish for a -> a_i as t -> -inf)
+       B = 2 (V_i - V_f) e^{x0}/(omega^2 - kappa^2)
+  alpha   x_start   A        fate         t_em     x_em     t_e-t_em   N_e       N_e/(t_e-t_em)  Omega_e-1     (Om_e-1)e^{2N}  1/(H_e a_i)^2  min H     min addot  max phiddot  cons
+  1.0     -12.0     +0e+00   infl+crunch  7.62     -1.901   1.541      0.921     0.5978          1.2230e+00    7.7198          7.7198         1.7e-05   2.5e-05    +1.71e-01   4.3e-13
+  1.0     -12.0     +1e-05   expands      5.45     -5.007   69.320     54.496    0.7861          2.4642e-47    5.3251          5.3251         3.7e-05   6.5e-05    +1.91e-01   2.9e-09
+  1.0     -8.0      +1e-03   expands      3.12     -4.295   33.806     25.856    0.7648          1.8526e-22    5.3251          5.3251         2.9e-03   5.3e-03    +1.92e-01   2.9e-09
+  3.0     -12.0     +1e-05   expands; still inflating when the run was stopped at ln(a/a_i) = 600  (N_e > 600);  t_em = 5.47, x_em = -9.659
+  3.0     -12.0     +1e-07   expands; still inflating when the run was stopped at ln(a/a_i) = 600  (N_e > 600);  t_em = 7.77, x_em = -8.573
+  3.0     -6.0      +1e-04   expands      4.35     -4.194   325.557    248.315   0.7627          3.8392e-215   18.5439         18.5439        1.4e-03   9.5e-04    +1.96e-02   4.2e-11
+  3.0     -6.0      +0e+00   COLLAPSES without inflating: max a/a_i = 1.008921
+  6.0     -12.0     +1e-05   expands; still inflating when the run was stopped at ln(a/a_i) = 600  (N_e > 600);  t_em = 5.47, x_em = -10.829
+  6.0     -6.0      +1e-04   expands; still inflating when the run was stopped at ln(a/a_i) = 600  (N_e > 600);  t_em = 4.35, x_em = -5.097
+  6.0     -4.0      +0e+00   COLLAPSES without inflating: max a/a_i = 1.023146
+  10.0    -4.0      +0e+00   COLLAPSES without inflating: max a/a_i = 1.020271
+  3.0     -12.0     -1e-05   COLLAPSES without inflating: max a/a_i = 0.999997
+  6.0     -12.0     -1e-05   COLLAPSES without inflating: max a/a_i = 0.999996
+  0.5     -12.0     +1e-05   COLLAPSES without inflating: max a/a_i = 1.000004
+  0.5     -12.0     +0e+00   COLLAPSES without inflating: max a/a_i = 0.999994
+     (alpha=1.0, x_start=-12.0, A=+0e+00): phiddot first becomes positive at N = 0.724 of N_e = 0.921, i.e. before the end of inflation
+     (alpha=1.0, x_start=-12.0, A=+1e-05): phiddot first becomes positive at N = 3.437 of N_e = 54.496, i.e. before the end of inflation
+     (alpha=1.0, x_start=-8.0, A=+1e-03): phiddot first becomes positive at N = 2.813 of N_e = 25.856, i.e. before the end of inflation
+     (alpha=3.0, x_start=-6.0, A=+1e-04): phiddot first becomes positive at N = 4.180 of N_e = 248.315, i.e. before the end of inflation
+  Notes: x_em = (phi-phi_f)/alpha when a = sqrt2 a_i;  N_e = ln(a_e/a_i) at V = phidot^2;  'cons' = max relative Friedmann-constraint residual.
+  Threshold between expansion and collapse within the Einstein-static-asymptotic family (bisection on A at x_start = -12):
+     alpha = 1.0: collapse for A < A_c, expansion for A > A_c, with A_c in [-6.960e-08, -6.960e-08]   (B = 1.229e-05; double-precision resolution of A is ~1e-15)
+     alpha = 3.0: collapse for A < A_c, expansion for A > A_c, with A_c in [+3.146e-11, +3.146e-11]   (B = 6.506e-06; double-precision resolution of A is ~1e-15)
+     alpha = 6.0: collapse for A < A_c, expansion for A > A_c, with A_c in [+2.266e-11, +2.266e-11]   (B = 6.231e-06; double-precision resolution of A is ~1e-15)
+  -> past-asymptotically static solutions form a one-parameter family; only part of it expands.
+  Scaling of Omega-1 with N during the inflating phase (alpha = 1, x_start = -8, A = 1e-3):
+     t =     6.499:  N =    2.7796   Omega-1 = 6.055033e-03   (Omega-1) e^(2N) = 1.57202   (Omega-1) e^(N)/2 = 4.878e-02
+     t =    13.261:  N =    8.1725   Omega-1 = 1.260045e-07   (Omega-1) e^(2N) = 1.58096   (Omega-1) e^(N)/2 = 2.232e-04
+     t =    20.022:  N =   13.5249   Omega-1 = 2.886684e-12   (Omega-1) e^(2N) = 1.61433   (Omega-1) e^(N)/2 = 1.079e-06
+     t =    26.783:  N =   18.7937   Omega-1 = 8.028831e-17   (Omega-1) e^(2N) = 1.69307   (Omega-1) e^(N)/2 = 5.830e-09
+     t =    33.544:  N =   23.8116   Omega-1 = 4.316809e-21   (Omega-1) e^(2N) = 2.07792   (Omega-1) e^(N)/2 = 4.736e-11
+     t =    36.925:  N =   25.8564   Omega-1 = 1.852553e-22   (Omega-1) e^(2N) = 5.32509   (Omega-1) e^(N)/2 = 1.570e-11
+  -> (Omega-1) e^{2N} stays O(1) (it equals 1/(H a_i)^2); (Omega-1)/(2 e^{-N}) -> 0: suppression is e^{-2N}, not e^{-N}.
+  After the end of inflation (same run; the paper's equations contain no decay term): oscillating field, curvature parameter regrows:
+     t - t_e =    0.00:  ln(a/a_i) =   25.8564   Omega-1 = 1.852553e-22   (Omega-1)/a = 1.0927e-33   H = 4.3335e-01
+     t - t_e =   20.00:  ln(a/a_i) =   27.5448   Omega-1 = 1.297380e-21   (Omega-1)/a = 1.4143e-33   H = 3.0264e-02
+     t - t_e =   60.00:  ln(a/a_i) =   28.2393   Omega-1 = 2.528931e-21   (Omega-1)/a = 1.3764e-33   H = 1.0823e-02
+     t - t_e =  120.00:  ln(a/a_i) =   28.6917   Omega-1 = 3.987910e-21   (Omega-1)/a = 1.3808e-33   H = 5.4828e-03
+     t - t_e =  200.00:  ln(a/a_i) =   29.0282   Omega-1 = 5.589296e-21   (Omega-1)/a = 1.3821e-33   H = 3.3076e-03
+  null affine-averaged H_0^C for this run, extending the past analytically (a -> a_i): a_f = 11.8976
+     past cosmic time before start = 0         affine length = 1.7248e+01   H_0^C <= (a_f - a_i)/I = 6.3183e-01
+     past cosmic time before start = 100       affine length = 1.1725e+02   H_0^C <= (a_f - a_i)/I = 9.2945e-02
+     past cosmic time before start = 10000     affine length = 1.0017e+04   H_0^C <= (a_f - a_i)/I = 1.0879e-03
+     past cosmic time before start = 1000000   affine length = 1.0000e+06   H_0^C <= (a_f - a_i)/I = 1.0897e-05
+=== (iii) neighbours of the emergent solution (radiation + Lambda) ======
+  delta = +1e-06: adot^2 > 0 for all a>0: expands monotonically from a=0 (big bang at finite past time), loiters near a_i
+  delta = +1e-03: adot^2 > 0 for all a>0: expands monotonically from a=0 (big bang at finite past time), loiters near a_i
+  delta = -1e-06: turning points a = 0.999500, 1.000500: either bang->recollapse (a <= 0.9995) or contraction from infinity -> bounce at 1.0005
+  delta = -1e-03: turning points a = 0.984062, 1.015688: either bang->recollapse (a <= 0.9841) or contraction from infinity -> bounce at 1.0157
+  delta = 1e-02: cosmic time from a=0 to a=2 a_i = 5.0154 a_i   (grows like -(1/sqrt2) ln(delta) = 3.256 + const)
+  delta = 1e-04: cosmic time from a=0 to a=2 a_i = 8.2698 a_i   (grows like -(1/sqrt2) ln(delta) = 6.513 + const)
+  delta = 1e-06: cosmic time from a=0 to a=2 a_i = 11.5261 a_i   (grows like -(1/sqrt2) ln(delta) = 9.769 + const)
+  delta = 1e-08: cosmic time from a=0 to a=2 a_i = 14.7825 a_i   (grows like -(1/sqrt2) ln(delta) = 13.025 + const)
+  -> the emergent solution Eq.(10) is the separatrix (delta = 0) between past-singular and bouncing solutions.

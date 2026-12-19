@@ -1,0 +1,62 @@
+==============================================================================================================
+TASK 6  NUMBERS BEHIND THE TRANSFER ASSUMPTIONS
+==============================================================================================================
+
+(a) Analysis flexibility with the recommended data (147 per site): probability that AT LEAST ONE of several
+    'reasonable' rules can be reported as a success when both sites are at chance (exact)
+    what gets reported                                        both chance   both 1/5  (1/10, 1/5)
+    pre-registered rule only: both sites pass                     0.00132     0.9072       0.0345
+    pooled total >= 39 only                                       0.04256     0.9990       0.8216
+    Fisher combination only                                       0.03488     0.9982       0.9004
+    either site passes                                            0.07122     0.9977       0.9542
+    either site passes OR pooled passes                           0.08447     0.9993       0.9594
+    either site passes OR pooled passes OR Fisher passes          0.08447     0.9993       0.9594
+
+(b) Counting a significant DEFICIT of hits as a success after the fact (single site, chance)
+    n=109: upper tail X >= 17: 0.0432;  lower tail X <= 5: 0.0329;  either: 0.0761
+    n=147: upper tail X >= 22: 0.0363;  lower tail X <= 8: 0.0363;  either: 0.0726
+
+(c) A fraction e of true misses recorded as hits (no effect): hit rate 0.1 + 0.9 e
+          e  hit rate  P(pass) 109/17  P(pass) 147/22  both sites pass (147/22)
+     0.0000    0.1000          0.0432          0.0363                    0.0013
+     0.0050    0.1045          0.0607          0.0543                    0.0029
+     0.0100    0.1090          0.0826          0.0780                    0.0061
+     0.0200    0.1180          0.1408          0.1446                    0.0209
+     0.0500    0.1450          0.4129          0.4717                    0.2225
+     0.1111    0.2000          0.9009          0.9525                    0.9072
+
+(c2) A second guess is allowed (a hit if either of two distinct choices is the target), no effect:
+    hit rate 2/10 = 0.20; P(pass) 109/17 = 0.9009, 147/22 = 0.9525, both sites (147/22) = 0.9072
+
+(d) Realised number of eligible trials differs from the plan of 147 (per site)
+    Policy 1: re-derive the exact cutoff for the realised n (valid if n does not depend on outcomes).
+    Policy 2: keep the cutoff 22 whatever n turns out to be.
+        n | policy 1:   c     size    power  joint power | policy 2 (c=22):     size    power  joint power
+      138 |            21   0.0342   0.9386       0.8810 |                    0.0191   0.9058       0.8205
+      139 |            21   0.0366   0.9433       0.8898 |                    0.0206   0.9124       0.8324
+      140 |            21   0.0392   0.9477       0.8981 |                    0.0222   0.9186       0.8438
+      141 |            21   0.0419   0.9517       0.9058 |                    0.0239   0.9244       0.8545
+      142 |            21   0.0447   0.9555       0.9130 |                    0.0257   0.9299       0.8646
+      143 |            21   0.0476   0.9591       0.9198 |                    0.0276   0.9350       0.8742
+      144 |            22   0.0296   0.9398       0.8832 |                    0.0296   0.9398       0.8832
+      145 |            22   0.0317   0.9443       0.8917 |                    0.0317   0.9443       0.8917
+      146 |            22   0.0339   0.9485       0.8997 |                    0.0339   0.9485       0.8997
+      147 |            22   0.0363   0.9525       0.9072 |                    0.0363   0.9525       0.9072
+      148 |            22   0.0387   0.9562       0.9142 |                    0.0387   0.9562       0.9142
+      149 |            22   0.0413   0.9596       0.9208 |                    0.0413   0.9596       0.9208
+      150 |            22   0.0440   0.9628       0.9270 |                    0.0440   0.9628       0.9270
+      151 |            22   0.0468   0.9658       0.9327 |                    0.0468   0.9658       0.9327
+      152 |            22   0.0497   0.9685       0.9380 |                    0.0497   0.9685       0.9380
+      153 |            23   0.0314   0.9533       0.9087 |                    0.0528   0.9711       0.9430  size > 0.05
+      154 |            23   0.0336   0.9568       0.9155 |                    0.0560   0.9735       0.9476  size > 0.05
+      155 |            23   0.0358   0.9601       0.9219 |                    0.0593   0.9757       0.9519  size > 0.05
+      156 |            23   0.0382   0.9632       0.9278 |                    0.0628   0.9777       0.9559  size > 0.05
+      157 |            23   0.0406   0.9661       0.9334 |                    0.0664   0.9796       0.9596  size > 0.05
+
+(e) Unequal site sizes under the recommended rule (each site uses its own exact cutoff), exact joint power
+    n = (147, 147), cutoffs (22, 22): joint power 0.9072, joint size at chance 0.00132, larger per-site size 0.0363
+    n = (135, 147), cutoffs (20, 22): joint power 0.9058, joint size at chance 0.00175, larger per-site size 0.0484
+    n = (135, 160), cutoffs (20, 23): joint power 0.9260, joint size at chance 0.00236, larger per-site size 0.0487
+    n = (147, 200), cutoffs (22, 28): joint power 0.9420, joint size at chance 0.00157, larger per-site size 0.0434
+    n = (121, 180), cutoffs (19, 26): joint power 0.8859, joint size at chance 0.00116, larger per-site size 0.0362
+    n = (109, 250), cutoffs (17, 34): joint power 0.8980, joint size at chance 0.00177, larger per-site size 0.0432

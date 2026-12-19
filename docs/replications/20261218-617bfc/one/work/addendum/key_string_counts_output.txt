@@ -1,0 +1,68 @@
+== work/addendum/article_v1_pdf_layout.txt
+232                          1
+30% who had both             1
+one in three                 1
+Sixty-six                    1
+13\.8                        2
+0\.1 to 14\.4                0
+40\.2                        1
+unable to determine          1
+best performance             2
+best response                0
+first assessment             0
+Figure 2                     0
+0\.02                        1
+26% within                   1
+cannot be used in place      1
+task-basked                  0
+== src/opendata/PMC7617195.1/PMC7617195.1.txt
+232                          1
+30% who had both             1
+one in three                 1
+Sixty-six                    1
+13\.8                        2
+0\.1 to 14\.4                0
+40\.2                        1
+unable to determine          1
+best performance             2
+best response                0
+first assessment             0
+Figure 2                     0
+0\.02                        1
+26% within                   1
+cannot be used in place      1
+task-basked                  0
+== work/addendum/article_v1_text.txt
+232                          1
+30% who had both             1
+one in three                 1
+Sixty-six                    1
+13\.8                        2
+0\.1 to 14\.4                0
+40\.2                        1
+unable to determine          1
+best performance             2
+best response                0
+first assessment             0
+Figure 2                     0
+0\.02                        1
+26% within                   1
+cannot be used in place      1
+task-basked                  0
+== src/opendata/PMC7617195.2/PMC7617195.2.txt
+232                          0
+30% who had both             0
+one in three                 1
+Sixty-six                    0
+13\.8                        0
+0\.1 to 14\.4                1
+40\.2                        1
+unable to determine          1
+best performance             0
+best response                2
+first assessment             0
+Figure 2                     0
+0\.02                        1
+26% within                   0
+cannot be used in place      1
+task-basked                  1

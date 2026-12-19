@@ -1,0 +1,23 @@
+                                                               0%          20%          40%         60%          80%
+NO OBSERVABLE RESPONSE, POSITIVE ON fMRI OR EEG, BY SITE (Table S7)
+  Weill Cornell (convenience, chronic)          10/22   45.5% |#################[##########             ]
+  Cambridge (convenience, chronic)              26/70   37.1% |#################[#####        ]
+  Massachusetts General (mixed)                  5/15   33.3% |#########[###########               ]
+  Liege (convenience, mostly chronic)           12/52   23.1% |#########[####         ]
+  Columbia (consecutive, acute, EEG only)        6/39   15.4% |#####[####         ]
+  Paris (consecutive, EEG only)                  1/43    2.3% |[       ]
+EACH TECHNIQUE BY BEHAVIOURAL GROUP (Tables S8, S9, S10)
+  fMRI, no observable response                  37/140  26.4% |############[####    ]
+  fMRI, observable response                     26/75   34.7% |################[#####       ]
+  EEG, no observable response                   28/180  15.6% |#######[##   ]
+  EEG, observable response (23 per Table S10c)  23/80   28.8% |############[#####       ]
+TESTED WITH BOTH TECHNIQUES (Table S11)
+  no observable: positive on either             36/79   45.6% |######################[#####       ]
+  no observable: positive on fMRI               26/79   32.9% |###############[#####      ]
+  no observable: positive on EEG                15/79   19.0% |#######[####      ]
+  no observable: positive on both                5/79    6.3% |##[#     ]
+  observable: positive on either                25/43   58.1% |###########################[########         ]
+  observable: positive on fMRI                  16/43   37.2% |###############[#######          ]
+  observable: positive on EEG                   15/43   34.9% |##############[#######         ]
+  observable: positive on both                   6/43   14.0% |####[####        ]
+  # marks the rate; [ and ] mark the 95% score interval

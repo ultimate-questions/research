@@ -1,0 +1,22 @@
+authors of the article under review: 39 distinct surnames
+PMC3162107.txt     distinct author surnames   5; shared with the article under review: 3
+PMC3641526.txt     distinct author surnames   6; shared with the article under review: 3
+PMC4375779.txt     distinct author surnames   5; shared with the article under review: 1
+PMC7759773.txt     distinct author surnames  12; shared with the article under review: 1
+PMC9476646.txt     distinct author surnames  18; shared with the article under review: 5
+PMC11425956.txt    distinct author surnames   3; shared with the article under review: 1
+PMC12137379.txt    distinct author surnames   6; shared with the article under review: 1
+PMC12233511.txt    distinct author surnames   3; shared with the article under review: 1
+PMC12671493.txt    distinct author surnames   9; shared with the article under review: 0
+PMC12677022.txt    distinct author surnames   9; shared with the article under review: 3
+PMC12682940.txt    distinct author surnames  11; shared with the article under review: 1
+PMC12819456.txt    distinct author surnames  18; shared with the article under review: 0
+PMC12852174.txt    distinct author surnames  18; shared with the article under review: 5
+PMC13058464.txt    distinct author surnames  37; shared with the article under review: 4
+PMC13150136.txt    distinct author surnames  10; shared with the article under review: 3
+PMC13253290.txt    distinct author surnames   1; shared with the article under review: 0
+PMC13276824.txt    distinct author surnames   6; shared with the article under review: 0
+PMC13282714.txt    distinct author surnames   2; shared with the article under review: 0
+PMC13428172.txt    distinct author surnames   5; shared with the article under review: 0
+PMC13519939.txt    distinct author surnames  23; shared with the article under review: 3
+PMC13598963.txt    distinct author surnames   3; shared with the article under review: 0

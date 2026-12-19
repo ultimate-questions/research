@@ -1,0 +1,51 @@
+==============================================================================================================
+TASK 3d  OPTIONAL STOPPING
+==============================================================================================================
+
+1. Probability of EVER reaching nominal significance (exact test at the current n, level 0.05)
+   looking scheme                                                      chance 1/10   alt 1/5
+   fixed n = 109, one look (the pre-registered design)                      0.0432    0.9009
+   two looks: 55 and 109                                                    0.0697    0.9147
+   three looks: 36, 73, 109                                                 0.0654    0.9132
+   every 10 trials up to 109                                                0.1192    0.9331
+   after every trial from 10 to 109                                         0.1559    0.9445
+   fixed 109, then 'a few more': +10 at a time up to 149                    0.0706    0.9703
+   fixed 109, then one trial at a time up to 218                            0.1112    0.9966
+   after every trial from 10 to 218                                         0.1979    0.9973
+   after every trial from 10 to 545                                         0.2525    1.0000
+   fixed n = 147, one look (the pre-registered design)                      0.0363    0.9525
+   two looks: 74 and 147                                                    0.0544    0.9581
+   three looks: 49, 98, 147                                                 0.0626    0.9608
+   every 10 trials up to 147                                                0.1333    0.9736
+   after every trial from 10 to 147                                         0.1735    0.9797
+   fixed 147, then 'a few more': +10 at a time up to 187                    0.0651    0.9879
+   fixed 147, then one trial at a time up to 294                            0.1139    0.9996
+   after every trial from 10 to 294                                         0.2156    0.9997
+   after every trial from 10 to 735                                         0.2699    1.0000
+
+   Monte Carlo check ('after every trial from 10 to 109', chance, 200000 runs): 0.1558 vs exact 0.1559 (MC s.e. 0.0008)
+
+   Consequence for the two-site 'both pass' rule if BOTH sites peek after every trial from 10:
+     n_max = 109: per-site false-pass 0.1559; both sites at chance 0.02432; one site at chance, other certain to pass 0.1559
+     n_max = 147: per-site false-pass 0.1735; both sites at chance 0.03011; one site at chance, other certain to pass 0.1735
+
+2. A legitimate way to stop early: two-stage designs that stop ONLY for futility
+   (size and power are for the whole two-stage procedure; search over all n1, r1, n, c; exact confirmation)
+   Single-site requirement, size <= 0.05, power >= 0.90:
+   minimax   stage 1:  70 trials, stop if hits <=  6; else go to 109 trials, pass if total >= 17
+             exact size 0.04298, exact power 0.90001; P(stop early | chance) 0.4418, P(stop early | 1/5) 0.0080; E[n | chance] 91.8, E[n | 1/5] 108.7
+             size if the futility stop is IGNORED and all 109 trials are always run: 0.04321  (still <= 0.05)
+   optimal   stage 1:  47 trials, stop if hits <=  5; else go to 130 trials, pass if total >= 19
+             exact size 0.04822, exact power 0.90181; P(stop early | chance) 0.6714, P(stop early | 1/5) 0.0705; E[n | chance] 74.3, E[n | 1/5] 124.2
+             size if the futility stop is IGNORED and all 130 trials are always run: 0.05957  (ABOVE 0.05: the futility stop is binding)
+   Recommended per-site requirement, size <= 0.05, power >= 0.95:
+   minimax   stage 1:  93 trials, stop if hits <=  9; else go to 135 trials, pass if total >= 20
+             exact size 0.04794, exact power 0.95008; P(stop early | chance) 0.5459, P(stop early | 1/5) 0.0059; E[n | chance] 112.1, E[n | 1/5] 134.8
+             size if the futility stop is IGNORED and all 135 trials are always run: 0.04836  (still <= 0.05)
+   optimal   stage 1:  71 trials, stop if hits <=  8; else go to 164 trials, pass if total >= 23
+             exact size 0.04947, exact power 0.95009; P(stop early | chance) 0.7225, P(stop early | 1/5) 0.0390; E[n | chance] 96.8, E[n | 1/5] 160.4
+             size if the futility stop is IGNORED and all 164 trials are always run: 0.06123  (ABOVE 0.05: the futility stop is binding)
+   ('minimax' = smallest maximum n, ties broken by expected n under chance; 'optimal' = smallest expected n under
+    chance within the searched range of maximum n: 90..170 for power 0.90 and 115..215 for power 0.95.
+    Stopping is only for futility, so stopping early can never create a false pass; but where the last line
+    says 'binding', continuing past a futility stop WOULD push the size above 0.05, so the stop must be enforced.)

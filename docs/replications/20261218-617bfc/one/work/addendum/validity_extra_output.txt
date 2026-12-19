@@ -1,0 +1,45 @@
+1. WHAT EACH OF THE 60 POSITIVES WITHOUT OBSERVABLE COMMAND-FOLLOWING RESTS ON (main Table 2 and Table S11b)
+  positive on fMRI and the only positive evidence is fMRI: 32 (11 tested with fMRI only + 21 tested with both, EEG negative)
+  positive on EEG and the only positive evidence is EEG:   23 (13 tested with EEG only + 10 tested with both, fMRI negative)
+  positive on both techniques:                              5
+  check: 32 + 23 + 5 = 60
+  of the 60: 53.3% fMRI alone, 38.3% EEG alone, 8.3% both
+  positive on one technique and NOT TESTED on the other: 24; positive on one and NEGATIVE on the other: 31; positive on both: 5
+
+2. BOUNDS ON HOW MUCH OF THE HEADLINE CAN REST ON EEG AT THE FOUR SITES WITH BOTH TECHNIQUES
+  Assumption (inference from blank fMRI cells in Table S3): Columbia and Paris ran EEG only, so their 7 positives (Table S7) are EEG positives
+  EEG-only-tested positives at the other four sites: 13 - 7 = 6; plus dual-tested with EEG as the only positive: 10; total 16
+  So between 0 and 16 of the 60 rest solely on an EEG result from Cambridge or Liege (the two sites whose EEG method reference is the 2011 Lancet study);
+  the split of those 16 among Weill Cornell, Massachusetts General, Cambridge and Liege is not reported.
+  headline as published                                                           60/241 =  24.9% (95% score interval 19.9 to 30.7)
+  headline without the positives that rest solely on EEG at the four sites (lower bound of the effect)  44/241 =  18.3% (95% score interval 13.9 to 23.6)
+  headline counting fMRI evidence only, among those who had fMRI                  37/140 =  26.4% (95% score interval 19.8 to 34.3)
+  EEG positives at the four sites (28 - 7 of 180 - 82)                            21/98  =  21.4% (95% score interval 14.5 to 30.5)
+
+3. SITE GROUPS (Table S7)
+  Columbia + Paris (consecutive enrolment, EEG paradigm only)                      7/82  =   8.5% (95% score interval 4.2 to 16.6)
+  Weill Cornell + Massachusetts General + Cambridge + Liege                       53/159 =  33.3% (95% score interval 26.5 to 41.0)
+  Weill Cornell + Cambridge + Liege (convenience enrolment)                       48/144 =  33.3% (95% score interval 26.2 to 41.4)
+  single-technique participants at the four sites (11 fMRI-only + 6 EEG-only positives of 61 + 19)  17/80  =  21.2% (95% score interval 13.7 to 31.4)
+  EEG-only-tested at the four sites                                                6/19  =  31.6% (95% score interval 15.4 to 54.0)
+  fMRI-only-tested (all at the four sites)                                        11/61  =  18.0% (95% score interval 10.4 to 29.5)
+  share of the 60 positives from Cambridge: 26/60 = 43.3%; from Cambridge + Liege: 38/60 = 63.3%
+  share of the 241 from Cambridge: 70/241 = 29.0%; from Cambridge + Liege: 122/241 = 50.6%
+  participants attributed by Figure S1 to the 2011 Lancet study: 9 + 2 + 24 = 35; to the 2012 Neurology study: 7; together 42 of 353 = 11.9%
+
+4. CRS-R TOTAL SCORE 7 TO 10 AGAINST OTHER SCORES, NO OBSERVABLE COMMAND-FOLLOWING (Table S6 counts)
+  score 7-10 vs other scores (0-6 and 11-13)                                     31/99 (31.3%) vs 29/142 (20.4%); exact-test P = 0.069
+  share of the 241 with a score of 7 to 10: 99/241 = 41.1%; share of the 60 positives: 31/60 = 51.7%
+
+5. ACUTE BLOCKS OF FIGURE S1 (labelled acute; Table S3 footnote a defines acute as under 28 days)
+  Columbia 39; Massachusetts General (consecutive) 15; Massachusetts General (convenience) 2; Liege 12; Paris 22; sum 90 (Table 1: 90 assessed under 28 days)
+  Columbia share of the acute blocks: 39/90 = 43.3%
+  no observable command-following and under 28 days (Table 2): 72, of whom 12 positive; Columbia supplies 39 with 6 positive; the rest 33 with 6 positive
+  under 28 days: Columbia vs the other sites                                     6/39 (15.4%) vs 6/33 (18.2%); exact-test P = 0.762
+  all without observable command-following: under 28 days vs 28 days or more     12/72 (16.7%) vs 48/169 (28.4%); exact-test P = 0.0727
+  same, Columbia set aside from the early group                                  6/33 (18.2%) vs 48/169 (28.4%); exact-test P = 0.285
+
+6. HOW MUCH OF THE POOLED DIFFERENCE BETWEEN BEDSIDE GROUPS CAN COME FROM SITE MIX (Tables S7 and S3; main Table 3)
+  pooled: 43/112 - 60/241 = 13.5 points
+  four sites other than Columbia and Paris: observable between 32/101 and 43/101 (Paris positives not reported), no observable 53/159
+  difference inside those four sites: between -1.7 and 9.2 points; so at least 4.3 of the 13.5 pooled points come from site mix

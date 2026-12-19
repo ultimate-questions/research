@@ -1,0 +1,10 @@
+== version 1, Table 1
+   FAIL L759 row "Male" column 1: 226/353 = 64.02%; printed 64.4%; with 351 (non-missing) as denominator 64.4%
+   FAIL L760 row "Female" column 1: 125/353 = 35.41%; printed 35.6%; with 351 (non-missing) as denominator 35.6%
+== version 1, Table 2
+   FAIL L798 row "Cardiac arrest/anoxia" column 1: 45/241 = 18.67%; printed 18.6%
+   FAIL L799 row "SAH, IVH, ICH, stroke, aneurysm" column 3: 39/181 = 21.55%; printed 21.6%
+== version 1, Table 3
+version 1: 93 count-percentage pairs checked, 4 do not reproduce
+counts followed by a percentage: v1 93, v2 92; identical multisets: False
+   only v1: [0]  only v2: []

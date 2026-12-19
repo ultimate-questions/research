@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family='system-ui, -apple-system, "Segoe UI", sans-serif'>
+<rect width="920" height="470" fill="#ffffff"/>
+<text x="60" y="28" font-size="16" font-weight="600" fill="#191919">Exact power is a saw-tooth in the sample size</text>
+<text x="60" y="48" font-size="12" fill="#666666">One site, chance 1/10 against 1/5, best cutoff with size at most 0.05 at each n. Power falls each time the cutoff steps up by one hit.</text>
+<line x1="60" x2="730" y1="406.5" y2="406.5" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52" y="410.5" font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">0.75</text>
+<line x1="60" x2="730" y1="339.2" y2="339.2" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52" y="343.2" font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">0.80</text>
+<line x1="60" x2="730" y1="271.9" y2="271.9" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52" y="275.9" font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">0.85</text>
+<line x1="60" x2="730" y1="204.6" y2="204.6" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52" y="208.6" font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">0.90</text>
+<line x1="60" x2="730" y1="137.3" y2="137.3" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52" y="141.3" font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">0.95</text>
+<line x1="60" x2="730" y1="70.0" y2="70.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="52" y="74.0" font-size="11" fill="#666666" text-anchor="end" style="font-variant-numeric: tabular-nums">1.00</text>
+<line x1="60" x2="730" y1="420" y2="420" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="60.0" x2="60.0" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">90</text>
+<line x1="155.7" x2="155.7" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="155.7" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">100</text>
+<line x1="251.4" x2="251.4" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="251.4" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">110</text>
+<line x1="347.1" x2="347.1" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="347.1" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">120</text>
+<line x1="442.9" x2="442.9" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="442.9" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">130</text>
+<line x1="538.6" x2="538.6" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="538.6" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">140</text>
+<line x1="634.3" x2="634.3" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="634.3" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">150</text>
+<line x1="730.0" x2="730.0" y1="420" y2="424" stroke="#c2c2c2" stroke-width="1"/>
+<text x="730.0" y="438" font-size="11" fill="#666666" text-anchor="middle" style="font-variant-numeric: tabular-nums">160</text>
+<text x="395.0" y="460" font-size="12" fill="#666666" text-anchor="middle">Eligible trials at the site (n)</text>
+<text x="16" y="60" font-size="12" fill="#666666">Power at 1/5</text>
+<line x1="60" x2="730" y1="204.6" y2="204.6" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="738" y="208.6" font-size="11.5" fill="#666666">0.90  single-site requirement</text>
+<line x1="60" x2="730" y1="137.3" y2="137.3" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="738" y="141.3" font-size="11.5" fill="#666666">0.95  per site, two-site rule</text>
+<line x1="241.9" x2="241.9" y1="210.4" y2="360.9" stroke="#c2c2c2" stroke-width="1"/>
+<text x="241.9" y="372.9" font-size="11.5" fill="#191919" text-anchor="middle">109: first n at 0.90</text>
+<line x1="356.7" x2="356.7" y1="204.1" y2="378.9" stroke="#c2c2c2" stroke-width="1"/>
+<text x="356.7" y="390.9" font-size="11.5" fill="#191919" text-anchor="middle">121: at 0.90 from here on</text>
+<line x1="490.7" x2="490.7" y1="142.9" y2="360.9" stroke="#c2c2c2" stroke-width="1"/>
+<text x="490.7" y="372.9" font-size="11.5" fill="#191919" text-anchor="middle">135: first n at 0.95</text>
+<line x1="605.6" x2="605.6" y1="141.0" y2="378.9" stroke="#c2c2c2" stroke-width="1"/>
+<text x="605.6" y="390.9" font-size="11.5" fill="#191919" text-anchor="middle">147: at 0.95 from here on</text>
+<path d="M60.0,311.1 L69.6,293.9 L79.1,277.6 L88.7,262.3 L98.3,247.8 L107.9,320.3 L117.4,303.1 L127.0,286.8 L136.6,271.3 L146.1,256.7 L155.7,243.0 L165.3,230.0 L174.9,217.9 L184.4,279.9 L194.0,265.2 L203.6,251.3 L213.1,238.2 L222.7,225.9 L232.3,214.3 L241.9,203.4 L251.4,193.1 L261.0,246.1 L270.6,233.6 L280.1,221.8 L289.7,210.7 L299.3,200.2 L308.9,190.4 L318.4,181.3 L328.0,172.7 L337.6,164.6 L347.1,207.1 L356.7,197.1 L366.3,187.7 L375.9,178.9 L385.4,170.6 L395.0,162.9 L404.6,155.7 L414.1,148.9 L423.7,185.0 L433.3,176.5 L442.9,168.6 L452.4,161.1 L462.0,154.2 L471.6,147.7 L481.1,141.6 L490.7,135.9 L500.3,166.5 L509.9,159.3 L519.4,152.6 L529.0,146.3 L538.6,140.5 L548.1,135.0 L557.7,129.9 L567.3,125.1 L576.9,151.0 L586.4,145.0 L596.0,139.3 L605.6,134.0 L615.1,129.0 L624.7,124.4 L634.3,120.1 L643.9,116.1 L653.4,112.4 L663.0,132.9 L672.6,128.1 L682.1,123.6 L691.7,119.5 L701.3,115.6 L710.9,112.0 L720.4,108.6 L730.0,105.5" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="241.9" cy="203.4" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="356.7" cy="197.1" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="490.7" cy="135.9" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="605.6" cy="134.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+</svg>

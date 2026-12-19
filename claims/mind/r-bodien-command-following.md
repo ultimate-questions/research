@@ -33,6 +33,20 @@ checks:
     by: founder
     date: '2026-12-18'
     note: Compared the combined counts with exclusions in Fig. 1, Table 3 and PMC7617195.1 Tables S9–10. S10a supports both totals despite a discordant S9 footnote. The 69 of 112 bedside responders without a task detection defeat a simple absence inference. Neither an accuracy estimate nor a resuscitation prevalence is claimed.
+  - type: source-verified
+    result: pass
+    of: s1ad346d5b
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    note: 'Opened the open-data text of PMC7617195.2 (SHA-256 98733be1…2604). Abstract: ''prospective cohort study conducted at six international centers'' and ''a convenience sample of 353 adults''. Opening sentences of both Results subsections give 60 of 241 (25%) and 43 of 112 (38%). Tables 2 and 3 and appendix Table S10a of version 1 agree. A fresh reviewer working without the ledger reproduced every count in Tables 1 to 3 and found no erratum in Europe PMC. That search was not repeated here. Publisher page and PubMed unreachable.'
+  - type: red-team
+    result: pass
+    of: s1ad346d5b
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    note: 'Attacked the design label and the meaning of the counts. Appendix Fig. S1 says each site enrolled prospectively and labels 245 of 353 as convenience enrolment, so the wording stands. A fresh reviewer still judges the abstract''s ''prospective cohort study'' too strong for a pooled database with no follow-up, which is kept as a disagreement in the round report. New limits are recorded separately: fMRI and EEG results are unrelated and 5 of the 60 were positive on both (c-bodien-technique-overlap), and site rates run from 2% to 45% (c-bodien-rate-mix). The statement reports counts only and claims none of this away.'
 ---
 
 [Bodien and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC7617195/) used the Coma Recovery Scale–Revised (CRS-R). The behavioral grouping includes the ability to speak intelligibly. Bedside examiners were unaware of imaging findings. Brain tests were within seven days either side of the exam. Processing and interpretation were automated. Trained staff unaware of the behavioral results removed EEG artifacts (Methods, Procedures and Assessments). The outcome here is a classified response to a task.

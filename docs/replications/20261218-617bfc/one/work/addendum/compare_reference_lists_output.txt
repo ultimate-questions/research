@@ -1,0 +1,39 @@
+reference entries: v1 37, v2 37
+ 1 same      | v1: Cognitive motor dissociation following severe brain injuriesJAMA Neuro | v2: Cognitive motor dissociation following severe brain injuries. JAMA Neu
+ 2 same      | v1: Detecting awareness in the vegetative stateScience20063131402169599981 | v2: Detecting awareness in the vegetative state. Science2006;313:1402.1695
+ 3 same      | v1: Willful modulation of brain activity in disorders of consciousnessN En | v2: Willful modulation of brain activity in disorders of consciousness. N 
+ 4 same      | v1: Recovery from disorders of consciousness: mechanisms, prognosis and em | v2: Recovery from disorders of consciousness: mechanisms, prognosis and em
+ 5 same      | v1: Assessment of command-following in minimally conscious brain injured p | v2: Assessment of command-following in minimally conscious brain injured p
+ 6 same      | v1: Preserved consciousness in vegetative and minimal conscious states: sy | v2: Preserved consciousness in vegetative and minimal conscious states: sy
+ 7 same      | v1: Characterization of EEG signals revealing covert cognition in the inju | v2: Characterization of EEG signals revealing covert cognition in the inju
+ 8 same      | v1: Dissociations between behavioural and functional magnetic resonance im | v2: Dissociations between behavioural and functional magnetic resonance im
+ 9 same      | v1: Covert cognition in disorders of consciousness: a meta-analysisBrain S | v2: Covert cognition in disorders of consciousness: a meta-analysis. Brain
+10 same      | v1: Early detection of consciousness in patients with acute severe traumat | v2: Early detection of consciousness in patients with acute severe traumat
+11 same      | v1: Detection of brain activation in unresponsive patients with acute brai | v2: Detection of brain activation in unresponsive patients with acute brai
+12 same      | v1: Diagnostic precision of PET imaging and functional MRI in disorders of | v2: Diagnostic precision of PET imaging and functional MRI in disorders of
+13 same      | v1: Cognitive-motor dissociation and time to functional recovery in patien | v2: Cognitive-motor dissociation and time to functional recovery in patien
+14 same      | v1: Talking to comatose patientsArch Neurol198845202333767010.1001/archneu | v2: Talking to comatose patients. Arch Neurol1988;45:20–2.333767010.1001/a
+15 same      | v1: European Academy of Neurology guideline on the diagnosis of coma and o | v2: European Academy of Neurology guideline on the diagnosis of coma and o
+16 same      | v1: Practice guideline update recommendations summary: Disorders of consci | v2: Practice guideline update recommendations summary: disorders of consci
+17 same      | v1: Prolonged disorders of consciousness following sudden onset brain inju | v2: Prolonged disorders of consciousness following sudden onset brain inju
+18 same      | v1: Detecting and interpreting conscious experiences in behaviorally non-r | v2: Detecting and interpreting conscious experiences in behaviorally non-r
+19 same      | v1: Large scale screening of neural signatures of consciousness in patient | v2: Large scale screening of neural signatures of consciousness in patient
+20 DIFFERENT | v1: The JFK Coma Recovery Scale-Revised: measurement characteristics and d | v2: The REDCap consortium: building an international community of software
+21 DIFFERENT | v1: Updated measurement characteristics and clinical utility of the Coma R | v2: The JFK Coma Recovery Scale-Revised: measurement characteristics and d
+22 DIFFERENT | v1: A French validation study of the Coma Recovery Scale-Revised (CRS-R)Br | v2: Updated measurement characteristics and clinical utility of the Coma R
+23 DIFFERENT | v1: A Spanish validation of the Coma Recovery Scale-Revised (CRS-R)Brain I | v2: A French validation study of the Coma Recovery Scale-Revised (CRS-R). 
+24 DIFFERENT | v1: Determination of awareness in patients with severe brain injury using  | v2: A Spanish validation of the Coma Recovery Scale-Revised (CRS-R). Brain
+25 DIFFERENT | v1: Bedside detection of awareness in the vegetative state: a cohort study | v2: Determination of awareness in patients with severe brain injury using 
+26 DIFFERENT | v1: The REDCap consortium: Building an international community of software | v2: Bedside detection of awareness in the vegetative state: a cohort study
+27 same      | v1: Minimally conscious state “plus”: diagnostic criteria and relation to  | v2: Minimally conscious state “plus”: diagnostic criteria and relation to 
+28 same      | v1: Cluster failure: Why fMRI inferences for spatial extent have inflated  | v2: Cluster failure: why fMRI inferences for spatial extent have inflated 
+29 DIFFERENT | v1: Comparing spectra and coherences for groups of unequal sizeJ Neurosci  | v2: Reanalysis of “Bedside detection of awareness in the vegetative state:
+30 same      | v1: “Look at my classifier’s result”: Disentangling unresponsive from (min | v2: “Look at my classifier’s result”: disentangling unresponsive from (min
+31 same      | v1: When thoughts become action: an fMRI paradigm to study volitional brai | v2: When thoughts become action: an fMRI paradigm to study volitional brai
+32 same      | v1: Risk, diagnostic error, and the clinical science of consciousnessNeuro | v2: Risk, diagnostic error, and the clinical science of consciousness. Neu
+33 same      | v1: The motor-cognitive model of motor imagery: Evidence from timing error | v2: The motor-cognitive model of motor imagery: evidence from timing error
+34 same      | v1: The repetition of behavioral assessments in diagnosis of disorders of  | v2: The repetition of behavioral assessments in diagnosis of disorders of 
+35 same      | v1: “Fluctuation is the norm”: Rehabilitation practitioner perspectives on | v2: “Fluctuation is the norm”: rehabilitation practitioner perspectives on
+36 same      | v1: The minimally conscious state: definition and diagnostic criteriaNeuro | v2: The minimally conscious state: definition and diagnostic criteria. Neu
+37 same      | v1: Rights Come to Mind: Brain injury, ethics, and the struggle for consci | v2: Rights come to mind: brain injury, ethics, and the struggle for consci
+same position and same work: 29 of 37

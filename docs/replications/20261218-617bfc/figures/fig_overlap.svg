@@ -1,0 +1,27 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 372' width='720' height='372' role='img' aria-label='The two brain tests rarely flag the same person'>
+<rect width='720' height='372' fill='#ffffff'/>
+<text x='24.0' y='30.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The two brain tests rarely flag the same person</text>
+<text x='24.0' y='50.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>79 people with no bedside response to commands who had both fMRI and EEG. Appendix Table S11b.</text>
+<rect x='25.0' y='84' width='176.6' height='30' rx='4' fill='#257de0'/>
+<text x='113.3' y='132.0' font-size='12' fill='#191919' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>fMRI only</text>
+<text x='113.3' y='148.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>21</text>
+<rect x='203.6' y='84' width='40.5' height='30' rx='4' fill='#00b894'/>
+<text x='223.9' y='132.0' font-size='12' fill='#191919' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Both</text>
+<text x='223.9' y='148.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>5</text>
+<rect x='246.2' y='84' width='83.1' height='30' rx='4' fill='#f47230'/>
+<text x='287.7' y='132.0' font-size='12' fill='#191919' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>EEG only</text>
+<text x='287.7' y='148.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>10</text>
+<rect x='331.2' y='84' width='363.8' height='30' rx='4' fill='#d9d9d9'/>
+<text x='513.1' y='132.0' font-size='12' fill='#191919' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Neither</text>
+<text x='513.1' y='148.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>43</text>
+<text x='24.0' y='176.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Unrelated tests would give about 5 positive on both. The count was 5.</text>
+<text x='24.0' y='232.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Positive on at least one test, by how many tests a person had</text>
+<line x1='130' x2='130' y1='250' y2='276' stroke='#e6e6e6' stroke-width='1'/>
+<path d='M130,254 h111.6 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-111.6 z' fill='#257de0'/>
+<text x='120.0' y='267.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>One test</text>
+<text x='255.6' y='267.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>24 of 162 (15%)</text>
+<line x1='130' x2='130' y1='290' y2='316' stroke='#e6e6e6' stroke-width='1'/>
+<path d='M130,294 h351.4 a4,4 0 0 1 4,4 v10 a4,4 0 0 1 -4,4 h-351.4 z' fill='#257de0'/>
+<text x='120.0' y='307.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Both tests</text>
+<text x='495.4' y='307.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>36 of 79 (46%)</text>
+</svg>

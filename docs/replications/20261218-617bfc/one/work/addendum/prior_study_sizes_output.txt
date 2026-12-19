@@ -1,0 +1,22 @@
+Figure S1 components attributed to earlier publications against the size of those publications
+earlier publication                supp ref Figure S1 components                           sum    size     result
+N Engl J Med 2010 (fMRI)           8        Cambridge 29; Liege acute 4; Liege chronic 14  47     54       within the sample   [quoted string found at line 68 of validation_abstracts.txt]
+Lancet 2011 (EEG)                  11       Cambridge 9; Liege acute 2; Liege chronic 24   35     16       EXCEEDS the sample   [quoted string found at line 55 of validation_abstracts.txt]
+Brain 2017 (fMRI and EEG, acute)   1        Massachusetts General 15                       15     16       within the sample   [quoted string found at line 31 of validation_abstracts.txt]
+Brain 2018 (EEG)                   6        Weill Cornell 19                               19     28       within the sample   [quoted string found at line 26 of validation_abstracts.txt]
+Brain 2011 (fMRI)                  4        Weill Cornell 1                                1      7        within the sample   [quoted string found at line 63 of validation_abstracts.txt]
+Clin Neurophysiol 2011 (EEG)       3        Weill Cornell 2                                2      3        within the sample   [quoted string found at line 59 of validation_abstracts.txt]
+Lancet Neurol 2022 (EEG, acute)    2        Columbia 27                                    27     193      within the sample   [quoted string found at line 319 of PMC9476646.txt]
+rows that do not reconcile: 1
+  component string N=9      on supplement page 3: found
+  component string N=2 in   on supplement page 3: found
+  component string N=24 in  on supplement page 3: found
+  component string N=29     on supplement page 3: found
+  component string N=27     on supplement page 3: found
+  component string N=15     on supplement page 3: found
+  component string N=19     on supplement page 3: found
+Lancet Neurol 2022, "CMD was seen in 27 (14%) patients": line 214. Figure S1 attributes 27 Columbia participants to that study;
+  Table S7 gives 6 positives among all 39 Columbia participants, so at most 6 of those 27 participants are classified positive in the pooled analysis.
+  Whether the two sets of 27 overlap is not reported.
+  27 of 193 = 14.0% of that cohort is in the pooled sample.
+N Engl J Med 2019 (method reference for Columbia and Paris EEG): rate line 21 of validation_abstracts.txt

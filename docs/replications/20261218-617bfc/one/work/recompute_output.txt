@@ -1,0 +1,233 @@
+==============================================================================================================
+A. PARTICIPANT FLOW (Results > Participants p1; Fig. 1 legend)
+==============================================================================================================
+  database total 478 | exclusions {'no CRS-R score': 61, 'no task-based fMRI or EEG data': 43, 'uninterpretable fMRI/EEG': 16, 'CRS-R >7 days from fMRI/EEG': 5} | sum of exclusions 125 (reported 125)
+  included = 478 - 125 = 353 (reported 353)
+  excluded share of database: 26.2%; uninterpretable among those with CRS-R and imaging data (16/(353+16+5)) = 4.3%
+
+==============================================================================================================
+B. TABLE 1 (N = 353): recomputed percentages vs reported
+==============================================================================================================
+  Male                                                       226/353 =  64.0%  score95 58.9-68.9  exact95 58.8-69.0  reported 64% -> OK
+  Female                                                     125/353 =  35.4%  score95 30.6-40.5  exact95 30.4-40.6  reported 35% -> OK
+  Sex missing                                                  2/353 =   0.6%  score95  0.2- 2.0  exact95  0.1- 2.0  reported 1% -> OK
+  CRS-R <28 days after injury                                 90/353 =  25.5%  score95 21.2-30.3  exact95 21.0-30.4  reported 25% -> OK
+  Brain trauma                                               176/353 =  49.9%  score95 44.7-55.0  exact95 44.5-55.2  reported 50% -> OK
+  Cardiac arrest or hypoxia                                   57/353 =  16.1%  score95 12.7-20.3  exact95 12.5-20.4  reported 16% -> OK
+  SAH, IVH, ICH, or stroke                                    65/353 =  18.4%  score95 14.7-22.8  exact95 14.5-22.9  reported 18% -> OK
+  Other                                                       55/353 =  15.6%  score95 12.2-19.7  exact95 12.0-19.8  reported 16% -> OK
+  Coma or vegetative state                                   140/353 =  39.7%  score95 34.7-44.8  exact95 34.5-45.0  reported 40% -> OK
+  Minimally conscious state-minus                            101/353 =  28.6%  score95 24.1-33.5  exact95 24.0-33.6  reported 29% -> OK
+  Minimally conscious state-plus                              77/353 =  21.8%  score95 17.8-26.4  exact95 17.6-26.5  reported 22% -> OK
+  Emerged from MCS                                            35/353 =   9.9%  score95  7.2-13.5  exact95  7.0-13.5  reported 10% -> OK
+  sums: sex 353 | etiology 353 | diagnosis 353
+  Results > Participants p2 / Abstract: fMRI any 215, EEG any 260, both 122, single 231
+  at least one fMRI                                          215/353 =  60.9%  score95 55.7-65.9  exact95 55.6-66.0  reported 61% -> OK
+  at least one EEG                                           260/353 =  73.7%  score95 68.8-78.0  exact95 68.7-78.2  reported 74% -> OK
+  both fMRI and EEG                                          122/353 =  34.6%  score95 29.8-39.7  exact95 29.6-39.8  reported 35% -> OK
+  fMRI only or EEG only                                      231/353 =  65.4%  score95 60.3-70.2  exact95 60.2-70.4  reported 65% -> OK
+  inclusion-exclusion: fMRI-any + EEG-any - both = 353 (should be 353); single = 353 - 122 = 231
+
+==============================================================================================================
+C. TABLE 2 (no observable response to commands, N = 241; responders 60; non-responders 181)
+==============================================================================================================
+  Coma or vegetative state     total 140 =  28 + 112 OK | col% recomputed  58.1  46.7  61.9 | reported (58, 47, 62) OK
+  MCS-minus                    total 101 =  32 +  69 OK | col% recomputed  41.9  53.3  38.1 | reported (42, 53, 38) OK
+  fMRI only                    total  61 =  11 +  50 OK | col% recomputed  25.3  18.3  27.6 | reported (25, 18, 28) OK
+  EEG only                     total 101 =  13 +  88 OK | col% recomputed  41.9  21.7  48.6 | reported (42, 22, 49) OK
+  fMRI and EEG                 total  79 =  36 +  43 OK | col% recomputed  32.8  60.0  23.8 | reported (33, 60, 24) OK
+  Male                         total 146 =  39 + 107 OK | col% recomputed  60.6  65.0  59.1 | reported (61, 65, 59) OK
+  Female                       total  93 =  21 +  72 OK | col% recomputed  38.6  35.0  39.8 | reported (39, 35, 40) OK
+  Sex missing                  total   2 =   0 +   2 OK | col% recomputed   0.8   0.0   1.1 | reported (1, 0, 1) OK
+  CRS-R <28 days               total  72 =  12 +  60 OK | col% recomputed  29.9  20.0  33.1 | reported (30, 20, 33) OK
+  CRS-R >=28 days              total 169 =  48 + 121 OK | col% recomputed  70.1  80.0  66.9 | reported (70, 80, 67) OK
+  Brain trauma                 total 108 =  39 +  69 OK | col% recomputed  44.8  65.0  38.1 | reported (45, 65, 38) OK
+  Cardiac arrest or hypoxia    total  45 =   4 +  41 OK | col% recomputed  18.7   6.7  22.7 | reported (19, 7, 23) OK
+  SAH/IVH/ICH/stroke           total  48 =   9 +  39 OK | col% recomputed  19.9  15.0  21.5 | reported (20, 15, 22) OK
+  Other                        total  40 =   8 +  32 OK | col% recomputed  16.6  13.3  17.7 | reported (17, 13, 18) OK
+  block sums (total col): diagnosis 241, technique 241, sex 241, timing 241, etiology 241 (each should be 241)
+  block sums (responder col): diagnosis 60, technique 60, sex 60, timing 60, etiology 60 (each should be 60)
+  block sums (non-responder col): diagnosis 181, technique 181, sex 181, timing 181, etiology 181 (each should be 181)
+  rows failing a check: 0
+
+==============================================================================================================
+D. TABLE 3 (observable response to commands, N = 112; responders 43; non-responders 69)
+==============================================================================================================
+  MCS-plus                     total  77 =  26 +  51 OK | col% recomputed  68.8  60.5  73.9 | reported (69, 60, 74) OK
+  Emerged from MCS             total  35 =  17 +  18 OK | col% recomputed  31.2  39.5  26.1 | reported (31, 40, 26) OK
+  fMRI only                    total  32 =  10 +  22 OK | col% recomputed  28.6  23.3  31.9 | reported (29, 23, 32) OK
+  EEG only                     total  37 =   8 +  29 OK | col% recomputed  33.0  18.6  42.0 | reported (33, 19, 42) OK
+  fMRI and EEG                 total  43 =  25 +  18 OK | col% recomputed  38.4  58.1  26.1 | reported (38, 58, 26) OK
+  Male                         total  80 =  30 +  50 OK | col% recomputed  71.4  69.8  72.5 | reported (71, 70, 72) OK
+  Female                       total  32 =  13 +  19 OK | col% recomputed  28.6  30.2  27.5 | reported (29, 30, 28) OK
+  CRS-R <28 days               total  18 =  10 +   8 OK | col% recomputed  16.1  23.3  11.6 | reported (16, 23, 12) OK
+  CRS-R >=28 days              total  94 =  33 +  61 OK | col% recomputed  83.9  76.7  88.4 | reported (84, 77, 88) OK
+  Brain trauma                 total  68 =  30 +  38 OK | col% recomputed  60.7  69.8  55.1 | reported (61, 70, 55) OK
+  Cardiac arrest or hypoxia    total  12 =   1 +  11 OK | col% recomputed  10.7   2.3  15.9 | reported (11, 2, 16) OK
+  SAH/IVH/ICH/stroke           total  17 =   9 +   8 OK | col% recomputed  15.2  20.9  11.6 | reported (15, 21, 12) OK
+  Other                        total  15 =   3 +  12 OK | col% recomputed  13.4   7.0  17.4 | reported (13, 7, 17) OK
+  rows failing a check: 0
+  Cross-check Table 2 + Table 3 against Table 1:
+    trauma                   108 +  68 = 176 (Table 1/text: 176) OK
+    cardiac arrest/hypoxia    45 +  12 =  57 (Table 1/text: 57) OK
+    SAH/IVH/ICH/stroke        48 +  17 =  65 (Table 1/text: 65) OK
+    other                     40 +  15 =  55 (Table 1/text: 55) OK
+    male                     146 +  80 = 226 (Table 1/text: 226) OK
+    female                    93 +  32 = 125 (Table 1/text: 125) OK
+    sex missing                2 +   0 =   2 (Table 1/text: 2) OK
+    <28 days                  72 +  18 =  90 (Table 1/text: 90) OK
+    fMRI only                 61 +  32 =  93 
+    EEG only                 101 +  37 = 138 
+    both                      79 +  43 = 122 (Table 1/text: 122) OK
+    fMRI-any = 93 + 122 = 215 (text 215); EEG-any = 138 + 122 = 260 (text 260)
+
+==============================================================================================================
+E. HEADLINE PROPORTIONS (row percentages, i.e. response rate within each group)
+==============================================================================================================
+  No observable response: response on imaging ("CMD")         60/241 =  24.9%  score95 19.9-30.7  exact95 19.6-30.9  reported 25% -> OK
+  Observable response: response on imaging                    43/112 =  38.4%  score95 29.9-47.6  exact95 29.4-48.1  reported 38% -> OK
+  Observable response: NO response on imaging                 69/112 =  61.6%  score95 52.4-70.1  exact95 51.9-70.6  reported 62% -> OK
+  -- by bedside category (4 levels)
+  Coma or vegetative state                                    28/140 =  20.0%  score95 14.2-27.4  exact95 13.7-27.6
+  MCS-minus                                                   32/101 =  31.7%  score95 23.4-41.3  exact95 22.8-41.7
+  MCS-plus                                                    26/77  =  33.8%  score95 24.2-44.9  exact95 23.4-45.4
+  Emerged from MCS                                            17/35  =  48.6%  score95 33.0-64.4  exact95 31.4-66.0
+  All 353 participants: any response on imaging              103/353 =  29.2%  score95 24.7-34.1  exact95 24.5-34.2
+  -- by technique received, no observable response
+  fMRI only                                                   11/61  =  18.0%  score95 10.4-29.5  exact95  9.4-30.0
+  EEG only                                                    13/101 =  12.9%  score95  7.7-20.8  exact95  7.0-21.0
+  fMRI and EEG (either positive)                              36/79  =  45.6%  score95 35.0-56.5  exact95 34.3-57.2
+  single technique (fMRI only or EEG only)                    24/162 =  14.8%  score95 10.2-21.1  exact95  9.7-21.2
+  -- by technique received, observable response
+  fMRI only                                                   10/32  =  31.2%  score95 18.0-48.6  exact95 16.1-50.0
+  EEG only                                                     8/37  =  21.6%  score95 11.4-37.2  exact95  9.8-38.2
+  fMRI and EEG (either positive)                              25/43  =  58.1%  score95 43.3-71.6  exact95 42.1-73.0
+  single technique                                            18/69  =  26.1%  score95 17.2-37.5  exact95 16.3-38.1
+  -- by timing, no observable response
+  CRS-R <28 days after injury                                 12/72  =  16.7%  score95  9.8-26.9  exact95  8.9-27.3
+  CRS-R >=28 days after injury                                48/169 =  28.4%  score95 22.1-35.6  exact95 21.7-35.8
+  -- by timing, observable response
+  CRS-R <28 days after injury                                 10/18  =  55.6%  score95 33.7-75.4  exact95 30.8-78.5
+  CRS-R >=28 days after injury                                33/94  =  35.1%  score95 26.2-45.2  exact95 25.5-45.6
+  -- by etiology, no observable response
+  Brain trauma                                                39/108 =  36.1%  score95 27.7-45.5  exact95 27.1-45.9
+  Cardiac arrest or hypoxia                                    4/45  =   8.9%  score95  3.5-20.7  exact95  2.5-21.2
+  SAH/IVH/ICH/stroke                                           9/48  =  18.8%  score95 10.2-31.9  exact95  8.9-32.6
+  Other                                                        8/40  =  20.0%  score95 10.5-34.8  exact95  9.1-35.6
+  All non-traumatic                                           21/133 =  15.8%  score95 10.6-22.9  exact95 10.0-23.1
+  -- by etiology, observable response
+  Brain trauma                                                30/68  =  44.1%  score95 32.9-55.9  exact95 32.1-56.7
+  Cardiac arrest or hypoxia                                    1/12  =   8.3%  score95  1.5-35.4  exact95  0.2-38.5
+  SAH/IVH/ICH/stroke                                           9/17  =  52.9%  score95 31.0-73.8  exact95 27.8-77.0
+  Other                                                        3/15  =  20.0%  score95  7.0-45.2  exact95  4.3-48.1
+  All non-traumatic                                           13/44  =  29.5%  score95 18.2-44.2  exact95 16.8-45.2
+  -- by sex, no observable response
+  Male                                                        39/146 =  26.7%  score95 20.2-34.4  exact95 19.7-34.7
+  Female                                                      21/93  =  22.6%  score95 15.3-32.1  exact95 14.6-32.4
+
+  Verbal fractions in the Abstract > Conclusions:
+    "one in four" (no observable response)     p = 0.249; |p - 1/4| = 0.001; nearest of 1/2,1/3,1/4,1/5 is 1/4; |p - 2/5| = 0.151; 1/p = 4.02
+    "one in three" (observable response)       p = 0.384; |p - 1/3| = 0.051; nearest of 1/2,1/3,1/4,1/5 is 1/3; |p - 2/5| = 0.016; 1/p = 2.60
+    43/112 = 0.384 lies closer to 2/5 (0.400, distance 0.016) than to 1/3 (0.333, distance 0.051); 1/3 is inside the 95% interval (score interval 29.9-47.6%).
+
+==============================================================================================================
+F. TESTS (computed here; the source reports NO P values and states analyses were univariate and descriptive)
+==============================================================================================================
+  No observable response vs observable response (any imaging response)
+     60/241 (24.9%) vs 43/112 (38.4%): diff -13.5 pp (normal-approx95 -24.0 to -3.0); RR 0.65 (95% 0.47-0.89); OR 0.53; chi2 6.74 p=0.009426; continuity-corrected p=0.0135; exact-test p=0.01178
+  Coma/VS vs MCS-minus (within no observable response)
+     28/140 (20.0%) vs 32/101 (31.7%): diff -11.7 pp (normal-approx95 -22.9 to -0.4); RR 0.63 (95% 0.41-0.98); OR 0.54; chi2 4.28 p=0.03849; continuity-corrected p=0.05503; exact-test p=0.04939
+  MCS-minus vs MCS-plus (adjacent categories differing by bedside command-following)
+     32/101 (31.7%) vs 26/77 (33.8%): diff -2.1 pp (normal-approx95 -16.0 to 11.8); RR 0.94 (95% 0.61-1.43); OR 0.91; chi2 0.09 p=0.7689; continuity-corrected p=0.8947; exact-test p=0.8719
+  MCS-plus vs emerged from MCS
+     26/77 (33.8%) vs 17/35 (48.6%): diff -14.8 pp (normal-approx95 -34.4 to 4.8); RR 0.70 (95% 0.44-1.10); OR 0.54; chi2 2.23 p=0.1354; continuity-corrected p=0.1992; exact-test p=0.148
+  Coma/VS vs MCS-plus
+     28/140 (20.0%) vs 26/77 (33.8%): diff -13.8 pp (normal-approx95 -26.2 to -1.3); RR 0.59 (95% 0.38-0.93); OR 0.49; chi2 5.04 p=0.02482; continuity-corrected p=0.03751; exact-test p=0.03258
+  Both techniques vs single technique (no observable response)
+     36/79 (45.6%) vs 24/162 (14.8%): diff 30.8 pp (normal-approx95 18.5 to 43.0); RR 3.08 (95% 1.98-4.78); OR 4.81; chi2 26.86 p=2.184e-07; continuity-corrected p=5.053e-07; exact-test p=5.152e-07
+  Both techniques vs single technique (observable response)
+     25/43 (58.1%) vs 18/69 (26.1%): diff 32.1 pp (normal-approx95 14.0 to 50.1); RR 2.23 (95% 1.39-3.57); OR 3.94; chi2 11.51 p=0.0006935; continuity-corrected p=0.001411; exact-test p=0.001245
+  fMRI only vs EEG only (no observable response)
+     11/61 (18.0%) vs 13/101 (12.9%): diff 5.2 pp (normal-approx95 -6.5 to 16.8); RR 1.40 (95% 0.67-2.93); OR 1.49; chi2 0.80 p=0.3702; continuity-corrected p=0.5043; exact-test p=0.3723
+  fMRI only vs EEG only (observable response)
+     10/32 (31.2%) vs 8/37 (21.6%): diff 9.6 pp (normal-approx95 -11.2 to 30.5); RR 1.45 (95% 0.65-3.22); OR 1.65; chi2 0.83 p=0.3637; continuity-corrected p=0.5265; exact-test p=0.4179
+  >=28 days vs <28 days (no observable response)
+     48/169 (28.4%) vs 12/72 (16.7%): diff 11.7 pp (normal-approx95 0.8 to 22.7); RR 1.70 (95% 0.96-3.01); OR 1.98; chi2 3.72 p=0.0538; continuity-corrected p=0.07744; exact-test p=0.07267
+  >=28 days vs <28 days (observable response)
+     33/94 (35.1%) vs 10/18 (55.6%): diff -20.4 pp (normal-approx95 -45.4 to 4.5); RR 0.63 (95% 0.38-1.04); OR 0.43; chi2 2.67 p=0.1022; continuity-corrected p=0.1708; exact-test p=0.1183
+  Trauma vs non-trauma (no observable response)
+     39/108 (36.1%) vs 21/133 (15.8%): diff 20.3 pp (normal-approx95 9.3 to 31.3); RR 2.29 (95% 1.44-3.64); OR 3.01; chi2 13.16 p=0.0002854; continuity-corrected p=0.0005044; exact-test p=0.0003247
+  Trauma vs non-trauma (observable response)
+     30/68 (44.1%) vs 13/44 (29.5%): diff 14.6 pp (normal-approx95 -3.3 to 32.5); RR 1.49 (95% 0.88-2.53); OR 1.88; chi2 2.40 p=0.1215; continuity-corrected p=0.1771; exact-test p=0.1639
+  Cardiac arrest/hypoxia vs all other etiologies (no observable response)
+     4/45 (8.9%) vs 56/196 (28.6%): diff -19.7 pp (normal-approx95 -30.1 to -9.2); RR 0.31 (95% 0.12-0.81); OR 0.24; chi2 7.58 p=0.005893; continuity-corrected p=0.01039; exact-test p=0.006653
+  Chi-square test for linear trend in proportions, coma/VS -> MCS-minus -> MCS-plus -> EMCS (scores 0,1,2,3): z = 3.49, two-sided p = 0.0004857
+  4x2 chi-square (heterogeneity): chi2 = 13.17, df = 3, p = 0.004287
+  Etiology (4 levels) x response, no observable response: chi2 = 14.91, df = 3, p = 0.001892
+  Technique (3 levels) x response, no observable response: chi2 = 27.40, df = 2, p = 1.12e-06
+  Technique allocation (fMRI only / EEG only / both) by behavioural group: chi2 = 2.55, df = 2, p = 0.2801
+    stratum fMRI only  no-observable-response 11/61 (18.0%) vs observable 10/32 (31.2%); OR 0.48
+    stratum EEG only   no-observable-response 13/101 (12.9%) vs observable 8/37 (21.6%); OR 0.54
+    stratum both       no-observable-response 36/79 (45.6%) vs observable 25/43 (58.1%); OR 0.60
+  Stratified common OR (no observable vs observable response, stratified by technique received) = 0.55; stratified chi2 (no continuity correction) = 5.24, p = 0.02202
+  crude OR = 0.53
+
+==============================================================================================================
+G. HOW MUCH OF THE HEADLINE RATE DEPENDS ON WHO RECEIVED WHICH TECHNIQUE
+==============================================================================================================
+  Observed no-observable-response rate = weighted mix: (61*0.180 + 101*0.129 + 79*0.456)/241 = 0.249
+  Stratum-specific rates applied to other allocations (arithmetic only; allocation was not random, so these are not causal predictions):
+    if all 241 had the single-technique rate (24/162): 14.8%
+    if all 241 had the both-techniques rate (36/79):    45.6%
+    if allocated like the observable-response group (32/37/43 of 112): 26.9%
+    observable-response group standardised to the no-observable-response allocation (61/101/79 of 241): 36.0% (observed 38.4%)
+  Share of the 60 "CMD" participants who had both techniques: 36/60 = 60%; share of the 181 without: 43/181 = 24%
+  If two tests were independent with the single-test rates, expected either-positive = 1-(1-p_f)(1-p_e):
+    no observable response: 1-(1-0.180)(1-0.129) = 0.286 vs observed both-technique rate 0.456
+    observable response:    1-(1-0.312)(1-0.216) = 0.461 vs observed both-technique rate 0.581
+    binomial test of 36/79 against 0.286: p = 0.00163 (treats 0.286 as fixed; ignores its own sampling error and site differences)
+
+==============================================================================================================
+H. CHANCE RESPONDING: expected positives if NO participant could follow commands (global null)
+==============================================================================================================
+  Assumption: each technique has a per-participant false-positive probability alpha (after all within-technique
+  corrections, tasks and sessions); tests in a participant are independent; "response" = either technique positive.
+  alpha   expected positives among 241 (61 fMRI-only + 101 EEG-only + 79 both)   as %   P(X >= 60) under null
+  0.010      3.2                                                                 1.3%   2.79e-57
+  0.025      8.0                                                                 3.3%   5.2e-35
+  0.050     15.8                                                                 6.6%   1.13e-19
+  0.100     31.2                                                                13.0%   3.07e-07
+  0.150     46.2                                                                19.2%   0.016
+  0.200     60.8                                                                25.2%   0.575
+  0.250     75.1                                                                31.1%   0.988
+  Per-technique alpha that would by itself reproduce the observed counts:
+    single-technique participants: 24/162 = 0.148
+    both-technique participants: solve 1-(1-a)^2 = 36/79 -> a = 0.262
+  If a positive on a technique requires k independent task-level tests each at level 0.05 with "best response" taken (no correction across tasks):
+    k = 1 tasks -> per-technique alpha = 0.050 -> expected positives among 241 = 15.8 (6.6%)
+    k = 2 tasks -> per-technique alpha = 0.098 -> expected positives among 241 = 30.4 (12.6%)
+    k = 3 tasks -> per-technique alpha = 0.143 -> expected positives among 241 = 44.0 (18.3%)
+    k = 4 tasks -> per-technique alpha = 0.185 -> expected positives among 241 = 56.6 (23.5%)
+    k = 6 tasks -> per-technique alpha = 0.265 -> expected positives among 241 = 79.2 (32.9%)
+  NOTE: the number of tasks, sessions and the per-site decision rule are described only in the supplementary appendix, which was not available.
+
+==============================================================================================================
+I. WHAT "TRUE" PREVALENCE WOULD FOLLOW FROM 60/241 UNDER DIFFERENT ASSUMED TEST PROPERTIES (prevalence corrected for assumed test error)
+==============================================================================================================
+  prevalence = (p_obs + sp - 1)/(se + sp - 1); p_obs = 60/241 = 0.249
+  se\sp    1.00    0.95    0.90    0.85    0.80    0.75
+  0.384   0.65    0.60    0.52    0.42    0.27     <0 
+  0.500   0.50    0.44    0.37    0.28    0.16     <0 
+  0.700   0.36    0.31    0.25    0.18    0.10     <0 
+  0.850   0.29    0.25    0.20    0.14    0.08     <0 
+  1.000   0.25    0.21    0.17    0.12    0.06     <0 
+  se = 0.384 is the response rate among participants WITH bedside command-following (43/112); 0.70-1.00 is the range the
+  source gives for healthy participants (Methods > Procedures p2). Specificity was not measured in this study.
+  Ratio of response rates, no-observable / observable = 0.648 (i.e. imaging-positive at about two thirds the rate of people who visibly follow commands)
+
+==============================================================================================================
+J. BEDSIDE CATEGORY x IMAGING RESPONSE: agreement statistics computable from main-text counts
+==============================================================================================================
+  CRS-R observable response (yes/no) vs ANY imaging response, all 353: table [[43,69],[60,181]] -> kappa = 0.138
+    observed agreement = 63.5%
+  (The source reports kappa 0.09-0.15 for CRS-R vs fMRI or EEG separately, Tables S10/S11; those per-technique tables were not available.)
