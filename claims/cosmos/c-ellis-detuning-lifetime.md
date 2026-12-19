@@ -2,10 +2,12 @@
 id: c-ellis-detuning-lifetime
 kind: computed
 question: q-cosmos-origin
-statement: In the closed radiation and cosmological constant model of Ellis and Maartens with aᵢ = 1, raising the radiation density above its tuned value by the fraction δ = 10⁻¹⁰ gives a history that starts at a = 0 and takes cosmic time 18.04 to reach a = 2. Each further factor of 100 in δ adds 3.26.
+statement: In the closed radiation and cosmological constant model of Ellis and Maartens with aᵢ = 1, raising the radiation density above its tuned value by the fraction δ = 10⁻¹⁰ gives a history that starts at a = 0 and takes cosmic time 18.04 to reach a = 2. Each further reduction of δ by a factor of 100 adds 3.26.
 calc: {script: calc/ellis_detuning.py, key: time_delta_1e-10, value: 18.03883, rel_tol: 1.0e-06}
 depends_on: [r-ellis-curvature-formulas]
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
+revisions:
+  - {session: 20261218-617bfc, by: founder, date: 2026-12-19, note: Said that it is a reduction of δ by a factor of 100 that adds 3.26. A fresh reviewer found the earlier wording ambiguous about the direction.}
 checks:
   - type: recomputed
     result: pass
@@ -32,8 +34,8 @@ $$
 | 10⁻¹⁰ | 18.04 |
 | 0 | unlimited |
 
-The script also integrates the Friedmann equation numerically as a check on the algebra. A fresh reviewer obtained the same five numbers by direct numerical integration before this item existed ([report](../../docs/replications/20261218-617bfc/two/report.md), section 4.2).
+The script also integrates numerically in a variable taken from the closed form, for two of the five rows. That tests the algebra and is not an independent integration. A fresh checker integrated three other ways and got the same numbers. A fresh reviewer obtained the same five numbers by direct numerical integration before this item existed ([report](../../docs/replications/20261218-617bfc/two/report.md), section 4.2).
 
-**What it shows.** The unlimited static past belongs to one exactly tuned value. A history with any excess of radiation begins at zero size a finite time ago, and the near-static phase lengthens only with the logarithm of the tuning. The reviewer also found that those detuned histories satisfy the hypothesis of the [amended theorem](r-garcia-saenz-floor.md) and that a deficit gives a third outcome, a contraction from unlimited size followed by a bounce. Those two parts are not recomputed here.
+**What it shows.** The unlimited static past belongs to one exactly tuned value. A history with any excess of radiation begins at zero size a finite time ago, and the near-static phase lengthens only with the logarithm of the tuning. The reviewer also found that those detuned histories satisfy the hypothesis of the [amended theorem](r-garcia-saenz-floor.md) and that a deficit gives a third outcome, a contraction from unlimited size followed by a bounce. Those two parts are not recomputed here. Λ is held at its tuned value and only the expanding branch is followed.
 
 **What it does not show.** This is classical and homogeneous. It does not say which value nature has, whether a quantum treatment allows the tuned state to persist, or what inhomogeneous disturbances do. The scalar-field version of the model is not covered. It gives no observational test.
