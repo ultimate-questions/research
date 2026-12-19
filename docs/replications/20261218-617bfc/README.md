@@ -104,7 +104,7 @@ Of the three topics this is the one where two live explanations fit the same pub
 | 5% of the time per task | about 37 are chance. |
 | 8% of the time per task | all 53 can be chance. |
 
-The article gives no such rate. The first step needs no new data: open the method papers the appendix lists and record what each measured in healthy people at rest or in sham runs and how each handled repeated tests. The decisive step belongs to the six sites: run each unchanged method on recordings in which following the command is impossible, and release the session counts their database already holds. The reviewer reached the same choice [independently](one/addendum.md), section A7.3.
+The article gives no such rate. The first step needs no new data: open the method papers the appendix lists and record what each measured in healthy people at rest or in sham runs. The decisive step belongs to the six sites: run each unchanged method on recordings in which following the command is impossible, and release the session counts their database already holds. The reviewer reached the same choice [independently](one/addendum.md), section A7.3.
 
 **Why not the other two.**
 
