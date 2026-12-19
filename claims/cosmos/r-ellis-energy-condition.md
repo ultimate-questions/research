@@ -8,7 +8,15 @@ evidence:
   locator: 'arXiv:gr-qc/0211082v4, PDF p. 3, first paragraph, last sentence. In the arXiv source file EMERGfin.tex it is lines 254–257.'
   quote: Even though Emergent Universes admit closed trapped surfaces, these do not lead to a singularity, since $K=+1$ and the weak energy condition is violated in the past
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sf6251539d
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: Fresh reviewer opened arXiv:gr-qc/0211082v4 PDF (SHA-256 63b6904d…02cd) and EMERGfin.tex lines 254–257. Quote is a character-for-character substring of the TeX and matches PDF p. 3, first paragraph, last sentence. Same sentence in v2 and v3 and absent from v1. The reviewer also opened the preprint of the cited reference 13 (arXiv:gr-qc/0304039), which speaks of ρ + 3p and does not mention the weak condition. Journal text and publisher errata unreachable.
 ---
 
 [The arXiv PDF, version 4](https://arxiv.org/pdf/gr-qc/0211082v4), SHA-256 `63b6904d124bafdd90a01e8f3d8c27db41fb20c5ad88a84cee41c42c5aee02cd`. The quote keeps the TeX markup of the source file. The sentence cites the paper's reference 13 for support. That reference was not opened here.

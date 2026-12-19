@@ -6,7 +6,15 @@ statement: In the independent ten-image design with the lowest cutoff of size at
 calc: {script: calc/target_stability.py, key: joint_stable, value: 147, rel_tol: 1.0e-06}
 depends_on: [c-target-design, c-target-joint-design]
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: seacc21439
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: Fresh reviewer wrote its own exact integer scan before reading the script. Same failing samples (111–114, 120 and 136–140, 144–146), same first and stable samples (109/17, 121/19, 135/20, 147/22), size 0.036265 and joint power 0.907214 at 147. No failure above 146 in an exact scan to 1000 and a floating scan to 3000. Hoeffding thresholds 527.55 and 596.54 reproduced. The saw-tooth survives other sizes, rates and power goals. The numbers 121 and 147 belong to this convention only.
 ---
 
 Run `python3 calc/target_stability.py`. The [single-site](c-target-design.md) and [two-site](c-target-joint-design.md) calculations each report the first sample that meets a power goal. Exact binomial power is a saw-tooth in the sample size. Each time the chance tail would pass 0.05 the cutoff rises by one hit and power drops. So the first sample that works is followed by samples that do not.

@@ -6,7 +6,15 @@ statement: In the closed radiation and cosmological constant example of Ellis an
 calc: {script: calc/ellis_energy.py, key: hubble_dot, value: 0.25, rel_tol: 1.0e-10}
 depends_on: [r-ellis-curvature-formulas]
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: sf7fcc8d3a
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Fresh reviewer differentiated the scale factor symbolically without assuming an equation of state and checked at 60 digits at eleven times before reading the script. At a² = 2: 4πG(ρ+p) = 1/4, dH/dt = 1/4 and 4πG(ρ+3p) = −9/8, with the second field equation satisfied identically. Signs hold at every finite time by the closed forms 1/a⁴ and (a²−1)/a⁴. Body notes: the script tests three times only and ρ is used for radiation in one place and for all matter in another.'
 ---
 
 Run `python3 calc/ellis_energy.py`. Take the scale factor of [Eq. (10)](r-ellis-curvature-formulas.md) with aᵢ = 1 and write x = exp(√2 t), so that a² = 1 + x. Differentiating gives H² = x²/(2(1 + x)²) and dH/dt = x/(1 + x)². The closed Friedmann equation with Λ = 3/2 then leaves a radiation term (8πG/3)ρ = 1/(2a⁴). It is positive and falls as a⁻⁴, as radiation must. So Eq. (10) does solve the field equations with ordinary radiation.

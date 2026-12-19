@@ -6,7 +6,15 @@ statement: In the closed radiation and cosmological constant model of Ellis and 
 calc: {script: calc/ellis_detuning.py, key: time_delta_1e-10, value: 18.03883, rel_tol: 1.0e-06}
 depends_on: [r-ellis-curvature-formulas]
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s3b0c5d274
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Fresh reviewer derived the constraint and computed the time four ways (closed form at 50 digits, quadrature in a, a second-order equation in a², a double-precision integration) before reading the script. 18.0388296779 at δ = 1e-10 and 5.0154, 8.2698, 11.5261, 14.7825 for the other rows. Gain per factor of 100 tends to 3.2563471. Detuning Λ instead gives the same law. Wording note: the statement does not say that it is a reduction of δ by 100 that adds 3.26.'
 ---
 
 Run `python3 calc/ellis_detuning.py`. With K = +1, radiation and Λ = 3/(2aᵢ²) the Friedmann equation is a²(da/dt)² = C − a² + a⁴/2 in units of aᵢ. The [exact example](r-ellis-curvature-formulas.md) has C = 1/2. Then the right side is a perfect square and the scale factor needs infinite time to come away from a = 1. Take C = (1 + δ)/2 instead. With u = a² the time from a = 0 to a = 2 is

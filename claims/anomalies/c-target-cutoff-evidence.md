@@ -6,7 +6,15 @@ statement: At the lowest passing count of the 135-per-site ten-image design, 20 
 calc: {script: calc/target_stability.py, key: ratio_at_cutoff_135, value: 1.374231, rel_tol: 1.0e-05}
 depends_on: [c-target-design, c-target-joint-design]
 created: {session: 20261218-617bfc, by: founder, date: 2026-12-19}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s65a2d2b47
+    session: 20261218-617bfc
+    by: founder
+    date: '2026-12-19'
+    fresh_context: true
+    note: 'Fresh reviewer computed the ratios as exact rationals before reading the script: 2^365/3^230 = 1.374231287, 2^293/3^184 = 2.579157 and 2^397/3^250 = 1.692757. Observed rates 0.1481, 0.1497 and 0.1560. Threshold rate 0.145244 and leak share one ninth confirmed. Noted that the ratio for the event of passing, as opposed to the exact count, is about 20 to 26, which the statement does not claim.'
 ---
 
 Run `python3 calc/target_stability.py`. For k hits in n trials the ratio of the binomial probability at one fifth to the probability at one tenth is 2ᵏ(8/9)ⁿ⁻ᵏ. It exceeds one only when the observed rate is above about 0.1452. Each extra hit multiplies it by 2.25.
