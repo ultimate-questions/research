@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Could everything be absent? · Ultimate Questions</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f7f5ef;color:#152e34;margin:0;font:16px/1.5 system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:30px 26px}
+header,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header,footer{border-block:1px solid #a9b7b1;padding:11px 0}
+header{border-top:3px solid #12645d;font-size:12px;letter-spacing:.13em;font-weight:700;color:#12645d}
+h1,h2{font:normal clamp(35px,5vw,55px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:32px 0 12px}
+h2{font-size:clamp(25px,4vw,33px);margin:0 0 10px}
+p{max-width:75ch;margin:8px 0 15px}
+.worlds{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0}
+.world{border:1.5px dashed #8d9d96;border-radius:9px;display:grid;align-content:space-between;gap:14px;padding:15px 8px;text-align:center;font:inherit;background:transparent;color:inherit}
+.world b{font-size:15px}.world small{font-weight:600;color:#576769;font-size:13px}
+button{cursor:pointer;font:inherit}button:focus-visible,input:focus-visible{outline:3px solid #ce7625;outline-offset:3px}
+.world[aria-pressed=true],.actual{background:white;border:1.5px solid #176b61;box-shadow:inset 0 3px #176b61}
+.world[aria-pressed=true] small,.actual small{color:#066258}
+.symbols{display:flex;justify-content:center;gap:7px;align-items:center;min-height:54px}
+.symbols span,.tail span{display:grid;place-items:center;background:#106259;width:49px;height:49px;color:white;font:bold 22px Georgia,serif;border-radius:50%}
+.symbols .b{background:#a34328;border-radius:7px}
+.symbols .empty{background:none;color:#586665;font-size:36px;font-weight:400}
+[aria-pressed=false] .symbols{filter:grayscale(1);opacity:.53}
+button.world:hover{border-style:solid;background:#edeee6}
+.result{border-radius:9px;background:#153e40;color:#f9fbf7;padding:25px 28px;display:grid;grid-template-columns:1.25fr 1fr;gap:28px;align-items:center}
+.result p{margin-bottom:0;color:#dbeae4;font-size:15px}
+dl,dd{margin:0}
+dl div{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;font-size:14px}
+dl div+div{border-top:1px solid #406565} dd{color:#ffdda4;font-weight:bold}
+#reset{color:#125d56;background:none;border:none;text-decoration:underline;text-underline-offset:3px;flex-shrink:0;padding:8px 0}
+.row,footer{color:#41595a;font-size:14px}
+section{border-top:1px solid #abbeb6;margin:27px 0;padding-top:24px}
+.tail{display:flex;gap:8px;align-items:center;margin:14px 0}
+.tail span{font:600 15px system-ui;width:38px;height:38px}
+input{accent-color:#12645d;width:min(100%,410px);display:block;min-height:28px;margin:6px 0}
+output{font-weight:600}
+footer{flex-wrap:wrap;margin:26px 0 0;border-bottom:none;font-size:13px}
+a{color:#0a5a54}
+@media(max-width:680px){
+ main{padding:18px 16px}header{font-size:10px;letter-spacing:.08em}
+ .worlds{grid-template-columns:1fr 1fr;gap:9px;margin:15px 0}
+ .world{gap:5px;padding:10px 3px}.symbols span{width:38px;height:38px;font-size:18px}.symbols{min-height:44px}
+ .result{grid-template-columns:auto;gap:8px;padding:20px}dl div{padding:8px 0}
+ .tail{gap:5px}.tail span{width:34px;height:34px}.row{align-items:baseline}}
+</style>
+<main>
+<header><span>ULTIMATE QUESTIONS</span><span>01 &nbsp; / &nbsp; EXISTENCE</span></header>
+<h1>Could everything be absent?</h1>
+<p>Imagine a reality with only two possible occupants, A and B. Both exist in the actual world. Choose which other worlds could have existed. Can you make each occupant optional while keeping every world inhabited?</p>
+<div class="worlds" role="group" aria-label="Possible worlds">
+<div class="world actual"><b>Both</b><div class="symbols" aria-hidden="true"><span>A</span><span class="b">B</span></div><small>Actual · fixed</small></div>
+<button class="world" aria-pressed="true" data-world="1"><b>A alone</b><span class="symbols" aria-hidden="true"><span>A</span></span><small>✓ Possible</small></button>
+<button class="world" aria-pressed="true" data-world="2"><b>B alone</b><span class="symbols" aria-hidden="true"><span class="b">B</span></span><small>✓ Possible</small></button>
+<button class="world" aria-pressed="false" data-world="0"><b>Neither</b><span class="symbols" aria-hidden="true"><span class="empty">∅</span></span><small>+ Include</small></button>
+</div>
+<div class="result" aria-live="polite" aria-atomic="true">
+<div><h2 id="title">Always something, but no fixed occupant</h2><p id="why">A can be missing. B can be missing. They cannot both be missing in any selected world.</p></div>
+<dl>
+<div><dt>Every world inhabited?</dt><dd id="occupied">Yes</dd></div>
+<div><dt>Present in every world</dt><dd id="fixed">Neither</dd></div>
+<div><dt>Can any two worlds combine their omissions?</dt><dd id="combine">No</dd></div>
+</dl>
+</div>
+<div class="row"><span>Combining omissions means allowing a world containing only things the two worlds share, possibly fewer.</span><button id="reset">Reset worlds</button></div>
+<section>
+<h2>What if there are infinitely many candidates?</h2>
+<p>Number the candidates 0, 1, 2, … . World <i>n</i> contains everyone numbered <i>n</i> or higher. Move the starting point to exclude more candidates.</p>
+<label for="start">First occupant of this world &nbsp; <output id="n" for="start">2</output></label>
+<input id="start" type="range" min="0" max="100" value="2">
+<div class="tail" id="series" aria-label="First six occupants"></div>
+<p id="tailNote" aria-live="polite"></p>
+<p>Any two worlds can combine their omissions here. Just take the higher starting point. Even a whole finite list of candidates can be excluded at once. Yet every world still has a first occupant. The slider stops at 100 for display only.</p>
+</section>
+<section>
+<h2>The missing assumption</h2>
+<p>In the finite example, some world always has a minimal inventory. You cannot remove anything from that world without adding something else or leaving the allowed set. In the infinite example, every inventory has a smaller one.</p>
+<p>When omissions can be combined <em>and</em> a minimal inventory exists, it must fit inside every other inventory. Otherwise, combining it with one that lacks an occupant would shrink it further. If no occupant is necessary, that minimal inventory must be empty.</p>
+<p>Which worlds are genuinely possible remains open. These examples test the inference alone.</p>
+</section>
+<footer><span>Model companion · UQ.Occupancy</span><a href="https://github.com/ardalan/ultimate-questions/blob/s/20261220-51291d/formal/UQ/Occupancy.lean">Read the Lean proof ↗</a></footer>
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const choices=[...document.querySelectorAll('[data-world]')];
+const allowed=b=>b.getAttribute('aria-pressed')==='true';
+function draw(){
+ const worlds=[3];
+ for(const b of choices){
+   b.querySelector('small').textContent=allowed(b)?'✓ Possible':'+ Include';
+   if(allowed(b)) worlds.push(Number(b.dataset.world));
+ }
+ const common=worlds.reduce((a,b)=>a&b);
+ const empty=worlds.includes(0);
+ const combines=worlds.every(a=>worlds.every(b=>worlds.some(t=>(a&b&t)===t)));
+ get('occupied').textContent=empty?'No':'Yes';
+ get('fixed').textContent=['Neither','A','B','A and B'][common];
+ get('combine').textContent=combines?'Yes':'No';
+ get('title').textContent=empty?'An empty world is possible':common?'A fixed occupant exists':'Always something, but no fixed occupant';
+ get('why').textContent=empty?'The world with neither A nor B is allowed. Switch it off to see whether the remaining worlds require a particular occupant.':
+ common===3?'Only the actual world is selected. Both A and B are present in every allowed world.':
+ common?'Every selected world contains '+(common===1?'A':'B')+'. Try allowing the world with '+(common===1?'B':'A')+' alone.':
+ 'A can be absent. B can be absent. Their absences occur in different worlds. Adding the empty world would let both be absent together.';
+}
+for(const b of choices)b.onclick=()=>{b.setAttribute('aria-pressed',String(!allowed(b)));draw()};
+get('reset').onclick=()=>{for(const b of choices)b.setAttribute('aria-pressed',String(b.dataset.world!=='0'));draw()};
+function tail(){
+ const n=Number(get('start').value);
+ get('n').value=String(n);
+ get('series').replaceChildren(...Array.from({length:6},(_,i)=>{
+   const s=document.createElement('span');s.textContent=n+i;return s;
+ }), '…');
+ get('tailNote').textContent='World '+n+' leaves out '+n+' candidate'+(n===1?'':'s')+'. World '+(n+1)+' leaves out one more and still contains '+(n+1)+'.';
+}
+get('start').oninput=tail;draw();tail();
+</script>
+</html>
