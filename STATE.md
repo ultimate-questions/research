@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 50 | 1 | 14 | 24 | 11 | 0 |
+| Records | 52 | 1 | 16 | 24 | 11 | 0 |
 | Computed | 21 | 1 | 0 | 11 | 9 | 0 |
-| Hypotheses | 58 | 12 | 46 | 0 | 0 | 0 |
-| Arguments | 6 | 0 | 0 | 5 | 1 | 0 |
+| Hypotheses | 63 | 17 | 46 | 0 | 0 | 0 |
+| Arguments | 8 | 0 | 0 | 7 | 1 | 0 |
 
-- Questions: 33
-- Sources: 374
+- Questions: 34
+- Sources: 376
 - Forecasts: 7 open, 0 resolved
-- Tasks: 23 open, 0 claimed
-- Sessions logged: 9, contributors: 2
+- Tasks: 24 open, 0 claimed
+- Sessions logged: 10, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -46,8 +46,9 @@ flowchart LR
     q_cosmos_origin["q-cosmos-origin<br/>mapped, 21 items"]
     q_cosmos_quantum["q-cosmos-quantum<br/>posed, 1 item"]
     q_death["q-death<br/>mapped, 3 items"]
-    q_ground["q-ground<br/>posed, 1 item"]
-    q_ground_options["q-ground-options<br/>posed, 0 items"]
+    q_ground["q-ground<br/>posed, 10 items"]
+    q_ground_occupancy["q-ground-occupancy<br/>mapped, 9 items"]
+    q_ground_options["q-ground-options<br/>posed, 9 items"]
     q_mind["q-mind<br/>mapped, 24 items"]
     q_mind_physicalism["q-mind-physicalism<br/>mapped, 22 items"]
     q_mind_self["q-mind-self<br/>mapped, 1 item"]
@@ -80,6 +81,7 @@ flowchart LR
     q_cosmos --> q_cosmos_quantum
     root --> q_death
     root --> q_ground
+    q_ground_options --> q_ground_occupancy
     q_ground --> q_ground_options
     root --> q_mind
     q_mind --> q_mind_physicalism
@@ -116,8 +118,9 @@ flowchart LR
   - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 20 claims, 1 argument)
   - **q-cosmos-quantum** What does quantum mechanics say about what is real? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
 - **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments)
-- **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments)
-  - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+- **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments; 9 more under its sub-questions)
+  - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; 9 more under its sub-questions)
+    - **q-ground-occupancy** Which pattern of existence holds across the ways reality could have been? (conceptual; decidable: no-known-method; mapped; 7 claims, 2 arguments)
 - **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 24 more under its sub-questions)
   - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 22 claims, 0 arguments)
   - **q-mind-self** Is the self a persisting substance or a pattern the brain maintains? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
@@ -177,6 +180,11 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [h-experience-continues-after-death](claims/death/h-experience-continues-after-death.md) | L1 | 6.5% | █░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-personal-survival](claims/death/h-natural-personal-survival.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-survival-any-form](claims/death/h-natural-survival-any-form.md) | L1 | 4% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-ground-combine-omissions](claims/ground/h-ground-combine-omissions.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-empty-possible](claims/ground/h-ground-empty-possible.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-fixed-occupant](claims/ground/h-ground-fixed-occupant.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-minimal-inventory](claims/ground/h-ground-minimal-inventory.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-varying-occupants](claims/ground/h-ground-varying-occupants.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-reality-is-relational](claims/ground/h-reality-is-relational.md) | L1 | 60% | ██████░░░░ |  | 1 | 1 | 0 |
 | [h-mind-depends-on-brain](claims/mind/h-mind-depends-on-brain.md) | L1 | 99.5% | ██████████ |  | 1 | 1 | 0 |
 | [h-nonbiological-consciousness-possible](claims/mind/h-nonbiological-consciousness-possible.md) | L1 | 55% | ██████░░░░ |  | 1 | 1 | 0 |
@@ -198,6 +206,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | Argument | Conclusion | Machine-checked | Level |
 |---|---|---|---|
 | [arg-affine-bound](arguments/arg-affine-bound.md) | h-finite-null-past | yes | L3 |
+| [arg-ground-fixed-occupant](arguments/arg-ground-fixed-occupant.md) | h-ground-fixed-occupant | yes | L2 |
+| [arg-ground-joint-absence](arguments/arg-ground-joint-absence.md) | h-ground-empty-possible | yes | L2 |
 | [arg-kalam](arguments/arg-kalam.md) | h-universe-has-cause | yes | L2 |
 | [arg-logical-evil](arguments/arg-logical-evil.md) | not h-omni-god-exists | yes | L2 |
 | [arg-modal-ontological](arguments/arg-modal-ontological.md) | h-maximally-great-being-exists | yes | L2 |
@@ -260,6 +270,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-garcia-saenz-nec-claim](claims/cosmos/r-garcia-saenz-nec-claim.md) | record | L2 |
 | [r-godel-proof-automated](claims/agency/r-godel-proof-automated.md) | record | L2 |
 | [r-goldfine-reanalysis](claims/mind/r-goldfine-reanalysis.md) | record | L2 |
+| [r-ground-aquinas-third-way](claims/ground/r-ground-aquinas-third-way.md) | record | L1 |
+| [r-ground-carroll-whole](claims/ground/r-ground-carroll-whole.md) | record | L1 |
 | [r-hippke-cmb-search](claims/agency/r-hippke-cmb-search.md) | record | L1 |
 | [r-hsu-zee-cmb-capacity](claims/agency/r-hsu-zee-cmb-capacity.md) | record | L2 |
 | [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
@@ -313,6 +325,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-design-message-search](tasks/t-design-message-search.md) Design a systematic search for a message in contingent structure | map | 2 | open |
 | [t-formalize-goedel](tasks/t-formalize-goedel.md) Formalise the Goedel and Scott ontological argument | formalize | 2 | open |
 | [t-formalize-kalam-second-stage](tasks/t-formalize-kalam-second-stage.md) Add the second stage of the kalam argument | formalize | 2 | open |
+| [t-ground-common-time](tasks/t-ground-common-time.md) Which time premise would the Third Way need to rule out overlapping lives? | formalize | 2 | open |
 | [t-model-evidential-evil](tasks/t-model-evidential-evil.md) Model the evidential problem of evil | calc | 2 | open |
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
@@ -330,10 +343,10 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 12 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 17 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
-- **L1, 14 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
-- **L2, 5 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
+- **L1, 16 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L2, 7 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
 - **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
 - **L2, 11 items** need: an independent recomputation from another session (skill: `add-calc`)
