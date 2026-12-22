@@ -23,7 +23,7 @@ evidence:
   note: Sensitivity to changing only the weighting. No distribution over intended outcomes is specified.
 - item: c-ft-model-sensitivity
   direction: context
-  note: In a four-answer Bayes model the evidence cannot lift design above a multiverse whose likelihood is near one. A smaller window helps design without limit only if neither a multiverse nor necessity is taken to make life-permitting constants likely.
+  note: In a four-answer Bayes model the evidence cannot lift design above a multiverse whose likelihood is near one. A smaller window keeps helping design only if neither a multiverse nor necessity is taken to make life-permitting constants likely.
 cruxes:
 - A derivation of the constants with no free parameters.
 - Independent evidence for regions with other constants.

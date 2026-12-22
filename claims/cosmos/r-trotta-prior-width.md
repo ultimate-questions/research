@@ -22,8 +22,16 @@ checks:
     date: '2026-12-22'
     fresh_context: true
     note: 'Subagent with a fresh context opened the arXiv PDF of 0803.4089v1. Section 4.5, p. 17 and section 4.1, p. 12: both quotes verbatim. The second quote is the last sentence of the paragraph beginning ''An important feature is that an alternative model must be specified'', which the locator describes loosely. The text never mentions fine-tuning, as the body says. Retractions and critiques not searched.'
+  - type: source-verified
+    result: pass
+    of: s0d0fb58af
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: Second subagent with a fresh context opened the arXiv PDF of 0803.4089v1, the only version. Section 4.5, p. 17, first sentence and section 4.1, p. 12, last sentence of the paragraph beginning 'An important feature is that an alternative model must be specified' are both verbatim. The paper does not mention fine-tuning. The transfer paragraph in the body is all the ledger's inference, and its closing split of 0.3 and 12.9 orders depends on the order of the two changes. The listing shows no withdrawal; no wider search.
 ---
 
 Section 4.5 goes on: “Often, this is not problematical as prior ranges for the new parameters can (and should) be motivated from the underlying theory”, and it recommends checking whether the outcome is the same “for a broad choice of plausible priors”. The review is about testing cosmological models against data and does not discuss the fine-tuning argument.
 
-**Does it transfer?** In part, and the limits matter. The formal point transfers exactly: a hypothesis that spreads its prior over a range R and fits only inside a window Δ gets a likelihood of order Δ/R ([r-barnes-tuned-likelihood](r-barnes-tuned-likelihood.md)), so its standing falls without limit as R is widened. Trotta's remedy does not transfer to brute fact, which names no underlying theory to set the range. It does transfer to a multiverse theory that derives a distribution of constants. The second quote transfers as a caution to both sides: “not brute fact” and “a mind chose them” predict nothing until a distribution over outcomes is put on the table. [c-ft-brute-measure-span](c-ft-brute-measure-span.md) measures a related effect for one case. There the width of the range accounts for 0.3 orders of magnitude and the choice of coordinates, which is the shape of the prior and not its width, for 12.9.
+**Does it transfer?** In part, and the limits matter. The formal point transfers exactly: a hypothesis that spreads its prior over a range R and fits only inside a window Δ gets a likelihood of order Δ/R ([r-barnes-tuned-likelihood](r-barnes-tuned-likelihood.md)), so its standing falls without limit as R is widened. Trotta's remedy does not transfer to brute fact, which names no underlying theory to set the range. It does transfer to a multiverse theory that derives a distribution of constants. The second quote transfers as a caution to both sides: “not brute fact” and “a mind chose them” predict nothing until a distribution over outcomes is put on the table. [c-ft-brute-measure-span](c-ft-brute-measure-span.md) measures a related effect for one case, where both the width of the range and the choice of coordinates change the result and the two cannot be cleanly separated.

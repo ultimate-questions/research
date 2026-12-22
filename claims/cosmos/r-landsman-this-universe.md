@@ -22,6 +22,14 @@ checks:
     date: '2026-12-22'
     fresh_context: true
     note: Subagent with a fresh context opened the arXiv PDF of 1505.05359v2. Both quotes are verbatim and are consecutive sentences on p. 11. The locator 'first full paragraph' is ambiguous because the page opens with another paragraph; the paragraph begins 'Nonetheless, on closer inspection'. Body correct. Retractions and critiques not searched.
+  - type: source-verified
+    result: pass
+    of: s6b5b49605
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: Second subagent with a fresh context opened the arXiv PDF of 1505.05359v2, the latest version. Both quotes are verbatim consecutive sentences in section 5, p. 11, in the paragraph beginning 'Nonetheless, on closer inspection'. The statement says 'hinges' where the source says 'implicitly hinges'. Body correct, including footnote 34. The listing shows no withdrawal; no wider search.
 ---
 
 The paragraph defends Hacking's charge of an inverse gambler's fallacy and cites White (2000) for it. It names Leslie, Manson and Thrush and Bradley as holding the contrary. Footnote 34 sides with Hartle and Srednicki that the identification is wrong. None of those papers was opened this session.

@@ -17,6 +17,14 @@ checks:
     date: '2026-12-22'
     fresh_context: true
     note: 'Subagent with a fresh context reproduced every number with its own exact-fraction code: 80 cells, counts 78/0/10/13/13/44/5, both ceilings 0.5, swings 0.138275, 0.0005, 0.5, 0.490099 and 0.166667. The statement fails as worded because the comparison depends on choices it does not state: the reference cell d = 1, m = 1, q = f, the reading swings taken at f = 2.37806e-14 and the aim swing from 1 to 0.01. At f = 0.382265 two reading swings fall below the window swing. From the cell m = q = f the window swing is 0.534 to 0.991, and below one in a thousand it reaches 0.231. The body sentence that a smaller window removes nothing more fails wherever m, q or d equals f.'
+  - type: recomputed
+    result: pass
+    of: sfd63340f2
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: 'Second subagent with a fresh context recomputed with its own exact-fraction code before reading the script and found the statement true as worded. Window swings for design: 0.534189 to 0.991355 with m = q = f, 0.000795 to 0.138275 with m or q equal to 1, 0.138275 to 0.178063 downward with d = f. Design above one half in 0 of the 40 cells with m = 1. Counts 78/0/10/13/13/44/5 of 80. Reading swings 0 to 0.990099 for m and for q and 0.157385 to 0.75 for d. The three inputs match the c-stellar claims. Body problems: the prior-needed figures 0.4 and 0.97 hold only as f goes to zero; ''helps design without limit'' needs d not equal to f and is bounded by 1; ''no input dominates in every cell'' is not computed by the script; the Landsman check is an identity and applies only to the 40 cells with d at one half or more.'
 ---
 
 Run `python3 calc/fine_tuning_model.py`. Nothing below is an estimate. Each number is what Bayes' theorem returns for the inputs named beside it.
@@ -43,9 +51,9 @@ Run `python3 calc/fine_tuning_model.py`. Nothing below is an estimate. Each numb
 | At least one of them does | unknown aims (d = f) | 0.14 to 0.18, downward | at most 0.001 |
 | All three share brute fact's likelihood (d = m = q = f) | unknown aims | 0 | 0 |
 
-The window works by removing every answer whose likelihood shrinks with it. If each rival of design shrinks with it, the window is the whole argument and a smaller one helps design without limit. If one rival does not, that rival survives a window of any size, and what is left is a contest between d and that rival's likelihood in which f no longer appears. This is arithmetic. Which row applies is a matter of the three readings and not of physics.
+The window works by removing every answer whose likelihood shrinks with it. If each rival of design shrinks with it and the designer's likelihood does not, the window is the whole argument and a smaller one carries design all the way to certainty. If one rival does not, that rival survives a window of any size, and what is left is a contest between d and that rival's likelihood in which f no longer appears. This is arithmetic. Which row applies is a matter of the three readings and not of physics.
 
-**How far one reading can move it.** Changing the multiverse reading alone moves design by anything from 0 to 0.99, depending on the other inputs. So does changing the reading of necessity. Changing the designer's likelihood from 1 to f moves it by 0.16 to 0.75. No input dominates in every cell.
+**How far one reading can move it.** Changing the multiverse reading alone moves design by anything from 0 to 0.99, depending on the other inputs. So does changing the reading of necessity. Changing the designer's likelihood from 1 to f moves it by 0.16 to 0.75. The effect of each rival's reading depends on the others and can vanish.
 
 **Which conclusions survive.**
 
@@ -61,8 +69,8 @@ The window works by removing every answer whose likelihood shrinks with it. If e
 
 **Two ceilings.** With the some-universe reading (m = 1) design never ends above one half in any cell, however small f is. With d = 1 the multiverse never does. In general the evidence multiplies the odds of design against the multiverse by d/m, which cannot exceed 1/m. Fine-tuning alone cannot lift design over a multiverse whose likelihood is near one. Only the priors or other evidence can. The mirror holds with the letters exchanged.
 
-**A check on one objection.** [Landsman's inequality](r-landsman-design-bound.md) holds in every cell: with d at one half or more, the prior probability of life over all four answers is never below half the prior of design (smallest ratio 0.5, so at least 0.125 here). It bites only if life is improbable over all answers together. The argument's premise is that life is improbable under brute fact alone, and in the model the two differ. This is arithmetic inside the model and not a verdict on the objection's other parts.
+**A check on one objection.** [Landsman's inequality](r-landsman-design-bound.md) holds in each of the 40 cells where d is one half or more, as it must, being an identity: the prior probability of life over all four answers is never below half the prior of design (smallest ratio 0.5, so at least 0.125 here). It bites only if life is improbable over all answers together. The argument's premise is that life is improbable under brute fact alone, and in the model the two differ. This is arithmetic inside the model and not a verdict on the objection's other parts.
 
-**Prior needed.** The script also reports, for each cell, the prior on design at which its posterior is one half when the other three share the rest equally. With d = 1, m = 1 and q = f it is 0.25 as f goes to zero. With d = 1 and m = q = 1 it is 0.4. With d = 0.01, m = 1 and q = f it is 0.97.
+**Prior needed.** The script also reports, for each cell, the prior on design at which its posterior is one half when the other three share the rest equally. As f goes to zero it is 0.25 with d = 1, m = 1 and q = f, 0.4 with d = 1 and m = q = 1, and 0.97 with d = 0.01, m = 1 and q = f. At f = 0.38 the three are 0.37, 0.44 and 0.98.
 
 **What it does not show.** It does not say which reading of m, d or q is right. That is what the four likelihood hypotheses are for. Equal priors are a convention and nobody's view, and every figure above changes with them. The values 1 and f are the ends of each reading and an assessor may sit between them. The model takes the four answers as exclusive and exhaustive, as the ledger declares them, and it uses one piece of evidence. Evidence that separates design from a multiverse, such as [whether a constant is typical of what observers would see](r-martel-lambda-likely.md), is not in it. The likelihood under brute fact [may be undefined](r-landsman-flat-measure.md), in which case the model has nothing to say about that answer.
