@@ -1,0 +1,19 @@
+---
+id: r-landsman-this-universe
+kind: record
+question: q-cosmos-laws
+statement: 'Landsman holds that a multiverse raises the probability of life in some universe, that this bears on the probability of life in this universe only if any universe with the same properties as ours is identified with ours, and that the inference from fine-tuning to a multiverse hinges on that further assumption.'
+evidence:
+  - source: landsman2015
+    locator: 'arXiv:1505.05359v2, section 5, p. 11, first full paragraph, the sentence beginning “Proponents of a Multiverse correctly state”.'
+    quote: 'this is only relevant to the probability of life in this Universe if one identifies any Universe with the same properties as ours with our Universe'
+  - source: landsman2015
+    locator: 'Same paragraph, next sentence.'
+    quote: 'the inference of a Multiverse from the fta implicitly hinges on this additional assumption'
+created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
+checks: []
+---
+
+The paragraph defends Hacking's charge of an inverse gambler's fallacy and cites White (2000) for it. It names Leslie, Manson and Thrush and Bradley as holding the contrary. Footnote 34 sides with Hartle and Srednicki that the identification is wrong. None of those papers was opened this session.
+
+**Why it matters here.** This is the reading on which other regions do not raise the likelihood of life-permitting constants for our own. In the [model](c-ft-readings-outweigh-window.md) it sets the multiverse likelihood equal to the brute-fact one. The rival reading is in [r-barnes-multiverse-likelihood](r-barnes-multiverse-likelihood.md).

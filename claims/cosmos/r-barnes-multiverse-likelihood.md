@@ -1,0 +1,19 @@
+---
+id: r-barnes-multiverse-likelihood
+kind: record
+question: q-cosmos-laws
+statement: 'Barnes computes the likelihood of our constants under a multiverse theory in two pieces: the probability that observers exist at all, which approaches unity as the number of sufficiently varied universes grows, and the fraction of observers who observe our constants, so that the more observers there are who do not observe what we observe, the smaller the likelihood.'
+evidence:
+  - source: barnes2017
+    locator: 'arXiv:1704.01680v1, p. 14, paragraph beginning “So, what is the likelihood that this universe has the observed constants”.'
+    quote: 'So long as observer-permitting universes have non-zero chances and the universes in the multiverse are sufficiently varied, this probability will approach unity as the number of universes increases.'
+  - source: barnes2017
+    locator: 'p. 15, paragraph beginning “In testing a multiverse”.'
+    quote: 'the more observers there are that do not observe what we observe, the smaller the likelihood'
+created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
+checks: []
+---
+
+Barnes treats the evidence as about this universe and still lets a multiverse raise its likelihood, through the fraction of observers who see what we see. He lists two obstacles to carrying the calculation out: observers formed by thermal fluctuation, who would mostly see other things, and the measure problem when the number of observers is infinite.
+
+**Why it matters here.** This is the reading on which the multiverse likelihood of life-permitting constants approaches one. The rival reading is in [r-landsman-this-universe](r-landsman-this-universe.md). The second piece is also the route to a test: the constants should be typical among those that observers see ([r-martel-lambda-likely](r-martel-lambda-likely.md)).

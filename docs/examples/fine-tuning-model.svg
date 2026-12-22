@@ -1,0 +1,61 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 460' width='760' height='460' role='img' aria-label='What decides the fine-tuning argument'>
+<rect width='760' height='460' fill='#ffffff'/>
+<text x='24.0' y='30.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>What decides the fine-tuning argument</text>
+<text x='24.0' y='50.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Posterior share of each answer once life-permitting constants are taken into account.</text>
+<rect x='280' y='70' width='12' height='12' rx='2' fill='#257de0'/>
+<text x='298.0' y='81.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Design</text>
+<rect x='392' y='70' width='12' height='12' rx='2' fill='#f47230'/>
+<text x='410.0' y='81.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Multiverse</text>
+<rect x='504' y='70' width='12' height='12' rx='2' fill='#00b894'/>
+<text x='522.0' y='81.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Necessity</text>
+<rect x='616' y='70' width='12' height='12' rx='2' fill='#f2a600'/>
+<text x='634.0' y='81.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Brute fact</text>
+<text x='24.0' y='112.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Only the size of the window changes</text>
+<rect x='281.0' y='126' width='160.8' height='24' rx='3' fill='#257de0'/>
+<text x='361.4' y='142.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.36</text>
+<rect x='443.8' y='126' width='160.8' height='24' rx='3' fill='#f47230'/>
+<text x='524.2' y='142.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.36</text>
+<rect x='606.6' y='126' width='60.2' height='24' rx='3' fill='#00b894'/>
+<text x='636.7' y='142.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.14</text>
+<rect x='668.8' y='126' width='60.2' height='24' rx='3' fill='#f2a600'/>
+<text x='698.9' y='142.0' font-size='11' fill='#0b0b0b' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.14</text>
+<text x='268.0' y='142.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1 in 2.6 permits life</text>
+<rect x='281.0' y='160' width='222.8' height='24' rx='3' fill='#257de0'/>
+<text x='392.4' y='176.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.50</text>
+<rect x='505.8' y='160' width='222.8' height='24' rx='3' fill='#f47230'/>
+<text x='617.2' y='176.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.50</text>
+<text x='268.0' y='176.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1 in 1,000</text>
+<rect x='281.0' y='194' width='223.0' height='24' rx='3' fill='#257de0'/>
+<text x='392.5' y='210.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.50</text>
+<rect x='506.0' y='194' width='223.0' height='24' rx='3' fill='#f47230'/>
+<text x='617.5' y='210.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.50</text>
+<text x='268.0' y='210.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1 in 10⁶⁰</text>
+<text x='24.0' y='242.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Only one reading changes, window fixed at 1 in 4 × 10¹³</text>
+<rect x='281.0' y='256' width='448.0' height='24' rx='3' fill='#257de0'/>
+<text x='505.0' y='272.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.00</text>
+<text x='268.0' y='272.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Other regions do not count for ours</text>
+<rect x='281.0' y='290' width='148.0' height='24' rx='3' fill='#257de0'/>
+<text x='355.0' y='306.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.33</text>
+<rect x='431.0' y='290' width='148.0' height='24' rx='3' fill='#f47230'/>
+<text x='505.0' y='306.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.33</text>
+<rect x='581.0' y='290' width='148.0' height='24' rx='3' fill='#00b894'/>
+<text x='655.0' y='306.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.33</text>
+<text x='268.0' y='306.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A deeper theory would fix these values</text>
+<rect x='281.0' y='324' width='2.5' height='24' rx='3' fill='#257de0'/>
+<rect x='285.5' y='324' width='443.5' height='24' rx='3' fill='#f47230'/>
+<text x='507.2' y='340.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.99</text>
+<text x='268.0' y='340.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Life is one aim in a hundred</text>
+<rect x='281.0' y='358' width='448.0' height='24' rx='3' fill='#f47230'/>
+<text x='505.0' y='374.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.00</text>
+<text x='268.0' y='374.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A designer's aims are unknown</text>
+<rect x='281.0' y='392' width='110.5' height='24' rx='3' fill='#257de0'/>
+<text x='336.2' y='408.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<rect x='393.5' y='392' width='110.5' height='24' rx='3' fill='#f47230'/>
+<text x='448.8' y='408.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<rect x='506.0' y='392' width='110.5' height='24' rx='3' fill='#00b894'/>
+<text x='561.2' y='408.0' font-size='11' fill='#ffffff' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<rect x='618.5' y='392' width='110.5' height='24' rx='3' fill='#f2a600'/>
+<text x='673.8' y='408.0' font-size='11' fill='#0b0b0b' text-anchor='middle' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<text x='268.0' y='408.0' font-size='12' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>All three objections at once</text>
+<text x='24.0' y='446.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Every bar starts from equal weight on the four answers, as a convention. Each shows what the model returns for those inputs.</text>
+</svg>
