@@ -4,7 +4,7 @@ kind: hypothesis
 question: q-cosmos-laws
 statement: 'The constants could not have been otherwise: a deeper theory fixes them.'
 evidence:
-- item: c-ft-readings-outweigh-window
+- item: c-ft-model-sensitivity
   direction: context
   note: In a four-answer Bayes model necessity gains only if the deeper theory is taken to fix the values we measure.
 cruxes:

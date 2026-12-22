@@ -4,7 +4,7 @@ kind: hypothesis
 question: q-cosmos-laws
 statement: The constants are a brute fact with no further explanation.
 evidence:
-- item: c-ft-readings-outweigh-window
+- item: c-ft-model-sensitivity
   direction: context
   note: In a four-answer Bayes model brute fact loses in nearly every cell of the grid. How much it loses depends on a measure no observation fixes.
 - item: c-ft-brute-measure-span

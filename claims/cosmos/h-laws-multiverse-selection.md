@@ -19,7 +19,7 @@ evidence:
 - item: c-stellar-linear-window
   direction: context
   note: Sensitivity to changing only the weighting. The population of regions and the observer sampling rule remain unspecified.
-- item: c-ft-readings-outweigh-window
+- item: c-ft-model-sensitivity
   direction: context
   note: In a four-answer Bayes model the multiverse gains from fine-tuning only on the reading that the evidence is that some region permits life.
 cruxes:

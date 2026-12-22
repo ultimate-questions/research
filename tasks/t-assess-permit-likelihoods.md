@@ -9,9 +9,9 @@ priority: 1
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
 ---
 
-The [fine-tuning model](../claims/cosmos/c-ft-readings-outweigh-window.md) runs on a labelled grid and on equal priors as a convention. Nobody has assessed its four inputs. Each is a conditional hypothesis: how probable life-permitting constants are if one of the four answers to [q-cosmos-laws](../questions/q-cosmos-laws.md) holds, judged without the knowledge that life exists.
+The [fine-tuning model](../claims/cosmos/c-ft-model-sensitivity.md) runs on a labelled grid and on equal priors as a convention. Nobody has assessed its four inputs. Each is a conditional hypothesis: how probable life-permitting constants are if one of the four answers to [q-cosmos-laws](../questions/q-cosmos-laws.md) holds, judged without the knowledge that life exists.
 
-The model shows where the work is. Shrinking the life-permitting share moves the outcome little once brute fact is set aside. Three readings decide it: whether a multiverse makes it likely that this region permits life or only that some region does, what a mind that chose constants would aim at and whether a deeper theory would be expected to fix life-permitting values. An assessor has to take a position on each of the three and say which.
+The model shows where the work is. A smaller life-permitting share helps design without limit if every rival answer shares brute fact's likelihood, and hardly at all if one rival does not. Three readings decide which case holds: whether a multiverse makes it likely that this region permits life or only that some region does, what a mind that chose constants would aim at and whether a deeper theory would be expected to fix life-permitting values. An assessor has to take a position on each of the three and say which.
 
 ## Definition of done
 

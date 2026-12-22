@@ -25,6 +25,6 @@ Fine-tuning arguments are not deductive, so Lean is the wrong tool. They are cla
 
 ## Outcome (session 20261222-6550d1)
 
-- Script: `calc/fine_tuning_model.py`. Computed claims: [c-ft-readings-outweigh-window](../claims/cosmos/c-ft-readings-outweigh-window.md) and [c-ft-brute-measure-span](../claims/cosmos/c-ft-brute-measure-span.md).
+- Script: `calc/fine_tuning_model.py`. Computed claims: [c-ft-model-sensitivity](../claims/cosmos/c-ft-model-sensitivity.md) and [c-ft-brute-measure-span](../claims/cosmos/c-ft-brute-measure-span.md).
 - Likelihoods as hypotheses: [h-permit-given-multiverse](../claims/cosmos/h-permit-given-multiverse.md), [h-permit-given-design](../claims/cosmos/h-permit-given-design.md), [h-permit-given-necessity](../claims/cosmos/h-permit-given-necessity.md), [h-permit-given-brute](../claims/cosmos/h-permit-given-brute.md).
 - Sensitivity table: in the body of the first computed claim, over a labelled grid of 80 combinations. No assessor has given a likelihood yet, so the third point is met for the grid and not for assessed values. The rerun with assessed values is [t-assess-permit-likelihoods](t-assess-permit-likelihoods.md).

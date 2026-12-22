@@ -18,7 +18,7 @@ created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
 checks: []
 ---
 
-**What is asked.** A likelihood: how probable it is that the constants permit life if the condition holds, judged from physics and mathematics but setting aside that the constants we measure are known to permit it. It is one of the four inputs of the [fine-tuning model](c-ft-readings-outweigh-window.md), which turns priors on the four answers and these four likelihoods into posteriors.
+**What is asked.** A likelihood: how probable it is that the constants permit life if the condition holds, judged from physics and mathematics but setting aside that the constants we measure are known to permit it. It is one of the four inputs of the [fine-tuning model](c-ft-model-sensitivity.md), which turns priors on the four answers and these four likelihoods into posteriors.
 
 **Permit life** means that the constants allow long-lived stars, stable nuclei and chemistry, the conditions the fine-tuning literature treats as needed for life of any kind. It does not mean that life arises.
 

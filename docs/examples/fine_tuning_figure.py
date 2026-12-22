@@ -18,13 +18,18 @@ NAMES = {"design": "Design", "multiverse": "Multiverse", "necessity": "Necessity
 ORDER = ("design", "multiverse", "necessity", "brute")
 FONT = "font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'"
 
-# (group, row label, f label, f, d, m, q)
+# (group heading or None, row label, f, d, m, q)
 ROWS = (
-    ("Only the size of the window changes", "1 in 2.6 permits life", 0.382265, "certain", "some universe", "open"),
+    ("A multiverse makes life-permitting constants certain: the window hardly matters",
+     "1 in 2.6 permits life", 0.382265, "certain", "some universe", "open"),
     (None, "1 in 1,000", 1.0e-3, "certain", "some universe", "open"),
     (None, "1 in 10⁶⁰", 1.0e-60, "certain", "some universe", "open"),
-    ("Only one reading changes, window fixed at 1 in 4 × 10¹³", "Other regions do not count for ours", 2.37806e-14, "certain", "this universe", "open"),
-    (None, "A deeper theory would fix these values", 2.37806e-14, "certain", "some universe", "fixed to permit"),
+    ("No rival makes them likely: the window is the whole argument",
+     "1 in 2.6 permits life", 0.382265, "certain", "this universe", "open"),
+    (None, "1 in 1,000", 1.0e-3, "certain", "this universe", "open"),
+    (None, "1 in 10⁶⁰", 1.0e-60, "certain", "this universe", "open"),
+    ("Other readings, changed from the first case with the window fixed at 1 in 4 × 10¹³",
+     "A deeper theory would fix these values", 2.37806e-14, "certain", "some universe", "fixed to permit"),
     (None, "Life is one aim in a hundred", 2.37806e-14, "one aim in a hundred", "some universe", "open"),
     (None, "A designer's aims are unknown", 2.37806e-14, "same as brute", "some universe", "open"),
     (None, "All three objections at once", 2.37806e-14, "same as brute", "this universe", "open"),
@@ -40,7 +45,7 @@ def main():
     out = json.loads(subprocess.run([sys.executable, "-I", str(ROOT / "calc" / "fine_tuning_model.py")],
                                     capture_output=True, text=True, check=True).stdout)
     table = {(r["f"], r["d"], r["m"], r["q"]): r["posterior"] for r in out["rows"]}
-    width, left, right = 760, 280, 730
+    width, left, right = 800, 290, 770
     body, y = [], 98
     # legend
     lx = left
@@ -51,7 +56,7 @@ def main():
     for group, label, f, d, m, q in ROWS:
         if group:
             y += 14
-            body.append(text(24, y, group, 12, MUTED))
+            body.append(text(24, y, group, 12, INK, weight='600'))
             y += 14
         post = table[(f, d, m, q)]
         x = left
@@ -66,12 +71,12 @@ def main():
         body.append(text(left - 12, y + 16, label, 12, INK, "end"))
         y += 34
     height = y + 34
-    body.append(text(24, height - 14, "Every bar starts from equal weight on the four answers, as a convention. Each shows what the model returns for those inputs.", 11, MUTED))
+    body.append(text(24, height - 14, "Every bar starts from equal weight on the four answers, as a convention. A designer is taken to want life for certain unless a row says otherwise.", 11, MUTED))
     svg = "\n".join([
         f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {width} {height}' width='{width}' height='{height}' "
-        f"role='img' aria-label='What decides the fine-tuning argument'>",
+        f"role='img' aria-label='When the size of the window matters'>",
         f"<rect width='{width}' height='{height}' fill='{SURFACE}'/>",
-        text(24, 30, "What decides the fine-tuning argument", 16, INK, weight="600"),
+        text(24, 30, "When the size of the window matters", 16, INK, weight="600"),
         text(24, 50, "Posterior share of each answer once life-permitting constants are taken into account.", 12, MUTED),
         *body, "</svg>", ""])
     (HERE / "fine-tuning-model.svg").write_text(svg)

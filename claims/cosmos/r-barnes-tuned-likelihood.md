@@ -7,9 +7,11 @@ evidence:
   - source: barnes2017
     locator: 'arXiv:1704.01680v1, section 3.2, p. 9, first paragraph, from “To illustrate in the one-dimensional case” to “will be very small”.'
   - source: barnes2017
-    locator: 'p. 11, paragraph beginning “Thus, we need to worry about the prior probability of our deeper theory”.'
+    locator: 'Section 4, p. 11, paragraph beginning “Thus, we need to worry about the prior probability of our deeper theory”.'
     quote: 'It may have no free parameters, but if it is but one member of a large set of similar theories, the prior probability may still be small.'
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
+revisions:
+  - {session: 20261222-6550d1, by: founder, date: 2026-12-22, note: 'Locator only: the section number was added to the second locator, as the first checker proposed.'}
 checks:
   - type: source-verified
     result: pass
@@ -25,4 +27,4 @@ The first passage is the Bayesian form of “fine-tuned”: the small number is 
 
 The text is a conference chapter by a physicist who has argued in print that the universe is fine-tuned for life. It sets out a method and reports no new measurement.
 
-**Why it matters here.** The first passage gives the brute-fact likelihood its form. The second is the reading on which necessity gains nothing over brute fact: the small factor moves from the likelihood into the prior. Both are inputs of the [model](c-ft-readings-outweigh-window.md).
+**Why it matters here.** The first passage gives the brute-fact likelihood its form. The second is the reading on which necessity gains nothing over brute fact: the small factor moves from the likelihood into the prior. Both are inputs of the [model](c-ft-model-sensitivity.md).

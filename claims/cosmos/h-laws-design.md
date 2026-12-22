@@ -21,9 +21,9 @@ evidence:
 - item: c-stellar-linear-window
   direction: context
   note: Sensitivity to changing only the weighting. No distribution over intended outcomes is specified.
-- item: c-ft-readings-outweigh-window
+- item: c-ft-model-sensitivity
   direction: context
-  note: In a four-answer Bayes model the evidence cannot lift design above a multiverse whose likelihood is near one. The reading of the likelihoods decides the outcome and the size of the window does not.
+  note: In a four-answer Bayes model the evidence cannot lift design above a multiverse whose likelihood is near one. A smaller window helps design without limit only if neither a multiverse nor necessity is taken to make life-permitting constants likely.
 cruxes:
 - A derivation of the constants with no free parameters.
 - Independent evidence for regions with other constants.

@@ -103,11 +103,32 @@ for f_name, f in F_GRID:
                              "prior_needed_multiverse": round(prior_needed(likes, "multiverse"), 6)})
 
 
-def design_at(f, d=1.0, m=1.0, q=None):
+def design(f, d, m, q):
     return cell(f, d, m, q)[1]["design"]
 
 
-f_small, f_large, f_lin = 1.0e-60, 0.382265, 2.37806e-14
+def spread(values):
+    values = list(values)
+    return [round(min(values), 6), round(max(values), 6)]
+
+
+F_HI, F_MID, F_LO = F_GRID[0][1], 1.0e-3, F_GRID[-1][1]
+D_SET = [d for _, d in D_GRID if d is not None]   # designer's likelihood not tied to the window
+READINGS = [(m, q) for _, m in M_GRID for _, q in Q_GRID]
+FIXED_RIVAL = [(m, q) for m, q in READINGS if m is not None or q is not None]
+
+# How far the posterior for design moves when the window shrinks from the largest f on the
+# grid to the smallest, as [smallest, largest] change over the cells named.
+window_fixed_rival = spread(abs(design(F_LO, d, m, q) - design(F_HI, d, m, q)) for d in D_SET for m, q in FIXED_RIVAL)
+window_no_fixed_rival = spread(abs(design(F_LO, d, None, None) - design(F_HI, d, None, None)) for d in D_SET)
+window_designer_unknown = spread(abs(design(F_LO, None, m, q) - design(F_HI, None, m, q)) for m, q in FIXED_RIVAL)
+below_fixed_rival = spread(abs(design(F_LO, d, m, q) - design(F_MID, d, m, q)) for _, d in D_GRID for m, q in FIXED_RIVAL)
+below_no_fixed_rival = spread(abs(design(F_LO, d, None, None) - design(F_MID, d, None, None)) for d in D_SET)
+# How far it moves when one reading changes, over every setting of the other inputs.
+reading_multiverse = spread(abs(design(f, d, 1.0, q) - design(f, d, None, q)) for _, f in F_GRID for _, d in D_GRID for _, q in Q_GRID)
+reading_necessity = spread(abs(design(f, d, m, 1.0) - design(f, d, m, None)) for _, f in F_GRID for _, d in D_GRID for _, m in M_GRID)
+reading_designer = spread(abs(design(f, 1.0, m, q) - design(f, None, m, q)) for _, f in F_GRID for m, q in READINGS)
+
 out = {
     "cells": counts["cells"],
     "cells_design_above_half": counts["design_above_half"],
@@ -117,13 +138,15 @@ out = {
     "cells_none_above_half": counts["none_above_half"],
     "cells_brute_gains": counts["brute_gains"],
     "cells_posterior_equals_prior": counts["posterior_equals_prior"],
-    # how far design's posterior moves when one input changes and the rest stay at
-    # d certain, m some universe, q open
-    "design_swing_size_of_window": round(design_at(f_small) - design_at(f_large), 6),
-    "design_swing_window_below_one_in_thousand": round(design_at(f_small) - design_at(1.0e-3), 6),
-    "design_swing_multiverse_reading": round(design_at(f_lin, m=None) - design_at(f_lin), 6),
-    "design_swing_necessity_reading": round(design_at(f_lin) - design_at(f_lin, q=1.0), 6),
-    "design_swing_designer_aim": round(design_at(f_lin) - design_at(f_lin, d=0.01), 6),
+    "window_swing_fixed_rival": window_fixed_rival,
+    "window_swing_fixed_rival_max": window_fixed_rival[1],
+    "window_swing_no_fixed_rival": window_no_fixed_rival,
+    "window_swing_designer_unknown": window_designer_unknown,
+    "window_swing_below_thousandth_fixed_rival": below_fixed_rival,
+    "window_swing_below_thousandth_no_fixed_rival": below_no_fixed_rival,
+    "reading_swing_multiverse": reading_multiverse,
+    "reading_swing_necessity": reading_necessity,
+    "reading_swing_designer": reading_designer,
     "design_max_with_some_universe": round(design_max_some, 6),
     "multiverse_max_with_design_certain": round(max(
         cell(f, 1.0, m, q)[1]["multiverse"] for _, f in F_GRID for _, m in M_GRID for _, q in Q_GRID), 6),
@@ -131,8 +154,11 @@ out = {
     "bayes_factor_design_brute_min": round(1.0 / max(LEDGER_F), 4),
     "bayes_factor_design_brute_max": float("%.5g" % (1.0 / min(LEDGER_F))),
     "bayes_factor_span_orders": round(log10(max(LEDGER_F) / min(LEDGER_F)), 4),
+    "bayes_factor_orders_from_range": round(log10(LEDGER_F[0] / LEDGER_F[1]), 4),
+    "bayes_factor_orders_from_coordinates": round(log10(LEDGER_F[1] / LEDGER_F[2]), 4),
     # r-landsman-design-bound: with d at least one half, P(E) is at least half the prior of design
     "min_life_prior_over_design_prior": round(min_life_over_design_prior, 6),
+    "min_life_prior_design_even_or_more": round(min_life_over_design_prior * PRIORS["design"], 6),
     "regions_for_half": {name + " " + ("%.6g" % f): float("%.4g" % regions_for_half(f)) for name, f in F_GRID},
     "rows": rows,
 }
