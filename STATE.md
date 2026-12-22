@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 52 | 1 | 16 | 24 | 11 | 0 |
+| Records | 55 | 1 | 19 | 24 | 11 | 0 |
 | Computed | 21 | 1 | 0 | 11 | 9 | 0 |
-| Hypotheses | 63 | 17 | 46 | 0 | 0 | 0 |
+| Hypotheses | 65 | 19 | 46 | 0 | 0 | 0 |
 | Arguments | 8 | 0 | 0 | 7 | 1 | 0 |
 
-- Questions: 34
-- Sources: 376
+- Questions: 43
+- Sources: 379
 - Forecasts: 7 open, 0 resolved
-- Tasks: 24 open, 0 claimed
-- Sessions logged: 10, contributors: 2
+- Tasks: 32 open, 0 claimed
+- Sessions logged: 11, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -24,10 +24,19 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 ```mermaid
 flowchart LR
     root(["ultimate questions"])
-    q_access["q-access<br/>posed, 6 items"]
+    q_access["q-access<br/>posed, 11 items"]
+    q_access_ascent["q-access-ascent<br/>posed, 0 items"]
+    q_access_eckankar["q-access-eckankar<br/>posed, 3 items"]
+    q_access_inner_sound["q-access-inner-sound<br/>posed, 0 items"]
     q_access_limits["q-access-limits<br/>posed, 0 items"]
     q_access_methods["q-access-methods<br/>posed, 0 items"]
+    q_access_modern_meditation["q-access-modern-meditation<br/>posed, 0 items"]
+    q_access_mysticism["q-access-mysticism<br/>posed, 5 items"]
+    q_access_self_language["q-access-self-language<br/>posed, 0 items"]
+    q_access_soul_travel["q-access-soul-travel<br/>posed, 1 item"]
+    q_access_sufi["q-access-sufi<br/>posed, 0 items"]
     q_access_validation["q-access-validation<br/>mapped, 6 items"]
+    q_access_visions["q-access-visions<br/>posed, 0 items"]
     q_agency["q-agency<br/>mapped, 26 items"]
     q_agency_creator["q-agency-creator<br/>mapped, 17 items"]
     q_agency_message["q-agency-message<br/>mapped, 8 items"]
@@ -59,9 +68,18 @@ flowchart LR
     q_purpose_optimal["q-purpose-optimal<br/>posed, 5 items"]
     q_purpose_why["q-purpose-why<br/>mapped, 8 items"]
     root --> q_access
+    q_access_mysticism --> q_access_ascent
+    q_access_mysticism --> q_access_eckankar
+    q_access_mysticism --> q_access_inner_sound
     q_access --> q_access_limits
     q_access --> q_access_methods
+    q_access_mysticism --> q_access_modern_meditation
+    q_access --> q_access_mysticism
+    q_access_mysticism --> q_access_self_language
+    q_access_mysticism --> q_access_soul_travel
+    q_access_mysticism --> q_access_sufi
     q_access --> q_access_validation
+    q_access_mysticism --> q_access_visions
     root --> q_agency
     q_agency --> q_agency_creator
     q_agency --> q_agency_message
@@ -96,7 +114,16 @@ flowchart LR
 
 ## Questions
 
-- **q-access** By which methods can these questions be answered and where are the limits of knowledge? (conceptual; decidable: in-principle; posed; 6 more under its sub-questions)
+- **q-access** By which methods can these questions be answered and where are the limits of knowledge? (conceptual; decidable: in-principle; posed; 11 more under its sub-questions)
+  - **q-access-mysticism** Which features of mystical experience recur across traditions after accounting for how reports travel? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments; 4 more under its sub-questions)
+    - **q-access-ascent** What warrant does each selected author offer for knowledge beyond ordinary perception? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-eckankar** Does a dated source connect Paul Twitchell’s account of divine sound to Kirpal Singh’s teaching? (empirical; decidable: in-principle; posed; 3 claims, 0 arguments)
+    - **q-access-inner-sound** Do the three teaching texts use sound to describe the same kind of event? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-modern-meditation** Which current meditation teachings specify an experience a reader could distinguish from ordinary relaxation? (mixed; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-self-language** Which descriptions of selfhood actually report a loss of the boundary between observer and observed? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-soul-travel** Which Eckankar accounts of Soul Travel make a checkable claim about a distant event? (empirical; decidable: in-principle; posed; 1 claim, 0 arguments)
+    - **q-access-sufi** When does a Sufi passage warrant attributing a first-person experience to its author? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-visions** Does the language of vision in the selected Christian and Jewish texts describe sensory perception? (conceptual; decidable: in-principle; posed; nothing recorded yet)
   - **q-access-validation** How can any answer to these questions be validated? (conceptual; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-access-limits** Which of these questions are closed to any observer inside the universe? (mixed; decidable: in-principle; posed; nothing recorded yet)
   - **q-access-methods** Which methods of inquiry have a track record on questions like these? (empirical; decidable: now; posed; nothing recorded yet)
@@ -139,6 +166,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 |---|---|---|---|---|---|---|---|
 | [h-calibration-transfers](claims/access/h-calibration-transfers.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-coherence-improves-accuracy](claims/access/h-coherence-improves-accuracy.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-eckankar-transmission](claims/access/h-eckankar-transmission.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-mystic-shared-description](claims/access/h-mystic-shared-description.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-creator-or-designer](claims/agency/h-creator-or-designer.md) | L1 | 20% | ██░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-greatness-entails-necessity](claims/agency/h-greatness-entails-necessity.md) | L1 | 95% | ██████████ |  | 1 | 1 | 0 |
 | [h-maximally-great-being-exists](claims/agency/h-maximally-great-being-exists.md) | L1 | 3% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
@@ -261,6 +290,9 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L1 |
 | [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L3 |
+| [r-eckankar-compilation](claims/access/r-eckankar-compilation.md) | record | L1 |
+| [r-eckankar-sant-mat](claims/access/r-eckankar-sant-mat.md) | record | L1 |
+| [r-eckankar-soul-travel](claims/access/r-eckankar-soul-travel.md) | record | L1 |
 | [r-egan-entropy](claims/cosmos/r-egan-entropy.md) | record | L2 |
 | [r-ellis-curvature-formulas](claims/cosmos/r-ellis-curvature-formulas.md) | record | L2 |
 | [r-ellis-energy-condition](claims/cosmos/r-ellis-energy-condition.md) | record | L2 |
@@ -315,6 +347,14 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
 | [t-model-fine-tuning](tasks/t-model-fine-tuning.md) Write the fine-tuning argument as an explicit probabilistic model | calc | 1 | open |
+| [t-mystic-ascent](tasks/t-mystic-ascent.md) Compare the Book of Ardā Wīrāz with Plotinus or Suhrawardī on knowledge | map | 1 | open |
+| [t-mystic-eckankar](tasks/t-mystic-eckankar.md) Trace one proposed link between Eckankar and Sant Mat | map | 1 | open |
+| [t-mystic-inner-sound](tasks/t-mystic-inner-sound.md) Compare HU, Shabd and inner listening in three contemporary teachings | map | 1 | open |
+| [t-mystic-modern-meditation](tasks/t-mystic-modern-meditation.md) Compare Sahaja Yoga and Transcendental Meditation against a relaxation account | map | 1 | open |
+| [t-mystic-self-language](tasks/t-mystic-self-language.md) Contrast Śaṅkara and early Buddhism, then try a Zen or Daoist passage | map | 1 | open |
+| [t-mystic-soul-travel](tasks/t-mystic-soul-travel.md) Separate changes of awareness from distant-event claims in Eckankar testimonies | map | 1 | open |
+| [t-mystic-sufi](tasks/t-mystic-sufi.md) Check who speaks in Rumi and Ibn ʿArabī before comparing their experiences | map | 1 | open |
+| [t-mystic-visions](tasks/t-mystic-visions.md) Read Teresa of Ávila and a Zohar passage for different senses of seeing | map | 1 | open |
 | [t-open-unreachable-sources](tasks/t-open-unreachable-sources.md) Open the two sources the seed session could not reach | verify | 1 | open |
 | [t-pose-ground-options](tasks/t-pose-ground-options.md) Turn "why is there something" into a partition of options | pose | 1 | open |
 | [t-survey-optimality](tasks/t-survey-optimality.md) Map what has been computed about what the universe is optimal for | map | 1 | open |
@@ -343,9 +383,9 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 17 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 19 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
-- **L1, 16 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L1, 19 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 7 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
 - **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
