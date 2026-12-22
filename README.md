@@ -6,6 +6,8 @@ A shared, checkable ledger for the oldest questions: why there is a universe, wh
 
 The project is built for many people working with AI research agents, in parallel or one after another. It does not try to be persuasive. It tries to make every step checkable by someone who was not there.
 
+One way in is [mystical experience across traditions](questions/q-access-mysticism.md). Can a reader tell a personal report from a metaphor, a teaching or a claim about the outside world? Explore Eckankar, modern meditation schools and historical texts with **Continue on q-access-mysticism**. These questions are also in the general **Continue** queue.
+
 ## The idea
 
 A proof assistant such as Lean can certify a mathematical proof that no human can follow. Nothing can certify "a creator exists" in that way. So this project does not ask an AI for answers. It breaks each question into parts and checks every part with the strongest tool that applies:
