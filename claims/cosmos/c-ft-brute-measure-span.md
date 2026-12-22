@@ -6,7 +6,15 @@ statement: For the one stellar window in the ledger, the Bayes factor of design 
 calc: {script: calc/fine_tuning_model.py, key: bayes_factor_span_orders, value: 13.2061, rel_tol: 1.0e-04}
 depends_on: [r-adams-stellar-window]
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s96842d349
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: 'Subagent with a fresh context recomputed from the three ledger areas with its own exact-fraction code before reading the script: 1/f = 2.616, 5.104 and 4.2051e13, span 13.2061 orders, regions needed 1.439, 3.179 and 2.915e13. The inputs match the three c-stellar claims. Body problems: range contributes 0.29 orders and coordinates 12.9, so the spread is not mainly prior width; ''displayed square'' is wrong for the clipped inner range; depends_on omits the three c-stellar claims whose values are copied.'
 ---
 
 Run `python3 calc/fine_tuning_model.py`. The Bayes factor of design against brute fact is d/f. With d = 1 it is 1/f, and f is the share of the displayed square that lies below the standard-burning curve of [Adams's Figure 5](r-adams-stellar-window.md):

@@ -6,7 +6,15 @@ statement: 'In a four-answer Bayes model that starts from equal weight on the an
 calc: {script: calc/fine_tuning_model.py, key: design_swing_multiverse_reading, value: 0.5, rel_tol: 1.0e-05}
 depends_on: [r-adams-stellar-window, r-barnes-tuned-likelihood, r-barnes-multiverse-likelihood, r-landsman-this-universe, r-landsman-design-bound]
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
-checks: []
+checks:
+  - type: recomputed
+    result: fail
+    of: sd48278857
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: 'Subagent with a fresh context reproduced every number with its own exact-fraction code: 80 cells, counts 78/0/10/13/13/44/5, both ceilings 0.5, swings 0.138275, 0.0005, 0.5, 0.490099 and 0.166667. The statement fails as worded because the comparison depends on choices it does not state: the reference cell d = 1, m = 1, q = f, the reading swings taken at f = 2.37806e-14 and the aim swing from 1 to 0.01. At f = 0.382265 two reading swings fall below the window swing. From the cell m = q = f the window swing is 0.534 to 0.991, and below one in a thousand it reaches 0.231. The body sentence that a smaller window removes nothing more fails wherever m, q or d equals f.'
 ---
 
 Run `python3 calc/fine_tuning_model.py`. Nothing below is an estimate. Each number is what Bayes' theorem returns for the inputs named beside it.

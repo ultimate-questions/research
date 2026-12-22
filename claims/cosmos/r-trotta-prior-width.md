@@ -11,7 +11,15 @@ evidence:
     locator: 'Section 4.1, p. 12, paragraph that begins on that page with the discovery of Uranus.'
     quote: 'The alternative “Newton theory is false” is not useful in Bayesian model comparison, and we are forced to put on the table a more specific model than that before we can assess how much the new observation changes our relative degree of belief between an alternative theory and Newtonian gravity.'
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s59f78987e
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: 'Subagent with a fresh context opened the arXiv PDF of 0803.4089v1. Section 4.5, p. 17 and section 4.1, p. 12: both quotes verbatim. The second quote is the last sentence of the paragraph beginning ''An important feature is that an alternative model must be specified'', which the locator describes loosely. The text never mentions fine-tuning, as the body says. Retractions and critiques not searched.'
 ---
 
 Section 4.5 goes on: “Often, this is not problematical as prior ranges for the new parameters can (and should) be motivated from the underlying theory”, and it recommends checking whether the outcome is the same “for a broad choice of plausible priors”. The review is about testing cosmological models against data and does not discuss the fine-tuning argument.

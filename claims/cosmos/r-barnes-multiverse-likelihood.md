@@ -11,7 +11,15 @@ evidence:
     locator: 'p. 15, paragraph beginning “In testing a multiverse”.'
     quote: 'the more observers there are that do not observe what we observe, the smaller the likelihood'
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
-checks: []
+checks:
+  - type: source-verified
+    result: fail
+    of: s0b56562bc
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: 'Subagent with a fresh context opened the arXiv PDF of 1704.01680v1. Both quotes are verbatim (pp. 14 and 15) but the locators are incomplete: the second piece, ''the fraction of observers (or observer moments) that observe our particular set of constants'', is in a paragraph on p. 14 beginning ''With an actual population of universes'' that neither locator names. ''Computes'' should be ''sets out how to calculate'' and the statement drops the condition ''So long as observer-permitting universes have non-zero chances''. The body''s sentence that the multiverse likelihood approaches one goes beyond Barnes, who says it of the first piece only.'
 ---
 
 Barnes treats the evidence as about this universe and still lets a multiverse raise its likelihood, through the fraction of observers who see what we see. He lists two obstacles to carrying the calculation out: observers formed by thermal fluctuation, who would mostly see other things, and the measure problem when the number of observers is infinite.

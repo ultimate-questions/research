@@ -10,7 +10,15 @@ evidence:
     locator: 'p. 11, paragraph beginning “Thus, we need to worry about the prior probability of our deeper theory”.'
     quote: 'It may have no free parameters, but if it is but one member of a large set of similar theories, the prior probability may still be small.'
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s20ae09b31
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: Subagent with a fresh context opened the arXiv PDF of 1704.01680v1. Section 3.2, p. 9 gives p(U|LB) of order delta-alpha over R-alpha. The p. 11 quote is verbatim; the checker would add the section number to that locator. Body supported. Retractions and critiques not searched.
 ---
 
 The first passage is the Bayesian form of “fine-tuned”: the small number is window over range, and it depends on the range the prior is given. Barnes adds that the prior is normalised over the parameter and the likelihood is not. The second passage continues: “this may merely indicate that we must look for fine-tuning at the next level deeper”.

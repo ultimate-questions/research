@@ -11,7 +11,15 @@ evidence:
     locator: 'Same footnote, next sentence.'
     quote: 'Even if there were such a measure, any finite interval, however large or small, would have measure zero'
 created: {session: 20261222-6550d1, by: founder, date: 2026-12-22}
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sad30e225e
+    session: 20261222-6550d1
+    by: founder
+    date: '2026-12-22'
+    fresh_context: true
+    note: 'Subagent with a fresh context opened the arXiv PDF of 1505.05359v2. Footnote 23, p. 7: both quotes verbatim. The quotes in the body are verbatim. Retractions and critiques not searched.'
 ---
 
 The sentence that carries the footnote cites McGrew et al. (2001), Colyvan et al. (2005) and Koperski (2005) for the claim that probabilistic reasoning over an unbounded range “turns out to be impossible”. None of the three was opened. The main text adds that with a large finite set of values “even the assumption that each values is equally likely seems totally arbitrary” and then continues “for the sake of argument”.
