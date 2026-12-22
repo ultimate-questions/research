@@ -7,7 +7,9 @@ targets:
 - h-laws-design
 - h-laws-multiverse-selection
 skill: add-calc
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: '2026-12-22'
 priority: 1
 created:
   session: 20261217-seed
