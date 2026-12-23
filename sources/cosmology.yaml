@@ -195,3 +195,23 @@ pons2000:
   url: https://arxiv.org/abs/nucl-th/0003008
   doi: 10.1103/PhysRevC.62.035803
   note: Opened as the arXiv listing and the PDF of version 2, 44 pages. The five authors are those of the listing. The journal reference and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+knorren1995:
+  cite: 'Knorren R, Prakash M, Ellis PJ (1995). Strangeness in hadronic stellar matter. Phys Rev C 52:3470.'
+  url: https://arxiv.org/abs/nucl-th/9506016
+  doi: 10.1103/PhysRevC.52.3470
+  note: Opened as the arXiv listing and the PDF of version 1, 43 pages. The three authors are those of the listing. The journal reference (Phys.Rev.C52:3470-3482,1995) and the DOI are taken from the listing. The listing's comment says 36 pages and figures by fax or mail from the authors, and the PDF has the figure captions without the plots. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+weissenborn2012:
+  cite: 'Weissenborn S, Chatterjee D, Schaffner-Bielich J (2012). Hyperons and massive neutron stars, the role of hyperon potentials. Nucl Phys A 881:62-77.'
+  url: https://arxiv.org/abs/1111.6049
+  doi: 10.1016/j.nuclphysa.2012.02.012
+  note: Opened as the arXiv listing and the PDF of version 3, 25 pages. The three authors are those of the listing. The journal reference (Nuclear Physics A 881 (2012) 62-77) and the DOI are taken from the listing. The title has a colon where the citation has a comma. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+gal2016:
+  cite: 'Gal A, Hungerford EV, Millener DJ (2016). Strangeness in nuclear physics. Rev Mod Phys 88:035004.'
+  url: https://arxiv.org/abs/1605.00557
+  doi: 10.1103/RevModPhys.88.035004
+  note: Opened as the arXiv listing and the PDF of version 2, 65 pages. The three authors are those of the listing. The journal reference is taken from the comment field of the listing and the DOI from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+cieply2011:
+  cite: 'Cieply A, Friedman E, Gal A, Gazda D, Mares J (2011). Chirally motivated K- nuclear potentials. Phys Lett B 702:402-407.'
+  url: https://arxiv.org/abs/1102.4515
+  doi: 10.1016/j.physletb.2011.07.040
+  note: Opened as the arXiv listing and the PDF of version 4, 15 pages. The five authors are those of the listing, written here without the accents on two of the names. The journal reference (Phys. Lett. B 702 (2011) 402-407) and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
