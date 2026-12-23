@@ -1,0 +1,124 @@
+1. Checksums of the primary file
+   whole OAI response: bytes 103985 sha256 959ee7d999ddf65555948fc25293d326164568496d86461073177f1d28dc46a4
+   <article> element only (excludes the OAI envelope, whose responseDate changes on every request): bytes 103230 sha256 3969c860bcbcb1022ac643ac3c6018b90b3e61190f5024d2794fdbe74ae507a1
+   OAI responseDate: [b'2026-12-18T23:13:54Z']
+
+2. Term counts in the article body (Introduction to end of Discussion; case-insensitive substring counts)
+   'died'                 0
+   'death'                0
+   'dead'                 0
+   'mortality'            0
+   'prognos'              0
+   'follow-up'            0
+   'followed up'          0
+   'outcome'              2
+   'sedat'                0
+   'anesth'               0
+   'anaesth'              0
+   'aphasi'               0
+   'permutation'          0
+   'threshold'            0
+   'P value'              0
+   'P<'                   0
+   'P='                   0
+   'confidence interval'  1
+   'brain death'          0
+   'locked-in'            0
+   'withdrawal'           1
+   'surviv'               2
+   'recover'              3
+   'pain'                 0
+   'suffer'               0
+   'false-positive'       1
+   'false-negative'       2
+   'specific'             2
+   'sensitiv'             2
+   'healthy'              4
+   'aware'                7
+   'unconscious'          4
+   'conscious'            32
+      context[outcome]: ... dissociation has been associated with more rapid recovery and better outcomes at 1 year after injury.11,13 To be detected on fMRI or EEG, response...
+      context[outcome]: ...t further study to explore whether its detection can lead to improved outcomes. In addition, the standardization, validation, and simplification of...
+      context[withdrawal]: ...with disorders of consciousness could affect decisions related to the withdrawal of life-sustaining treatment, goals of care, and clinical management....
+      context[surviv]: ...e of brain injury. All the participants with chronic brain injury had survived their initial illness or injury and had access to a research facili...
+      context[surviv]: ... to a research facility with advanced fMRI and EEG capabilities. This survival bias may reflect greater cognitive reserve and resilience over time...
+      context[recover]: ...n of cognitive motor dissociation has been associated with more rapid recovery and better outcomes at 1 year after injury.11,13 To be detected on f...
+      context[recover]: ...study staff conducted behavioral assessments with the use of the Coma Recovery Scale–Revised (CRS-R), a standardized scale with high interrater rel...
+      context[recover]: ...ional orientation]). [METHODS > ASSESSMENTS | p2] The preservation or recovery of multiple complex cognitive functions that are required to perform...
+
+3. Coma or vegetative state only (28 responders of 140): expected chance positives under a global null
+   The split of the 140 by technique received is not in the main text, so two bounds are given.
+   per-technique false-positive rate 0.05: expected 7.0 (all single) to 13.7 (all both); 9.2 if allocated like the whole group; P(X>=28) at the upper bound = 0.00019
+   per-technique false-positive rate 0.10: expected 14.0 (all single) to 26.6 (all both); 18.1 if allocated like the whole group; P(X>=28) at the upper bound = 0.415
+   per-technique false-positive rate 0.15: expected 21.0 (all single) to 38.9 (all both); 26.9 if allocated like the whole group; P(X>=28) at the upper bound = 0.986
+   per-technique false-positive rate 0.20: expected 28.0 (all single) to 50.4 (all both); 35.3 if allocated like the whole group; P(X>=28) at the upper bound = 1
+
+4. Positives in excess of a nominal 5% per-technique null, no observable response (arithmetic under stated assumptions)
+   expected 15.8; observed 60; excess 44.2 = 18.3% of 241
+   at 0.10: expected 31.2; excess 28.8 = 11.9% of 241
+   at 0.15: expected 46.2; excess 13.8 = 5.7% of 241
+
+5. 'Higher than previous estimates' arithmetic
+   Introduction: previous 10 to 20%  -> 25 - 20 = 5 and 25 - 10 = 15 percentage points
+   Discussion p2: '5 to 10 percentage points higher' -> implies previous 15 to 20%
+   exact: 24.9 - 20 = 4.9; 24.9 - 10 = 14.9; 24.9 - 15 = 9.9
+
+6. Healthy participants: source gives 70 to 100% responding -> 0 to 30% not responding
+   observable-response participants: 69/112 = 61.6% not responding
+
+7. Interquartile range for time since injury, non-responders without observable response
+   Results text: 4.3 (0.1 to 14.4); Table 2: 4.3 (0.6-14.2); differences: lower 0.5 months, upper 0.2 months
+   Table 2 whole-group lower quartile is 0.6 (responders 3.7, non-responders 0.6): the table is internally plausible;
+   a non-responder lower quartile of 0.1 would also be arithmetically possible, so the raw data are needed to decide.
+
+8. Share of all imaging responders by bedside category
+   coma or vegetative state   28/103 = 27.2%
+   MCS-minus                  32/103 = 31.1%
+   MCS-plus                   26/103 = 25.2%
+   emerged from MCS           17/103 = 16.5%
+   responders already classified as (minimally) conscious at the bedside: (32+26+17)/103 = 72.8%
+
+9. What the article's own two interpretive claims imply jointly (arithmetic; assumptions stated)
+   Claim A (Methods > Assessments p2): positives in the no-observable-response group are 'specific'.
+   Claim B (Discussion p3): the tasks are hard; only 38% of visible command-followers respond on imaging.
+   If sensitivity in covert command-followers equals the 43/112 seen in visible command-followers and
+   per-participant false-positive probability is fp, the implied share of the 241 who can follow commands is
+   pi = (60/241 - fp) / (43/112 - fp):
+     fp = 0 (perfect specificity)                                                pi =  0.65  ->   156 of 241; true positives among the 60:   60; false positives:    0
+     fp = 0.066 (5% per technique, either-technique rule, observed allocation)   pi =  0.58  ->   139 of 241; true positives among the 60:   53; false positives:    7
+     fp = 0.10                                                                   pi =  0.52  ->   126 of 241; true positives among the 60:   49; false positives:   11
+     fp = 0.15                                                                   pi =  0.42  ->   102 of 241; true positives among the 60:   39; false positives:   21
+     fp = 0.20                                                                   pi =  0.27  ->    64 of 241; true positives among the 60:   25; false positives:   35
+     fp = 0.249 (all positives false)                                            pi =  0.00  ->     0 of 241; true positives among the 60:    0; false positives:   60
+   Same calculation within technique strata (so that technique allocation does not drive it), fp = 0:
+     single technique: (24/162)/(18/69) = 0.57
+     both techniques, per-technique rates under independence: 0.262/0.353 = 0.74
+   Coma or vegetative state alone, fp = 0: (28/140)/(43/112) = 0.52
+   Expected fMRI-vs-EEG kappa in the both-technique no-observable-response subgroup if fp = 0, the two techniques
+   are conditionally independent and each has the per-technique sensitivity seen in visible command-followers (0.353):
+     share able = 0.74; P(positive on a technique) = 0.262; P(both) = 0.093; kappa = 0.12; expected double positives = 7.3 of 79
+
+10. How sharply can a kappa near 0.03 be told apart from other values with these sample sizes
+    Under independence the large-sample standard error of kappa for a 2x2 table is about 1/sqrt(n):
+    n =  79 (no observable response, both techniques): standard error about 0.113; 0.03 +/- 1.96 SE = -0.19 to 0.25
+    n =  43 (observable response, both techniques): standard error about 0.152; 0.03 +/- 1.96 SE = -0.27 to 0.33
+    n = 122 (pooled): standard error about 0.091; 0.03 +/- 1.96 SE = -0.15 to 0.21
+    So a kappa of 0.12 (specific tests, low sensitivity, about three quarters able) is not separable from 0.03 at n = 79,
+    while kappa of 0.29 or more (specific tests with 60% or fewer able) lies outside that range.
+
+11. Simple multiplicity check on the 14 unadjusted comparisons in the report's comparison table
+    14 comparisons; equal-split threshold 0.05/14 = 0.0036
+    both vs one technique (no observable)      P = 2.18e-07  below the split threshold
+    trauma vs non-trauma                       P = 0.000285  below the split threshold
+    trend over four categories                 P = 0.000486  below the split threshold
+    both vs one technique (observable)         P = 0.000693  below the split threshold
+    cardiac arrest vs others                   P = 0.00589  not below the split threshold
+    no observable vs observable                P = 0.00943  not below the split threshold
+    stratified by technique                    P = 0.022  not below the split threshold
+    coma/VS vs MCS-minus                       P = 0.0385  not below the split threshold
+    >=28 vs <28 days (no observable)           P = 0.0538  not below the split threshold
+    >=28 vs <28 days (observable)              P = 0.102  not below the split threshold
+    MCS-plus vs emerged                        P = 0.135  not below the split threshold
+    technique allocation by group              P = 0.28  not below the split threshold
+    fMRI only vs EEG only                      P = 0.37  not below the split threshold
+    MCS-minus vs MCS-plus                      P = 0.769  not below the split threshold

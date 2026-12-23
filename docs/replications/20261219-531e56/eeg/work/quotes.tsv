@@ -1,0 +1,179 @@
+src/pooled/PMC7617195.1.txt	fMRI and EEG data processing and interpretation procedures were automated to minimize bias associated with subjective discrimination of positive from negative responses
+src/pooled/PMC7617195.1.txt	EEG analysis utilized either a comparison of power spectral density at each channel (corrected for multiple comparisons) or a machine learning algorithm
+src/pooled/PMC7617195.1.txt	Trained study staff who were masked to the participants’ behavioral assessment conducted EEG artifact rejection
+src/pooled/PMC7617195.1.txt	70-100% demonstrated responses to command on task-based fMRI or EEG
+src/pooled/PMC7617195.1.txt	If participants were tested across multiple days with either fMRI or EEG, we included only the best performance on the first day in our analyses
+src/pooled/PMC7617195.1.txt	positive response to at least one task-based fMRI and/or EEG paradigm
+src/pooled/PMC7617195.1.txt	minimizes spurious responses on fMRI
+src/pooled/PMC7617195.1.txt	as specific for cognitive motor dissociation, but at a potential cost of sensitivity
+src/pooled/PMC7617195.1.txt	participating sites used heterogeneous strategies to acquire, analyze, and interpret data
+src/pooled/PMC7617195.1.txt	Agreement between cognitive motor dissociation detected by fMRI versus EEG was low
+src/pooled/PMC7617195.1.txt	we analyzed the best performance from each modality and are unable to determine the number of assessments that were excluded due to poor performance
+src/pooled/PMC7617195.1.txt	intentionally designed to minimize the potential for a false positive result
+src/pooled/PMC7617195.1.txt	number of task-based fMRI and/or EEG sessions attempted
+src/pooled/PMC7617195.2.txt	our analyses included only the best response on the first day
+src/pooled/PMC7617195.2.txt	we are unable to determine the number of assessments that were excluded
+work/pooled_supplement_layout.txt	When multiple EEG assessments were available, we analyzed the first assessment
+work/pooled_supplement_layout.txt	When multiple fMRI assessments were available, we analyzed the first assessment
+src/pooled/PMC7617195.1.txt	CRS-R examiners were blind to fMRI and EEG assessment results
+src/pooled/PMC7617195.1.txt	followed local, previously published, validated procedures for acquiring, analyzing, and interpreting these data
+src/pooled/PMC7617195.1.txt	fMRI and EEG responses were detected in only 38% of participants who demonstrated command-following behaviorally at the bedside
+src/pooled/PMC7617195.1.txt	n=11 assessed with fMRI only, n=13 with EEG, and n=36 with both methods
+src/pooled/PMC7617195.1.txt	Assessed with EEG only no. (%)	101 (41.9%)	13 (21.7%)	88 (48.6%)
+src/pooled/PMC7617195.1.txt	Serial CRS-R, fMRI, and EEG assessments may improve detection of cognitive motor dissociation
+src/pooled/PMC7617195.2.txt	we analyzed the best score on the CRS-R and the best response on each imaging technique
+src/PMC3162107/PMC3162107.1.txt	Five healthy control (HC) volunteers with no history of neurological disease
+src/PMC3162107/PMC3162107.1.txt	The five HCs and three PSs in this study demonstrated the capacity to generate mental imagery on the same tasks used here, via independent fMRI studies
+src/PMC3162107/PMC3162107.1.txt	A sequence of 8 contiguous trials of the same start – stop command pair constituted a run
+src/PMC3162107/PMC3162107.1.txt	Subjects performed 2 to 4 runs for each task based on time constraints and subject fatigue
+src/PMC3162107/PMC3162107.1.txt	HC 5 performed both tasks, but the motor task data was discarded because the subject’s eyes were inadvertently closed in one of the two runs
+src/PMC3162107/PMC3162107.1.txt	Experiments with HCs were performed within one three-hour EEG recording session, while experiments with PSs were variably spaced over one to two days of an inpatient visit
+src/PMC3162107/PMC3162107.1.txt	We terminated the analysis period 3 seconds before the start of the subsequent command based on feedback from the HCs
+src/PMC3162107/PMC3162107.1.txt	Snippets with artifact due to subject movements (as determined by review of the video) were removed
+src/PMC3162107/PMC3162107.1.txt	with a cutoff of p≤0.05 by jackknife method
+src/PMC3162107/PMC3162107.1.txt	a difference identified by the TGT was only considered significant if it was present for all frequencies contiguously over a range greater than 2 Hz
+src/PMC3162107/PMC3162107.1.txt	To compensate for multiple comparisons (60 frequencies per channel in 29 or 37 channels), the False Discovery Rate (FDR)
+src/PMC3162107/PMC3162107.1.txt	was applied to the TGT p-values determined from analyses of all runs combined
+src/PMC3162107/PMC3162107.1.txt	the shuffled datasets kept the snippets from the nine-second-response period after each command together during all shuffles
+src/PMC3162107/PMC3162107.1.txt	we used the responses of the HCs to develop outcome measures to apply to the PSs, with the explicit assumption that the HCs performed the task
+src/PMC3162107/PMC3162107.1.txt	Based on HC results (Section 3.1), we chose to use the TGT for the primary outcome measure
+src/PMC3162107/PMC3162107.1.txt	Considered in isolation, outcome measure 1 was subject to false positive results as there was no correction for multiple comparisons
+src/PMC3162107/PMC3162107.1.txt	Overall results were designated “positive” if outcome measures 1 and 2 were met, “indeterminate” when only outcome measure 1 was met, and negative otherwise
+src/PMC3162107/PMC3162107.1.txt	we simply could not determine whether the changes were merely a statistical artifact from the multiple comparisons, or in fact reflected these fluctuations
+src/PMC3162107/PMC3162107.1.txt	HC 1 – 77%, HC 2 – 3%, HC 3 – 74%, HC 4 – 36%
+src/PMC3162107/PMC3162107.1.txt	met the criteria for outcome measure 1 (consistent differences by the TGT across runs) and outcome measure 2
+src/PMC3162107/PMC3162107.1.txt	PS 1 completed two runs of the motor imagery task during one visit
+src/PMC3162107/PMC3162107.1.txt	As such, we designated this subject’s response on visit 2 to be indeterminate
+src/PMC3162107/PMC3162107.1.txt	The findings on both tasks at both visits were indeterminate
+src/PMC3162107/PMC3162107.1.txt	despite an improved behavioral exam (emergence from MCS), we measured an indeterminate response
+src/PMC3162107/PMC3162107.1.txt	ICA is successful in removing this artifact, though is time consuming and requires a trained investigator to select components to remove
+src/PMC3162107/PMC3162107.1.txt	a larger pool of healthy control subject data is required
+src/PMC3162107/PMC3162107.1.txt	a larger group of patients will need to be assessed at multiple time points
+src/PMC3162107/PMC3162107.1.txt	One potential limitation to interpretation of PS data is the possibility of changes in the EEG spectra due to non-volitional cortical activation from the auditory command presentation
+src/PMC3162107/PMC3162107.1.txt	As patterns of signal change were inconsistent between controls, we defined a positive response in patient subjects as consistent spectral changes across task performances
+src/PMC3641526/PMC3641526.1.txt	3 out of 16 vegetative state (VS) patients
+src/PMC3641526/PMC3641526.1.txt	to differentiate EEG signals recorded while subjects were asked to imagine moving their hand, vs. their toes
+src/PMC3641526/PMC3641526.1.txt	the Cruse et al. methods did not take into account the possibility of slow variations across blocks, as their approach always classified pairs of neighbouring blocks
+src/PMC3641526/PMC3641526.1.txt	accuracy decreased to chance (P1), or worse-than-chance (P12) as the test-block-pairs were further apart
+src/PMC3641526/PMC3641526.1.txt	Cruse and colleagues calculated p-values using a binomial distribution for the number of correct trials, an approach that assumes that each trial is an independent assay. We found that this assumption does not hold in the patients.
+src/PMC3641526/PMC3641526.1.txt	positive normals remained significant, but only one patient (P13) remained significant (p=0·0286; lowest possible p-value with 4 blocks)
+src/PMC3641526/PMC3641526.1.txt	even for random data, a classifier would be expected to yield 1 in 20 positive subjects at p≤0.05
+src/PMC3641526/PMC3641526.1.txt	normals remained significant but none of the patients were significant at p≤0·05
+src/PMC3641526/PMC3641526.1.txt	None of the 16 patients had significant changes identified by this measure
+src/PMC3641526/PMC3641526.1.txt	the model of Cruse et al. generally suffices for normals, where there is minimal artifact contamination
+src/PMC3641526/PMC3641526.1.txt	The authors of the Cruse et al. report receive grant support from the same James S. McDonnell Foundation grant
+src/PMC3641526/PMC3641526.1.txt	This file is available for text mining
+src/PMC4354809/PMC4354809.1.txt	We used conventional electroencephalographic (EEG) measures to assess a cohort of DOC patients with and without functional MRI (fMRI)-based evidence of command following
+src/PMC4354809/PMC4354809.1.txt	A subset of patients had fMRI testing of command following using motor imagery paradigms (26 patients)
+src/PMC4354809/PMC4354809.1.txt	A total of 2940 hours of EEG recordings were reviewed in 44 subjects across 62 studies
+src/PMC4354809/PMC4354809.1.txt	All EEG was visually screened and reviewed by a fellowship-trained clinical neurophysiologist (PBF)
+src/PMC9476646/PMC9476646.1.txt	The treating physicians, patients, and their families were unaware of the results of the EEG recordings
+src/PMC9476646/PMC9476646.1.txt	we used the same protocol to record EEGs in 10 and 5 healthy volunteers using motor commands presented in English and Spanish, respectively
+src/PMC9476646/PMC9476646.1.txt	(3 blocks with 8 consecutive trials each for the left and right hand, respectively)
+src/PMC9476646/PMC9476646.1.txt	EEG analysis was subsequently used to identify patients with cognitive-motor dissociation (CMD) detected on at least one recording
+src/PMC9476646/PMC9476646.1.txt	significance of the AUC determined by a one-tailed permutation test (after random shuffling with 500 training and evaluation repetitions, significance set at greater than 0.5), and accounting for multiple recordings in a patient (Benjamini–Hochberg false-discovery-rate method)
+src/PMC9476646/PMC9476646.1.txt	Brain activation to motor commands was seen in all 14 healthy volunteers tested in English or in Spanish
+src/PMC9476646/PMC9476646.1.txt	were diagnosed with CMD on at least one bedside EEG recording
+src/PMC9476646/PMC9476646.1.txt	the total number of auditory EEG recordings (2 [1,4] vs 1 [1,3]), did not differ between patients with and without CMD
+src/PMC9476646/PMC9476646.1.txt	Number of EEG recordings per patient	1 [1,2]	2 [1,3]	2 [1, 3]
+src/PMC9476646/PMC9476646.1.txt	further larger observational studies are warranted to clearly define the reproducibility of this measure
+src/PMC3503880/PMC3503880.1.txt	In order to estimate the likelihood of false positives, previous studies have contrasted the results of healthy individuals who listen to the task instructions and are asked to follow the commands, with those same individuals who listen to the instructions and are asked to not follow the commands [9], [19]
+src/PMC3503880/PMC3503880.1.txt	In a separate run, control participants also listened to the same task but were instructed simply to mind-wander rather than to follow the commands
+src/PMC3503880/PMC3503880.1.txt	presented in a pseudorandom order so that no more than three instructions of the same type were presented consecutively
+src/PMC3503880/PMC3503880.1.txt	The classification accuracies were evaluated to be statistically significant by means of a familywise randomization test with 1000 repetitions
+src/PMC3503880/PMC3503880.1.txt	A significance threshold of.05/2 (.025, one-tailed) was employed to control for the two independent comparisons
+src/PMC3503880/PMC3503880.1.txt	Five of the six healthy participants returned significantly above chance classification in at least one comparison
+src/PMC3503880/PMC3503880.1.txt	no healthy controls returned significant classification in any comparison (median 57%, range 52–63%)
+src/PMC3503880/PMC3503880.1.txt	no significant clusters of ERD or ERS were observed when the same participants were instructed to mind-wander and not to follow the commands
+src/PMC3503880/PMC3503880.1.txt	hold the task instructions in mind across a delay of up to 90-seconds
+src/PMC4053638/PMC4053638.1.txt	From the 16 patients, 3 patients obtained an accuracy above chance level following the binomial test (accuracy equal or above 50% for a theoretical chance level at 25% and 14 trials)
+src/PMC4053638/PMC4053638.1.txt	More than 8% of the accuracy values from random data were above the binomial accuracy lower bound at p < .05
+src/PMC4053638/PMC4053638.1.txt	Their permutation p-values were .06, .08 and .03 respectively
+src/PMC4053638/PMC4053638.1.txt	The binomial significant level at p < .05 (50%) was too wide for the LOO CV (8% of the data above the limit)
+src/PMC4053638/PMC4053638.1.txt	If we test 20 patients with a threshold based on a p-value < .05, just by chance one patient may have positive results
+src/PMC4053638/PMC4053638.1.txt	no patients survived the corrected threshold
+src/PMC4053638/PMC4053638.1.txt	The threshold may be adapted if the test is repeated or joined to results from other tests
+src/PMC4053638/PMC4053638.1.txt	Thirteen were diagnosed with minimally conscious state
+src/PMC4375779/PMC4375779.1.txt	only detected willed cortical oscillations in 75% of healthy participants (Cruse et al., 2011)
+src/PMC4375779/PMC4375779.1.txt	Verbal instructions were followed by a series of 15 beeps, or trials
+src/PMC4375779/PMC4375779.1.txt	75% of healthy participants (n = 9) and 19% of VS/UWS patients (n = 3)
+src/PMC4375779/PMC4375779.1.txt	even minor electrical activity in a patient's facial musculature may bias linear classification and lead to false positive results
+src/PMC4375779/PMC4375779.1.txt	nearly half of the participants only produced 36 permutations
+src/PMC4375779/PMC4375779.1.txt	returned significant findings in only 40% of healthy participant data (2 out of 5)
+src/PMC4375779/PMC4375779.1.txt	binomial distribution may bias results toward false positives. However, permutation testing may also bias results toward false negatives
+src/PMC3839976/PMC3839976.1.txt	in 14 patients and 20 features there were 5 above-chance accuracies before an FDR-correction was applied
+src/PMC10169631/PMC10169631.1.txt	Determining correctly classified instances were based on p-values from the single-subject binomial tests
+src/PMC9647802/PMC9647802.1.txt	We considered a participant to have a positive MCF-EEG response if either the left-hand or right-hand p value was equal to or less than 0.05
+src/PMC10088487/PMC10088487.1.txt	16 of the 24 PS demonstrated command-following during at least one visit
+src/PMC13428172/PMC13428172.1.txt	In studies with serial testing, patients were counted only once, that is, at the time CMD was identified
+src/PMC9759728/PMC9759728.1.txt	five rest blocks were intended to be interspersed within a previously published 2-h battery of task- and stimulus-based EEG paradigms
+src/PMC12517403/PMC12517403.1.txt	future studies should investigate the need for serial assessments
+src/PMC3162107/PMC3162107.1.txt	at least a trend
+src/PMC3162107/PMC3162107.1.txt	imagine yourself swimming
+src/PMC3162107/PMC3162107.1.txt	stop imagining swimming
+src/PMC3162107/PMC3162107.1.txt	variably spaced over one to two days of an inpatient visit
+src/PMC3162107/PMC3162107.1.txt	based on feedback from the HCs
+src/PMC3641526/PMC3641526.1.txt	a permutation test that recognized the block design
+src/PMC3641526/PMC3641526.1.txt	License: This file is available for text mining. It may also be used consistent with the principles of fair use under the copyright law.
+src/PMC9476646/PMC9476646.1.txt	keep opening and closing your right hand
+src/PMC9476646/PMC9476646.1.txt	stop opening and closing your right hand
+src/PMC9476646/PMC9476646.1.txt	reported previously
+src/PMC9476646/PMC9476646.1.txt	Neither the interviewee nor the interviewer who performed the outcome assessments were aware of the results of the EEG assessment
+src/PMC9476646/PMC9476646.1.txt	CMD was found to predict 12-month functional outcome in the original cohort of 100 acutely brain injured patients
+src/PMC4375779/PMC4375779.1.txt	in matched block pairs
+src/PMC3503880/PMC3503880.1.txt	instructed simply to mind-wander rather than to follow the commands
+src/PMC3503880/PMC3503880.1.txt	a familywise randomization test with 1000 repetitions
+src/PMC3503880/PMC3503880.1.txt	at least one comparison
+src/PMC10088487/PMC10088487.1.txt	the EEG and fMRI paradigms described in Curley et al.
+src/PMC10088487/PMC10088487.1.txt	during at least one visit
+src/PMC13428172/PMC13428172.1.txt	lack of blinding
+src/PMC10169631/PMC10169631.1.txt	based on p-values from the single-subject binomial tests
+src/pooled/PMC7617195.1.txt	within seven days
+src/pooled/PMC7617195.1.txt	minimizes spurious responses on fMRI28 and EEG.29,30
+src/pooled/PMC7617195.1.txt	are intentionally designed to minimize the potential for a false positive result
+src/pooled/PMC7617195.1.txt	as specific for cognitive motor dissociation, but at a potential cost of sensitivity
+src/pooled/PMC7617195.1.txt	we interpret positive fMRI and EEG results in participants without observable response to commands
+src/pooled/PMC7617195.1.txt	across these studies, which included 5 - 16 healthy participants, 70-100% demonstrated responses to command on task-based fMRI or EEG
+src/pooled/PMC7617195.1.txt	a positive response to at least one task-based fMRI and/or EEG paradigm
+src/pooled/PMC7617195.1.txt	number of task-based fMRI and/or EEG sessions attempted, and number of task-based fMRI and/or EEG sessions with a positive or negative result
+src/pooled/PMC7617195.1.txt	participating sites used heterogeneous strategies to acquire, analyze, and interpret data, leading to differences in the number, type, and ordering of the tasks
+src/pooled/PMC7617195.1.txt	Although participants were evaluated with CRS-R, fMRI, and EEG a variable number of times, for consistency, we analyzed the best performance from each modality and are unable to determine the number of assessments that were excluded due to poor performance.
+work/pooled_supplement_layout.txt	When multiple EEG assessments were available, we analyzed the first assessment. EEG analytic approaches varied (see Table S2)
+work/pooled_supplement_layout.txt	in Cruse et al 2011
+work/pooled_supplement_reading_order.txt	in Cruse 2011
+work/pooled_supplement_reading_order.txt	published in Edlow et al 2016
+work/pooled_supplement_layout.txt	Bedside detection of awareness in the vegetative state. Lancet 2012;379:1701-2
+work/pooled_supplement_reading_order.txt	33 (41%)
+work/pooled_supplement_reading_order.txt	57 (71%)
+src/epmc/doi_4.json	Using power spectral density analysis to detect EEG evidence of task performance (Two Group Test, P ≤ 0.05, with false discovery rate correction), we found evidence of the capacity to follow commands in 21 of 28 patients with severe brain injury and all 15 healthy individuals studied.
+src/epmc/doi_4.json	Five of nine patients with statistically indeterminate responses to one task tested showed a positive response after accounting for variations in overall background state (as visualized in the qualitative shape of the power spectrum) and grouping of trial runs with similar background state characteristics.
+src/epmc/doi_5.json	Machine learning was applied to EEG recordings to detect brain activation in response to commands that patients move their hands.
+src/epmc/doi_5.json	A total of 16 of 104 unresponsive patients (15%) had brain activation detected by EEG at a median of 4 days after injury.
+src/epmc/doi_6.json	Patients completed the task in which they were required to imagine movements of their right-hand and toes to command.
+src/epmc/doi_6.json	We assessed 16 patients diagnosed in the vegetative state, and 12 healthy controls. Three (19%) of 16 patients could repeatedly and reliably generate appropriate EEG responses to two distinct commands, despite being behaviourally entirely unresponsive (classification accuracy 61-78%).
+src/epmc/doi_7.json	We tested a 4-choice auditory oddball EEG-BCI paradigm on 16 healthy subjects and 18 patients
+src/epmc/doi_7.json	Subjects were exposed to 4 training trials and 10 -12 questions.
+src/epmc/doi_7.json	Thirteen healthy subjects and one LIS patient were able to communicate using the BCI.
+src/epmc/doi_7.json	One MCS patient showed command following with the BCI while no behavioral response could be detected at bedside.
+src/epmc/doi_8.json	Spectral entropy was computed during a gaze-independent 2-class (attention vs rest) paradigm
+src/epmc/doi_8.json	Spectral entropy classification during the attention-rest paradigm showed 93% and 91% accuracy in healthy volunteers and LIS patients respectively. VS/UWS patients were at chance level.
+src/epmc/doi_8.json	The entropy system could detect a response to command in all healthy subjects and LIS patients, while none of the VS/UWS patients showed a response to command using this system.
+src/epmc/doi_9.json	16 matched healthy subjects
+src/epmc/doi_9.json	Cognitive motor dissociation was identified in four patients, including three whose behavioural diagnosis suggested a vegetative state.
+src/epmc/doi_9.json	responses to language and music were more frequently observed than responses to motor imagery (87.5-100% versus 68.8-75.0%)
+src/epmc/doi_9.json	6-month outcomes were not associated with early functional magnetic resonance imaging and electroencephalography responses for the entire cohort.
+src/epmc/core_henriques2016.json	two recent mental imagery studies
+src/epmc/core_henriques2016.json	The lack of robustness in the results advises for further search of alternative protocols
+src/epmc/core_bokil2007.json	to simulated and real data
+src/epmc/core_noirhomme2017.json	most studies struggle with the difficulty of establishing a reliable behavioral assessment and fluctuations in the patient's levels of arousal
+src/epmc/doi_5.json	7 of 16 patients (44%) with brain activation and 12 of 84 patients (14%) without brain activation had a GOS-E level of 4 or higher
+src/epmc/doi_5.json	odds ratio, 4.6
+src/PMC9476646/PMC9476646.1.txt	patients with CMD recover earlier after acute brain injury and to a larger degree than those without CMD
+src/epmc/core_cruse2012neurology.json	Etiology had a significant impact on the ability to successfully complete this task
+src/epmc/doi_6.json	We noted no significant relation between patients' clinical histories (age, time since injury, cause, and behavioural score) and their ability to follow commands.
+src/epmc/doi_6.json	two (20%) of the five traumatic and one (9%) of the 11 non-traumatic patients
+src/pooled/PMC7617195.1.txt	we interpret positive fMRI and EEG results in participants without observable response to commands
+src/pooled/PMC7617195.1.txt	as specific for cognitive motor dissociation, but at a potential cost of sensitivity
+src/pooled/PMC7617195.1.txt	EEG analysis utilized either a comparison of power spectral density at each channel (corrected for multiple comparisons) or a machine learning algorithm. Trained study staff who were masked to the participants’ behavioral assessment conducted EEG artifact rejection.
+src/PMC3503880/PMC3503880.1.txt	asked to not follow the commands [9], [19]
+src/PMC4053638/PMC4053638.1.txt	Three out of 16 patients with disorders of consciousness had significant accuracy on binomial testing, but only one showed significant accuracy using permutation testing

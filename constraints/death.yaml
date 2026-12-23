@@ -1,0 +1,7 @@
+# Same protocol, cases, view and two-valued identity predicate throughout.
+# UQ.Identity.indistinguishable gives exclusion, separation gives classical coverage.
+- type: partition
+  name: death-answer-identification
+  members:
+  - h-death-answer-overlap
+  - h-death-answer-id

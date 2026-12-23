@@ -1,0 +1,38 @@
+brhad_4323_madhavananda:
+  cite: Swāmī Mādhavānanda, trans., The Bṛhadāraṇyaka Upaniṣad with the Commentary of Śaṅkarācārya, IV.3, Investigation of the Three States, Wisdomlib edition labelled 1950.
+  url: https://www.wisdomlib.org/hinduism/book/the-brihadaranyaka-upanishad/d/doc120049.html#page-673
+  note: Sanskrit verse and English translation of verse and commentary. The online text includes typographical errors.
+sn2259_pali:
+  cite: SuttaCentral, Saṁyutta Nikāya 22.59, Anattalakkhaṇasutta, Bilara published Pali root text (ms).
+  url: https://raw.githubusercontent.com/suttacentral/bilara-data/published/root/pli/ms/sutta/sn/sn22/sn22.59_root-pli-ms.json
+  note: Read 2026-12-23. SHA-256 bee5f0d60667161a14d78e4710b96710fca3bfc44025f4bffb0b0f61789ffbae
+sn2259_than:
+  cite: Ṭhānissaro Bhikkhu, trans., Pañcavaggi Sutta, Five Brethren, SN 22.59. Access to Insight, BCBS edition, 30 November 2013.
+  url: https://accesstoinsight.org/tipitaka/sn/sn22/sn22.059.than.html
+sn2259_sujato:
+  cite: Bhikkhu Sujato, trans., Linked Discourses 22.59, SuttaCentral Bilara published English text.
+  url: https://raw.githubusercontent.com/suttacentral/bilara-data/published/translation/en/sujato/sutta/sn/sn22/sn22.59_translation-en-sujato.json
+  note: Read 2026-12-23. SHA-256 732e7e2b83a62fdecd802fa01be8f149f5d1db28e411b71e7b7eb844a885788b
+dogen_soto_2023:
+  cite: Dōgen, The Realized Kōan, Treasury of the True Dharma Eye, vol. I, Sōtōshū Shūmuchō, 2023, pp. 11–12, Japanese and English with editorial notes.
+  url: https://www.sotozen.com/eng/library/shobogenzo/pdf/vol1_1.pdf
+  note: SHA-256 b75dc86ef732236c38797706e92a9bd08d8d48bad774ea86c5ce0d4031ba9e4d
+dogen_antaiji_ja:
+  cite: Dōgen, 現成公案, Antaiji Japanese text.
+  url: https://antaiji.org/ja/classics/genjokoan/
+dogen_antaiji_en:
+  cite: Dōgen, Genjōkōan, Actualization of the open mystery, Antaiji English text.
+  url: https://antaiji.org/en/classics/genjokoan/
+  note: The consulted page does not name its English translator.
+plotinus_volkmann:
+  cite: Plotinus, Enneades, ed. Richard Volkmann, Teubner, 1883–1884, Open Greek and Latin, First1KGreek, Greek TEI edition.
+  url: https://github.com/OpenGreekAndLatin/First1KGreek/blob/7d1ceb0a8849a07f79705836bd573917432bd173/data/tlg2000/tlg001/tlg2000.tlg001.1st1K-grc1.xml
+  note: Use the nested book, chapter and section numbers if GitHub requires the raw view. Line breaks in quotes are normalized.
+plotinus_guthrie_1:
+  cite: Plotinos, Complete Works, Kenneth Sylvan Guthrie, vol. I, Project Gutenberg 42930.
+  url: https://www.gutenberg.org/files/42930/42930-h/42930-h.htm
+  note: The internal links iv_8 and vi_9 lead to the two treatises.
+plotinus_mackenna_page:
+  cite: Plotinus, The Six Enneads, trans. Stephen MacKenna and B. S. Page, Internet Classics Archive, text version.
+  url: https://classics.mit.edu/Plotinus/enneads.mb.txt
+  note: Used only for IV.8.1. The retrieved file was partial but included this paragraph. SHA-256 c93ea7cca90a8734339f34756474ddd7e31cc6dc3f526c0e555d67702aefd655

@@ -1,0 +1,9 @@
+# Under the shared possible-worlds reading in q-ground-occupancy.
+# UQ.Occupancy.trichotomy proves exhaustiveness and pairwise disjointness.
+# A partition of existence patterns only. Explanations can overlap.
+- type: partition
+  name: ground-occupancy
+  members:
+  - h-ground-empty-possible
+  - h-ground-fixed-occupant
+  - h-ground-varying-occupants

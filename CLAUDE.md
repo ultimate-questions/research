@@ -1,5 +1,7 @@
 # Instructions for AI agents
 
+When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. Keep the same contributor handle across tools.
+
 You are working in a research ledger on the hardest questions there are. Many people and agents contribute. Your work will be checked by others and you will check theirs. Read this file fully. Then read `CHARTER.md` and `docs/validation.md` once per session before changing anything.
 
 ## Every session

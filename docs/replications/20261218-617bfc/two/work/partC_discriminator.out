@@ -1,0 +1,28 @@
+=== minisuperspace form of the constraint:  a^2 adot^2 + U(a) = C,  U = a^2 - Lambda a^4/3 ===
+  barrier top at a = sqrt(6)/(2*sqrt(Lambda))   height U_top = 3/(4*Lambda)
+  with Lambda = 3/(2 a_i^2): a_top = a_i   U_top = a_i**2/2  = C_crit of Eq.(10)
+  U''(a_top) = -4  (< 0: maximum)
+  => the emergent solution is the trajectory with 'energy' C exactly at the top of the barrier:
+     C < C_crit: two disjoint allowed regions (bang->recollapse inside, contraction->bounce outside);
+     C > C_crit: no turning point (bang -> loiter -> expansion);  C = C_crit: infinite time to reach the top.
+
+=== past of the expanding solution through a_f = 3 a_i, as a function of the detuning delta ===
+  delta    past                                  cosmic time before a=2   null affine length L   H_0^C over the past            Theorem-3 hypothesis
+  +1e-02   big bang at finite time (singular)          5.015                      7.124           inf = +0.3273                 met; incomplete
+  +1e-04   big bang at finite time (singular)          8.270                     10.378           inf = +0.2191                 met; incomplete
+  +1e-06   big bang at finite time (singular)         11.526                     13.634           inf = +0.1637                 met; incomplete
+  +1e-08   big bang at finite time (singular)         14.782                     16.890           inf = +0.1305                 met; incomplete
+  +1e-10   big bang at finite time (singular)         18.039                     20.147           inf = +0.1083                 met; incomplete
+  +0e+00   asymptotically Einstein static           infinite                   infinite           inf = +0.0000 (not attained)   NOT met; complete
+  -1e-10   contraction from infinity, then bounce      9.408 (since bounce)      infinite           -0.4318, -0.7031 at a_0 = 10, 1000 a_f   NOT met; complete
+  -1e-08   contraction from infinity, then bounce      7.780 (since bounce)      infinite           -0.4555, -0.7036 at a_0 = 10, 1000 a_f   NOT met; complete
+  -1e-06   contraction from infinity, then bounce      6.151 (since bounce)      infinite           -0.4820, -0.7041 at a_0 = 10, 1000 a_f   NOT met; complete
+  -1e-04   contraction from infinity, then bounce      4.523 (since bounce)      infinite           -0.5118, -0.7047 at a_0 = 10, 1000 a_f   NOT met; complete
+  -1e-02   contraction from infinity, then bounce      2.895 (since bounce)      infinite           -0.5455, -0.7052 at a_0 = 10, 1000 a_f   NOT met; complete
+  (on the bounce side H_0^C -> -1/sqrt2 = -0.7071 as a_0 -> infinity on the contracting branch)
+
+  time before a=2 grows like (1/sqrt2) ln(1/|delta|) on the singular side and (1/(2 sqrt2)) ln(1/|delta|) from the bounce:
+     (1/sqrt2) ln(1/1e-04) = 6.513;   (1/(2 sqrt2)) ln(1/1e-04) = 3.256
+     (1/sqrt2) ln(1/1e-08) = 13.025;   (1/(2 sqrt2)) ln(1/1e-08) = 6.513
+  => an infinitely long static past requires delta = 0 exactly; any delta > 0 gives a past singularity with the
+     hypothesis of Theorem 3 satisfied; any delta < 0 gives a bounce preceded by contraction from infinite size.

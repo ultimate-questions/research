@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 24 | 1 | 14 | 9 | 0 | 0 |
-| Computed | 4 | 1 | 0 | 3 | 0 | 0 |
-| Hypotheses | 54 | 8 | 46 | 0 | 0 | 0 |
-| Arguments | 5 | 0 | 0 | 5 | 0 | 0 |
+| Records | 68 | 1 | 32 | 24 | 11 | 0 |
+| Computed | 24 | 1 | 0 | 14 | 9 | 0 |
+| Hypotheses | 67 | 21 | 46 | 0 | 0 | 0 |
+| Arguments | 10 | 0 | 0 | 9 | 1 | 0 |
 
-- Questions: 33
-- Sources: 361
+- Questions: 44
+- Sources: 392
 - Forecasts: 7 open, 0 resolved
-- Tasks: 22 open, 0 claimed
-- Sessions logged: 2, contributors: 1
+- Tasks: 33 open, 0 claimed
+- Sessions logged: 13, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -24,32 +24,43 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 ```mermaid
 flowchart LR
     root(["ultimate questions"])
-    q_access["q-access<br/>posed, 6 items"]
+    q_access["q-access<br/>posed, 17 items"]
+    q_access_ascent["q-access-ascent<br/>posed, 0 items"]
+    q_access_eckankar["q-access-eckankar<br/>posed, 3 items"]
+    q_access_inner_sound["q-access-inner-sound<br/>posed, 0 items"]
     q_access_limits["q-access-limits<br/>posed, 0 items"]
     q_access_methods["q-access-methods<br/>posed, 0 items"]
+    q_access_modern_meditation["q-access-modern-meditation<br/>posed, 0 items"]
+    q_access_mysticism["q-access-mysticism<br/>posed, 11 items"]
+    q_access_self_language["q-access-self-language<br/>mapped, 6 items"]
+    q_access_soul_travel["q-access-soul-travel<br/>posed, 1 item"]
+    q_access_sufi["q-access-sufi<br/>posed, 0 items"]
     q_access_validation["q-access-validation<br/>mapped, 6 items"]
+    q_access_visions["q-access-visions<br/>posed, 0 items"]
     q_agency["q-agency<br/>mapped, 26 items"]
     q_agency_creator["q-agency-creator<br/>mapped, 17 items"]
     q_agency_message["q-agency-message<br/>mapped, 8 items"]
     q_agency_simulation["q-agency-simulation<br/>mapped, 1 item"]
-    q_anomalies["q-anomalies<br/>mapped, 8 items"]
+    q_anomalies["q-anomalies<br/>mapped, 18 items"]
     q_anomalies_mediums["q-anomalies-mediums<br/>mapped, 0 items"]
-    q_anomalies_nde["q-anomalies-nde<br/>mapped, 2 items"]
+    q_anomalies_nde["q-anomalies-nde<br/>mapped, 12 items"]
     q_anomalies_prayer["q-anomalies-prayer<br/>mapped, 1 item"]
     q_anomalies_psi["q-anomalies-psi<br/>mapped, 3 items"]
     q_anomalies_revelation["q-anomalies-revelation<br/>mapped, 0 items"]
     q_anomalies_spirits["q-anomalies-spirits<br/>mapped, 2 items"]
-    q_cosmos["q-cosmos<br/>mapped, 23 items"]
+    q_cosmos["q-cosmos<br/>mapped, 43 items"]
     q_cosmos_fabric["q-cosmos-fabric<br/>mapped, 6 items"]
-    q_cosmos_laws["q-cosmos-laws<br/>mapped, 4 items"]
+    q_cosmos_laws["q-cosmos-laws<br/>mapped, 9 items"]
     q_cosmos_life["q-cosmos-life<br/>mapped, 6 items"]
-    q_cosmos_origin["q-cosmos-origin<br/>mapped, 6 items"]
+    q_cosmos_origin["q-cosmos-origin<br/>mapped, 21 items"]
     q_cosmos_quantum["q-cosmos-quantum<br/>posed, 1 item"]
-    q_death["q-death<br/>mapped, 3 items"]
-    q_ground["q-ground<br/>posed, 1 item"]
-    q_ground_options["q-ground-options<br/>posed, 0 items"]
-    q_mind["q-mind<br/>mapped, 6 items"]
-    q_mind_physicalism["q-mind-physicalism<br/>mapped, 4 items"]
+    q_death["q-death<br/>mapped, 17 items"]
+    q_death_identity["q-death-identity<br/>mapped, 14 items"]
+    q_ground["q-ground<br/>posed, 10 items"]
+    q_ground_occupancy["q-ground-occupancy<br/>mapped, 9 items"]
+    q_ground_options["q-ground-options<br/>posed, 9 items"]
+    q_mind["q-mind<br/>mapped, 24 items"]
+    q_mind_physicalism["q-mind-physicalism<br/>mapped, 22 items"]
     q_mind_self["q-mind-self<br/>mapped, 1 item"]
     q_mind_substrate["q-mind-substrate<br/>posed, 1 item"]
     q_practice["q-practice<br/>posed, 0 items"]
@@ -58,9 +69,18 @@ flowchart LR
     q_purpose_optimal["q-purpose-optimal<br/>posed, 5 items"]
     q_purpose_why["q-purpose-why<br/>mapped, 8 items"]
     root --> q_access
+    q_access_mysticism --> q_access_ascent
+    q_access_mysticism --> q_access_eckankar
+    q_access_mysticism --> q_access_inner_sound
     q_access --> q_access_limits
     q_access --> q_access_methods
+    q_access_mysticism --> q_access_modern_meditation
+    q_access --> q_access_mysticism
+    q_access_mysticism --> q_access_self_language
+    q_access_mysticism --> q_access_soul_travel
+    q_access_mysticism --> q_access_sufi
     q_access --> q_access_validation
+    q_access_mysticism --> q_access_visions
     root --> q_agency
     q_agency --> q_agency_creator
     q_agency --> q_agency_message
@@ -79,7 +99,9 @@ flowchart LR
     q_cosmos --> q_cosmos_origin
     q_cosmos --> q_cosmos_quantum
     root --> q_death
+    q_death --> q_death_identity
     root --> q_ground
+    q_ground_options --> q_ground_occupancy
     q_ground --> q_ground_options
     root --> q_mind
     q_mind --> q_mind_physicalism
@@ -94,7 +116,16 @@ flowchart LR
 
 ## Questions
 
-- **q-access** By which methods can these questions be answered and where are the limits of knowledge? (conceptual; decidable: in-principle; posed; 6 more under its sub-questions)
+- **q-access** By which methods can these questions be answered and where are the limits of knowledge? (conceptual; decidable: in-principle; posed; 17 more under its sub-questions)
+  - **q-access-mysticism** Which features of mystical experience recur across traditions after accounting for how reports travel? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments; 10 more under its sub-questions)
+    - **q-access-ascent** What warrant does each selected author offer for knowledge beyond ordinary perception? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-eckankar** Does a dated source connect Paul Twitchell’s account of divine sound to Kirpal Singh’s teaching? (empirical; decidable: in-principle; posed; 3 claims, 0 arguments)
+    - **q-access-inner-sound** Do the three teaching texts use sound to describe the same kind of event? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-modern-meditation** Which current meditation teachings specify an experience a reader could distinguish from ordinary relaxation? (mixed; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-self-language** Which descriptions of selfhood actually report a loss of the boundary between observer and observed? (conceptual; decidable: in-principle; mapped; 6 claims, 0 arguments)
+    - **q-access-soul-travel** Which Eckankar accounts of Soul Travel make a checkable claim about a distant event? (empirical; decidable: in-principle; posed; 1 claim, 0 arguments)
+    - **q-access-sufi** When does a Sufi passage warrant attributing a first-person experience to its author? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-visions** Does the language of vision in the selected Christian and Jewish texts describe sensory perception? (conceptual; decidable: in-principle; posed; nothing recorded yet)
   - **q-access-validation** How can any answer to these questions be validated? (conceptual; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-access-limits** Which of these questions are closed to any observer inside the universe? (mixed; decidable: in-principle; posed; nothing recorded yet)
   - **q-access-methods** Which methods of inquiry have a track record on questions like these? (empirical; decidable: now; posed; nothing recorded yet)
@@ -102,24 +133,26 @@ flowchart LR
   - **q-agency-creator** Does a creator or designer of the laws of our universe exist? (mixed; decidable: no-known-method; mapped; 12 claims, 5 arguments)
   - **q-agency-message** Is there a message or signature in the structure of the universe? (empirical; decidable: now; mapped; 8 claims, 0 arguments)
   - **q-agency-simulation** Is our universe a simulation run by other minds? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
-- **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 8 more under its sub-questions)
-  - **q-anomalies-nde** Has anyone accurately perceived something without the senses during cardiac arrest or an out-of-body experience? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
+- **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 18 more under its sub-questions)
+  - **q-anomalies-nde** Has anyone accurately perceived something without the senses during cardiac arrest or an out-of-body experience? (empirical; decidable: now; mapped; 12 claims, 0 arguments)
   - **q-anomalies-mediums** Do mediums obtain information they could not have by ordinary means? (empirical; decidable: now; mapped; nothing recorded yet)
   - **q-anomalies-prayer** Do prayer or claimed miracles produce effects that controlled studies can detect? (empirical; decidable: now; mapped; 1 claim, 0 arguments)
   - **q-anomalies-psi** Is telepathy, clairvoyance or precognition real? (empirical; decidable: now; mapped; 3 claims, 0 arguments)
   - **q-anomalies-revelation** Has any revelation delivered checkable information its recipient could not have had? (empirical; decidable: now; mapped; nothing recorded yet)
   - **q-anomalies-spirits** Do spirits, jinn or angels interact with people in ways that leave a trace? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
-- **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 23 more under its sub-questions)
-  - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 4 claims, 0 arguments)
+- **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 43 more under its sub-questions)
+  - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 9 claims, 0 arguments)
   - **q-cosmos-fabric** Are space and time fundamental and are there more dimensions or other universes? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-life** How common is life and was its appearance to be expected? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
-  - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
+  - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 20 claims, 1 argument)
   - **q-cosmos-quantum** What does quantum mechanics say about what is real? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
-- **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments)
-- **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments)
-  - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; nothing recorded yet)
-- **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 6 more under its sub-questions)
-  - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 4 claims, 0 arguments)
+- **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments; 14 more under its sub-questions)
+  - **q-death-identity** Under what conditions could answers alone establish that a respondent after death is the same person? (mixed; decidable: in-principle; mapped; 12 claims, 2 arguments)
+- **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments; 9 more under its sub-questions)
+  - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; 9 more under its sub-questions)
+    - **q-ground-occupancy** Which pattern of existence holds across the ways reality could have been? (conceptual; decidable: no-known-method; mapped; 7 claims, 2 arguments)
+- **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 24 more under its sub-questions)
+  - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 22 claims, 0 arguments)
   - **q-mind-self** Is the self a persisting substance or a pattern the brain maintains? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
   - **q-mind-substrate** Can a non-biological system be conscious? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
 - **q-purpose** If there is a creator, what is the universe for and is there meaning that does not depend on us? (mixed; decidable: no-known-method; mapped; 14 more under its sub-questions)
@@ -136,6 +169,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 |---|---|---|---|---|---|---|---|
 | [h-calibration-transfers](claims/access/h-calibration-transfers.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-coherence-improves-accuracy](claims/access/h-coherence-improves-accuracy.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-eckankar-transmission](claims/access/h-eckankar-transmission.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-mystic-shared-description](claims/access/h-mystic-shared-description.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-creator-or-designer](claims/agency/h-creator-or-designer.md) | L1 | 20% | ██░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-greatness-entails-necessity](claims/agency/h-greatness-entails-necessity.md) | L1 | 95% | ██████████ |  | 1 | 1 | 0 |
 | [h-maximally-great-being-exists](claims/agency/h-maximally-great-being-exists.md) | L1 | 3% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
@@ -149,12 +184,14 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [h-universe-has-cause](claims/agency/h-universe-has-cause.md) | L1 | 25% | ██░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-whatever-begins-has-cause](claims/agency/h-whatever-begins-has-cause.md) | L1 | 60% | ██████░░░░ |  | 1 | 1 | 0 |
 | [h-beings-in-other-dimensions](claims/anomalies/h-beings-in-other-dimensions.md) | L1 | 0.1% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-hidden-target-rate](claims/anomalies/h-hidden-target-rate.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-psi-real](claims/anomalies/h-psi-real.md) | L1 | 4% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-spirits-contact](claims/anomalies/h-spirits-contact.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-veridical-perception-without-senses](claims/anomalies/h-veridical-perception-without-senses.md) | L1 | 3% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-common-descent](claims/cosmos/h-common-descent.md) | L1 | 99.9% | ██████████ |  | 1 | 1 | 0 |
 | [h-compact-extra-dimensions](claims/cosmos/h-compact-extra-dimensions.md) | L1 | 30% | ███░░░░░░░ |  | 1 | 1 | 0 |
 | [h-consciousness-collapses-wavefunction](claims/cosmos/h-consciousness-collapses-wavefunction.md) | L1 | 1% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-finite-null-past](claims/cosmos/h-finite-null-past.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-hot-big-bang](claims/cosmos/h-hot-big-bang.md) | L1 | 99.9% | ██████████ |  | 1 | 1 | 0 |
 | [h-inflation](claims/cosmos/h-inflation.md) | L1 | 75% | ████████░░ |  | 1 | 1 | 0 |
 | [h-laws-brute-fact](claims/cosmos/h-laws-brute-fact.md) | L0 | not assessed | | | 0 | 0 | 0 |
@@ -162,17 +199,26 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [h-laws-multiverse-selection](claims/cosmos/h-laws-multiverse-selection.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-laws-necessity](claims/cosmos/h-laws-necessity.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-microbial-life-elsewhere-in-galaxy](claims/cosmos/h-microbial-life-elsewhere-in-galaxy.md) | L1 | 70% | ███████░░░ |  | 1 | 1 | 0 |
+| [h-null-expansion-bound](claims/cosmos/h-null-expansion-bound.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-other-technological-civilization-now](claims/cosmos/h-other-technological-civilization-now.md) | L1 | 10% | █░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-other-universes](claims/cosmos/h-other-universes.md) | L1 | 50% | █████░░░░░ |  | 1 | 1 | 0 |
 | [h-something-before-big-bang](claims/cosmos/h-something-before-big-bang.md) | L1 | 60% | ██████░░░░ |  | 1 | 1 | 0 |
 | [h-space-infinite](claims/cosmos/h-space-infinite.md) | L1 | 40% | ████░░░░░░ |  | 1 | 1 | 0 |
 | [h-spacetime-emergent](claims/cosmos/h-spacetime-emergent.md) | L1 | 70% | ███████░░░ |  | 1 | 1 | 0 |
 | [h-standard-model-gr-everyday](claims/cosmos/h-standard-model-gr-everyday.md) | L1 | 99.8% | ██████████ |  | 1 | 1 | 0 |
+| [h-sustained-past-expansion](claims/cosmos/h-sustained-past-expansion.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-universe-began-to-exist](claims/cosmos/h-universe-began-to-exist.md) | L1 | 40% | ████░░░░░░ |  | 1 | 1 | 0 |
 | [h-universe-larger-than-observable](claims/cosmos/h-universe-larger-than-observable.md) | L1 | 97% | ██████████ |  | 1 | 1 | 0 |
+| [h-death-answer-id](claims/death/h-death-answer-id.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-death-answer-overlap](claims/death/h-death-answer-overlap.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-experience-continues-after-death](claims/death/h-experience-continues-after-death.md) | L1 | 6.5% | █░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-personal-survival](claims/death/h-natural-personal-survival.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-survival-any-form](claims/death/h-natural-survival-any-form.md) | L1 | 4% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-ground-combine-omissions](claims/ground/h-ground-combine-omissions.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-empty-possible](claims/ground/h-ground-empty-possible.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-fixed-occupant](claims/ground/h-ground-fixed-occupant.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-minimal-inventory](claims/ground/h-ground-minimal-inventory.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-ground-varying-occupants](claims/ground/h-ground-varying-occupants.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-reality-is-relational](claims/ground/h-reality-is-relational.md) | L1 | 60% | ██████░░░░ |  | 1 | 1 | 0 |
 | [h-mind-depends-on-brain](claims/mind/h-mind-depends-on-brain.md) | L1 | 99.5% | ██████████ |  | 1 | 1 | 0 |
 | [h-nonbiological-consciousness-possible](claims/mind/h-nonbiological-consciousness-possible.md) | L1 | 55% | ██████░░░░ |  | 1 | 1 | 0 |
@@ -193,6 +239,11 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 
 | Argument | Conclusion | Machine-checked | Level |
 |---|---|---|---|
+| [arg-affine-bound](arguments/arg-affine-bound.md) | h-finite-null-past | yes | L3 |
+| [arg-death-answer-overlap](arguments/arg-death-answer-overlap.md) | not h-death-answer-id | yes | L2 |
+| [arg-death-answer-separation](arguments/arg-death-answer-separation.md) | h-death-answer-id | yes | L2 |
+| [arg-ground-fixed-occupant](arguments/arg-ground-fixed-occupant.md) | h-ground-fixed-occupant | yes | L2 |
+| [arg-ground-joint-absence](arguments/arg-ground-joint-absence.md) | h-ground-empty-possible | yes | L2 |
 | [arg-kalam](arguments/arg-kalam.md) | h-universe-has-cause | yes | L2 |
 | [arg-logical-evil](arguments/arg-logical-evil.md) | not h-omni-god-exists | yes | L2 |
 | [arg-modal-ontological](arguments/arg-modal-ontological.md) | h-maximally-great-being-exists | yes | L2 |
@@ -203,34 +254,98 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 
 | Claim | Kind | Level |
 |---|---|---|
+| [c-bodien-rate-mix](claims/mind/c-bodien-rate-mix.md) | computed | L2 |
+| [c-bodien-technique-overlap](claims/mind/c-bodien-technique-overlap.md) | computed | L2 |
 | [c-constants-message-capacity](claims/agency/c-constants-message-capacity.md) | computed | L0 |
+| [c-covert-chance-budget](claims/mind/c-covert-chance-budget.md) | computed | L2 |
+| [c-death-match-bound](claims/death/c-death-match-bound.md) | computed | L2 |
+| [c-death-match-count](claims/death/c-death-match-count.md) | computed | L2 |
+| [c-death-match-flag](claims/death/c-death-match-flag.md) | computed | L2 |
+| [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L3 |
+| [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L3 |
 | [c-earth-mass-fraction](claims/cosmos/c-earth-mass-fraction.md) | computed | L2 |
+| [c-ellis-curvature-decay](claims/cosmos/c-ellis-curvature-decay.md) | computed | L3 |
+| [c-ellis-detuning-lifetime](claims/cosmos/c-ellis-detuning-lifetime.md) | computed | L2 |
+| [c-ellis-nec-hdot](claims/cosmos/c-ellis-nec-hdot.md) | computed | L2 |
 | [c-genetic-code-table-bits](claims/agency/c-genetic-code-table-bits.md) | computed | L2 |
 | [c-life-carbon-fraction](claims/cosmos/c-life-carbon-fraction.md) | computed | L2 |
+| [c-null-control-size](claims/mind/c-null-control-size.md) | computed | L2 |
+| [c-stellar-inner-window](claims/cosmos/c-stellar-inner-window.md) | computed | L3 |
+| [c-stellar-linear-window](claims/cosmos/c-stellar-linear-window.md) | computed | L3 |
+| [c-stellar-window](claims/cosmos/c-stellar-window.md) | computed | L3 |
+| [c-target-benchmark](claims/anomalies/c-target-benchmark.md) | computed | L3 |
+| [c-target-cutoff-evidence](claims/anomalies/c-target-cutoff-evidence.md) | computed | L2 |
+| [c-target-design](claims/anomalies/c-target-design.md) | computed | L3 |
+| [c-target-joint-design](claims/anomalies/c-target-joint-design.md) | computed | L3 |
+| [c-target-stable-design](claims/anomalies/c-target-stable-design.md) | computed | L2 |
 | [r-adams-not-optimized](claims/purpose/r-adams-not-optimized.md) | record | L1 |
+| [r-adams-planet-constraints](claims/cosmos/r-adams-planet-constraints.md) | record | L3 |
+| [r-adams-stellar-window](claims/cosmos/r-adams-stellar-window.md) | record | L3 |
 | [r-autonomous-math-2026](claims/access/r-autonomous-math-2026.md) | record | L1 |
 | [r-aware1-awareness](claims/anomalies/r-aware1-awareness.md) | record | L1 |
+| [r-aware2-targets](claims/anomalies/r-aware2-targets.md) | record | L3 |
 | [r-bem-replication-2023](claims/anomalies/r-bem-replication-2023.md) | record | L1 |
+| [r-bgv-affine-bound](claims/cosmos/r-bgv-affine-bound.md) | record | L3 |
 | [r-biomass-carbon](claims/cosmos/r-biomass-carbon.md) | record | L2 |
+| [r-bodien-appendix-counts](claims/mind/r-bodien-appendix-counts.md) | record | L3 |
+| [r-bodien-command-following](claims/mind/r-bodien-command-following.md) | record | L3 |
+| [r-bodien-paired-techniques](claims/mind/r-bodien-paired-techniques.md) | record | L2 |
+| [r-bodien-repeat-rule](claims/mind/r-bodien-repeat-rule.md) | record | L2 |
+| [r-bodien-single-technique-counts](claims/mind/r-bodien-single-technique-counts.md) | record | L2 |
+| [r-bodien-site-paradigms](claims/mind/r-bodien-site-paradigms.md) | record | L2 |
+| [r-bodien-site-rates](claims/mind/r-bodien-site-rates.md) | record | L2 |
 | [r-chaisson-energy-rate-density](claims/purpose/r-chaisson-energy-rate-density.md) | record | L1 |
+| [r-claassen-outcome](claims/mind/r-claassen-outcome.md) | record | L2 |
 | [r-consistency-checks-2023](claims/access/r-consistency-checks-2023.md) | record | L2 |
+| [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L1 |
+| [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L3 |
+| [r-dogen-forgetting](claims/access/r-dogen-forgetting.md) | record | L1 |
+| [r-eckankar-compilation](claims/access/r-eckankar-compilation.md) | record | L1 |
+| [r-eckankar-sant-mat](claims/access/r-eckankar-sant-mat.md) | record | L1 |
+| [r-eckankar-soul-travel](claims/access/r-eckankar-soul-travel.md) | record | L1 |
 | [r-egan-entropy](claims/cosmos/r-egan-entropy.md) | record | L2 |
+| [r-ellis-curvature-formulas](claims/cosmos/r-ellis-curvature-formulas.md) | record | L2 |
+| [r-ellis-energy-condition](claims/cosmos/r-ellis-energy-condition.md) | record | L2 |
+| [r-ellis-static-past](claims/cosmos/r-ellis-static-past.md) | record | L3 |
 | [r-ganzfeld-meta-2010](claims/anomalies/r-ganzfeld-meta-2010.md) | record | L1 |
+| [r-garcia-saenz-floor](claims/cosmos/r-garcia-saenz-floor.md) | record | L3 |
+| [r-garcia-saenz-nec-claim](claims/cosmos/r-garcia-saenz-nec-claim.md) | record | L2 |
 | [r-godel-proof-automated](claims/agency/r-godel-proof-automated.md) | record | L2 |
+| [r-goldfine-reanalysis](claims/mind/r-goldfine-reanalysis.md) | record | L2 |
+| [r-ground-aquinas-third-way](claims/ground/r-ground-aquinas-third-way.md) | record | L1 |
+| [r-ground-carroll-whole](claims/ground/r-ground-carroll-whole.md) | record | L1 |
 | [r-hippke-cmb-search](claims/agency/r-hippke-cmb-search.md) | record | L1 |
 | [r-hsu-zee-cmb-capacity](claims/agency/r-hsu-zee-cmb-capacity.md) | record | L2 |
+| [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
+| [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
+| [r-noirhomme-binomial-null](claims/mind/r-noirhomme-binomial-null.md) | record | L2 |
+| [r-olson-fission](claims/death/r-olson-fission.md) | record | L1 |
+| [r-olszowy-null-rates](claims/mind/r-olszowy-null-rates.md) | record | L2 |
+| [r-park-combined](claims/death/r-park-combined.md) | record | L1 |
+| [r-park-interview](claims/death/r-park-interview.md) | record | L1 |
+| [r-park-interview-spread](claims/death/r-park-interview-spread.md) | record | L1 |
+| [r-park-items](claims/death/r-park-items.md) | record | L1 |
+| [r-park-retest](claims/death/r-park-retest.md) | record | L1 |
+| [r-park-retest-spread](claims/death/r-park-retest-spread.md) | record | L1 |
 | [r-philpapers-god](claims/agency/r-philpapers-god.md) | record | L1 |
 | [r-philpapers-meaning](claims/purpose/r-philpapers-meaning.md) | record | L1 |
 | [r-philpapers-mind](claims/mind/r-philpapers-mind.md) | record | L2 |
 | [r-planck-baryon-density](claims/cosmos/r-planck-baryon-density.md) | record | L1 |
+| [r-planck-curvature](claims/cosmos/r-planck-curvature.md) | record | L3 |
+| [r-plotinus-return](claims/access/r-plotinus-return.md) | record | L1 |
+| [r-plotinus-voice](claims/access/r-plotinus-voice.md) | record | L1 |
 | [r-psr-j0740-mass](claims/purpose/r-psr-j0740-mass.md) | record | L2 |
 | [r-psr-j0952-mass](claims/purpose/r-psr-j0952-mass.md) | record | L2 |
 | [r-scott-zibin-cmb-capacity](claims/agency/r-scott-zibin-cmb-capacity.md) | record | L2 |
+| [r-shankara-sleep](claims/access/r-shankara-sleep.md) | record | L1 |
 | [r-shcherbak-genetic-code](claims/agency/r-shcherbak-genetic-code.md) | record | L1 |
+| [r-sn-consciousness](claims/access/r-sn-consciousness.md) | record | L1 |
+| [r-sn-five-release](claims/access/r-sn-five-release.md) | record | L1 |
 | [r-step-prayer](claims/anomalies/r-step-prayer.md) | record | L1 |
 | [r-unsupervised-elicitation-2025](claims/access/r-unsupervised-elicitation-2025.md) | record | L1 |
 | [r-yokoo-oshima-search](claims/agency/r-yokoo-oshima-search.md) | record | L0 |
+| [r-young-untested-checks](claims/mind/r-young-untested-checks.md) | record | L2 |
 
 ## Open forecasts
 
@@ -250,10 +365,19 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 |---|---|---|---|
 | [t-assess-why-these-constants](tasks/t-assess-why-these-constants.md) First assessments of the four answers to "why these constants" | assess | 1 | open |
 | [t-build-calibration-set](tasks/t-build-calibration-set.md) Register at least thirty forecasts that resolve within three years | forecast | 1 | open |
+| [t-covert-response-chance-budget](tasks/t-covert-response-chance-budget.md) Find the measured false-positive rate of each covert command-following method | map | 1 | open |
+| [t-death-match-controls](tasks/t-death-match-controls.md) Does revealing which survey item was answered improve source recognition? | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
 | [t-model-fine-tuning](tasks/t-model-fine-tuning.md) Write the fine-tuning argument as an explicit probabilistic model | calc | 1 | open |
+| [t-mystic-ascent](tasks/t-mystic-ascent.md) Compare the Book of Ardā Wīrāz with Plotinus or Suhrawardī on knowledge | map | 1 | open |
+| [t-mystic-eckankar](tasks/t-mystic-eckankar.md) Trace one proposed link between Eckankar and Sant Mat | map | 1 | open |
+| [t-mystic-inner-sound](tasks/t-mystic-inner-sound.md) Compare HU, Shabd and inner listening in three contemporary teachings | map | 1 | open |
+| [t-mystic-modern-meditation](tasks/t-mystic-modern-meditation.md) Compare Sahaja Yoga and Transcendental Meditation against a relaxation account | map | 1 | open |
+| [t-mystic-soul-travel](tasks/t-mystic-soul-travel.md) Separate changes of awareness from distant-event claims in Eckankar testimonies | map | 1 | open |
+| [t-mystic-sufi](tasks/t-mystic-sufi.md) Check who speaks in Rumi and Ibn ʿArabī before comparing their experiences | map | 1 | open |
+| [t-mystic-visions](tasks/t-mystic-visions.md) Read Teresa of Ávila and a Zohar passage for different senses of seeing | map | 1 | open |
 | [t-open-unreachable-sources](tasks/t-open-unreachable-sources.md) Open the two sources the seed session could not reach | verify | 1 | open |
 | [t-pose-ground-options](tasks/t-pose-ground-options.md) Turn "why is there something" into a partition of options | pose | 1 | open |
 | [t-survey-optimality](tasks/t-survey-optimality.md) Map what has been computed about what the universe is optimal for | map | 1 | open |
@@ -264,7 +388,9 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-design-message-search](tasks/t-design-message-search.md) Design a systematic search for a message in contingent structure | map | 2 | open |
 | [t-formalize-goedel](tasks/t-formalize-goedel.md) Formalise the Goedel and Scott ontological argument | formalize | 2 | open |
 | [t-formalize-kalam-second-stage](tasks/t-formalize-kalam-second-stage.md) Add the second stage of the kalam argument | formalize | 2 | open |
+| [t-ground-common-time](tasks/t-ground-common-time.md) Which time premise would the Third Way need to rule out overlapping lives? | formalize | 2 | open |
 | [t-model-evidential-evil](tasks/t-model-evidential-evil.md) Model the evidential problem of evil | calc | 2 | open |
+| [t-mystic-first-person](tasks/t-mystic-first-person.md) Does Plotinus describe observer and observed becoming indistinguishable in his own account of returning? | map | 2 | open |
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
 | [t-independent-lean-replay](tasks/t-independent-lean-replay.md) Replay the Lean proofs with an independent checker | infra | 3 | open |
@@ -281,10 +407,14 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 8 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 21 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
-- **L1, 14 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
-- **L2, 5 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
-- **L2, 9 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 3 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L1, 32 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L2, 9 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
+- **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
+- **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 14 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L3, 1 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
+- **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
+- **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
 

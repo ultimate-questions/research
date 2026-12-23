@@ -1,0 +1,17 @@
+2026-12-19T17:59:12Z | http 200 | hits 88 | slug cites_cruse_oa (file cites_cruse_oa.json) | query: CITES:22078855_MED AND (false positive OR permutation OR "healthy") AND OPEN_ACCESS:y
+2026-12-19T17:59:31Z | http 200 | hits 69 | slug cites_claassen_fp | query: CITES:31242361_MED AND ("false positive" OR "false positives" OR "false-positive" OR "specificity") AND ("healthy" OR "volunteers" OR "controls") AND OPEN_ACCESS:y
+2026-12-19T17:59:43Z | http 200 | hits 50 | slug cmd_eeg_fpr_measured | query: ("cognitive motor dissociation" OR "covert command following" OR "covert awareness" OR "covert consciousness") AND EEG AND ("false positive rate" OR "false-positive rate" OR "false positives" OR "false alarm") AND ("resting" OR "sham" OR "no instruction" OR "uninstructed" OR "anesthesia" OR "anaesthesia" OR "sedated" OR "shuffled") AND OPEN_ACCESS:y
+2026-12-19T17:59:45Z | http 200 | hits 25 | slug cites_goldfine2013 | query: CITES:23351802_MED AND OPEN_ACCESS:y
+2026-12-19T18:00:30Z | http 200 | hits 48 | slug cites_curley2018_oa | query: CITES:29562312_MED AND OPEN_ACCESS:y
+2026-12-19T18:00:51Z | http 200 | hits 73 | slug cites_goldfine2011_oa | query: CITES:21514214_MED AND OPEN_ACCESS:y
+2026-12-19T18:01:41Z | http 200 | hits 5 | slug tgt_command | query: ("two group test" OR "two-group test") AND (EEG OR electroencephalography) AND ("command following" OR "command-following" OR "motor imagery") AND ("brain injury" OR "disorders of consciousness")
+2026-12-19T18:01:45Z | http 200 | hits 28 | slug cites_edlow2017_eeg | query: CITES:29050383_MED AND OPEN_ACCESS:y AND (EEG AND "motor imagery") AND ("healthy" AND ("false positive" OR "false positives" OR "permutation" OR "specificity"))
+2026-12-19T18:02:12Z | http 200 | hits 25 | slug cites_lule2013_oa | query: CITES:22920562_MED AND OPEN_ACCESS:y AND ("healthy" AND ("false positive" OR "false positives" OR "permutation" OR "chance level"))
+2026-12-19T18:02:14Z | http 200 | hits 21 | slug cites_lesenfants2018 | query: CITES:27821482_MED
+2026-12-19T18:02:17Z | http 200 | hits 42 | slug retest_eeg_cmd | query: ("disorders of consciousness" OR "vegetative state" OR "unresponsive wakefulness") AND EEG AND ("command following" OR "command-following" OR "motor imagery") AND ("test-retest" OR "retest" OR "repeated sessions" OR "multiple sessions" OR "reproducibility across sessions" OR "session-to-session") AND OPEN_ACCESS:y AND (PUB_TYPE:"research-article" OR PUB_TYPE:"Journal Article") NOT PUB_TYPE:"Review"
+2026-12-19T18:09:14Z | http 200 | slug core_cruse_reply | query: EXT_ID:23351803 AND SRC:MED
+2026-12-19T18:09:17Z | http 200 | slug core_goldfine2012 | query: EXT_ID:22559892 AND SRC:MED
+2026-12-19T18:09:24Z | http 200 | slug core_henriques2016 | query: TITLE:"Protocol design challenges in the detection of awareness in aware subjects using EEG signals"
+2026-12-19T18:09:26Z | http 200 | slug core_cruse2012neurology | query: EXT_ID:22377810 AND SRC:MED
+2026-12-19T18:09:27Z | http 200 | slug core_bokil2007 | query: EXT_ID:16945422 AND SRC:MED
+2026-12-19T18:09:28Z | http 200 | slug core_noirhomme2017 | query: EXT_ID:26690804 AND SRC:MED

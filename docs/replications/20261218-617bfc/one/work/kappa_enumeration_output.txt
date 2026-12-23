@@ -1,0 +1,94 @@
+1. fMRI x EEG tables in the both-technique subgroups that give kappa in [0.015, 0.045)
+  no observable response (n=79; 36 either-positive, 43 double-negative)
+    feasible tables: 23 of 703; double-positive count a ranges over [1, 2, 3, 4, 5, 6]
+    => at most 6 of the 36 either-positive participants were positive on BOTH techniques; at least 30 (83%) were positive on one and negative on the other
+      a= 1: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (0, 35, 0.03) ... (35, 0, 0.03)
+      a= 2: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (1, 33, 0.038) ... (33, 1, 0.038)
+      a= 3: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (3, 30, 0.029) ... (30, 3, 0.029)
+      a= 4: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (5, 27, 0.028) ... (27, 5, 0.028)
+      a= 5: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (7, 24, 0.037) ... (24, 7, 0.037)
+      a= 6: 9 tables, e.g. (fMRI-only+, EEG-only+, kappa) (11, 19, 0.04) ... (19, 11, 0.04)
+    for context, kappa over all conceivable tables ranges from -0.30 to 1.00
+  observable response (n=43; 25 either-positive, 18 double-negative)
+    feasible tables: 12 of 351; double-positive count a ranges over [1, 2, 3, 4, 5, 6]
+    => at most 6 of the 25 either-positive participants were positive on BOTH techniques; at least 19 (76%) were positive on one and negative on the other
+      a= 1: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (0, 24, 0.034) ... (24, 0, 0.034)
+      a= 2: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (1, 22, 0.028) ... (22, 1, 0.028)
+      a= 3: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (2, 20, 0.029) ... (20, 2, 0.029)
+      a= 4: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (3, 18, 0.038) ... (18, 3, 0.038)
+      a= 5: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (5, 15, 0.034) ... (15, 5, 0.034)
+      a= 6: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (9, 10, 0.042) ... (10, 9, 0.042)
+    for context, kappa over all conceivable tables ranges from -0.41 to 1.00
+  pooled (n=122; 61 either-positive, 61 double-negative)
+    feasible tables: 74 of 1953; double-positive count a ranges over [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    => at most 12 of the 61 either-positive participants were positive on BOTH techniques; at least 49 (80%) were positive on one and negative on the other
+      a= 1: 2 tables, e.g. (fMRI-only+, EEG-only+, kappa) (0, 60, 0.016) ... (60, 0, 0.016)
+      a= 2: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (0, 59, 0.033) ... (59, 0, 0.033)
+      a= 3: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (1, 57, 0.034) ... (57, 1, 0.034)
+      a= 4: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (2, 55, 0.037) ... (55, 2, 0.037)
+      a= 5: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (3, 53, 0.041) ... (53, 3, 0.041)
+      a= 6: 4 tables, e.g. (fMRI-only+, EEG-only+, kappa) (5, 50, 0.033) ... (50, 5, 0.033)
+      a= 7: 6 tables, e.g. (fMRI-only+, EEG-only+, kappa) (6, 48, 0.04) ... (48, 6, 0.04)
+      a= 8: 6 tables, e.g. (fMRI-only+, EEG-only+, kappa) (8, 45, 0.038) ... (45, 8, 0.038)
+      a= 9: 6 tables, e.g. (fMRI-only+, EEG-only+, kappa) (10, 42, 0.039) ... (42, 10, 0.039)
+      a=10: 10 tables, e.g. (fMRI-only+, EEG-only+, kappa) (12, 39, 0.044) ... (39, 12, 0.044)
+      a=11: 18 tables, e.g. (fMRI-only+, EEG-only+, kappa) (16, 34, 0.04) ... (34, 16, 0.04)
+      a=12: 6 tables, e.g. (fMRI-only+, EEG-only+, kappa) (22, 27, 0.044) ... (27, 22, 0.044)
+    for context, kappa over all conceivable tables ranges from -0.33 to 1.00
+
+2. Joint constraint with the CRS-R kappas (0.09-0.15), under one reading of the text:
+   kappa(CRS-R observable response yes/no, fMRI response) over all 215 with fMRI and
+   kappa(CRS-R observable response yes/no, EEG response) over all 260 with EEG, each rounding into 0.09..0.15;
+   fMRI-vs-EEG kappa in each behavioural group separately rounding into 0.02..0.04.
+   jointly feasible table pairs: 39
+   no observable response: positive on both techniques                min 1 max 6
+   no observable response, both-technique subgroup: fMRI-positive     min 1 max 36
+   no observable response, both-technique subgroup: EEG-positive      min 1 max 36
+   observable response: positive on both techniques                   min 2 max 6
+   observable response, both-technique subgroup: fMRI-positive        min 3 max 23
+   observable response, both-technique subgroup: EEG-positive         min 5 max 24
+   The reported kappas therefore do not pin the tables down; they bound the double-positive counts.
+
+3. What a latent-class account predicts for fMRI-vs-EEG kappa
+   Model: a fraction pi of the both-technique subgroup can follow commands; each technique detects it with sensitivity s
+   (independently given status) and has false-positive probability f in those who cannot.
+   Constraint used: P(either positive) = 36/79 = 0.456 (no observable response, both techniques).
+   pi     f      s(solved)  P(f+)   P(both+)  expected double-positives of 79   kappa
+   0.456  0.000  0.974      0.444   0.433      34.2                             0.95
+   0.600  0.000  0.510      0.306   0.156      12.3                             0.29
+   0.800  0.000  0.344      0.275   0.095       7.5                             0.09
+   1.000  0.000  0.262      0.262   0.069       5.4                             0.00
+   0.456  0.050  0.658      0.327   0.199      15.7                             0.42
+   0.600  0.050  0.447      0.288   0.121       9.6                             0.18
+   0.800  0.050  0.326      0.271   0.085       6.7                             0.06
+   1.000  0.050  0.262      0.262   0.069       5.4                             0.00
+   0.456  0.100  0.523      0.293   0.130      10.3                             0.21
+   0.600  0.100  0.394      0.276   0.097       7.7                             0.10
+   0.800  0.100  0.309      0.267   0.078       6.2                             0.04
+   1.000  0.100  0.262      0.262   0.069       5.4                             0.00
+   0.250  0.150  0.901      0.338   0.220      17.4                             0.47
+   0.456  0.150  0.424      0.275   0.094       7.4                             0.09
+   0.600  0.150  0.348      0.269   0.082       6.4                             0.05
+   0.800  0.150  0.293      0.264   0.073       5.8                             0.02
+   1.000  0.150  0.262      0.262   0.069       5.4                             0.00
+   0.250  0.200  0.493      0.273   0.091       7.2                             0.08
+   0.456  0.200  0.344      0.266   0.076       6.0                             0.03
+   0.600  0.200  0.307      0.264   0.072       5.7                             0.01
+   0.800  0.200  0.279      0.263   0.070       5.5                             0.01
+   1.000  0.200  0.262      0.262   0.069       5.4                             0.00
+   0.250  0.262  0.263      0.262   0.069       5.4                             0.00
+   0.456  0.262  0.263      0.262   0.069       5.4                             0.00
+   0.600  0.262  0.262      0.262   0.069       5.4                             0.00
+   0.800  0.262  0.262      0.262   0.069       5.4                             0.00
+   1.000  0.262  0.262      0.262   0.069       5.4                             0.00
+   Reading: with perfectly specific tests (f = 0), kappa near zero requires pi near 1 (nearly everyone tested with both
+   techniques able to follow commands, each technique detecting about a quarter of them); with pi well below 1, a kappa
+   of 0.02-0.04 requires f close to the single-technique positive rate, i.e. positives that are mostly not shared signal.
+   A third account, real but fluctuating capacity tested on different occasions, also lowers kappa; the counts cannot separate these.
+
+4. Robustness of the double-positive bound to the kappa value assumed (in case the reported range was computed differently)
+   group                         kappa < 0.045   kappa < 0.10   kappa < 0.155   kappa < 0.25
+   no observable response (36+43)   max a =  6      max a =  7     max a =  8      max a = 11
+   observable response (25+18)      max a =  6      max a =  6     max a =  7      max a =  9
+   pooled (61+61)                   max a = 12      max a = 14     max a = 16      max a = 20
+   (max a = largest number positive on BOTH techniques compatible with a kappa below the stated value)

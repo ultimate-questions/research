@@ -1,0 +1,64 @@
+[1] DELETE
+   old: \newcommand{\beq}{\begin{equation}} \newcommand{\eeq}{\end{equation}} \newcommand{\bal}{\begin{aligned}} \newcommand{\eal}{\end{aligned}} \def\d{\mathrm {d}} %for comments \newcommand{\SGS}[1]{\textcolor{olive}{#1}} \newcommand{\JH}[1]{\textcolor{purple}{#1}} \newcommand{\YZ}[1]{\textcolor{blue}{#1}} \begin{document} \title{Geodesic completeness, cosmological bounces and
+   new: \newcommand{\beq}{\begin{equation}} \newcommand{\eeq}{\end{equation}} \newcommand{\bal}{\begin{aligned}} \newcommand{\eal}{\end{aligned}} \def\d{\mathrm {d}} \begin{document} \title{Geodesic completeness, cosmological bounces and
+[2] REPLACE
+   old: of consistently embedding cosmic inflation within quantum gravity has proved a very challenging task,
+   new: of consistently embedding cosmic inflation within string theory has proved a very challenging task,
+[3] REPLACE
+   old: construct consistent de Sitter backgrounds in string theory and by the so-called swampland conjectures
+   new: construct consistent de Sitter backgrounds in supergravity and by the so-called swampland conjectures
+[4] REPLACE
+   old: Big Bang cosmologies (provided a consistent model of reheating), by extending the spacetime at early
+   new: Big Bang cosmologies (provided a consistent description connecting inflation with the hot Big Bang phase), by extending the spacetime at early
+[5] REPLACE
+   old: past- or future-complete if all (null or time-like) geodesics are past- or future-complete,
+   new: past- or future-complete if all (null and time-like) geodesics are past- or future-complete,
+[6] INSERT
+   old: FLRW type, nor does it assume general relativity or any energy conditions.
+   new: FLRW type, nor does it assume the field equations of general relativity or any energy conditions.
+[7] INSERT
+   old: Lesnefsky (EL) has shown that the BGV theorem contains a subtle loophole
+   new: Lesnefsky (EL) has shown that the original BGV theorem contains a subtle loophole
+[8] REPLACE
+   old: the integral curves of this field defines a future-oriented time-like geodesic congruence. Let
+   new: the integral curves of this field define a future-oriented time-like geodesic congruence. Let
+[9] REPLACE
+   old: $\lambda_i>-\infty$.$\qed$ EL have proposed a simple counter-example to the BGV theorem as given in
+   new: $\lambda_i>-\infty$.$\qed$ EL have proposed a simple example that shows the flaw in the BGV theorem as given in
+[10] REPLACE
+   old: equal' to $-\infty$, which of course does not make sense. A complete geodesic is defined by
+   new: equal' to $-\infty$, which of course yields an ill-defined expression for $H^{\mathcal{C}}_{\rm av}$. A complete geodesic is defined by
+[11] REPLACE
+   old: $\int_{-\infty}^{t_0}\d t\, \frac{a(t)}{\sqrt{a^2(t)+1}}$ diverges for all $t_0\in\mathbb{R}$. We may verify this theorem by
+   new: $\int_{-\infty}^{t_0}\d t\, \frac{a(t)}{\sqrt{a^2(t)+1}}$ diverges for all $t_0\in\mathbb{R}$ \cite{Easson:2024fzn,Easson:2024uxe}. We may check this theorem by
+[12] REPLACE
+   old: diverges for all $t_0\in\mathbb{R}$. We may verify this theorem by studying some examples.
+   new: for all $t_0\in\mathbb{R}$ \cite{Easson:2024fzn,Easson:2024uxe}. We may check this theorem by studying some examples.
+[13] REPLACE
+   old: general depend on the reference parameter $\lambda_f$. \textit{Proof.} As in the original proof,
+   new: general depend on the reference parameter $\lambda_f$.\footnote{After the submission of the first version of this work to the arXiv we became aware of Ref.\ \cite{Pavlovic:2023mke}, where the amended version of the BGV theorem was also given. We thank Petar Pavlovic for bringing his work to our attention.} \textit{Proof.} As in the original proof,
+[14] REPLACE
+   old: directly checked from Theorem 2. As an alternative proof of the amended BGV theorem, but
+   new: directly checked from Theorem 2. As a verification of the amended BGV theorem, but
+[15] REPLACE
+   old: bounce or else be emergent (see \cite{Novello:2008ra,Battefeld:2014uga} for reviews). Here `bounce' is defined in the
+   new: bounce or else be emergent (see e.g.\ \cite{Ellis:2002we} and the reviews \cite{Novello:2008ra,Battefeld:2014uga,Brandenberger:2016vhg}). Here `bounce' is defined in the
+[16] REPLACE
+   old: at a complete description of the pre-Big Bang epoch based on FLRW spacetime.
+   new: at a complete description of the pre-hot Big Bang epoch based on FLRW spacetime.
+[17] INSERT
+   old: FLRW spacetime. In general relativity, $\dot{H}>0$ translates into a violation of the
+   new: FLRW spacetime. In general relativity, $\dot{H}>0$ typically translates into a violation of the
+[18] REPLACE
+   old: of the null energy condition (NEC). While traditionally associated with instabilities \cite{Libanov:2016kfc,Dubovsky:2005xd,Hsu:2004vr,Buniy:2005vh,Buniy:2006xf}, there exist
+   new: of the null energy condition (NEC). Thus our theorem leads to the conclusion that any model of the early universe that respects the NEC must, within general relativity, be either singular or geodesically incomplete. This is of course in agreement with standard singularity theorems \cite{Penrose:1964wq,Hawking:1970zqf}, although again our result is a priori more generally applicable. Violations of the NEC are often associated with instabilities \cite{Libanov:2016kfc,Dubovsky:2005xd,Hsu:2004vr,Buniy:2005vh,Buniy:2006xf,Rubakov:2014jja} or, more
+[19] REPLACE
+   old: (NEC). While traditionally associated with instabilities \cite{Libanov:2016kfc,Dubovsky:2005xd,Hsu:2004vr,Buniy:2005vh,Buniy:2006xf}, there exist examples of stable models
+   new: NEC are often associated with instabilities \cite{Libanov:2016kfc,Dubovsky:2005xd,Hsu:2004vr,Buniy:2005vh,Buniy:2006xf,Rubakov:2014jja} or, more generally, with energy densities unbounded from below in phase space \cite{Sawicki:2012pz}. On the other hand, at least as far as linear stability is concerned, there exist examples of stable models
+[20] REPLACE
+   old: characterized by an emergent, past-complete FLRW metric. It would be interesting to study
+   new: characterized by an emergent, past-complete FLRW metric where the scale factor approaches a constant in the past and evolves with increasing Hubble parameter. It would be interesting to study
+[21] REPLACE
+   old: investigation for future work. \vskip 5pt \textit{Acknowledgments.---}This work received support from the NSFC
+   new: investigation for future work. \vskip 5pt \textit{Acknowledgments.---}We would like to thank Jun Zhang for an insightful discussion. This work received support from the NSFC
+total differing word runs: 21;  words old/new: 2954/3117

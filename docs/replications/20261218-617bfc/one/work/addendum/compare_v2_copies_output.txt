@@ -1,0 +1,6 @@
+lines: OAI copy 539, mirror copy 539
+lines identical as they stand: 503
+lines that still differ after all white space is removed: 1
+  line 1
+    OAI:    # ARTICLE attrs={'{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'https://jats.nlm.nih.gov/ns/archiving/1.4/ https://jats.nlm.nih.gov/archiving/1.4/xsd/JATS-archivearticle1-4.xsd', '{http://www.w3.org/XML/1998/namespa
+    mirror: # ARTICLE attrs={'{http://www.w3.org/XML/1998/namespace}lang': 'en', 'article-type': 'research-article', 'dtd-version': '1.4'}

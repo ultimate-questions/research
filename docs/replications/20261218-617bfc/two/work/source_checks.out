@@ -1,0 +1,120 @@
+=== SHA-256 of downloaded files ===
+ddcc6d13552ff346335206f65e3c30e9b21256e343fb49da26b4e7c9ca78586f  grqc0211082/v1.pdf
+757eb68fcc40aeaad64473148d91e7acf70a7cf5379ee15342d63aa098b36ac6  grqc0211082/v2.pdf
+827e13ea754c4fe4a97d793c6c47b2e8cde154d96578ee18cca00902bf841640  grqc0211082/v3.pdf
+63b6904d124bafdd90a01e8f3d8c27db41fb20c5ad88a84cee41c42c5aee02cd  grqc0211082/v4.pdf
+c716a488c93ec870d931092ebb6a3d949693a87e67f4794ac81a4c6048124c5d  grqc0211082/v1.src
+617200be79cd463dfb322357ef46e0d9c4136982fa66a8d6ed4bdcf5254dc612  grqc0211082/v2.src
+14a7a45fa8a8aac6714da3328a2d94a27ca6162e6aa225971f82764f9951e615  grqc0211082/v3.src
+04dc068270165a8876a36ca761fb6929ebbfb6d824ae87228490eed9e82f886e  grqc0211082/v4.src
+3535e65fa9ca4e55b712f7ab63e412631009c9547f1fccc969ba0c41cab4e421  grqc0211082/v4_x/EMERGfin.tex
+cb97b1b52f765b17eecaafc5157995af979457a2ad5000ea3e7a0d4bfabb1185  grqc0211082/v4_x/emerge2.ps
+6de6ac9c53314ff97000506993668ab8892a4d1136e296ded66304f190fe95d2  a2405/v1.pdf
+e44cbfbee159bff9fdbdd96329c8cc8e7c733afbf87d515a8a1b3c2378a992a5  a2405/v2.pdf
+553a316fce81a54f20fc05de18c66f00c8635e2a55ffc77f744b11024d74dfb6  a2405/v1.src
+d563a022478f0cbea6bc2b9a13e595c3a1884eec093423a36e1accb5a1c654d5  a2405/v2.src
+8df9a05ae834ddd1bbbfe2c03547f7f7208263e2152e805ee56342cd474523be  a2405/v2_x/AmendedBGV_arxiv2.bbl
+22d96c30015d19fff1625504f4bd122c2b43c5914bd8394b4a44fc02769de3ce  a2405/v2_x/AmendedBGV_arxiv2.tex
+a88f5238c83688afb3e0903079f6b2e342c9fe7cce0db328de75bf7eec228f7b  a2405/v2_x/AmendedBGVbib.bib
+38ce1c7b0425abde2d91ffe9e2364668c0c386b27982c22c45d8b42deacd8f64  a2405/v1_x/AmendedBGV.bbl
+17d7ddaf7566059e11fde22cd1728071f9b5c99953148d3b51b5ea5dbfef70ab  a2405/v1_x/AmendedBGV.tex
+331a4e7f57bc96d81392ff6dc74ea3e09c03879466f7f28576bd59edf767bc7e  a2405/v1_x/AmendedBGVbib.bib
+4c938f87b03412f2f3dda8318e14bb313500ba02c5a431e18d5ea604b0b43f45  aux/1204.4658.pdf
+5cc2ca609c78107f95c3633c34555a2b5433c298eff018413ecb1e699b02c84c  aux/1803.07085.pdf
+4c81393a44d8f180c462b28693356eb8be988af2e062740acd837a3b3da26e43  aux/2207.00955.pdf
+f93eb6823e0030e07d1f503528e63e765f38b955a126ba2e6c171946d5aa7227  aux/2305.06719.pdf
+fd184214b477c09211110520a13c386566d5e50c612a4d51efef5bbb486a6977  aux/2402.13031.pdf
+40d7cc14b5051e7eccb482e13f252c442e486f8379a5de2e1dd7a2ad645d6cfa  aux/2402.13031v1.pdf
+3b1c2851eb37b6389397856227001039894fef14757b5b204472060be6164c9e  aux/2404.03016.pdf
+93d2d6a8e407f4e56b1a53c11fc31b73116099c330171f0a7afc550d733a2ed0  aux/gr-qc_0110012.pdf
+980ca7bcc7b80aad6e6257375702128ddfad6f1eaaac0019924200d27719cff6  aux/gr-qc_0307112.pdf
+fbdec53be9289e4b6abdf4aa1de289258ad746c9d080faa6a58339dd39bae20f  meta/abs_2405.04062.html
+16808a1d0feb80d8260ae83b124ce8ef4cb0ca002cf9ee2f96ca7913768e86c6  meta/abs_2405.04062v2.html
+daad7ce4d8a93514d231631dbd725098ce4cb006fd26b5f23e8104e50d11c652  meta/abs_astro-ph_0302209.html
+f86d428fcfe36dd149dd70129c9f2591d844ba5a32a39dcb51a72902403b3195  meta/abs_gr-qc_0304039.html
+9dbb104a66bcd5ff0e2d8708686cc37b32840cd463b035e0610e6cdfcbd0163c  meta/abs_grqc0211082v4.html
+7b7dee58e72c58bed674df69b499e0a483a5df2cd96d1ed3551614aaf028d6be  meta/ads_2004CQGra.html
+
+=== arXiv stamps inside the PDFs ===
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v1.pdf: arXiv:gr-qc/0211082v1 25 Nov 2002
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v2.pdf: arXiv:gr-qc/0211082v2 12 Ju
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v3.pdf: arXiv:gr-qc/0211082v3 11 Aug 2003
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v4.pdf: arXiv:gr-qc/0211082v4 25 Oct 2003
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/src/a2405/v1.pdf: arXiv:2405.04062v1 [gr-qc] 7 May 2024
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/src/a2405/v2.pdf: arXiv:2405.04062v2 [gr-qc] 19 Sep 2024
+
+=== gr-qc/0211082: Eq.(12) and the energy-condition sentence in each TeX version ===
+-- /tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v1_x/etinf7.tex
+   (no match)
+-- /tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v2_x/Emergegq.tex
+188:a(t)=a_{*}\left[1+ \exp\left({\sqrt{2}\,t \over a_{*}} \right)
+197:\sqrt{2} a_*}\,.
+202:\Omega_{\rm e}-1\approx 2e^{-N_{\rm e}}\,.
+221:singularity, since $K=+1$ and the weak energy condition is
+-- /tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v3_x/emerg_gq3.tex
+220:a(t)=a_{{\rm i}}\left[1+ \exp\left({\frac{\sqrt{2}\,t }{a_{{\rm
+229:{\frac{t_{\mathrm{e} } }{\sqrt{2} a_{\rm i}}}\,,
+235:\Omega_{\mathrm{e}}-1\approx 2e^{-N_{\mathrm{e}}}\,.
+250:singularity, since $K=+1$ and the weak energy condition is
+-- /tmp/claude-0/s/175749385865/scratchpad/round2/two/src/grqc0211082/v4_x/EMERGfin.tex
+226:a(t)=a_{{\rm i}}\left[1+ \exp\left({\frac{\sqrt{2}\,t }{a_{{\rm
+235:{\frac{t_{\mathrm{e} } }{\sqrt{2} a_{\rm i}}}\,,
+241:\Omega_{\mathrm{e}}-1\approx 2e^{-N_{\mathrm{e}}}\,.
+256:singularity, since $K=+1$ and the weak energy condition is
+
+=== gr-qc/0211082v4: Eq.(12) as rendered in the PDF text ===
+247:Ωe − 1 ≈ 2e−Ne .
+248-
+249-(12)
+
+=== gr-qc/0211082: number of numbered display equations per TeX version ===
+   etinf7.tex: equation environments = 8, eqnarray lines = 4, total numbered = 12
+   Emergegq.tex: equation environments = 19, eqnarray lines = 4, total numbered = 23
+   emerg_gq3.tex: equation environments = 19, eqnarray lines = 4, total numbered = 23
+   EMERGfin.tex: equation environments = 19, eqnarray lines = 4, total numbered = 23
+
+=== gr-qc/0211082: v3 -> v4, changed display equations (diff of equation environments) ===
+   v3 display blocks: 21   v4 display blocks: 21   identical after whitespace removal: True
+   v2 display blocks: 21   v4 display blocks: 21
+   block 1 differs after normalising notation (a_* -> a_i, frac/over, rm/mathrm):
+      v2: \Omega(t)-1={K\over a^2H^2}\,,
+      v4: \Omega (t)-1={\frac{K}{a^{2}H^{2}}}\,
+   block 3 differs after normalising notation (a_* -> a_i, frac/over, rm/mathrm):
+      v2: \dot{\rho}+3(1+w)H\rho&=&0 \,, \label{cons}\\ \ddot{\phi}+3H\dot{\phi}+V'(\phi)&=&0 \,.\label{kg}
+      v4: \dot{\rho}+3(1+w)H\rho &=&0\,, \label{cons} \\ \ddot{\phi}+3H\dot{\phi}+V^{\prime }(\phi ) &=&0\,. \label{kg}
+   block 8 differs after normalising notation (a_* -> a_i, frac/over, rm/mathrm):
+      v2: \label{3} H_{*}=0 ~\Leftrightarrow~ {1\over 2}\dot{\phi}_*^2 +V(\phi_*)+\rho_* = {3K \over 8\pi Ga^2_{*}}\,,
+      v4: \label{3} H_{{\rm i}}=0 ~\Leftrightarrow~ {\frac{1}{2}}\dot{\phi}_{\rm i}^2 +V_{\rm i}+\rho_{\rm i} = { \frac{3K }{8\pi Ga^2_{{\rm i}}}}\,,
+   block 10 differs after normalising notation (a_* -> a_i, frac/over, rm/mathrm):
+      v2: \label{rad2} N_{\rm e}=\ln {a_{\rm e} \over a_*}\approx {t_{\rm e} \over \sqrt{2} a_*}\,.
+      v4: \label{rad2} N_{\mathrm{e}}=\ln {\frac{a_{\mathrm{e}} }{a_{\rm i}}}\approx {\frac{t_{\mathrm{e} } }{\sqrt{2} a_{\rm i}}}\,,
+   block 12 differs after normalising notation (a_* -> a_i, frac/over, rm/mathrm):
+      v2: {1\over 2}(1-w_{\rm i})\rho_{\rm i}+V(\phi) &=&{1\over 4\pi Ga_{\rm i}^2}\,, \label{es1} \\ (1+w_{\rm i})\rho_{\rm i}+\dot{\phi}^2_{\rm i} &=& {1\over 4\pi G a_{\rm i}^2}\,, \label{es2}
+      v4: {\frac{1}{2}}(1-w_{\mathrm{i}})\rho_{\mathrm{i}}+V_{\mathrm{i}} &=&{\frac{1}{4\pi Ga_{\mathrm{i}}^2}}\,, \label{es1} \\ (1+w_{\mathrm{i}})\rho_{\mathrm{i}}+\dot{\phi}^2_{\mathrm{i}} &=& {\frac{1}{ 4\pi G a_{\mathrm{i}}^2}}\,, \label{es2}
+   block 20 differs after normalising notation (a_* -> a_i, frac/over, rm/mathrm):
+      v2: V(\phi_{\rm f})<V(\phi_{\rm i})\,,~V'(\phi_{\rm f}) = 0 < V''(\phi_{\rm f})\,.
+      v4: V(\phi_{\mathrm{f}})<V(\phi_{\mathrm{i}})\,, ~V^{\prime}(\phi_{\mathrm{f}}) = 0 < V^{\prime\prime}(\phi_{\mathrm{f}})\,.
+
+=== 2405.04062: Theorem 3 statement and proof, v1 TeX vs v2 TeX ===
+   identical verbatim: False
+   identical after removing the v2 footnote: True
+   v2 footnote text: After the submission of the first version of this work to the arXiv we became aware of Ref.\ \cite{Pavlovic:2023mke}, where the amended version of the BGV theorem was also given. We thank Petar Pavlovic for bringing his work to our attention.
+   definitions + Theorem 1 block identical: False
+      delete 's' -> ''
+
+=== 2405.04062v2: line numbers of key passages in the TeX ===
+43:We propose here a simple amendment to the BGV theorem which we claim closes all such loopholes. Our proposal maintains essentially all the simplicity (includ
+58:where $\lambda_f$ is a reference value of the affine parameter, and $\lambda_i$ is taken as the infimum of the parameter for the geodesic under consideration
+72:Notice that $\gamma>0$ for null geodesics and $\gamma>1$ for time-like geodesics (since both $u^{\mu}$ and $v^{\mu}$ are future-oriented and not parallel), h
+74:\textbf{Theorem 1 (original BGV).} If $H^{\mathcal{C}}_{\rm av}>0$, then the geodesic $\mathcal{C}$ is past-incomplete.
+106:\textbf{Theorem 3 (amended BGV).} Assume there exists $\Delta>0$ such that
+117:\beq \label{eq:H0 ineq}
+134:As a verification of the amended BGV theorem, but specifically in the context of generalized FLRW spacetimes, we may show that the assumptions of the theore
+183:Theorem 4 is of clear importance to inflation, as it demonstrates that slow-roll models with $\epsilon\equiv -\dot{H}/H^2>0$ are inconsistent with geodesic 
+185:Violations of the NEC are often associated with instabilities \cite{Libanov:2016kfc,Dubovsky:2005xd,Hsu:2004vr,Buniy:2005vh,Buniy:2006xf,Rubakov:2014jja} or
+
+=== 2405.04062v1: corresponding lines ===
+87:EL have proposed a simple counter-example to the BGV theorem as given in the above formulation \cite{Easson:2024uxe}. A generalized FLRW metric with scale factor given by
+97:The trouble here is that the theorem assumes that the initial parameter $\lambda_i$ can be taken to be `strictly equal' to $-\infty$, which of course does not make sense. A complete geodesic is def
+138:As an alternative proof of the amended BGV theorem, but specifically in the context of generalized FLRW spacetimes, we may show that the assumptions of the theorem imply the convergence of the int
+187:Theorem 4 is of clear importance to inflation, as it demonstrates that slow-roll models with $\epsilon\equiv -\dot{H}/H^2>0$ are inconsistent with geodesic completeness. An earlier phase with $\do

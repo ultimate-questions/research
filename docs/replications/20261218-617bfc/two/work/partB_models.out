@@ -1,0 +1,100 @@
+Columns: inf over t_0 of H_0^C (scan), its value at the earliest t_0 scanned, the past affine length reached there.
+Theorem 3 hypothesis (exists Delta>0 with H_0^C >= Delta for ALL t_0 in the past of t_f) <=> inf > 0.
+
+A1 Emergent, Eq.(10) of gr-qc/0211082 (a_i=1)   [K = +1],  t_f = 5.0, past end of the chart: t -> -inf
+   null     : inf H_0 = +3.3328e-06   H_0 at earliest t_0 (-1.000e+07) = +3.3328e-06   affine length there = 1.0000e+07   [total past length: inf]
+   timelike : inf H_0 = +4.7347e-07   H_0 at earliest t_0 (-1.000e+07) = +4.7347e-07   proper time there   = 7.0711e+06   [total past length: inf]   (c = 1)
+   trend of null H_0 with t_0: t_0=-1.04e+02: +2.197e-01;  t_0=-3.58e+04: +9.297e-04;  t_0=-1.00e+07: +3.333e-06
+   hypothesis (null / timelike): NOT met / NOT met;  comoving-observer past proper time: inf;  status: geodesically complete (a >= a_i > 0 on all of R); inextendible
+
+C1 de Sitter, flat slicing a=e^t   [K = 0],  t_f = 0.0, past end of the chart: t -> -inf
+   null     : inf H_0 = +1.0000e+00   H_0 at earliest t_0 (-1.000e+07) = +1.0000e+00   affine length there = 1.0000e+00   [total past length: finite (= a_f)]
+   timelike : inf H_0 = +1.0000e+00   H_0 at earliest t_0 (-1.000e+07) = +1.0000e+00   proper time there   = 8.8137e-01   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: inf;  status: patch incomplete; extendible (global de Sitter is complete)
+
+C2 de Sitter, closed slicing a=cosh t   [K = +1],  t_f = 1.0, past end of the chart: t -> -inf
+   null     : inf H_0 = -1.0000e+00   H_0 at earliest t_0 (-2.990e+02) = -1.0000e+00   affine length there = 3.5729e+129   [total past length: inf]
+   timelike : inf H_0 = -9.9456e-01   H_0 at earliest t_0 (-2.990e+02) = -9.9456e-01   proper time there   = 2.9941e+02   [total past length: inf]   (c = 1)
+   trend of null H_0 with t_0: t_0=4.27e-01: +6.128e-01;  t_0=-1.27e+01: -1.000e+00;  t_0=-2.99e+02: -1.000e+00
+   hypothesis (null / timelike): NOT met / NOT met;  comoving-observer past proper time: inf;  status: geodesically complete; inextendible (bounce at t=0)
+
+C3 de Sitter, open slicing a=sinh t, t>0   [K = -1],  t_f = 1.0, past end of the chart: t -> 0.0
+   null     : inf H_0 = +1.3134e+00   H_0 at earliest t_0 (1.000e-12) = +2.1640e+00   affine length there = 5.4308e-01   [total past length: finite]
+   timelike : inf H_0 = +1.3134e+00   H_0 at earliest t_0 (1.000e-12) = +2.3053e+00   proper time there   = 4.3378e-01   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: finite (= t_f);  status: patch incomplete; extendible (a->0 with adot->1: coordinate horizon)
+
+C4 Milne a=t, t>0 (empty)   [K = -1],  t_f = 1.0, past end of the chart: t -> 0.0
+   null     : inf H_0 = +1.0005e+00   H_0 at earliest t_0 (1.000e-12) = +2.0000e+00   affine length there = 5.0000e-01   [total past length: finite (= t_f^2/2)]
+   timelike : inf H_0 = +1.0005e+00   H_0 at earliest t_0 (1.000e-12) = +2.1278e+00   proper time there   = 4.1421e-01   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: finite (= t_f);  status: patch incomplete; extendible to Minkowski (complete)
+
+C5 flat radiation big bang a=sqrt(t)   [K = 0],  t_f = 1.0, past end of the chart: t -> 0.0
+   null     : inf H_0 = +5.0025e-01   H_0 at earliest t_0 (1.000e-12) = +1.5000e+00   affine length there = 6.6667e-01   [total past length: finite]
+   timelike : inf H_0 = +5.0025e-01   H_0 at earliest t_0 (1.000e-12) = +1.6541e+00   proper time there   = 5.3284e-01   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: finite;  status: incomplete; curvature singularity at t=0; inextendible
+
+C6 closed radiation a=sqrt(t(2-t))   [K = +1],  t_f = 0.5, past end of the chart: t -> 0.0
+   null     : inf H_0 = +6.6722e-01   H_0 at earliest t_0 (5.000e-13) = +2.8201e+00   affine length there = 3.0709e-01   [total past length: finite]
+   timelike : inf H_0 = +6.6722e-01   H_0 at earliest t_0 (5.000e-13) = +3.0883e+00   proper time there   = 2.5367e-01   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: finite;  status: incomplete; curvature singularity at t=0; inextendible
+
+C7 flat bounce a=sqrt(1+t^2)   [K = 0],  t_f = 2.0, past end of the chart: t -> -inf
+   null     : inf H_0 = -1.7179e-01   H_0 at earliest t_0 (-1.000e+07) = -2.0000e-07   affine length there = 5.0000e+13   [total past length: inf]
+   timelike : inf H_0 = -1.3712e-01   H_0 at earliest t_0 (-1.000e+07) = -1.5267e-06   proper time there   = 1.0000e+07   [total past length: inf]   (c = 1)
+   trend of null H_0 with t_0: t_0=-1.07e+02: -1.834e-02;  t_0=-3.58e+04: -5.586e-05;  t_0=-1.00e+07: -2.000e-07
+   hypothesis (null / timelike): NOT met / NOT met;  comoving-observer past proper time: inf;  status: geodesically complete (kinematically; needs NEC violation in GR)
+
+C8 Easson-Lesnefsky a=(e^{2t}+1)/2   [K = any],  t_f = 1.0, past end of the chart: t -> -inf
+   null     : inf H_0 = +7.3891e-07   H_0 at earliest t_0 (-1.000e+07) = +7.3891e-07   affine length there = 5.0000e+06   [total past length: inf]
+   timelike : inf H_0 = +3.7110e-07   H_0 at earliest t_0 (-1.000e+07) = +3.7110e-07   proper time there   = 4.4721e+06   [total past length: inf]   (c = 1)
+   trend of null H_0 with t_0: t_0=-1.08e+02: +6.578e-02;  t_0=-3.58e+04: +2.063e-04;  t_0=-1.00e+07: +7.389e-07
+   hypothesis (null / timelike): NOT met / NOT met;  comoving-observer past proper time: inf;  status: geodesically complete (emergent type: a -> 1/2)
+
+C10 cyclic with net growth a=e^t(2+sin 5t), many bounces   [K = 0],  t_f = 0.2541592653589793, past end of the chart: t -> -inf
+   null     : inf H_0 = +1.4927e+00   H_0 at earliest t_0 (-1.000e+07) = +1.4927e+00   affine length there = 2.5529e+00   [total past length: finite]
+   timelike : inf H_0 = +1.1529e+00   H_0 at earliest t_0 (-1.000e+07) = +1.2677e+00   proper time there   = 1.6152e+00   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: inf;  status: null/non-comoving timelike incomplete although the model bounces infinitely often
+
+C9 a=(-1/t)^3, t<0 (paper's Eq.(12) example)   [K = 0],  t_f = -1.0, past end of the chart: t -> -inf
+   null     : inf H_0 = +2.0000e+00   H_0 at earliest t_0 (-1.000e+07) = +2.0000e+00   affine length there = 5.0000e-01   [total past length: finite (= 1/(2 t_f^2))]
+   timelike : inf H_0 = +1.9379e+00   H_0 at earliest t_0 (-1.000e+07) = +1.9379e+00   proper time there   = 4.5480e-01   [total past length: finite]   (c = 1)
+   hypothesis (null / timelike): MET / MET;  comoving-observer past proper time: inf;  status: null/non-comoving timelike incomplete; comoving complete; H=3/|t| -> 0
+
+Closed forms used as cross-checks (derived by hand):
+  C4 Milne, null:  H_0 = 2/(t_f + t_0) >= 1/t_f;  numeric at t_0=0.3: 1.5384615384615385  formula: 1.5384615384615383
+  C9 printed Eq.(12): -2(t0^2+t0 tf+tf^2)/(t0 tf (t0+tf)) = 2.1666666666666665  numeric: 2.1666666666666665  bound -2/t_f = 2.0
+  C8 printed Eq.(11): 2(e^{2tf}-e^{2t0})/(e^{2tf}-e^{2t0}+2(tf-t0)) = 0.8498291266899972  numeric: 0.8498291266899973
+  C1 flat de Sitter, timelike: past proper time from t_f = asinh(a_f/c)  (H=1): c=1 -> 0.881373587019543 ; bound F(lambda_f)/Delta = asinh(a_f/c) (saturated)
+  A1 emergent: H_0^null <= (a_f - a_i)/(a_i (t_f - t_0)) -> 0;  explicit: a_f - a_i = 33.32789841877114
+
+Non-FLRW controls (closed forms derived by hand; identity checked numerically in partB_identity.out):
+  Kasner p=(-1/3,2/3,2/3), u = d/dt, null geodesic along an expanding axis (a_y = t^(2/3)):  F = t^(2/3), lambda = (3/5) t^(5/3)
+     t_0 = 9e-01    H_0^C = 0.70197
+     t_0 = 5e-01    H_0^C = 0.90031
+     t_0 = 1e-01    H_0^C = 1.33639
+     t_0 = 1e-03    H_0^C = 1.65002
+     t_0 = 1e-09    H_0^C = 1.66667
+     inf = H(t_f) = 2/(3 t_f) > 0: hypothesis met; geodesic past-incomplete (affine length 3/5); curvature singularity at t=0.
+  Kasner, null geodesic along the contracting axis (a_x = t^(-1/3)):  H = -1/(3t) < 0 everywhere: hypothesis NOT met,
+     yet affine length to t=0 is int_0^1 t^(-1/3) dt = 1.5 (finite): past-incomplete.  The condition is sufficient, not necessary.
+  Schwarzschild (M=1), Painleve-Gullstrand rain congruence, outgoing radial null geodesic (affine parameter = r):
+     r_0 = 5.9        H_0^C = [sqrt(2/r_0) - sqrt(2/r_f)]/(r_f - r_0) = 0.04872
+     r_0 = 4.0        H_0^C = [sqrt(2/r_0) - sqrt(2/r_f)]/(r_f - r_0) = 0.06488
+     r_0 = 3.0        H_0^C = [sqrt(2/r_0) - sqrt(2/r_f)]/(r_f - r_0) = 0.07972
+     r_0 = 2.1        H_0^C = [sqrt(2/r_0) - sqrt(2/r_f)]/(r_f - r_0) = 0.10219
+     r_0 = 2.000001   H_0^C = [sqrt(2/r_0) - sqrt(2/r_f)]/(r_f - r_0) = 0.10566
+     inf = H(r_f) = (1/2) sqrt(2) r_f^(-3/2) = 0.04811 > 0: hypothesis met; the geodesic leaves the chart at r = 2M after affine length r_f - 2M = 4.
+     The chart is extendible (Kruskal): the 'incompleteness' is that of the region covered by the congruence.
+
+Neighbours of the emergent model (radiation + Lambda, K=+1, C = C_crit(1+delta), delta>0: big bang, then loitering):
+  delta = 1e-02:  age at a_f=3a_i =    5.709   null affine length to the singularity =    7.124   inf over t_0 of H_0^C = 0.3274   (H_0^C over the whole past = a_f/L = 0.4211)   => hypothesis met; incomplete; singular
+  delta = 1e-04:  age at a_f=3a_i =    8.963   null affine length to the singularity =   10.378   inf over t_0 of H_0^C = 0.2193   (H_0^C over the whole past = a_f/L = 0.2891)   => hypothesis met; incomplete; singular
+  delta = 1e-06:  age at a_f=3a_i =   12.220   null affine length to the singularity =   13.634   inf over t_0 of H_0^C = 0.1637   (H_0^C over the whole past = a_f/L = 0.2200)   => hypothesis met; incomplete; singular
+  delta = 1e-08:  age at a_f=3a_i =   15.476   null affine length to the singularity =   16.890   inf over t_0 of H_0^C = 0.1305   (H_0^C over the whole past = a_f/L = 0.1776)   => hypothesis met; incomplete; singular
+  delta = 1e-10:  age at a_f=3a_i =   18.732   null affine length to the singularity =   20.147   inf over t_0 of H_0^C = 0.1083   (H_0^C over the whole past = a_f/L = 0.1489)   => hypothesis met; incomplete; singular
+  delta = 0 (Eq.(10)): affine length infinite, inf H_0^C = 0: hypothesis fails, complete.  The uniform bound Delta -> 0 like 1/ln(1/delta).
+
+Theorem 4 of 2405.04062v2 and the Discussion sentence on the NEC, tested on A1 (GR, K=+1, radiation + Lambda):
+  Hdot = exp(sqrt(2)*t)/(exp(2*sqrt(2)*t) + 2*exp(sqrt(2)*t) + 1)  ; equals (a^2-a_i^2)/a^4: True  (> 0 for all t)
+  4 pi G (rho+p) = a_i^2/a^4 > 0 (NEC satisfied);  Hdot = -4 pi G (rho+p) + K/a^2 with K=+1.
+  => a GR model that respects the NEC, is non-singular and geodesically complete, with Hdot>0 supplied by the K/a^2 term.

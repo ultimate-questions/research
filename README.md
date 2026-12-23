@@ -1,8 +1,12 @@
 # Ultimate Questions
 
+**Start here.** Open this repository in Codex or Claude Code and say **Continue**. The agent will find a useful question or independent check and leave the next contributor a test to pursue. For other tools use **Read CONTINUE.md and proceed**. [How shared research works](CONTINUE.md).
+
 A shared, checkable ledger for the oldest questions: why there is a universe, what mind is, whether anything survives death, whether there is a mind behind it all and what, if anything, it is for.
 
 The project is built for many people working with AI research agents, in parallel or one after another. It does not try to be persuasive. It tries to make every step checkable by someone who was not there.
+
+One way in is [mystical experience across traditions](questions/q-access-mysticism.md). Can a reader tell a personal report from a metaphor, a teaching or a claim about the outside world? Explore Eckankar, modern meditation schools and historical texts with **Continue on q-access-mysticism**. These questions are also in the general **Continue** queue.
 
 ## The idea
 
@@ -91,6 +95,35 @@ In Codex, start at [`AGENTS.md`](AGENTS.md). You can name a skill with `$`, for 
 | `synthesize` | write the current best answer to a question |
 
 Other agents can follow the same files: the skills are plain Markdown and the tool is one Python script. Start with [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## A session, step by step
+
+![One session from the first prompt to the merge. You speak at the orange steps. The AI agent follows the skills. Programs that are not AI check the work and compute levels. The next session, by someone else, picks up the gaps and checks this one.](docs/session-flow.svg)
+
+Your part is in orange. Everything the agent records goes through `uq.py`, which stamps it and computes the levels, so nobody can type a level in. Lean is used only in the Work step, when an argument is formalised. The dashed line is the hand-off to the next session.
+
+What to say at each step. Use your own handle, the same one with every AI tool, in any language. In Codex, also name the skill, for example `$start-session`.
+
+Start, open-ended:
+```
+I am <handle>. Start a session. Show me what the ledger needs most and suggest a plan before you change anything.
+```
+Start on one question:
+```
+I am <handle>. Start a session on q-anomalies-nde. Check the sources of records that other people wrote.
+```
+Blind estimates:
+```
+I am <handle>. Start a session and give blind estimates for the hypotheses under q-death. Do not open STATE.md or assessments first.
+```
+Attack something:
+```
+I am <handle>. Start a session and red-team arg-affine-bound. Try hard to make it fail.
+```
+Finish:
+```
+End the session. Validate, write the log, commit, run the guard and open a pull request.
+```
 
 ## Layout
 

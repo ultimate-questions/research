@@ -1,0 +1,4 @@
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/work/partB_models.py:112: IntegrationWarning: The occurrence of roundoff error is detected, which prevents 
+  the requested tolerance from being achieved.  The error may be 
+  underestimated.
+  acc += quad(lambda a_: a_/f(a_), a0, prev, limit=200)[0]; prev = a0

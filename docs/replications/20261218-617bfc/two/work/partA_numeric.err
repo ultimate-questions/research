@@ -1,0 +1,6 @@
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/work/partA_numeric.py:70: RuntimeWarning: overflow encountered in square
+  out['cons'] = np.max(np.abs(ad**2 + 1 - a**2*(pd**2/2 + V(p))/3)/(1 + ad**2))
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/work/partA_numeric.py:70: RuntimeWarning: overflow encountered in multiply
+  out['cons'] = np.max(np.abs(ad**2 + 1 - a**2*(pd**2/2 + V(p))/3)/(1 + ad**2))
+/tmp/claude-0/s/175749385865/scratchpad/round2/two/work/partA_numeric.py:70: RuntimeWarning: invalid value encountered in subtract
+  out['cons'] = np.max(np.abs(ad**2 + 1 - a**2*(pd**2/2 + V(p))/3)/(1 + ad**2))

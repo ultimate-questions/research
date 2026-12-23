@@ -1,0 +1,26 @@
+Keyword search for a not-following, sham or negative-control condition. Pattern (case-insensitive):
+  not to follow|not follow|do not follow|mind-wander|mind wander|sham|negative control|false positive rate|false-positive rate|uninstructed|no instruction|without instruction
+
+== PMC9476646.1.txt: 0 matching lines
+== PMC10088487.1.txt: 0 matching lines
+== PMC10169631.1.txt: 2 matching lines
+88:nt, still linear classifiers (e.g., SVM) or KNN classifiers are widely used (Mahmoudi and Shamsi, 2018). SVM classifiers are robust, insensitive against the curse of dimensionality, an
+367:Mahmoudi M. Shamsi M. (2018). Multi-class EEG classification of motor imagery signal by finding optimal ti
+== PMC9647802.1.txt: 0 matching lines
+== PMC11803995.1.txt: 0 matching lines
+== PMC6408788.1.txt: 0 matching lines
+== PMC9759728.1.txt: 0 matching lines
+== PMC3839976.1.txt: 0 matching lines
+== PMC4244609.1.txt: 0 matching lines
+== PMC13428172.1.txt: 0 matching lines
+== PMC12517403.1.txt: 0 matching lines
+== PMC3162107.1.txt: 0 matching lines
+== PMC3641526.1.txt: 0 matching lines
+== PMC4354809.1.txt: 0 matching lines
+== PMC3503880.1.txt: 8 matching lines
+74:the commands, with those same individuals who listen to the instructions and are asked to not follow the commands [9], [19]. When no positives are returned in the latter case, the test can b
+96:te run, control participants also listened to the same task but were instructed simply to mind-wander rather than to follow the commands. Order of task completion was counter-balanced across 
+136:ficant clusters of ERD or ERS were observed when the same participants were instructed to mind-wander and not to follow the commands.
+157:ne comparison (median 66.5%, range 60–80%; see Table 2). Conversely, when instructed to mind-wander and not to the follow the commands, no healthy controls returned significant classificati
+161:	Following Commands	Not Following Commands	
+169:Note how no healthy participant returns significant classification accuracy when not following commands (see Methods). Time-point of maximum accuracy, relative to the offset of the 

@@ -82,6 +82,8 @@ checks: []
 
 The script is a `.py` file under `calc/` that uses only the standard library and prints one JSON object. The tool runs it twice in Python's isolated mode, requires the same output both times and compares `key` with `value` within `rel_tol` (default 0.01, at most 0.1). A mismatch is an error. Checks: `recomputed`, `red-team`.
 
+A calculation review covers the statement, script path and contents, output key, expected value, tolerance and list of input IDs. Changing any of these requires a revision and a new review. The stamp tracks the IDs only. Check each underlying source and rerun affected calculations whenever its data change.
+
 ### Hypothesis
 
 A proposition that gets credences.
