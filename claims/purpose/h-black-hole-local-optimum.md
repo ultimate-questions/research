@@ -24,7 +24,10 @@ evidence:
   note: Above the level stated in 2006. Above the level stated in 2012 by about one standard error. Below the decisive level stated in 1997.
 - item: r-psr-j0952-mass
   direction: against
-  note: Above the level stated in 2012 by about two standard errors. Below the decisive level stated in 1997. The mass rests on a model of a heated companion star.
+  note: Above the level stated in 2012 by about two standard errors. Below the decisive level stated in 1997. The mass comes from a model of a heated companion star.
+- item: r-romani-maximum-mass-bound
+  direction: against
+  note: A published lower bound on the highest neutron star mass. By its authors' own analysis it is above the level stated in 2012 at three standard errors. It is below the decisive level stated in 1997.
 - item: c-pulsar-masses-against-limits
   direction: context
   note: The distances of the two masses from the three levels.
