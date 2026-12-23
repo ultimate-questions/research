@@ -215,3 +215,13 @@ cieply2011:
   url: https://arxiv.org/abs/1102.4515
   doi: 10.1016/j.physletb.2011.07.040
   note: Opened as the arXiv listing and the PDF of version 4, 15 pages. The five authors are those of the listing, written here without the accents on two of the names. The journal reference (Phys. Lett. B 702 (2011) 402-407) and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+shanahan2013:
+  cite: 'Shanahan PE, Thomas AW, Young RD (2013). Sigma terms from an SU(3) chiral extrapolation. Phys Rev D 87:074503.'
+  url: https://arxiv.org/abs/1205.5365
+  doi: 10.1103/PhysRevD.87.074503
+  note: Opened as the arXiv listing and the PDF of version 1, the only version, 4 pages. The three authors are those of the listing. The journal reference (Phys. Rev. D 87, 074503 (2013)) and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+tauris2011:
+  cite: 'Tauris TM, Langer N, Kramer M (2011). Formation of millisecond pulsars with CO white dwarf companions - I. PSR J1614-2230, evidence for a neutron star born massive. Mon Not R Astron Soc, in press according to the arXiv listing. arXiv:1103.4996.'
+  url: https://arxiv.org/abs/1103.4996
+  doi: 10.1111/j.1365-2966.2011.19189.x
+  note: Opened as the arXiv listing and the PDF of version 2, 15 pages. The three authors are those of the listing. The listing gives no journal reference. Its comment says the paper is in press in MNRAS, and it gives the DOI. The volume and pages were not looked up. The title has a colon where the citation has a comma. The journal page was not opened.

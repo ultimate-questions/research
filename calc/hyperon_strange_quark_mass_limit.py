@@ -18,6 +18,15 @@ project's: the difference between each hyperon mass and the nucleon mass goes in
 proportion to the strange quark mass, which is what the quark mass expansion gives
 to first order. Couplings are left as they are.
 
+A second rule is tried beside it. A lattice calculation gives, for each baryon of
+the octet, how its mass responds to the strange quark mass (its strange sigma term).
+Under that rule each mass moves by its own sigma term, with or without the nucleon's.
+
+The 2012 paper also builds nucleon parts from the saturation properties of nuclear
+matter. The script does the same, tests the procedure on the two published sets it
+should give back, sets four more highest masses beside printed ones, and adds one
+stiffer nucleon part whose star with hyperons is heavier than the heaviest measured.
+
 Two further parts. A scan repeats the 1995 model with hyperons repelled more and
 more strongly while the binding of the Lambda is kept, to see how the response to
 the strange quark mass goes away. And the fall of the limit is turned into a gain
@@ -55,9 +64,24 @@ PRINTED_BY_MASS_GM2 = 2.04
 QUARK_OMEGA = {"L": 2.0 / 3.0, "S": 2.0 / 3.0, "X": 1.0 / 3.0}
 QUARK_PHI = {"L": -math.sqrt(2.0) / 3.0, "S": -math.sqrt(2.0) / 3.0, "X": -2.0 * math.sqrt(2.0) / 3.0}
 DEPTHS_FIGURE = (-30.0, 40.0, -28.0)     # the depths of the paper's first two figures
-DEPTHS_ADOPTED = (-30.0, 30.0, -18.0)    # the depths the paper calls generally adopted
+DEPTHS_ADOPTED = (-30.0, 30.0, -18.0)    # the paper's p. 7: about -30 for the Lambda, +30 and -18 "generally adopted"
 PRINTED_QUARK_GM1 = 1.75
 PRINTED_QUARK_PHI_GM1 = 1.96
+# the same record, its body: with the Sigma potential at +30 MeV the paper prints 1.69 for a Xi potential of
+# -40 MeV, 1.92 for +40 MeV, and 2.04 for +40 MeV with the phi, all for the first nucleon set
+PRINTED_XI = {"quark_gm1_xi_minus_40": 1.69, "quark_gm1_xi_plus_40": 1.92, "quark_phi_gm1_xi_plus_40": 2.04}
+# ---- r-weissenborn-effective-mass-scan: the 2012 paper derives nucleon couplings from the saturation density
+# above, the binding energy per nucleon and the asymmetry coefficient (MeV), with the effective mass and the
+# compression modulus (MeV) varied. GM1 is the member (0.70, 300) and GM3 the member (0.78, 240). At an
+# effective mass of 0.8 it prints highest masses of 1.87 to 2.01 for nucleons and about 1.39 to 1.63 with
+# hyperons, over compression moduli from 200 to 300. Which end goes with which modulus is this project's reading.
+BINDING, ASYMMETRY = -16.3, 32.5
+PUBLISHED_MEMBERS = {"gm1": (0.70, 300.0), "gm3": (0.78, 240.0)}
+FAMILY = {"m80_k200": (0.80, 200.0), "m80_k300": (0.80, 300.0), "m65_k300": (0.65, 300.0)}
+PRINTED_FAMILY_NUCLEONS = {"m80_k200": 1.87, "m80_k300": 2.01}
+PRINTED_FAMILY_HYPERONS = {"m80_k200": 1.39, "m80_k300": 1.63}
+# ---- r-shanahan-hyperon-sigma-terms: strange sigma term over the baryon mass, for the nucleon, Lambda, Sigma, Xi
+SIGMA_S_LATTICE = {"N": 0.022, "L": 0.141, "S": 0.172, "X": 0.239}
 # ---- r-alexandrou-strange-sigma-term: the part of the nucleon mass that comes from the strange quark, MeV
 SIGMA_S = 45.6
 
@@ -74,7 +98,7 @@ REMNANTS = {"high": (87.0, 13.0), "low": (75.0, 25.0)}
 # ---- not given in the papers: standard values, MeV
 M_HYPERON = {"L": 1115.7, "S": 1193.2, "X": 1318.3}     # averages over charge states
 M_MUON, M_OMEGA, M_PHI = 105.66, 782.7, 1019.5
-MEVFM3_TO_KM2 = 1.3234e-6           # G/c^4 times 1 MeV per cubic fm, in km^-2
+MEVFM3_TO_KM2 = 1.32383e-6          # G/c^4 times 1 MeV per cubic fm, in km^-2
 MSUN_KM = 1.4766
 
 # ---- this script's choices
@@ -98,9 +122,21 @@ SCAN_SETS = ("gm1", "gm3")
 SCAN_CASES = {"scan_%s_%s" % (name, ("%.1f" % ratio).replace(".", "p")): (name, "bound", False, ratio)
               for name in SCAN_SETS for ratio in SCAN_RATIOS}
 SCAN_FLAT = 5e-5                    # solar masses: a change smaller than this counts as none
+# further cases of the 2012 paper that have a printed mass: the Xi potential at -40 and +40 MeV
+XI_CASES = {"quark_gm1_xi_minus_40": ("gm1", "quark", False, (-30.0, 30.0, -40.0)),
+            "quark_gm1_xi_plus_40": ("gm1", "quark", False, (-30.0, 30.0, 40.0)),
+            "quark_phi_gm1_xi_plus_40": ("gm1", "quark", True, (-30.0, 30.0, 40.0))}
+# members of the 2012 paper's family of nucleon parts. The paper does not name the hyperon potentials of that
+# part of its study. The ones of its p. 7 are used here, which is this script's choice: the paper also works
+# with -28 for the Xi. The last two are this script's stiffer case, without and with the phi.
+FAMILY_CASES = {"quark_adopted_m80_k200": ("m80_k200", "quark", False, DEPTHS_ADOPTED),
+                "quark_adopted_m80_k300": ("m80_k300", "quark", False, DEPTHS_ADOPTED),
+                "quark_adopted_m65_k300": ("m65_k300", "quark", False, DEPTHS_ADOPTED),
+                "quark_phi_adopted_m65_k300": ("m65_k300", "quark", True, DEPTHS_ADOPTED)}
+STIFF_CASES = ("quark_adopted_m65_k300", "quark_phi_adopted_m65_k300")
 # the cases with plentiful hyperons whose limit is not below the 1.937 measured by radio timing, and the samples
 # that stand for masses at birth; the other two samples hold stars that have gained mass since
-GAIN_CASES = ("quark_phi_gm1", "quark_phi_adopted_gm1")
+GAIN_CASES = ("quark_phi_gm1", "quark_phi_adopted_gm1", "quark_phi_adopted_m65_k300")
 BIRTH_SAMPLES = ("double", "near_birth_2012", "near_birth_2012_second")
 CURVE = (0.5, 0.7, 0.9, 1.0, 1.1, 1.3, 1.5, 2.0, 3.0)     # strange quark mass over its present value
 DENSITIES = [0.1 * (12.0 / 0.1) ** (i / 259) for i in range(260)]   # in saturation densities
@@ -182,13 +218,39 @@ def newton(fun, x0, scale, tol=1e-9, itmax=80):
     return None
 
 
+def derive(mstar, compression):
+    """Nucleon couplings in the form of SETS from the saturation properties: density, binding energy,
+    effective mass, compression modulus and asymmetry coefficient. The conditions are the scalar field
+    equation, the energy, zero pressure and the compression modulus, all at the saturation density. With the
+    effective mass given they are linear in the three constants of the scalar potential."""
+    kf = (1.5 * PI2 * N0) ** (1 / 3)
+    ms = mstar * M_NUCLEON
+    x = M_NUCLEON - ms
+    ef = math.sqrt(kf * kf + ms * ms)
+    gom = (M_NUCLEON + BINDING - ef) / N0                   # zero pressure: the chemical potential is the energy per nucleon
+    f = fermi(kf, ms)
+    potential = N0 * (M_NUCLEON + BINDING) - 2 * f[0] - 0.5 * gom * N0 * N0
+    grho = 8 * (ASYMMETRY - kf * kf / (6 * ef)) / N0
+    h = 1e-5
+    drs_dk = 2 * (fermi(kf * (1 + h), ms)[2] - fermi(kf * (1 - h), ms)[2]) / (2 * h * kf)
+    drs_dm = 2 * (fermi(kf, ms * (1 + h))[2] - fermi(kf, ms * (1 - h))[2]) / (2 * h * ms)
+    dk_dn = kf / (3 * N0)
+    dx_dn = (kf * dk_dn - ef * (compression / (9 * N0) - gom)) / ms     # from the compression modulus
+    slope = drs_dk * dk_dn / dx_dn - drs_dm                             # derivative of the scalar potential's slope
+    a, bm, c = linear([[x, x * x, x ** 3], [x * x / 2, x ** 3 / 3, x ** 4 / 4], [1.0, 2 * x, 3 * x * x]],
+                      [2 * f[2], potential, slope])
+    return (HBARC / math.sqrt(a), HBARC * math.sqrt(gom), HBARC * math.sqrt(grho), bm / M_NUCLEON, c)
+
+
 class Matter:
     """Neutral matter of the baryon octet and leptons in equilibrium. The unknowns of a state are the neutron
     and electron chemical potentials and the potentials x (scalar), v (omega), rr (rho) and ph (phi), in MeV."""
 
-    def __init__(self, case, scale=1.0, hyperons=True, nucleon_moves=False, phi_moves=False):
-        name, scheme, phi, depths = CASES.get(case) or SIDE_CASES.get(case) or SCAN_CASES[case]
-        gs, gw, gr, b, c = SETS[name]
+    def __init__(self, case, scale=1.0, hyperons=True, nucleon_moves=False, phi_moves=False, rule="difference",
+                 couplings_follow=False):
+        name, scheme, phi, depths = (CASES.get(case) or SIDE_CASES.get(case) or SCAN_CASES.get(case)
+                                     or XI_CASES.get(case) or FAMILY_CASES[case])
+        gs, gw, gr, b, c = SETS[name] if name in SETS else derive(*FAMILY[name])
         self.a = (HBARC / gs) ** 2                  # scalar meson: (mass over coupling)^2, in MeV^2
         self.bm, self.c = b * M_NUCLEON, c
         self.gom = (gw / HBARC) ** 2                # omega: (coupling over mass)^2
@@ -197,18 +259,29 @@ class Matter:
         self.gphi = self.gom * (M_OMEGA / m_phi) ** 2
         self.phi = phi
         self.sat = self.saturation()
-        shift = SIGMA_S * (scale - 1.0) if nucleon_moves else 0.0
-        self.mass = {"N": M_NUCLEON + shift}
-        for fam in "LSX":
-            # the rule: the hyperon's mass above the nucleon's goes in proportion to the strange quark mass
-            self.mass[fam] = M_NUCLEON + shift + scale * (M_HYPERON[fam] - M_NUCLEON)
+        if rule == "lattice":
+            # the second rule: each mass moves by its own strange sigma term, the nucleon's only if asked
+            sigma = {"N": SIGMA_S_LATTICE["N"] * M_NUCLEON}
+            sigma.update({fam: SIGMA_S_LATTICE[fam] * M_HYPERON[fam] for fam in "LSX"})
+            shift = sigma["N"] * (scale - 1.0) if nucleon_moves else 0.0
+            self.mass = {"N": M_NUCLEON + shift}
+            for fam in "LSX":
+                self.mass[fam] = M_HYPERON[fam] + shift + (sigma[fam] - sigma["N"]) * (scale - 1.0)
+        else:
+            shift = SIGMA_S * (scale - 1.0) if nucleon_moves else 0.0
+            self.mass = {"N": M_NUCLEON + shift}
+            for fam in "LSX":
+                # the rule: the hyperon's mass above the nucleon's goes in proportion to the strange quark mass
+                self.mass[fam] = M_NUCLEON + shift + scale * (M_HYPERON[fam] - M_NUCLEON)
         one = {"N": 1.0}
         self.xs, self.xw, self.xr, self.yp = dict(one), dict(one), dict(one), {"N": 0.0, "L": 0.0, "S": 0.0, "X": 0.0}
         for i, fam in enumerate("LSX"):
             if scheme == "universal":
                 self.xs[fam], self.xw[fam], self.xr[fam] = UNIVERSAL[name]
             elif scheme == "by_mass":
-                self.xs[fam] = self.xw[fam] = self.xr[fam] = BY_MASS[fam]
+                # the printed ratios, or ratios that follow the masses as the masses are moved
+                ratio = BY_MASS[fam] * (self.mass[fam] / self.mass["N"]) / (M_HYPERON[fam] / M_NUCLEON) if couplings_follow else BY_MASS[fam]
+                self.xs[fam] = self.xw[fam] = self.xr[fam] = ratio
             elif scheme == "bound":
                 # another scalar ratio, with the omega ratio set by the 28 MeV binding of the Lambda as in the 1995 paper
                 self.xs[fam] = self.xr[fam] = depths
@@ -380,7 +453,12 @@ def run(case, scale=1.0, **options):
     for i in range(1, len(table) - 1):
         d = (table[i + 1]["p"] - table[i - 1]["p"]) / (table[i + 1]["mun"] - table[i - 1]["mun"])
         slope_dev = max(slope_dev, abs(d / table[i]["nb"] - 1.0))
-    return {"mass": best, "usable": rising and not at_edge, "centre": centre, "onset": onset, "matter": matter,
+    why = None
+    if not rising:
+        why = "pressure not rising"
+    elif at_edge:
+        why = "nucleon effective mass reaches zero" if len(table) < len(DENSITIES) else "end of the density grid"
+    return {"mass": best, "usable": rising and not at_edge, "why": why, "centre": centre, "onset": onset, "matter": matter,
             "table_end": table[-1]["u"], "ended_early": len(table) < len(DENSITIES),
             "identity_dev": max(abs(s["e"] / s["e_identity"] - 1.0) for s in table), "slope_dev": slope_dev}
 
@@ -413,12 +491,25 @@ def main():
         out["%s_vector_potential" % name] = round(sat["v"], 1)
         out["%s_pressure_at_saturation" % name] = round(sat["pressure"], 3)
 
-    # ---- the rebuilt model against the printed masses
-    gaps = []
+    # ---- the derivation of nucleon parts from saturation properties: does it give back the two published sets,
+    # and do the derived sets have the properties they were derived from
+    for name, (mstar, compression) in PUBLISHED_MEMBERS.items():
+        mine = derive(mstar, compression)
+        out["derived_couplings_largest_relative_gap_" + name] = round(max(abs(a / b - 1.0) for a, b in zip(mine, SETS[name])), 4)
+    for name, (mstar, compression) in FAMILY.items():
+        sat = Matter("quark_adopted_" + name).sat
+        out["%s_binding" % name] = round(sat["binding"], 2)
+        out["%s_effective_mass" % name] = round(sat["mstar"], 3)
+        out["%s_symmetry_energy" % name] = round(sat["symmetry"], 2)
+        out["%s_compression" % name] = round(sat["compression"], 1)
+        out["%s_pressure_at_saturation" % name] = round(sat["pressure"], 3)
 
-    def beside(key, mine, printed):
+    # ---- the rebuilt model against the printed masses
+    gaps, gaps_2012 = [], []
+
+    def beside(key, mine, printed, paper=1995):
         out["printed_" + key], out["rebuilt_" + key] = printed, round(mine, 3)
-        gaps.append(mine - printed)
+        (gaps if paper == 1995 else gaps_2012).append(mine - printed)
 
     without = {}
     for name in SETS:
@@ -434,13 +525,23 @@ def main():
         out["printed_centre_density_universal_" + name] = PRINTED_HYPERONS[name][1]
         out["rebuilt_centre_density_universal_" + name] = round(r["centre"]["u"], 2)
     beside("by_mass_gm2", base["by_mass_gm2"]["mass"], PRINTED_BY_MASS_GM2)
-    beside("quark_gm1", base["quark_gm1"]["mass"], PRINTED_QUARK_GM1)
-    beside("quark_phi_gm1", base["quark_phi_gm1"]["mass"], PRINTED_QUARK_PHI_GM1)
+    beside("quark_gm1", base["quark_gm1"]["mass"], PRINTED_QUARK_GM1, 2012)
+    beside("quark_phi_gm1", base["quark_phi_gm1"]["mass"], PRINTED_QUARK_PHI_GM1, 2012)
+    for case, printed in PRINTED_XI.items():
+        beside(case, do(case)["mass"], printed, 2012)
+    family = {case: do(case) for case in FAMILY_CASES}
+    for name in PRINTED_FAMILY_NUCLEONS:
+        r = do("quark_adopted_" + name, hyperons=False)
+        beside("without_hyperons_" + name, r["mass"], PRINTED_FAMILY_NUCLEONS[name], 2012)
+        beside("quark_adopted_" + name, family["quark_adopted_" + name]["mass"], PRINTED_FAMILY_HYPERONS[name], 2012)
+        out["usable_family_" + name] = r["usable"] and family["quark_adopted_" + name]["usable"]
     for case in SIDE_CASES:
         out["rebuilt_" + case] = round(do(case)["mass"], 3)
-    out["printed_masses_compared"] = len(gaps)
-    out["rebuilt_minus_printed_smallest"] = round(min(gaps), 3)
-    out["rebuilt_minus_printed_largest"] = round(max(gaps), 3)
+    out["printed_masses_compared_1995"], out["printed_masses_compared_2012"] = len(gaps), len(gaps_2012)
+    out["rebuilt_minus_printed_1995_smallest"] = round(min(gaps), 3)
+    out["rebuilt_minus_printed_1995_largest"] = round(max(gaps), 3)
+    out["rebuilt_minus_printed_2012_smallest"] = round(min(gaps_2012), 3)
+    out["rebuilt_minus_printed_2012_largest"] = round(max(gaps_2012), 3)
 
     # ---- every case at the present strange quark mass
     for case, r in base.items():
@@ -494,6 +595,53 @@ def main():
     out["phi_cases"] = len(PHI_CASES)
     out["falls_when_lighter_cases_phi_moves"] = sum(1 for d in phi if d < 0)
 
+    # ---- the second rule: every baryon moves by its own strange sigma term from the lattice
+    lattice, lattice_moved = [], []
+    for case in CASES:
+        lo, hi = do(case, 0.9, rule="lattice"), do(case, 1.1, rule="lattice")
+        lo_moved = do(case, 0.9, rule="lattice", nucleon_moves=True)
+        out["change_lighter_10pc_%s_lattice_rule" % case] = round(lo["mass"] - base[case]["mass"], 4)
+        out["change_heavier_10pc_%s_lattice_rule" % case] = round(hi["mass"] - base[case]["mass"], 4)
+        out["change_lighter_10pc_%s_lattice_rule_with_nucleon_mass" % case] = round(lo_moved["mass"] - base[case]["mass"], 4)
+        lattice.append(lo["mass"] - base[case]["mass"])
+        lattice_moved.append(lo_moved["mass"] - base[case]["mass"])
+    out["falls_when_lighter_cases_lattice_rule"] = sum(1 for d in lattice if d < -SCAN_FLAT)
+    out["no_change_when_lighter_cases_lattice_rule"] = sum(1 for d in lattice if abs(d) <= SCAN_FLAT)
+    out["falls_when_lighter_cases_lattice_rule_with_nucleon_mass"] = sum(1 for d in lattice_moved if d < -SCAN_FLAT)
+    out["rises_when_lighter_cases_lattice_rule_with_nucleon_mass"] = sum(1 for d in lattice_moved if d > SCAN_FLAT)
+    for name in SETS:           # what the nucleon mass alone does under this rule, in stars without hyperons
+        lo = do("universal_" + name, 0.9, hyperons=False, nucleon_moves=True, rule="lattice")
+        out["change_lighter_10pc_without_hyperons_lattice_rule_with_nucleon_mass_" + name] = round(lo["mass"] - without[name], 4)
+    for fam, label in (("L", "lambda"), ("S", "sigma"), ("X", "xi")):
+        out["lattice_slope_over_first_rule_" + label] = round(
+            (SIGMA_S_LATTICE[fam] * M_HYPERON[fam] - SIGMA_S_LATTICE["N"] * M_NUCLEON) / (M_HYPERON[fam] - M_NUCLEON), 3)
+    out["lattice_nucleon_sigma_term"] = round(SIGMA_S_LATTICE["N"] * M_NUCLEON, 1)
+
+    # ---- couplings in proportion to the mass, taken at their word: the couplings follow the masses
+    for label, s in (("lighter_10pc", 0.9), ("half_mass", 0.5)):
+        r = do("by_mass_gm2", s, couplings_follow=True)
+        out["change_%s_by_mass_gm2_couplings_follow" % label] = round(r["mass"] - base["by_mass_gm2"]["mass"], 4) if r["usable"] else None
+
+    # ---- the stiffer nucleon part
+    for case in STIFF_CASES:
+        r = family[case]
+        nuc = do(case, hyperons=False)
+        lo, hi, half = do(case, 0.9), do(case, 1.1), do(case, 0.5)
+        lo_moved = do(case, 0.9, nucleon_moves=True)
+        lo_lattice, lo_lattice_moved = do(case, 0.9, rule="lattice"), do(case, 0.9, rule="lattice", nucleon_moves=True)
+        out["mmax_" + case] = round(r["mass"], 3)
+        out["mmax_without_hyperons_" + case] = round(nuc["mass"], 3)
+        out["usable_" + case] = all(x["usable"] for x in (r, nuc, lo, hi, lo_moved, lo_lattice, lo_lattice_moved))
+        out["centre_density_" + case] = round(r["centre"]["u"], 2)
+        out["table_end_" + case] = round(r["table_end"], 2)
+        out["centre_strangeness_per_baryon_" + case] = round(r["centre"]["strange"], 3)
+        out["change_lighter_10pc_" + case] = round(lo["mass"] - r["mass"], 4)
+        out["change_heavier_10pc_" + case] = round(hi["mass"] - r["mass"], 4)
+        out["change_half_mass_" + case] = round(half["mass"] - r["mass"], 4) if half["usable"] else None
+        out["change_lighter_10pc_%s_with_nucleon_mass" % case] = round(lo_moved["mass"] - r["mass"], 4)
+        out["change_lighter_10pc_%s_lattice_rule" % case] = round(lo_lattice["mass"] - r["mass"], 4)
+        out["change_lighter_10pc_%s_lattice_rule_with_nucleon_mass" % case] = round(lo_lattice_moved["mass"] - r["mass"], 4)
+
     # ---- a wide range of strange quark masses
     always = kept = dropped = 0
     for case in CASES:
@@ -504,8 +652,11 @@ def main():
                 pts.append((s, r["mass"]))
                 out["curve_%s_%s" % (case, tag(s))] = round(r["mass"], 3)
                 out["curve_strangeness_%s_%s" % (case, tag(s))] = round(r["centre"]["strange"], 3)
+                out["curve_centre_density_%s_%s" % (case, tag(s))] = round(r["centre"]["u"], 2)
+                out["curve_centre_effective_mass_%s_%s" % (case, tag(s))] = round(r["centre"]["mstar"], 3)
                 kept += 1
             else:
+                out["curve_dropped_%s_%s" % (case, tag(s))] = r["why"]
                 dropped += 1
         out["curve_from_" + case], out["curve_to_" + case] = pts[0][0], pts[-1][0]
         out["curve_range_" + case] = round(pts[-1][1] - pts[0][1], 3)
@@ -515,7 +666,7 @@ def main():
     out["curve_runs_kept"], out["curve_runs_dropped"] = kept, dropped
 
     # ---- the scan of how strongly hyperons are repelled
-    falls = flat = rises = falls_moved = 0
+    falls = flat = rises = falls_moved = rises_moved = half_falls = half_rises = half_dropped = 0
     for name in SCAN_SETS:
         for ratio in SCAN_RATIOS:
             key = "%s_%s" % (name, tag(ratio))
@@ -534,31 +685,43 @@ def main():
             rises += 1 if change > SCAN_FLAT else 0
             flat += 1 if abs(change) <= SCAN_FLAT else 0
             falls_moved += 1 if lo_moved["mass"] - mid_moved["mass"] < -SCAN_FLAT else 0
+            rises_moved += 1 if lo_moved["mass"] - mid_moved["mass"] > SCAN_FLAT else 0
+            half_dropped += 0 if half["usable"] else 1
+            half_falls += 1 if half["usable"] and half["mass"] - mid["mass"] < -SCAN_FLAT else 0
+            half_rises += 1 if half["usable"] and half["mass"] - mid["mass"] > SCAN_FLAT else 0
     out["scan_cases"] = len(SCAN_SETS) * len(SCAN_RATIOS)
     out["scan_falls_when_lighter_cases"] = falls
     out["scan_no_change_cases"] = flat
     out["scan_rises_when_lighter_cases"] = rises
     out["scan_falls_when_lighter_cases_with_nucleon_mass"] = falls_moved
+    out["scan_rises_when_lighter_cases_with_nucleon_mass"] = rises_moved
+    out["scan_falls_at_half_mass_cases"] = half_falls
+    out["scan_rises_at_half_mass_cases"] = half_rises
+    out["scan_not_usable_at_half_mass_cases"] = half_dropped
 
     # ---- what the fall of the limit is worth in black holes: every neutron star between the new and the old limit
     # becomes a black hole, so the number of black holes from massive stars grows by 1 + share * (neutron stars / black holes)
     def share_above(limit, mean, sd):
         return 0.5 * (1.0 - math.erf((limit - mean) / (sd * math.sqrt(2.0))))
 
+    every = dict(base)
+    every.update(family)
     for label, scale in (("lighter_10pc", 0.9), ("half_mass", 0.5)):
-        birth, later = [], []
         for case in GAIN_CASES:
-            now, new = base[case]["mass"], do(case, scale)["mass"]
+            birth, later = [], []
+            now, new = every[case]["mass"], do(case, scale)["mass"]
+            out["limit_%s_%s" % (label, case)] = round(new, 3)
             for pop, (mean, sd) in POPULATIONS.items():
                 share = share_above(new, mean, sd) - share_above(now, mean, sd)
+                out["limit_dispersions_above_mean_%s_%s_%s" % (label, case, pop)] = round((new - mean) / sd, 2)
                 for cut, (ns, bh) in REMNANTS.items():
                     gain = 100.0 * share * ns / bh
                     out["more_black_holes_percent_%s_%s_%s_%s" % (label, case, pop, cut)] = round(gain, 3)
                     (birth if pop in BIRTH_SAMPLES else later).append(gain)
-        out["more_black_holes_percent_%s_birth_samples_min" % label] = round(min(birth), 3)
-        out["more_black_holes_percent_%s_birth_samples_max" % label] = round(max(birth), 3)
-        out["more_black_holes_percent_%s_other_samples_min" % label] = round(min(later), 3)
-        out["more_black_holes_percent_%s_other_samples_max" % label] = round(max(later), 3)
+            out["more_black_holes_percent_%s_%s_birth_samples_min" % (label, case)] = round(min(birth), 3)
+            out["more_black_holes_percent_%s_%s_birth_samples_max" % (label, case)] = round(max(birth), 3)
+            out["more_black_holes_percent_%s_%s_other_samples_min" % (label, case)] = round(min(later), 3)
+            out["more_black_holes_percent_%s_%s_other_samples_max" % (label, case)] = round(max(later), 3)
 
     # ---- tests of the arithmetic
     out["runs"] = runs

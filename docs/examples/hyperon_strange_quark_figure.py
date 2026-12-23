@@ -4,7 +4,7 @@ Standard library only. Run from the repository root:
     python3 docs/examples/hyperon_strange_quark_figure.py
 Left: the highest neutron star mass against the strange quark mass relative to its
 present value, for four of the eight cases. Right: the change in the highest mass
-when the strange quark is 10 percent lighter, for all eight cases and the variants.
+when the strange quark is 10 percent lighter, for the eight main cases and the variants.
 The second figure shows the scan in which hyperons are repelled more and more strongly:
 the change for a 10 percent lighter strange quark against how much hyperons lower the limit.
 Every number is an output of calc/hyperon_strange_quark_mass_limit.py. Nothing here
@@ -73,6 +73,9 @@ def mark(x, y, kind, colour, title):
         return "<circle cx='%.1f' cy='%.1f' r='5' fill='%s' stroke='%s' stroke-width='2'>%s</circle>" % (x, y, colour, SURFACE, tip)
     if kind == "nucleon":
         return "<circle cx='%.1f' cy='%.1f' r='4' fill='%s' stroke='%s' stroke-width='2'>%s</circle>" % (x, y, SURFACE, colour, tip)
+    if kind == "lattice":
+        return ("<rect x='%.1f' y='%.1f' width='7' height='7' fill='%s' stroke='%s' stroke-width='2' transform='rotate(45 %.1f %.1f)'>%s</rect>"
+                % (x - 3.5, y - 3.5, SURFACE, colour, x, y, tip))
     return ("<rect x='%.1f' y='%.1f' width='7' height='7' fill='%s' stroke='%s' stroke-width='1.5' transform='rotate(45 %.1f %.1f)'>%s</rect>"
             % (x - 3.5, y - 3.5, colour, SURFACE, x, y, tip))
 
@@ -130,7 +133,8 @@ def right(o):
         for case, label in cases:
             o.append(text(RX0 - 10, y + 4, label, 11, MUTED, "end"))
             o.append("<line x1='%d' y1='%.1f' x2='%d' y2='%.1f' stroke='%s' stroke-width='1' stroke-dasharray='1 4'/>" % (RX0, y, RX1, y, GRID))
-            for kind, key, what in (("nucleon", "change_lighter_10pc_%s_with_nucleon_mass", "nucleon mass moved as well"),
+            for kind, key, what in (("lattice", "change_lighter_10pc_%s_lattice_rule_with_nucleon_mass", "second rule, every baryon by its own lattice value"),
+                                    ("nucleon", "change_lighter_10pc_%s_with_nucleon_mass", "nucleon mass moved as well"),
                                     ("phi", "change_lighter_10pc_%s_phi_moves", "phi mass moved as well"),
                                     ("main", "change_lighter_10pc_%s", "hyperon masses alone")):
                 if key % case in out:
@@ -144,21 +148,24 @@ def draw():
          "<desc id='d'>Left: in four cases the highest neutron star mass against the strange quark mass from half to three times its present "
          "value. In three it rises steadily and reaches the value without hyperons at three times the present mass. In the fourth, where "
          "hyperons play a minor role, it barely moves. Right: with a strange quark 10 percent lighter the highest mass falls in %d of %d "
-         "cases, by %.3f to %.3f solar masses. With the nucleon mass moved as well it falls in %d of %d.</desc>"
+         "cases, by %.3f to %.3f solar masses. With the nucleon mass moved as well it falls in %d of %d. Under a second rule, in which every "
+         "baryon moves by its own lattice value, it falls in the seven cases with plentiful hyperons and changes by %.4f in the eighth.</desc>"
          % (out["falls_when_lighter_cases"], out["cases"], -out["change_lighter_10pc_smallest"], -out["change_lighter_10pc_largest"],
-            out["falls_when_lighter_cases_with_nucleon_mass"], out["cases"]),
+            out["falls_when_lighter_cases_with_nucleon_mass"], out["cases"],
+            out["change_lighter_10pc_by_mass_gm2_lattice_rule_with_nucleon_mass"]),
          "<rect width='%d' height='%d' fill='%s'/>" % (W, H, SURFACE),
          text(20, 28, "With hyperons in the core, a lighter strange quark lowers the neutron star mass limit", 16, INK, "start", "600"),
-         text(20, 48, "Two published models of neutron stars with hyperons (1995, 2012), rebuilt here and set beside their printed masses. The rule that a", 12, MUTED),
-         text(20, 64, "hyperon's extra mass scales with the strange quark mass is this project's addition. Model results, not measurements.", 12, MUTED)]
+         text(20, 48, "Two published models of neutron stars with hyperons (1995, 2012), rebuilt here and set beside their printed masses. Model results,", 12, MUTED),
+         text(20, 64, "not measurements. Both rules for how baryon masses follow the strange quark mass are this project's additions.", 12, MUTED)]
     x = 24
-    for kind, label, width in (("main", "hyperon masses alone", 172), ("nucleon", "nucleon mass moved as well", 206), ("phi", "phi mass moved as well (right panel)", 0)):
+    for kind, label, width in (("main", "hyperon masses alone", 140), ("nucleon", "nucleon mass moved as well", 174), ("phi", "phi mass moved as well", 148),
+                               ("lattice", "second rule, every baryon by its lattice value", 0)):
         o.append(mark(x + 6, 88, kind, INK, label))
         o.append(text(x + 18, 92, label, 12))
         x += width + 28
     left(o)
     right(o)
-    o.append(text(20, H - 10, "GM1, GM2 and GM3 are three published sets of nucleon couplings. Rows on the right are the eight cases computed. "
+    o.append(text(20, H - 10, "GM1, GM2 and GM3 are three published sets of nucleon couplings. Rows on the right are the eight main cases. "
                   "Lines on the left show the first variant only.", 11, MUTED))
     o.append("</svg>")
     return "\n".join(o) + "\n"
@@ -188,7 +195,7 @@ def draw_scan():
          "With the nucleon mass moved as well, the points lie about 0.01 higher and cross zero where hyperons lower the limit by about 0.02.</desc>"
          % (falls, total, flat),
          "<rect width='%d' height='%d' fill='%s'/>" % (w, h, SURFACE),
-         text(20, 28, "The response fades only as hyperons leave the star", 16, INK, "start", "600"),
+         text(20, 28, "The more hyperons lower the limit, the more a lighter strange quark lowers it", 16, INK, "start", "600"),
          text(20, 48, "The 1995 model with hyperons repelled more strongly step by step, the binding of the Lambda kept. Each point is one step.", 12, MUTED),
          text(20, 64, "Model results, not measurements. The rule for the strange quark mass is this project's addition.", 12, MUTED)]
     x = 24
@@ -236,13 +243,13 @@ def draw_scan():
                               "heaviest star and a 10% lighter strange",
                               "quark changes nothing: %d of %d steps." % (flat, total),
                               "",
-                              "In the other %d the limit falls. In none" % falls,
-                              "does it rise.",
+                              "In the other %d the limit falls. With" % falls,
+                              "hyperon masses alone it rises in none.",
                               "",
-                              "Open points: a lighter strange quark also",
-                              "makes the nucleon lighter, which in this",
-                              "model raises the limit by about 0.01.",
-                              "That number is not to be relied on.")):
+                              "Open points: the nucleon mass is moved as",
+                              "well. A lighter nucleon raises the limit in",
+                              "this model, so the sign turns where",
+                              "hyperons lower the limit by little.")):
         o.append(text(nx, top + 6 + 17 * i, line, 11, MUTED))
     o.append(text(20, h - 12, "GM1 and GM3 are two published sets of nucleon couplings. The third point from the right of each line is the published case.", 11, MUTED))
     o.append("</svg>")
