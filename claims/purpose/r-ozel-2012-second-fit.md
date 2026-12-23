@@ -20,6 +20,14 @@ checks:
     date: '2026-12-23'
     fresh_context: true
     note: 'Fresh-context subagent opened the arXiv listing of 1201.1006 and the PDF of version 2. One clause fails: the statement says the abstract describes the class as near their birth masses, where the abstract says ''which are all believed to be near their birth masses'' and Section 3.1.2 says ''likely to be''. The hedge was dropped. Everything else matches: 1.24 and 0.20 and the quote on p. 12, the sample on p. 10, the six eclipsing pulsars on p. 7 with Table 6 on p. 8, and the two slow pulsars in the caption of Figure 5 on p. 9. Every page number in the locator is right.'
+  - type: source-verified
+    result: pass
+    of: s454e18a35
+    session: 20261223-116603
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the listing and the PDF of arXiv 1201.1006 version 2. The abstract reads ''which are all believed to be near their birth masses'', so the hedge an earlier check found missing is now kept. Page 12 gives 1.24, 0.20 and the quote verbatim; the sample is on p. 10, the six eclipsing pulsars on p. 7, Table 6 on p. 8 and the caption of Figure 5 on p. 9 names both slow pulsars. Judgment calls: the abstract does not use the label ''accreting and slow pulsars'', accepted because Section 3.1.2 gives the abstract''s 1.28 and 0.24 under that label; ''six and two'' is assembled, the paper prints no total. No journal page was opened.'
 ---
 
 Found by a fresh-context checker of r-ozel-2012-birth-masses, which rests on the abstract alone, and then opened here in the full text.
