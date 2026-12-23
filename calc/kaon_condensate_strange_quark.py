@@ -1,15 +1,21 @@
-"""Does a lighter strange quark lower the highest mass of a neutron star, in one published model?
+"""How does the highest mass of a neutron star respond to the strange quark mass, in one published model?
 
 The model is the kaon condensation model of Thorsson, Prakash and Lattimer (1994):
 a chiral Lagrangian for kaons and nucleons at lowest order, a parametrised nuclear
 force, electrons and muons in beta equilibrium, a Maxwell construction where the
 pressure would fall, and the equations of relativistic hydrostatic equilibrium.
 
-What this script adds is one knob, SCALES. The model sets the light quark masses to
-zero, so the square of the kaon mass and the three baryon mass splittings are each
-proportional to the strange quark mass. Scaling the strange quark mass by a factor
-scales those four numbers by it and nothing else. The nuclear force, the pion decay
-constant and the nucleon mass are held fixed, except in the rows marked "shift".
+What this script adds is one knob, the strange quark mass over its present value.
+The model sets the light quark masses to zero, so the square of the kaon mass and
+the three baryon mass splittings are each proportional to the strange quark mass.
+Scaling the strange quark mass by a factor scales those four numbers by it. The
+nuclear force, the pion decay constant and the nucleon mass are held fixed, except
+in the rows marked "shift", which move the nucleon mass as the model's own formula
+says.
+
+Where the pressure is held constant the stars come in two families: those whose
+heaviest member sits where the condensate sets in ("onset") and those with a large
+condensed core ("dense"). The highest mass is the larger of the two family maxima.
 
 Standard library only. No input, no clock, no randomness. Prints one JSON object.
 """
@@ -23,6 +29,9 @@ RHO0 = 0.16 * HBARC ** 3            # saturation density 0.16 per cubic fm, in M
 F_PI = 93.0                         # pion decay constant
 A1MS, A2MS = -67.0, 134.0           # baryon mass splittings
 A3MS = {"134": -134.0, "222": -222.0, "310": -310.0}   # range set by the proton's strangeness
+# ---- r-alexandrou-strange-sigma-term: a lattice value of the strangeness content, 45.6 MeV, put into the
+# model's own relation (content = -2 (a2 + a3) m_s) gives -134 - 45.6 / 2
+A3MS["157"] = -(A2MS + 45.6 / 2.0)
 S0 = 30.0                           # bulk symmetry energy
 # ---- r-thorsson-kaon-benchmark-masses: force parameters A, B, B', sigma, C1, C2 of the paper's
 # Table 2 for two stiffnesses (compression modulus in MeV)
@@ -33,11 +42,16 @@ SYMMETRY = {"u": lambda u: u, "2u2": lambda u: 2 * u * u / (1 + u), "sqrt": lamb
 PUBLISHED_THRESHOLD = {("u", "134"): 4.18, ("u", "222"): 3.08, ("u", "310"): 2.42,
                        ("2u2", "134"): 3.80, ("2u2", "222"): 2.88, ("2u2", "310"): 2.30,
                        ("sqrt", "134"): 4.95, ("sqrt", "222"): 3.41, ("sqrt", "310"): 2.57}
-# ---- r-thorsson-kaon-benchmark-masses: published constant-pressure region and maximum masses
-# in solar masses, symmetry form "u"
+# ---- r-thorsson-kaon-benchmark-masses and r-thorsson-kaon-other-forms: published constant-pressure
+# region, and published maximum masses in solar masses with the central density of that star
 PUBLISHED_MAXWELL_K240_A222 = (2.26, 5.47)
 PUBLISHED_NORMAL = {"180": 1.723, "240": 1.937}
-PUBLISHED_CONDENSED = {("180", "134"): 1.428, ("240", "134"): 1.752, ("180", "222"): 1.441, ("240", "222"): 1.576}
+PUBLISHED_NORMAL_CENTRAL = {"180": 8.855, "240": 7.283}   # central density of those two stars
+PUBLISHED_CONDENSED = {   # (stiffness, symmetry form, coupling): (mass, central density over saturation density)
+    ("180", "u", "134"): (1.428, 14.063), ("240", "u", "134"): (1.752, 5.882),
+    ("180", "2u2", "134"): (1.418, 13.906), ("240", "2u2", "134"): (1.741, 5.213),
+    ("180", "sqrt", "134"): (1.448, 12.813), ("240", "sqrt", "134"): (1.782, 6.719),
+    ("180", "u", "222"): (1.441, 16.25), ("240", "u", "222"): (1.576, 13.13)}
 
 # ---- not given in the paper: standard values
 M_KAON, M_NUCLEON, M_MUON = 494.0, 939.0, 105.66
@@ -47,7 +61,11 @@ MSUN_KM = 1.4766
 # ---- this script's choices
 SCALES = {"0p9": 0.9, "1p0": 1.0, "1p1": 1.1}      # strange quark mass over its present value
 WIDE = {"0p5": 0.5, "1p5": 1.5}                   # thresholds only
-CASES = (("180", "134"), ("240", "134"), ("180", "222"), ("240", "222"))
+CURVE = [round(0.3 + 0.1 * i, 1) for i in range(18)]     # 0.3 to 2.0, for the four cases with symmetry form "u"
+CURVE_CASES = (("180", "134"), ("240", "134"), ("180", "222"), ("240", "222"))
+FINE = {"0p95": 0.95, "0p98": 0.98, "0p99": 0.99}     # small steps, for the one case where the families cross
+DENSE_ABOVE = 9.0      # a published central density above this marks a star of the dense family
+REALISTIC_FROM = 1.0   # the paper's rule: a constant-pressure region that starts below this is unrealistic
 
 PI2 = math.pi ** 2
 PF0 = (3 * PI2 * RHO0 / 2) ** (1 / 3)
@@ -269,7 +287,8 @@ class Star:
         return best
 
     def maximum(self, p_flat=None, ngrid=26):
-        """Largest mass over all central pressures, and separately the largest on the dense branch."""
+        """Largest mass over all central pressures, then the largest in the onset family and in the
+        dense family. Without a constant-pressure region there is one family and the last two are None."""
         lo, hi = self.p[60], self.p[-1]
         grid = [lo * (hi / lo) ** (i / (ngrid - 1)) for i in range(ngrid)]
         vals = [self.mass(p) for p in grid]
@@ -277,22 +296,26 @@ class Star:
         for i in range(ngrid):
             if (i == 0 or vals[i] >= vals[i - 1]) and (i == ngrid - 1 or vals[i] >= vals[i + 1]):
                 peaks.append((max(vals[i], self.refine(grid[max(i - 1, 0)], grid[min(i + 1, ngrid - 1)])), grid[i]))
-        onset = None
-        if p_flat is not None:
-            onset = max(self.mass(p_flat * 1.0000001), self.refine(p_flat, p_flat * 1.3))
-            dense = max([m for m, p in peaks if p > p_flat * 1.3] or [0.0])
-        else:
-            dense = max(m for m, p in peaks)
-        return max([m for m, p in peaks] + ([onset] if onset else [])), dense
+        if p_flat is None:
+            return max(m for m, p in peaks), None, None
+        onset = max(self.mass(p_flat * 1.0000001), self.refine(p_flat, p_flat * 1.3))
+        beyond = [m for m, p in peaks if p > p_flat * 1.3]
+        dense = max(beyond) if beyond else None
+        return max([m for m, p in peaks] + [onset]), onset, dense
 
 
-def maximum_mass(k0, a3, scale=1.0, condensate=True, shift=False):
-    us, es, ps = Matter(k0, "u", a3, scale, condensate, shift).table()
+def maximum_mass(k0, a3, scale=1.0, condensate=True, shift=False, form="u"):
+    """(highest mass, onset family maximum, dense family maximum, constant-pressure region)."""
+    us, es, ps = Matter(k0, form, a3, scale, condensate, shift).table()
     us, es, ps, flat = maxwell(us, es, ps)
     keep = [(e, p) for i, (e, p) in enumerate(zip(es, ps)) if p > 0 and (i == 0 or p >= max(ps[:i]))]
     star = Star([e for e, p in keep], [p for e, p in keep])
-    best, dense = star.maximum(flat[2] if isinstance(flat, tuple) else None)
-    return best, dense, flat
+    best, onset, dense = star.maximum(flat[2] if isinstance(flat, tuple) else None)
+    return best, onset, dense, flat
+
+
+def tag(scale):
+    return ("%.1f" % scale).replace(".", "p")
 
 
 def main():
@@ -325,6 +348,22 @@ def main():
     out["threshold_change_pct_halved_smallest"] = round(max(changes_half), 1)
     out["threshold_change_pct_halved_largest"] = round(min(changes_half), 1)
     out["threshold_electrons_only_u_a134"] = round(Matter("240", "u", "134", muons=False).threshold(), 3)
+    # the threshold stops rising when the strange quark is made very heavy
+    for a3 in ("134", "222", "310"):
+        out["threshold_u_a%s_heavy_limit" % a3] = round(Matter("240", "u", a3, 1e6).threshold(), 2)
+
+    # how heavy the strange quark must be before the threshold passes the centre of the heaviest
+    # star without a condensate (weakest coupling only: at the others the threshold never gets there)
+    for k0, central in sorted(PUBLISHED_NORMAL_CENTRAL.items()):
+        lo, hi = 1.0, 1e3
+        for _ in range(40):
+            mid = math.sqrt(lo * hi)
+            if Matter(k0, "u", "134", mid).threshold() < central:
+                lo = mid
+            else:
+                hi = mid
+        out["scale_threshold_reaches_normal_centre_k%s_u_a134" % k0] = round(math.sqrt(lo * hi), 1)
+        out["heavy_limit_below_normal_centre_k%s_u_a222" % k0] = out["threshold_u_a222_heavy_limit"] < central
 
     # ---- maximum mass without a condensate
     deviations, signed = [], []
@@ -334,42 +373,139 @@ def main():
         deviations.append(abs(m - published))
         signed.append(m - published)
 
-    # ---- maximum mass with a condensate, four published cases, three strange quark masses
-    falls = rises = 0
-    moves, drops = [], []
-    for k0, a3 in CASES:
+    # ---- maximum mass with a condensate: the eight published cases at the two stiffer forces,
+    # three strange quark masses, both families
+    done = {}
+
+    def limit(k0, form, a3, scale):
+        if (k0, form, a3, scale) not in done:
+            done[(k0, form, a3, scale)] = maximum_mass(k0, a3, scale, form=form)
+        return done[(k0, form, a3, scale)]
+
+    lighter_all, heavier_all = {}, {}
+    for (k0, form, a3), (published, central) in sorted(PUBLISHED_CONDENSED.items()):
+        name = "k%s_%s_a%s" % (k0, form, a3)
         m = {}
-        for name, s in SCALES.items():
-            best, dense, flat = maximum_mass(k0, a3, s)
-            m[name] = best
-            out["mmax_k%s_a%s_%s" % (k0, a3, name)] = round(best, 3)
-            if name == "1p0":
-                out["mmax_k%s_a%s_dense_branch" % (k0, a3)] = round(dense, 3)
-                deviations.append(abs(dense - PUBLISHED_CONDENSED[(k0, a3)]))
-                signed.append(dense - PUBLISHED_CONDENSED[(k0, a3)])
-                if (k0, a3) == ("240", "222"):
+        for label, s in SCALES.items():
+            best, onset, dense, flat = limit(k0, form, a3, s)
+            m[label] = best
+            out["mmax_%s_%s" % (name, label)] = round(best, 3)
+            if onset is not None:
+                out["onset_family_%s_%s" % (name, label)] = round(onset, 3)
+            if dense is not None:
+                out["dense_family_%s_%s" % (name, label)] = round(dense, 3)
+            if isinstance(flat, tuple):
+                out["region_start_%s_%s" % (name, label)] = round(flat[0], 3)
+            if label == "1p0":
+                if onset is not None and dense is not None:
+                    out["onset_minus_dense_%s" % name] = round(onset - dense, 3)
+                # compare with the published star: the dense family if its central density is high
+                if central > DENSE_ABOVE:
+                    mine = dense
+                else:
+                    mine = onset if onset is not None else best
+                out["benchmark_dev_%s" % name] = round(mine - published, 3)
+                deviations.append(abs(mine - published))
+                signed.append(mine - published)
+                if (k0, form, a3) == ("240", "u", "222"):
                     out["maxwell_k240_a222_low"] = round(flat[0], 2)
                     out["maxwell_k240_a222_high"] = round(flat[1], 2)
-        lighter = m["0p9"] - m["1p0"]
-        out["mmax_change_lighter_10pc_k%s_a%s" % (k0, a3)] = round(lighter, 3)
-        out["mmax_change_heavier_10pc_k%s_a%s" % (k0, a3)] = round(m["1p1"] - m["1p0"], 3)
-        falls += lighter < 0
-        rises += lighter > 0
-        moves.extend([abs(lighter), abs(m["1p1"] - m["1p0"])])
-        drops.append(out["mmax_normal_k%s" % k0] - m["1p0"])
+        lighter_all[(k0, form, a3)] = m["0p9"] - m["1p0"]
+        heavier_all[(k0, form, a3)] = m["1p1"] - m["1p0"]
+        out["mmax_change_lighter_10pc_%s" % name] = round(lighter_all[(k0, form, a3)], 3)
+        out["mmax_change_heavier_10pc_%s" % name] = round(heavier_all[(k0, form, a3)], 3)
+    weakest = [c for c in lighter_all if c[2] == "134"]
+    stronger = [c for c in lighter_all if c[2] == "222"]
     out["mmax_published_max_abs_dev"] = round(max(deviations), 3)
     out["mmax_published_min_dev"] = round(min(signed), 3)
     out["mmax_published_max_dev"] = round(max(signed), 3)
-    out["mmax_falls_when_lighter_cases"] = falls
-    out["mmax_rises_when_lighter_cases"] = rises
-    out["mmax_largest_move_10pc"] = round(max(moves), 3)
+    out["mmax_cases"] = len(lighter_all)
+    out["mmax_falls_when_lighter_cases"] = sum(1 for v in lighter_all.values() if v < 0)
+    out["mmax_rises_when_lighter_cases"] = sum(1 for v in lighter_all.values() if v > 0)
+    out["mmax_falls_when_heavier_cases"] = sum(1 for v in heavier_all.values() if v < 0)
+    out["mmax_rises_when_heavier_cases"] = sum(1 for v in heavier_all.values() if v > 0)
+    out["weakest_cases"] = len(weakest)
+    out["weakest_falls_when_lighter_cases"] = sum(1 for c in weakest if lighter_all[c] < 0)
+    out["weakest_rises_when_heavier_cases"] = sum(1 for c in weakest if heavier_all[c] > 0)
+    out["stronger_cases"] = len(stronger)
+    out["stronger_rises_when_lighter_cases"] = sum(1 for c in stronger if lighter_all[c] > 0)
+    out["stronger_falls_when_heavier_cases"] = sum(1 for c in stronger if heavier_all[c] < 0)
+    out["mmax_change_lighter_10pc_min"] = round(min(lighter_all.values()), 3)
+    out["mmax_change_lighter_10pc_max"] = round(max(lighter_all.values()), 3)
+    out["mmax_change_heavier_10pc_min"] = round(min(heavier_all.values()), 3)
+    out["mmax_change_heavier_10pc_max"] = round(max(heavier_all.values()), 3)
+    out["mmax_largest_move_10pc"] = round(max(abs(v) for v in list(lighter_all.values()) + list(heavier_all.values())), 3)
+    drops = [out["mmax_normal_k%s" % k0] - limit(k0, "u", a3, 1.0)[0] for k0, a3 in CURVE_CASES]
     out["mmax_drop_from_condensate_min"] = round(min(drops), 3)
     out["mmax_drop_from_condensate_max"] = round(max(drops), 3)
 
-    # ---- the same with the nucleon mass moved as the model's formula implies (no change for a3 "134")
+    # ---- small steps in the one case where the two families lie within 0.01 of each other
+    present = limit("180", "u", "134", 1.0)[0]
+    for label, s in sorted(FINE.items()):
+        best, onset, dense, flat = limit("180", "u", "134", s)
+        out["mmax_k180_u_a134_%s" % label] = round(best, 4)
+        out["mmax_change_k180_u_a134_%s" % label] = round(best - present, 4)
+        out["onset_minus_dense_k180_u_a134_%s" % label] = round(onset - dense, 4)
+
+    # ---- the coupling that a lattice value of the proton's strangeness content implies
+    out["a3ms_from_lattice"] = round(A3MS["157"], 1)
     for k0 in ("180", "240"):
-        shifted = maximum_mass(k0, "222", 0.9, shift=True)[0]
-        out["mmax_k%s_a222_0p9_shift" % k0] = round(shifted, 3)
+        m = {label: limit(k0, "u", "157", s)[0] for label, s in SCALES.items()}
+        for label in SCALES:
+            out["mmax_k%s_u_a157_%s" % (k0, label)] = round(m[label], 3)
+        out["mmax_change_lighter_10pc_k%s_u_a157" % k0] = round(m["0p9"] - m["1p0"], 3)
+        out["mmax_change_heavier_10pc_k%s_u_a157" % k0] = round(m["1p1"] - m["1p0"], 3)
+
+    # ---- the stronger coupling again with the nucleon mass moved as the model's formula implies
+    # (the formula gives no change at the weakest coupling)
+    for k0 in ("180", "240"):
+        present = limit(k0, "u", "222", 1.0)[0]
+        for label, s in (("0p9", 0.9), ("1p1", 1.1)):
+            shifted = maximum_mass(k0, "222", s, shift=True)[0]
+            out["mmax_k%s_u_a222_%s_shift" % (k0, label)] = round(shifted, 3)
+            out["mmax_change_%s_10pc_k%s_u_a222_shift" % ("lighter" if s < 1 else "heavier", k0)] = round(shifted - present, 3)
+
+    # ---- a wide scan for the four cases with symmetry form "u"
+    lowest_at, excess, valid_to, steps = [], [], [], []
+    lighter_lower = lighter_higher = heavier_lower = heavier_higher = 0
+    for k0, a3 in CURVE_CASES:
+        name = "k%s_a%s" % (k0, a3)
+        curve = []
+        for s in CURVE:
+            best, onset, dense, flat = limit(k0, "u", a3, s)
+            if flat == "none" or (isinstance(flat, tuple) and flat[0] < REALISTIC_FROM):
+                break                      # from here on the model's own rule calls the solution unrealistic
+            curve.append((s, best))
+            out["curve_%s_%s" % (name, tag(s))] = round(best, 3)
+        present = dict(curve)[1.0]
+        low_s, low_m = min(curve, key=lambda r: r[1])
+        out["curve_valid_to_%s" % name] = curve[-1][0]
+        out["curve_lowest_at_%s" % name] = low_s
+        out["curve_lowest_%s" % name] = round(low_m, 3)
+        out["curve_excess_at_present_%s" % name] = round(present - low_m, 3)
+        out["curve_change_halved_%s" % name] = round(dict(curve)[0.5] - present, 3)
+        out["curve_change_at_0p3_%s" % name] = round(dict(curve)[0.3] - present, 3)
+        out["curve_change_at_end_%s" % name] = round(curve[-1][1] - present, 3)
+        lowest_at.append(low_s)
+        excess.append(present - low_m)
+        valid_to.append(curve[-1][0])
+        steps.extend(abs(b[1] - a[1]) for a, b in zip(curve, curve[1:]))
+        below = [m for s, m in curve if s < 1.0]
+        above = [m for s, m in curve if s > 1.0]
+        lighter_lower += all(m < present for m in below)
+        lighter_higher += all(m > present for m in below)
+        heavier_lower += all(m < present for m in above)
+        heavier_higher += all(m > present for m in above)
+    out["curve_lowest_at_min"] = min(lowest_at)
+    out["curve_lowest_at_max"] = max(lowest_at)
+    out["curve_excess_at_present_min"] = round(min(excess), 3)
+    out["curve_excess_at_present_max"] = round(max(excess), 3)
+    out["curve_valid_to_min"] = min(valid_to)
+    out["curve_largest_step"] = round(max(steps), 3)
+    out["curve_lighter_always_lower_cases"] = lighter_lower
+    out["curve_lighter_always_higher_cases"] = lighter_higher
+    out["curve_heavier_always_lower_cases"] = heavier_lower
+    out["curve_heavier_always_higher_cases"] = heavier_higher
     print(json.dumps(out, sort_keys=True))
 
 
