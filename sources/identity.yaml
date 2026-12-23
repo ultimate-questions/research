@@ -1,0 +1,13 @@
+olson_identity_2023:
+  cite: Eric T. Olson, Personal Identity, Stanford Encyclopedia of Philosophy, substantive revision 30 June 2023.
+  url: https://plato.stanford.edu/entries/identity-personal/
+  note: Section 5 on fission. A philosophical argument and replies.
+park_simulations_v4:
+  cite: Joon Sung Park et al., AI Simulations Grounded in Rich Self-Reports Increase Accuracy and Reduce Distortion, arXiv 2411.10109v4, 16 November 2026.
+  url: https://arxiv.org/pdf/2411.10109v4
+  doi: 10.48550/arXiv.2411.10109
+  note: Preprint. Use the versioned PDF, including the supplement. The DOI refers to the arXiv record across versions.
+park_osf_2026:
+  cite: Park et al., public replication archive, gabm-pipeline-replication.zip, root gabm-pipeline-replication-2026-11-15r, OSF project t6g7k.
+  url: https://osf.io/download/hfgeb/
+  note: Linked from v4, Replication materials. OSF metadata dated 16 November 2026. ZIP SHA-256 be73fce5b9f02c0dda784eb4bc7d178bd590bac9180d402af1fa978b2ff391bf. Paths below the archive root.
