@@ -5,9 +5,7 @@ type: map
 targets:
 - q-access-self-language
 skill: add-claim
-status: claimed
-claimed_by: founder
-claimed_on: 2026-12-23
+status: done
 priority: 1
 created:
   session: 20261222-6326b8
@@ -24,3 +22,7 @@ Try the rule on one passage located through [Japanese Zen](https://plato.stanfor
 ## Definition of done
 
 Provide three classifications with source locators, at least one original-language contrast and the result of applying the rule to the last passage without revising it. Flag whether any passage describes an episode. If all are teachings, record that outcome. Link records and unresolved gaps in the session log. If access or language blocks a comparison, document the exact missing input and keep the unfinished task open.
+
+## Outcome
+
+[Session 20261223-0658c1](../docs/comparisons/self-language.md) applied a [fixed rule](../docs/comparisons/self-language-rule.md) to the Zen passage after the Sanskrit and Pali comparison. One narrative episode appears in the Pali context. None of the three texts gives a qualifying first-person account in the selected span. The [Plotinus follow-up](t-mystic-first-person.md) arose from a separate exploratory comparison.
