@@ -6,7 +6,9 @@ targets:
 - q-death-identity
 - c-death-match-flag
 skill: add-calc
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2026-12-23
 priority: 1
 created:
   session: 20261223-f943ca
