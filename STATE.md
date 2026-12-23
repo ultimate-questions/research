@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 68 | 1 | 32 | 24 | 11 | 0 |
-| Computed | 24 | 1 | 0 | 14 | 9 | 0 |
-| Hypotheses | 67 | 21 | 46 | 0 | 0 | 0 |
-| Arguments | 10 | 0 | 0 | 9 | 1 | 0 |
+| Records | 79 | 1 | 43 | 24 | 11 | 0 |
+| Computed | 26 | 1 | 0 | 16 | 9 | 0 |
+| Hypotheses | 71 | 25 | 46 | 0 | 0 | 0 |
+| Arguments | 12 | 0 | 0 | 11 | 1 | 0 |
 
-- Questions: 44
-- Sources: 392
+- Questions: 47
+- Sources: 398
 - Forecasts: 7 open, 0 resolved
-- Tasks: 33 open, 0 claimed
-- Sessions logged: 13, contributors: 2
+- Tasks: 34 open, 0 claimed
+- Sessions logged: 14, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -64,9 +64,12 @@ flowchart LR
     q_mind_self["q-mind-self<br/>mapped, 1 item"]
     q_mind_substrate["q-mind-substrate<br/>posed, 1 item"]
     q_practice["q-practice<br/>posed, 0 items"]
-    q_purpose["q-purpose<br/>mapped, 14 items"]
+    q_purpose["q-purpose<br/>mapped, 33 items"]
     q_purpose_meaning["q-purpose-meaning<br/>posed, 1 item"]
-    q_purpose_optimal["q-purpose-optimal<br/>posed, 5 items"]
+    q_purpose_optimal["q-purpose-optimal<br/>mapped, 24 items"]
+    q_purpose_optimal_aim["q-purpose-optimal-aim<br/>posed, 1 item"]
+    q_purpose_optimal_blackholes["q-purpose-optimal-blackholes<br/>mapped, 10 items"]
+    q_purpose_optimal_life["q-purpose-optimal-life<br/>posed, 0 items"]
     q_purpose_why["q-purpose-why<br/>mapped, 8 items"]
     root --> q_access
     q_access_mysticism --> q_access_ascent
@@ -111,6 +114,9 @@ flowchart LR
     root --> q_purpose
     q_purpose --> q_purpose_meaning
     q_purpose --> q_purpose_optimal
+    q_purpose_optimal --> q_purpose_optimal_aim
+    q_purpose_optimal --> q_purpose_optimal_blackholes
+    q_purpose_optimal --> q_purpose_optimal_life
     q_purpose --> q_purpose_why
 ```
 
@@ -155,8 +161,11 @@ flowchart LR
   - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 22 claims, 0 arguments)
   - **q-mind-self** Is the self a persisting substance or a pattern the brain maintains? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
   - **q-mind-substrate** Can a non-biological system be conscious? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
-- **q-purpose** If there is a creator, what is the universe for and is there meaning that does not depend on us? (mixed; decidable: no-known-method; mapped; 14 more under its sub-questions)
-  - **q-purpose-optimal** Is our universe at or near an optimum for some quantity? (mixed; decidable: in-principle; posed; 5 claims, 0 arguments)
+- **q-purpose** If there is a creator, what is the universe for and is there meaning that does not depend on us? (mixed; decidable: no-known-method; mapped; 33 more under its sub-questions)
+  - **q-purpose-optimal** Is our universe at or near an optimum for some quantity? (mixed; decidable: in-principle; mapped; 11 claims, 2 arguments; 11 more under its sub-questions)
+    - **q-purpose-optimal-blackholes** Is the number of black holes our universe produces at a local maximum with respect to its constants? (empirical; decidable: in-principle; mapped; 10 claims, 0 arguments)
+    - **q-purpose-optimal-aim** If our universe were at an optimum of a named quantity, would that show what the universe is for? (conceptual; decidable: in-principle; posed; 1 claim, 0 arguments)
+    - **q-purpose-optimal-life** Would small changes in the constants give a universe with more habitable planets than ours? (empirical; decidable: in-principle; posed; nothing recorded yet)
   - **q-purpose-why** If a creator exists, why did it create? (mixed; decidable: no-known-method; mapped; 8 claims, 0 arguments)
   - **q-purpose-meaning** Does life have meaning that is independent of what anyone thinks? (evaluative; decidable: no-known-method; posed; 1 claim, 0 arguments)
 - **q-practice** How should one live while these questions remain open? (evaluative; decidable: no-known-method; posed; nothing recorded yet)
@@ -225,9 +234,13 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [h-physicalism-incomplete](claims/mind/h-physicalism-incomplete.md) | L1 | 30% | ███░░░░░░░ |  | 1 | 1 | 0 |
 | [h-quantum-effects-essential-to-consciousness](claims/mind/h-quantum-effects-essential-to-consciousness.md) | L1 | 5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-self-is-pattern](claims/mind/h-self-is-pattern.md) | L1 | 70% | ███████░░░ |  | 1 | 1 | 0 |
+| [h-black-hole-local-optimum](claims/purpose/h-black-hole-local-optimum.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-creator-for-relationship](claims/purpose/h-creator-for-relationship.md) | L1 | 5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-evil-exists](claims/purpose/h-evil-exists.md) | L1 | 99.9% | ██████████ |  | 1 | 1 | 0 |
 | [h-omni-god-would-leave-no-evil](claims/purpose/h-omni-god-would-leave-no-evil.md) | L1 | 10% | █░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-optimum-of-some-quantity](claims/purpose/h-optimum-of-some-quantity.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-outcome-unshared](claims/purpose/h-outcome-unshared.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-pessimum-of-some-quantity](claims/purpose/h-pessimum-of-some-quantity.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-purpose-beyond-us](claims/purpose/h-purpose-beyond-us.md) | L1 | 15% | ██░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-purpose-curiosity-play-art](claims/purpose/h-purpose-curiosity-play-art.md) | L1 | 27% | ███░░░░░░░ |  | 1 | 1 | 0 |
 | [h-purpose-emanation-or-unrelated](claims/purpose/h-purpose-emanation-or-unrelated.md) | L1 | 25% | ██░░░░░░░░ |  | 1 | 1 | 0 |
@@ -248,6 +261,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [arg-logical-evil](arguments/arg-logical-evil.md) | not h-omni-god-exists | yes | L2 |
 | [arg-modal-ontological](arguments/arg-modal-ontological.md) | h-maximally-great-being-exists | yes | L2 |
 | [arg-ontological-symmetry](arguments/arg-ontological-symmetry.md) | the premises are jointly inconsistent | yes | L2 |
+| [arg-optimum-of-some-quantity](arguments/arg-optimum-of-some-quantity.md) | h-optimum-of-some-quantity | yes | L2 |
+| [arg-pessimum-of-some-quantity](arguments/arg-pessimum-of-some-quantity.md) | h-pessimum-of-some-quantity | yes | L2 |
 | [arg-reverse-ontological](arguments/arg-reverse-ontological.md) | not h-maximally-great-being-exists | yes | L2 |
 
 ## Records and computed claims
@@ -270,6 +285,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [c-genetic-code-table-bits](claims/agency/c-genetic-code-table-bits.md) | computed | L2 |
 | [c-life-carbon-fraction](claims/cosmos/c-life-carbon-fraction.md) | computed | L2 |
 | [c-null-control-size](claims/mind/c-null-control-size.md) | computed | L2 |
+| [c-optimum-trial-factor](claims/purpose/c-optimum-trial-factor.md) | computed | L2 |
+| [c-pulsar-masses-against-limits](claims/purpose/c-pulsar-masses-against-limits.md) | computed | L2 |
 | [c-stellar-inner-window](claims/cosmos/c-stellar-inner-window.md) | computed | L3 |
 | [c-stellar-linear-window](claims/cosmos/c-stellar-linear-window.md) | computed | L3 |
 | [c-stellar-window](claims/cosmos/c-stellar-window.md) | computed | L3 |
@@ -281,6 +298,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-adams-not-optimized](claims/purpose/r-adams-not-optimized.md) | record | L1 |
 | [r-adams-planet-constraints](claims/cosmos/r-adams-planet-constraints.md) | record | L3 |
 | [r-adams-stellar-window](claims/cosmos/r-adams-stellar-window.md) | record | L3 |
+| [r-armstrong-reward-unidentifiable](claims/purpose/r-armstrong-reward-unidentifiable.md) | record | L1 |
 | [r-autonomous-math-2026](claims/access/r-autonomous-math-2026.md) | record | L1 |
 | [r-aware1-awareness](claims/anomalies/r-aware1-awareness.md) | record | L1 |
 | [r-aware2-targets](claims/anomalies/r-aware2-targets.md) | record | L3 |
@@ -294,6 +312,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-bodien-single-technique-counts](claims/mind/r-bodien-single-technique-counts.md) | record | L2 |
 | [r-bodien-site-paradigms](claims/mind/r-bodien-site-paradigms.md) | record | L2 |
 | [r-bodien-site-rates](claims/mind/r-bodien-site-rates.md) | record | L2 |
+| [r-bousso-entropy-production](claims/purpose/r-bousso-entropy-production.md) | record | L1 |
 | [r-chaisson-energy-rate-density](claims/purpose/r-chaisson-energy-rate-density.md) | record | L1 |
 | [r-claassen-outcome](claims/mind/r-claassen-outcome.md) | record | L2 |
 | [r-consistency-checks-2023](claims/access/r-consistency-checks-2023.md) | record | L2 |
@@ -337,13 +356,22 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-plotinus-voice](claims/access/r-plotinus-voice.md) | record | L1 |
 | [r-psr-j0740-mass](claims/purpose/r-psr-j0740-mass.md) | record | L2 |
 | [r-psr-j0952-mass](claims/purpose/r-psr-j0952-mass.md) | record | L2 |
+| [r-romani-maximum-mass-bound](claims/purpose/r-romani-maximum-mass-bound.md) | record | L1 |
 | [r-scott-zibin-cmb-capacity](claims/agency/r-scott-zibin-cmb-capacity.md) | record | L2 |
 | [r-shankara-sleep](claims/access/r-shankara-sleep.md) | record | L1 |
 | [r-shcherbak-genetic-code](claims/agency/r-shcherbak-genetic-code.md) | record | L1 |
+| [r-smolin-heavy-pulsar-1997](claims/purpose/r-smolin-heavy-pulsar-1997.md) | record | L1 |
+| [r-smolin-mass-limit-2006](claims/purpose/r-smolin-mass-limit-2006.md) | record | L1 |
+| [r-smolin-mass-limit-2012](claims/purpose/r-smolin-mass-limit-2012.md) | record | L1 |
+| [r-smolin-master-prediction](claims/purpose/r-smolin-master-prediction.md) | record | L1 |
+| [r-smolin-most-parameters](claims/purpose/r-smolin-most-parameters.md) | record | L1 |
+| [r-smolin-unconstrained-parameters](claims/purpose/r-smolin-unconstrained-parameters.md) | record | L1 |
 | [r-sn-consciousness](claims/access/r-sn-consciousness.md) | record | L1 |
 | [r-sn-five-release](claims/access/r-sn-five-release.md) | record | L1 |
 | [r-step-prayer](claims/anomalies/r-step-prayer.md) | record | L1 |
+| [r-susskind-counting-black-holes](claims/purpose/r-susskind-counting-black-holes.md) | record | L1 |
 | [r-unsupervised-elicitation-2025](claims/access/r-unsupervised-elicitation-2025.md) | record | L1 |
+| [r-vilenkin-lambda-black-holes](claims/purpose/r-vilenkin-lambda-black-holes.md) | record | L1 |
 | [r-yokoo-oshima-search](claims/agency/r-yokoo-oshima-search.md) | record | L0 |
 | [r-young-untested-checks](claims/mind/r-young-untested-checks.md) | record | L2 |
 
@@ -369,6 +397,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-death-match-controls](tasks/t-death-match-controls.md) Does revealing which survey item was answered improve source recognition? | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
+| [t-kaon-mass-limit](tasks/t-kaon-mass-limit.md) Does a lighter strange quark lower the highest mass a neutron star can have? | map | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
 | [t-model-fine-tuning](tasks/t-model-fine-tuning.md) Write the fine-tuning argument as an explicit probabilistic model | calc | 1 | open |
 | [t-mystic-ascent](tasks/t-mystic-ascent.md) Compare the Book of Ardā Wīrāz with Plotinus or Suhrawardī on knowledge | map | 1 | open |
@@ -407,13 +436,13 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 21 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 25 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
-- **L1, 32 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
-- **L2, 9 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
-- **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
-- **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 14 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L1, 43 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L2, 11 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
+- **L2, 3 items** need: a red-team pass from another session (skill: `red-team`)
+- **L2, 21 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 16 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 1 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
