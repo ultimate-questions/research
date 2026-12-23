@@ -22,7 +22,7 @@ checks:
   - type: source-verified
     result: pass
     of: sbf3872650
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: Opened https://arxiv.org/pdf/physics/0510102 (v3), abstract and p. 2 after Eq. (3). The estimate is an upper bound of ten to the fifth bits for lmax about ten thousand. Rechecked the prior pass. Scott and Zibin, physics/0511135 p. 2, dispute the capacity. Footnote 8 in Hsu and Zee concerns measuring constants, so the body overextends that caveat to the spectrum. No withdrawal seen in arXiv history.

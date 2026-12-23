@@ -14,7 +14,7 @@ created:
   by: founder
   date: '2026-12-17'
 revisions:
-- session: 20261217-30d7f4
+- session: 20261223-c4e105
   by: founder
   date: '2026-12-17'
   note: Removed a circular validation criterion. Later consensus is itself a judgment.

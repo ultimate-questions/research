@@ -14,7 +14,7 @@ checks:
   - type: source-verified
     result: fail
     of: s0034dfbf5
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: Opened https://arxiv.org/pdf/2602.10177 (v3). Section 2 p. 3 explicitly adds “or until the attempts reach a preset (hyperparameter) limit.” Stopping need not mean verifier approval. State both exits. Figure 2 describes human grading for that evaluation. Page 21 discusses limits of formal verification. Avoid generalising those claims to all outputs. No withdrawal seen in arXiv history. External replications not searched.

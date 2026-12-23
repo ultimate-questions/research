@@ -14,7 +14,7 @@ checks:
   - type: source-verified
     result: pass
     of: s53feac3d8
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: Opened https://arxiv.org/pdf/2506.10139 (v2). Abstract matches the attributed three-benchmark claim. Page 2 gives logical consistency and mutual predictability. Page 6 findings 1 and 2 restrict golden supervision parity to GSM8K and TruthfulQA and the crowd comparison to Alpaca as the body notes. No correction or withdrawal seen in arXiv history. External replications not searched.

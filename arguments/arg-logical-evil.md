@@ -20,7 +20,7 @@ checks:
   - type: faithfulness
     result: fail
     of: sedf7a3737
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: 'Lean 4.37.0, #check @UQ.logical_problem_of_evil. The negation and modus tollens are correct for one Evil. The bridge refers to permitting any evil, while h-evil-exists asserts bad suffering. The text needs a premise that such suffering is an evil this being would prevent, or a bridge explicitly ruling out that same suffering. No valuation of the two atoms supplies this interpretation.'

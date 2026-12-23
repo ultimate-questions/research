@@ -22,7 +22,7 @@ checks:
   - type: source-verified
     result: pass
     of: s939d9606d
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: Opened https://arxiv.org/pdf/2306.09983 (v3). Abstract lists “evaluating chess positions, forecasting future events, and making legal judgments” and gives a violation in each. Page 2 names Leela Chess Zero and Stockfish. Rechecked the prior pass. No withdrawal or correction seen in arXiv history. External replications not searched.

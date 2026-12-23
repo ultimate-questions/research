@@ -14,7 +14,7 @@ checks:
   - type: source-verified
     result: pass
     of: s55d98ee11
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: Opened https://arxiv.org/pdf/2402.06782 (v4). Abstract and p. 2 give QuALITY model and human accuracies 76 and 88 percent against 48 and 60 without experts. Figure 2 on p. 2 specifies no text access for the judges. The consultancy figures there also match. No correction or withdrawal seen in arXiv history. External replications not searched.

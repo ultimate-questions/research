@@ -14,7 +14,7 @@ checks:
   - type: source-verified
     result: pass
     of: s36b93ca1a
-    session: 20261217-30d7f4
+    session: 20261223-c4e105
     by: founder
     date: '2026-12-17'
     note: Opened Europe PMC MED/25301715 via https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A25301715%20AND%20SRC%3AMED&resultType=core&format=json . Abstract Results matches 2060 events, 140 then 101 interviews, 9 and 2 percent as reported and one verifiable period. These are reports, not a measured absence of brain function or a hidden-target hit. Five linked comments, no retraction in that list. Full text and replications not checked.

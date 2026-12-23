@@ -6,7 +6,7 @@ targets: [r-autonomous-math-2026, r-hsu-zee-cmb-capacity]
 skill: add-claim
 status: open
 priority: 1
-created: {session: 20261217-30d7f4, by: founder, date: 2026-12-17}
+created: {session: 20261223-c4e105, by: founder, date: 2026-12-17}
 ---
 
 ## Definition of done
