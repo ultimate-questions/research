@@ -36,10 +36,13 @@ evidence:
   note: The general form of the prediction, that the limit be as low as the other conditions allow, and a limit below 1.6 named as what makes the theory falsifiable.
 - item: r-brown-lee-rho-two-tests
   direction: against
-  note: Brown, whose limit with Bethe the proposal used, and two co-authors named, before the first precise measurement near 2 solar masses, two observations that would falsify their scenario and the proposal with it. Both kinds have since been reported.
+  note: Brown, whose limit with Bethe the proposal used, and two co-authors named, before the first precise measurement near 2 solar masses, two observations that would falsify their scenario and the proposal with it. The heavy star has since been measured by radio timing. The unequal binary is not clearly beyond the allowance the authors' own paper gives (c-double-neutron-star-asymmetry).
 - item: r-brown-lee-rho-lowest-limit
   direction: context
-  note: Why the best value of the limit would be about 1.5 and not lower, and a factor of five in light black holes at stake.
+  note: Why the best value of the limit would be about 1.5 and not lower. Its factor of five in light black holes is a ratio among binaries (r-lee-park-brown-binary-mergers) and not a gain in the total.
+- item: r-lee-park-brown-binary-mergers
+  direction: context
+  note: The paper behind the scenario of the 2008 letter. Says what the criterion on unequal binaries is and what the factor of five counts.
 - item: r-lattimer-prakash-two-solar-mass
   direction: context
   note: An independent review. Stars near 2 solar masses do not exclude a kaon condensate. A confirmed 2.4 would exclude significant exotic matter. Says nothing about the strange quark mass.
@@ -48,28 +51,34 @@ evidence:
   note: The proposer's test from inflation. It needs one model of inflation to be confirmed first. The satellite team's abstract (r-planck-2018-inflation) favours a class of single-field models and confirms no single model, so the test has not come due.
 - item: r-thorsson-kaon-condensate-masses
   direction: context
-  note: An independent nuclear model. A condensate lowers the maximum mass by a few tenths of a solar mass. The strange quark mass enters the condition for condensation, but the paper does not vary it.
+  note: A nuclear model by other authors in the same line of work as the limit the proposal used. A condensate lowers the tabulated maximum mass by 0.1 to 0.6 solar masses and no tabulated star with a condensate exceeds 1.78. The strange quark mass enters the condition for condensation, but the paper does not vary it.
+- item: r-pandharipande-kaon-threshold
+  direction: context
+  note: Correlations may push the threshold for condensation beyond the densities of stable neutron stars. Bears on how large a change in the strange quark mass would be needed, and the statement is about small changes.
+- item: c-kaon-strange-quark-mass-limit
+  direction: context
+  note: This project's calculation in one published model, checked against that model's printed tables. A lighter strange quark lowers the density at which kaons condense, weakly, and does not reliably lower the mass limit once a condensate exists. So heavy stars count against the statement only if the real threshold lies close to the central density of the heaviest stars. One lowest-order model, not recomputed by anyone independent.
 - item: r-romani-2025-mass-bound
   direction: against
-  note: Raises the bound from all pulsars to 2.12 at three standard errors. Also gives the bound from radio timing alone, 1.93, and says that is the cautious one. Above 1.6 either way.
+  note: Raises the bound from all pulsars to 2.12 at three standard errors. Also gives the bound from radio timing alone, 1.93, and says that is the cautious one. Above 1.6 either way. It counts against the statement only through the proposer's premise that a lighter strange quark would lower the limit (c-kaon-strange-quark-mass-limit).
 - item: r-ferdman-asymmetric-binary
   direction: against
-  note: A double neutron star with masses that differ by about a fifth, far beyond the small difference named as a criterion in 2008. Bears through the scenario of a 1.5 limit.
+  note: A double neutron star whose heavier star, at 1.62 ± 0.03 solar masses by radio timing, is above the scenario's limit of 1.5. Its mass difference of 0.35 is 1.4 to 4.4 standard errors beyond the criterion of 2008 once the allowance in the authors' own paper is applied. Bears through the scenario of a 1.5 limit.
 - item: r-martinez-asymmetric-binary
   direction: against
-  note: A second such system, if its companion is a neutron star. A later paper argues it could be a white dwarf (r-tauris-janka-white-dwarf-challenge).
+  note: A pulsar of 1.559 ± 0.005 solar masses by radio timing, above 1.5. Far beyond the criterion on unequal binaries if its companion is a neutron star, which is disputed (r-tauris-janka-white-dwarf-challenge).
 - item: c-double-neutron-star-asymmetry
   direction: context
-  note: The two mass differences against the criterion stated in 2008.
+  note: The two mass differences against the criterion of 2008 with the allowance of the paper it cites. Not clearly met, and not independent of the mass test.
 - item: c-black-hole-gain-lower-limit
   direction: context
-  note: How many more black holes a limit of 1.5 or 1.6 would give, on measured neutron star masses. Sizes what the heavy stars cost.
+  note: How many more black holes a limit of 1.5 or 1.6 would give. A factor of 1.1 to 2.2 on three ways of estimating it and 2.4 to 4.8 on two others.
 - item: r-smolin-early-stars-test
   direction: context
-  note: A second test named by the proposer. Posed as q-purpose-optimal-blackholes-nonuclei.
+  note: The third of three tests named by the proposer. Posed as q-purpose-optimal-blackholes-nonuclei.
 - item: c-black-hole-breakeven
   direction: context
-  note: Turns the second test into a threshold on the share of matter a world without heavy elements must collapse.
+  note: Turns that test into a threshold on the share of matter a world without nuclear bound states must form into objects. The threshold, our own count and that world's share are all uncertain, so the test is undecided.
 - item: r-bramante-raj-status
   direction: against
   note: Authors who build on the proposal judge one of its three predictions in tension with data and another on uncertain footing. They also argue that such local tests are not good tests, which cuts both ways.
@@ -85,8 +94,9 @@ evidence:
 cruxes:
 - A neutron star mass above 2.5 solar masses with a small uncertainty, the level the proposer called decisive before any heavy star was known (fc-neutron-star-above-2p5-2032), or above 2.4 by radio timing, the level an independent review names for excluding exotic matter.
 - A radio timing mass above 2 solar masses at three standard errors, which would remove the dependence on masses from modelling a heated companion.
-- The share of matter that collapses in a world without heavy elements (t-collapse-share-without-metals).
+- The share of matter that forms into objects in a world without nuclear bound states, the mass spectrum of those objects and our own count of black holes (t-collapse-share-without-metals).
 - A calculation from quantum chromodynamics of whether kaons condense in neutron star cores and what upper mass limit follows, so that the level no longer depends on the proposer's choice among nuclear models.
+- How far the threshold for kaon condensation lies from the density at the centre of the heaviest neutron stars, and whether a lighter strange quark softens dense matter by another route such as hyperons. In one model the threshold responds only weakly to the strange quark mass (c-kaon-strange-quark-mass-limit).
 - The sign of the change in the number of black holes for each constant in a list fixed beforehand, in both directions.
 created:
   session: 20261223-ccb977
@@ -105,6 +115,6 @@ checks: []
 
 The statement is about our neighbourhood in the space of parameters. It says nothing about universes far from ours and nothing about why the number would be at a peak. Cosmological natural selection is one proposed reason. The statement could hold without it and the proposal's other hypotheses, that black holes give birth to universes with slightly changed constants, are not part of what is assessed here.
 
-Why the neutron star masses bear on it: the proposer argues that if neutron stars heavier than a certain level exist, then lowering the strange quark mass would lower the mass at which neutron stars collapse and so give more black holes, while leaving stars and chemistry as they are. Independent sources confirm that a kaon condensate lowers the limit and that the scenario the proposal relied on put it near 1.5 solar masses. One shows that the strange quark mass enters the condition for condensation. None says that a lighter strange quark would produce a condensate. That step is still only the proposer's.
+Why the neutron star masses bear on it: the proposer argues that if neutron stars heavier than a certain level exist, then lowering the strange quark mass would lower the mass at which neutron stars collapse and so give more black holes, while leaving stars and chemistry as they are. Sources by other authors confirm that a kaon condensate lowers the limit and that the scenario the proposal relied on put it near 1.5 solar masses. One shows that the strange quark mass enters the condition for condensation. One finds that the threshold may lie beyond the densities of stable neutron stars. None says that a lighter strange quark would produce a condensate. This project then computed that step inside one of those models (c-kaon-strange-quark-mass-limit). There a lighter strange quark does lower the density at which kaons condense, by a quarter to a half of the fractional change in its mass, and the mass limit with a condensate hardly responds and moves in either direction. The limit falls appreciably only where a condensate appears in stars that had none. So the heavy stars bear on this statement through a premise that holds in that model only if the threshold already lies close to the central density of the heaviest stars. That is an inference from one lowest-order model, which is itself too soft to carry the heaviest measured stars.
 
 This hypothesis is narrower than h-universe-optimized-beyond-observers. It names the quantity and says the optimum is local. It does not say that observer selection fails to explain the optimum, so neither implies the other.

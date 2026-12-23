@@ -24,6 +24,6 @@ checks:
 
 This is the only place in the ledger where a source says why the best value of the limit would be about 1.5 solar masses and not lower still. It makes the proposal's claim along this direction a trade-off with a stated best value, which is what a test needs.
 
-The figure of five times more light black holes is credited to Bethe and Brown (1995) and to Lee, Park and Brown (2007). Neither was opened. It measures what the authors thought was at stake between a limit of 1.5 and the standard scenario. r-bramante-raj-status gives the opposite view, that the gain would be small or unclear. c-black-hole-gain-lower-limit computes a range from measured neutron star masses.
+The figure of five times more light black holes is credited to Bethe and Brown (1995) and to Lee, Park and Brown (2007). The second was opened later in the session (r-lee-park-brown-binary-mergers): the figure is a ratio of binaries of a light black hole and a neutron star to double neutron stars. It is not a factor on the total number of black holes. r-bramante-raj-status gives the opposite view, that the gain would be small or unclear. c-black-hole-gain-lower-limit computes a range from measured neutron star masses.
 
 The carbon argument rests on stellar models cited in the paper. They were not opened.

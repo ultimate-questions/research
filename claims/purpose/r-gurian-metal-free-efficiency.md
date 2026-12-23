@@ -2,22 +2,33 @@
 id: r-gurian-metal-free-efficiency
 kind: record
 question: q-purpose-optimal-blackholes-nonuclei
-statement: Gurian and colleagues (2026) build an analytical model of star formation in gas without heavy elements and report that, depending on the halo's properties and the strength of the dissociating radiation field, the share of a halo's ordinary matter that becomes stars varies by more than two orders of magnitude, from about 0.001 to about 0.5. They report that at the scale of individual star-forming clouds the share is 0.2 or more.
+statement: 'Gurian and colleagues (2026) build an analytical model of star formation in gas with no heavy elements and report that, depending on the halo''s properties and the strength of the dissociating radiation field, their halo-scale star formation efficiency varies by more than two orders of magnitude, from about 0.001 to about 0.5. They define it as the mass in stars divided by the product of the halo''s mass and what they call the cosmic baryon fraction. They report that at the scale of star-forming clouds the efficiency, the mass in stars divided by the cloud''s mass, is about 0.2 or more.'
 evidence:
 - source: gurian2026
-  locator: Abstract; Section 3, equation 3.2 for the definition; arXiv version 1
+  locator: Abstract; Section 1, first sentence, for the gas being metal-free; Section 3, equations 3.1 and 3.2, p. 14, for the definitions; arXiv version 1
   quote: varies by more than two orders of magnitude
 created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: fail
+    of: s1edcb498d
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: 'Fresh-context subagent opened arXiv 2604.26006 v1 (listing and PDF). The four figures and the quote match the abstract. The statement fails on what the halo-scale number measures: it calls it the share of a halo''s ordinary matter that becomes stars, while the paper says its definition assumes the cosmic baryon fraction, prints a value of 1.5 for one halo in Table 5, and its tabulated values correspond to dividing by about 0.044 times the halo mass where Section 2.2 uses 0.15. The statement also turned an approximate bound into an exact one and used one word for two quantities with different denominators.'
 ---
+A preprint. The abstract, the definitions in Section 3 and the tables of worked cases were read. The model is analytical. Its authors validate it against simulations without dissociating radiation. They write that no simulation sample of comparable volume exists with such radiation, and for that case they compare only the trend of their model with one simulated halo.
 
-The abstract and the definition of the efficiency were read. A preprint. The model is analytical and is compared by its authors with simulations. The halos it treats as examples are small, from a hundred thousand to ten million solar masses, at early times.
+A first fresh-context check failed an earlier wording of this record, which called the halo-scale efficiency the share of a halo's ordinary matter that becomes stars. It is not that. The paper prints a value above one for one halo, and its tabulated values equal the stellar mass divided by about 0.044 times the halo mass, where the same paper gives the baryon mass of a halo as 0.15 times its mass. r-gurian-worked-examples holds the table. Which divisor the authors intend was not established.
 
-The halo-scale efficiency is the mass in stars divided by the halo's share of ordinary matter (equation 3.2).
+Read as a share of a halo's ordinary matter at 0.15 times the halo mass, the range in the abstract becomes about 0.0003 to about 0.15. That conversion is this project's and is in c-black-hole-breakeven. It assumes the abstract's range was computed with the same divisor as the table, which the paper does not say. The 0.15 appears once in the paper, as an approximate figure for one halo.
 
-Why it is in the ledger: c-black-hole-breakeven gives the share of its matter that a world without heavy elements must collapse to match our universe's count of black holes, between about 1 and 15 percent depending on the route. The range this model reports for metal-free gas runs from well below those thresholds to well above them. So the range of published efficiencies does not decide the test in q-purpose-optimal-blackholes-nonuclei.
+The paper is not consistent with itself on these numbers. The abstract gives the top of the halo-scale range as about 0.5, the table prints 1.5 for one halo and the text of Section 3 says the variation across the full range of parameters is close to three orders of magnitude. For the cloud scale the abstract says about 0.2 or more and the text says roughly 0.3 to 1. The record reports the abstract.
 
-What it does not cover: halos the size of galaxies, times of billions of years and a world in which the first stars cannot make heavy elements.
+Why it is in the ledger: c-black-hole-breakeven gives the share of its matter that a world without nuclear bound states must form into objects to match our universe's count of black holes, about 2 percent on the main routes and about 7 on an upper bound. This model's range for single episodes in small early halos runs from far below those thresholds to above them. One model in one preprint does not decide the test in q-purpose-optimal-blackholes-nonuclei.
+
+What it does not cover: halos the size of galaxies, repeated episodes over billions of years and a world in which the first stars cannot make heavy elements. The paper says the highest efficiency occurs in the low mass halos cooled by molecular hydrogen and in the halos cooled by atomic hydrogen, and the lowest in the most massive halos of either molecular kind. For the halos cooled by atomic hydrogen it says its dark matter profile is likely not appropriate.

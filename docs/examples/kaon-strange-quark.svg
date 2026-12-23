@@ -1,0 +1,127 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 440' width='900' height='440' role='img' aria-labelledby='t d'>
+<title id='t'>A lighter strange quark in one model of neutron stars with a kaon condensate</title>
+<desc id='d'>Left: in all 9 published cases the density at which kaons condense falls when the strange quark is made lighter, by 2.7 to 5.5 percent for a 10 percent change. Right: in the four cases with a published maximum mass, a 10 percent lighter strange quark changes the maximum neutron star mass by between −0.033 and +0.015 solar masses, while having no condensate at all raises it by 0.18 to 0.36.</desc>
+<rect width='900' height='440' fill='#ffffff'/>
+<text x='20.0' y='28.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A lighter strange quark: kaons condense sooner, the mass limit barely moves</text>
+<text x='20.0' y='48.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>One published model of neutron stars with a kaon condensate (1994), recomputed with the strange quark mass</text>
+<text x='20.0' y='64.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>scaled and everything else held fixed. A model result, benchmarked against the published tables. Not a measurement.</text>
+<circle cx='28.0' cy='88.0' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter strange quark</title></circle>
+<text x='40.0' y='92.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark 10% lighter</text>
+<circle cx='206.0' cy='88.0' r='4.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier strange quark</title></circle>
+<text x='218.0' y='92.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>10% heavier</text>
+<polygon points='310.0,82.0 316.0,88.0 310.0,94.0 304.0,88.0' fill='#ffffff' stroke='#191919' stroke-width='2'><title>No condensate at all</title></polygon>
+<text x='322.0' y='92.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>no condensate at all</text>
+<text x='20.0' y='118.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Density at which kaons condense (nuclear density = 1)</text>
+<rect x='165.6' y='132' width='50.8' height='240' fill='#f3f3f3'/>
+<line x1='64' y1='348.0' x2='318' y2='348.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='352.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2</text>
+<line x1='64' y1='300.0' x2='318' y2='300.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='304.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>3</text>
+<line x1='64' y1='252.0' x2='318' y2='252.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='256.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>4</text>
+<line x1='64' y1='204.0' x2='318' y2='204.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='208.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>5</text>
+<line x1='64' y1='156.0' x2='318' y2='156.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='160.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>6</text>
+<line x1='64' y1='372' x2='318' y2='372' stroke='#666666' stroke-width='1'/>
+<line x1='64.0' y1='372' x2='64.0' y2='377' stroke='#666666' stroke-width='1'/>
+<text x='64.0' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>half</text>
+<line x1='191.0' y1='372' x2='191.0' y2='377' stroke='#666666' stroke-width='1'/>
+<text x='191.0' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>present</text>
+<line x1='318.0' y1='372' x2='318.0' y2='377' stroke='#666666' stroke-width='1'/>
+<text x='318.0' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.5 times</text>
+<text x='191.0' y='410.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Strange quark mass relative to its present value</text>
+<polyline points='64.0,307.4 165.6,254.1 191.0,243.3 216.4,233.3 318.0,199.2' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='64.0,320.6 165.6,271.9 191.0,261.7 216.4,252.3 318.0,219.6' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='64.0,283.2 165.6,219.2 191.0,206.6 216.4,195.1 318.0,156.5' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<text x='326.0' y='195.8' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>weakest coupling</text>
+<polyline points='64.0,333.0 165.6,301.7 191.0,296.1 216.4,291.0 318.0,274.8' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='64.0,341.1 165.6,311.4 191.0,305.9 216.4,300.9 318.0,284.7' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='64.0,320.2 165.6,286.2 191.0,280.3 216.4,275.1 318.0,259.0' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<text x='326.0' y='276.8' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>stronger</text>
+<polyline points='64.0,351.1 165.6,331.3 191.0,328.0 216.4,325.1 318.0,316.2' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='64.0,356.1 165.6,336.9 191.0,333.5 216.4,330.5 318.0,321.4' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='64.0,344.1 165.6,323.7 191.0,320.4 216.4,317.5 318.0,309.1' fill='none' stroke='#9a9a9a' stroke-width='2' stroke-linejoin='round'/>
+<text x='326.0' y='319.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strongest</text>
+<circle cx='165.6' cy='254.1' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 3.96 times nuclear density</title></circle>
+<circle cx='216.4' cy='233.3' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 4.39 times nuclear density</title></circle>
+<circle cx='191.0' cy='243.3' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 4.18 times nuclear density</title></circle>
+<circle cx='165.6' cy='271.9' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 3.59 times nuclear density</title></circle>
+<circle cx='216.4' cy='252.3' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 3.99 times nuclear density</title></circle>
+<circle cx='191.0' cy='261.7' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 3.80 times nuclear density</title></circle>
+<circle cx='165.6' cy='219.2' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 4.68 times nuclear density</title></circle>
+<circle cx='216.4' cy='195.1' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 5.19 times nuclear density</title></circle>
+<circle cx='191.0' cy='206.6' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 4.95 times nuclear density</title></circle>
+<circle cx='165.6' cy='301.7' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 2.96 times nuclear density</title></circle>
+<circle cx='216.4' cy='291.0' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 3.19 times nuclear density</title></circle>
+<circle cx='191.0' cy='296.1' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 3.08 times nuclear density</title></circle>
+<circle cx='165.6' cy='311.4' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 2.76 times nuclear density</title></circle>
+<circle cx='216.4' cy='300.9' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 2.98 times nuclear density</title></circle>
+<circle cx='191.0' cy='305.9' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 2.88 times nuclear density</title></circle>
+<circle cx='165.6' cy='286.2' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 3.29 times nuclear density</title></circle>
+<circle cx='216.4' cy='275.1' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 3.52 times nuclear density</title></circle>
+<circle cx='191.0' cy='280.3' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 3.41 times nuclear density</title></circle>
+<circle cx='165.6' cy='331.3' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 2.35 times nuclear density</title></circle>
+<circle cx='216.4' cy='325.1' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 2.48 times nuclear density</title></circle>
+<circle cx='191.0' cy='328.0' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 2.42 times nuclear density</title></circle>
+<circle cx='165.6' cy='336.9' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 2.23 times nuclear density</title></circle>
+<circle cx='216.4' cy='330.5' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 2.36 times nuclear density</title></circle>
+<circle cx='191.0' cy='333.5' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 2.30 times nuclear density</title></circle>
+<circle cx='165.6' cy='323.7' r='3.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: 2.51 times nuclear density</title></circle>
+<circle cx='216.4' cy='317.5' r='3.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: 2.63 times nuclear density</title></circle>
+<circle cx='191.0' cy='320.4' r='3' fill='#191919' stroke='#ffffff' stroke-width='1.5'><title>Present strange quark mass: 2.58 times nuclear density</title></circle>
+<text x='70.0' y='146.0' font-size='11' fill='#191919' text-anchor='start' font-weight='600' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>lower in all 9 cases: by 2.7 to 5.5% for 10% lighter</text>
+<text x='452.0' y='118.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Change in the maximum star mass (solar masses)</text>
+<line x1='690.5' y1='132' x2='690.5' y2='372' stroke='#666666' stroke-width='1'/>
+<text x='690.5' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='734.7' y1='132' x2='734.7' y2='372' stroke='#e6e6e6' stroke-width='1'/>
+<text x='734.7' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.1</text>
+<line x1='778.8' y1='132' x2='778.8' y2='372' stroke='#e6e6e6' stroke-width='1'/>
+<text x='778.8' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.2</text>
+<line x1='823.0' y1='132' x2='823.0' y2='372' stroke='#e6e6e6' stroke-width='1'/>
+<text x='823.0' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.3</text>
+<line x1='867.2' y1='132' x2='867.2' y2='372' stroke='#e6e6e6' stroke-width='1'/>
+<text x='867.2' y='390.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.4</text>
+<line x1='664' y1='372' x2='876' y2='372' stroke='#666666' stroke-width='1'/>
+<text x='770.0' y='410.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Compared with the present strange quark mass</text>
+<text x='452.0' y='160.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Stiff nuclear force</text>
+<text x='452.0' y='175.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>weakest coupling</text>
+<polygon points='772.2,156.0 778.2,162.0 772.2,168.0 766.2,162.0' fill='#ffffff' stroke='#191919' stroke-width='2'><title>No condensate: +0.185 solar masses</title></polygon>
+<text x='772.2' y='150.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.19</text>
+<circle cx='702.9' cy='167.0' r='4.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: +0.028 solar masses</title></circle>
+<circle cx='675.9' cy='157.0' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: −0.033 solar masses</title></circle>
+<text x='654.0' y='161.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.033</text>
+<text x='654.0' y='175.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.028</text>
+<circle cx='610.0' cy='157.0' r='3' fill='#257de0'/>
+<circle cx='610.0' cy='171.0' r='3' fill='#f47230'/>
+<text x='452.0' y='220.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Softer nuclear force</text>
+<text x='452.0' y='235.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>weakest coupling</text>
+<polygon points='819.5,216.0 825.5,222.0 819.5,228.0 813.5,222.0' fill='#ffffff' stroke='#191919' stroke-width='2'><title>No condensate: +0.292 solar masses</title></polygon>
+<text x='819.5' y='210.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.29</text>
+<circle cx='704.2' cy='227.0' r='4.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: +0.031 solar masses</title></circle>
+<circle cx='691.8' cy='217.0' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: +0.003 solar masses</title></circle>
+<text x='654.0' y='221.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.003</text>
+<text x='654.0' y='235.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.031</text>
+<circle cx='610.0' cy='217.0' r='3' fill='#257de0'/>
+<circle cx='610.0' cy='231.0' r='3' fill='#f47230'/>
+<text x='452.0' y='280.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Stiff nuclear force</text>
+<text x='452.0' y='295.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>stronger coupling</text>
+<polygon points='849.5,276.0 855.5,282.0 849.5,288.0 843.5,282.0' fill='#ffffff' stroke='#191919' stroke-width='2'><title>No condensate: +0.360 solar masses</title></polygon>
+<text x='849.5' y='270.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.36</text>
+<circle cx='684.8' cy='287.0' r='4.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: −0.013 solar masses</title></circle>
+<circle cx='697.1' cy='277.0' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: +0.015 solar masses</title></circle>
+<text x='654.0' y='281.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.015</text>
+<text x='654.0' y='295.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.013</text>
+<circle cx='610.0' cy='277.0' r='3' fill='#257de0'/>
+<circle cx='610.0' cy='291.0' r='3' fill='#f47230'/>
+<text x='452.0' y='340.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Softer nuclear force</text>
+<text x='452.0' y='355.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>stronger coupling</text>
+<polygon points='815.5,336.0 821.5,342.0 815.5,348.0 809.5,342.0' fill='#ffffff' stroke='#191919' stroke-width='2'><title>No condensate: +0.283 solar masses</title></polygon>
+<text x='815.5' y='330.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.28</text>
+<circle cx='689.2' cy='347.0' r='4.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>10% heavier: −0.003 solar masses</title></circle>
+<circle cx='692.7' cy='337.0' r='4.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>10% lighter: +0.005 solar masses</title></circle>
+<text x='654.0' y='341.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.005</text>
+<text x='654.0' y='355.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.003</text>
+<circle cx='610.0' cy='337.0' r='3' fill='#257de0'/>
+<circle cx='610.0' cy='351.0' r='3' fill='#f47230'/>
+</svg>

@@ -14,7 +14,7 @@ created:
   date: '2026-12-23'
 ---
 
-Why this level and this method: [three measured stars against four stated levels](../claims/purpose/c-pulsar-masses-against-limits.md). The level of 2 solar masses is exceeded at three standard errors only if masses from modelling a heated companion star are accepted. From radio timing alone the measurers' bound at three standard errors is 1.93. A 2008 paper by Brown, whose limit with Bethe the proposal used, and two co-authors [named 2 as the level that would be a serious obstacle](../claims/purpose/r-brown-lee-rho-two-tests.md).
+Why this level and this method: [three measured stars against four stated levels](../claims/purpose/c-pulsar-masses-against-limits.md). The level of 2 solar masses is exceeded at three standard errors only if masses from modelling a heated companion star are accepted. From radio timing alone the measurers' bound at three standard errors is 1.93. A 2008 paper by Brown, whose limit with Bethe the proposal used, and two co-authors [named a star of about 2 solar masses or more as an observation that would count against a scenario whose limit is about 1.5](../claims/purpose/r-brown-lee-rho-two-tests.md). In 2012 [the proposer gave a limit below 2 as the prediction itself](../claims/purpose/r-smolin-mass-limit-2012.md).
 
 Resolution rules:
 

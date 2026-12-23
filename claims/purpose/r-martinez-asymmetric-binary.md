@@ -10,9 +10,17 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s1f4b6144e
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1509.08805 v1 (listing and PDF). The abstract supports the whole statement, the mass ratio recomputes to 0.75 and the condition on the companion is now carried. No discrepancy. The full text is more cautious than the abstract about the companion. Published work on both sides of that question exists. An earlier fresh-context check this session passed the previous wording with a small discrepancy. The statement was tightened and this check is on the tightened wording.
 ---
 
 Abstract only. A radio timing measurement, which does not depend on models of a companion's light.
 
-The abstract states the condition itself: "If this companion is also a neutron star". Later work has argued that the companion could be a white dwarf (r-tauris-janka-white-dwarf-challenge). If it is one, this system does not bear on the first test in r-brown-lee-rho-two-tests. The system in r-ferdman-asymmetric-binary does not have that doubt in its abstract.
+The abstract states the condition itself: "If this companion is also a neutron star". Later work has argued that the companion could be a white dwarf (r-tauris-janka-white-dwarf-challenge), and a later paper, read in abstract only (source key muller2025), finds from simulations that a neutron star origin remains plausible. A fresh-context checker reports that the full text is more cautious than the abstract and assumes the neutron star reading with caution. If it is one, this system does not bear on the first test in r-brown-lee-rho-two-tests. The system in r-ferdman-asymmetric-binary does not have that doubt in its abstract.

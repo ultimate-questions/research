@@ -10,11 +10,19 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s1fe35766d
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1603.02698 v1 (listing and PDF). Section 2.5 pp. 13-14 gives the three pairs of values and both descriptions. No discrepancy in any figure. The review does not say who ran the fit or on which sample. Journal page not reachable. An earlier fresh-context check this session passed the previous wording with a small discrepancy. The statement was tightened and this check is on the tightened wording.
 ---
 
 A review in an annual review series, opened as its arXiv version. The three fits are to measured stars, which are a selected sample and not a census.
 
-The review mentions a later study that raised the possibility of two peaks among recycled millisecond pulsars, at 1.388 and 1.814 solar masses. That study was not opened.
+The review mentions a study then in preparation that raised the possibility of two peaks among recycled millisecond pulsars, at 1.388 and 1.814 solar masses. That study was not opened.
 
 Used in c-black-hole-gain-lower-limit to estimate what share of neutron stars lies above a given limit.

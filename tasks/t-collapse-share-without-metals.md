@@ -11,7 +11,7 @@ created: {session: 20261223-ccb977, by: founder, date: 2026-12-23}
 
 ## Test
 
-The second test of a local maximum of black holes has been reduced to one number ([calculation](../claims/purpose/c-black-hole-breakeven.md)). A world without heavy elements leaves about 2 to 5 times as many black holes per unit of collapsed mass as ours. So it makes more black holes than ours, and the proposal is refuted by its proposer's own criterion, unless it collapses a much smaller share of its matter than the 6% our universe has put into stars: below about 1 to 3% on one route to our count, below about 7 to 15% on another.
+The proposer's test from early star formation has been reduced to a comparison of two numbers ([calculation](../claims/purpose/c-black-hole-breakeven.md)). A world without nuclear bound states leaves more black holes per unit of mass formed than ours on most assumptions about its mass spectrum, by a factor of 0.8 to 24. It would match our count by forming about 2% of its ordinary matter into objects on the main routes to our own count and about 7% on an upper bound, where our universe has formed about a tenth. So the proposal passes its proposer's own test only if such a world forms a much smaller share of its matter into objects than ours has.
 
 Find published values for that share. Places to look:
 
@@ -28,4 +28,4 @@ At least two records from independent groups giving the collapsed share, or a li
 
 ## Progress
 
-Session 20261223-ccb977 opened two sources. [An analytical model](../claims/purpose/r-gurian-metal-free-efficiency.md) gives shares from about a thousandth to about a half for small halos at early times, which spans the thresholds. [A set of simulations](../claims/purpose/r-jeong-metal-free-starburst-limit.md) finds metal-free bursts limited by their own enrichment. Neither treats a halo of galaxy size over billions of years or a world that cannot make heavy elements. The task stays open for those.
+Session 20261223-ccb977 opened three sources. [An analytical model](../claims/purpose/r-gurian-metal-free-efficiency.md) gives an efficiency for small halos at early times that is not a share of the halo's matter as tabulated. [Its six worked cases](../claims/purpose/r-gurian-worked-examples.md), read as shares, run from 0.07% to 1.6% in five cases and 43% in one its authors flag. [A set of simulations](../claims/purpose/r-jeong-metal-free-starburst-limit.md) finds metal-free bursts limited by their own enrichment. [Another](../claims/purpose/r-kiyuna-global-collapse.md) finds that in larger halos most of the stellar mass ends in stars above 1000 solar masses. None treats a halo of galaxy size over billions of years or a world that cannot make heavy elements. The task stays open for those, for the mass spectrum of objects formed without burning and for the largest mass that degeneracy pressure holds in hydrogen alone.

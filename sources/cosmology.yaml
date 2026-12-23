@@ -130,3 +130,22 @@ planck2018inflation:
   url: https://arxiv.org/abs/1807.06211
   doi: 10.1051/0004-6361/201833887
   note: Opened as the arXiv listing of version 2. The journal reference is taken from that listing. The paper itself was not opened.
+lee2007:
+  cite: 'Lee C-H, Park H-J, Brown GE (2007). Mergers of binary compact objects. arXiv:astro-ph/0607442.'
+  url: https://arxiv.org/abs/astro-ph/0607442
+  doi: 10.1086/521947
+  note: Opened as arXiv version 3, which its listing says is accepted for publication in a journal. The published version was not opened. A 2008 letter by two of the authors cites it as Astrophys J 670:741, which was not checked against the journal.
+ozel2012:
+  cite: 'Özel F, Psaltis D, Narayan R, Sierra Villarreal A (2012). On the mass distribution and birth masses of neutron stars. Astrophys J 757:55.'
+  url: https://arxiv.org/abs/1201.1006
+  doi: 10.1088/0004-637X/757/1/55
+  note: Opened as the listing and the PDF of arXiv version 2, which says it matches the published version. The fourth author is given as printed on that copy. The journal reference is taken from the listing. The journal page was not opened.
+pandharipande1995:
+  cite: 'Pandharipande VR, Pethick CJ, Thorsson V (1995). Kaon energies in dense matter. arXiv:nucl-th/9507023.'
+  url: https://arxiv.org/abs/nucl-th/9507023
+  doi: 10.1103/PhysRevLett.75.4567
+  note: Opened as the listing and the PDF of arXiv version 1. The journal version was not opened.
+muller2025:
+  cite: 'Müller B, Heger A, Powell J (2025). The minimum neutron star mass in neutrino-driven supernova explosions. arXiv:2407.08407.'
+  url: https://arxiv.org/abs/2407.08407
+  note: Opened as the arXiv listing of version 2, which says it is accepted for publication in a journal of letters. The paper itself was not opened.

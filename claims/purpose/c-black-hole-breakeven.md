@@ -1,12 +1,12 @@
 ---
 id: c-black-hole-breakeven
 kind: computed
-question: q-purpose-optimal-blackholes
-statement: On a model in which collapsed objects formed without heavy elements have a mass spectrum flat in the logarithm of mass from 0.08 to 500 solar masses, metal-free stars leave 2.2 to 2.5 times as many black holes per unit mass of stars as the Milky Way is modelled to hold, and a world without nuclear bound states 4.8 to 5.2 times as many. Such worlds would match our universe's count of black holes by collapsing 2.4 to 2.7% and about 1.2% of their ordinary matter, against the 6% our universe has put into stars. A second route to our count raises both thresholds by a factor of up to 5.6.
+question: q-purpose-optimal-blackholes-nonuclei
+statement: 'A world without nuclear bound states, in which every object above 2 to 3 solar masses becomes a black hole, would match our count of black holes by forming 1.8 to 2.0% of its ordinary matter into objects, if their masses are spread evenly in the logarithm from 0.08 to 500 solar masses. Our universe has formed about 10% into stars. On an upper bound for our own count the threshold is 6.5 to 7.0%. Across four mass spectra and both counts, the black holes left per unit of mass formed are 0.8 to 24 times ours for that world and 0.2 to 8 times ours for first-generation stars that burn.'
 calc:
   script: calc/black_hole_breakeven.py
-  key: metal_free_high_breakeven_share
-  value: 0.0268
+  key: no_nuclei_3_breakeven_share
+  value: 0.0195
   rel_tol: 0.001
 depends_on:
 - r-smolin-early-stars-test
@@ -14,43 +14,71 @@ depends_on:
 - r-heger-remnants-by-metallicity
 - r-olejak-milky-way-black-holes
 - r-fukugita-baryons-in-stars
+- r-fukugita-black-hole-inventory
 - r-sicilia-black-hole-density
+- r-lee-park-brown-binary-mergers
+- r-gurian-metal-free-efficiency
+- r-gurian-worked-examples
 created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
 checks: []
 ---
-
 Run `python3 calc/black_hole_breakeven.py`.
 
-The proposer's second test says: if more black holes form in a world without nuclear bound states than in ours, [the claim is refuted](r-smolin-early-stars-test.md). The number of black holes is a product of two factors. One is how much matter collapses into stars or other compact objects. The other is how many black holes each unit of collapsed mass leaves. This calculation fixes the second factor from sources and reports what the first would have to be.
+The proposer's test from early star formation says: if more black holes form in a world without nuclear bound states than in ours, [the claim is refuted](r-smolin-early-stars-test.md). The number of black holes is a product of two factors. One is how much matter forms into stars or other compact objects. The other is how many black holes each unit of mass formed leaves. This calculation works out the second factor under stated assumptions and reports what the first would then have to be.
 
-| | Black holes per 1000 solar masses collapsed | Ratio to ours | Share of matter that must collapse to match us |
+Everything is counted per unit of mass formed into objects. Stars shed mass, so [the mass ever formed into stars is 1.6 times the mass now in them](r-fukugita-black-hole-inventory.md).
+
+**Our universe.**
+
+| Route | Black holes per 1000 solar masses formed | Ordinary matter per black hole |
+|---|---|---|
+| [Model of the Milky Way](r-olejak-milky-way-black-holes.md) and [6% of matter now in stars](r-fukugita-baryons-in-stars.md) | 2.06 | 5,000 solar masses |
+| [Cosmic inventory](r-fukugita-black-hole-inventory.md) | 2.14 | 4,800 |
+| Upper bound: [at most 1% of matter in stellar black holes](r-sicilia-black-hole-density.md) at 14 solar masses each | 7.4 | 1,400 |
+
+Our universe has formed about 9.7% of its ordinary matter into stars. The first two routes agree, which is weaker support than it looks, because both rest on stellar models of the same kind.
+
+**Comparison populations**, with a mass spectrum flat in the logarithm of mass from 0.08 to 500 solar masses, which is what [a review of simulations](r-klessen-primordial-mass-function.md) adopts for the first generation of stars. The review says understanding of that spectrum is still quite limited.
+
+| | Black holes per 1000 solar masses formed | Ratio to ours | Share of matter that must form into objects to match us |
 |---|---|---|---|
-| Our universe ([Milky Way model](r-olejak-milky-way-black-holes.md), [6% of matter in stars](r-fukugita-baryons-in-stars.md)) | 2.1 | 1 | 6% (what it did) |
-| Stars without heavy elements | 4.8 to 5.2 | 2.2 to 2.5 | 2.4 to 2.7% |
-| No nuclear bound states | 10.2 to 11.0 | 4.8 to 5.2 | 1.2 to 1.3% |
+| No nuclear bound states | 10.2 to 11.0 | 5.0 to 5.4 | 1.8 to 2.0% |
+| First-generation stars in our universe | 4.8 to 5.2 | 2.3 to 2.5 | 3.8 to 4.2% |
 
-On these inputs our universe has made one black hole per 7,800 solar masses of ordinary matter.
+- **No nuclear bound states.** No burning. Every object above the largest mass that degeneracy pressure holds becomes a black hole. That mass is set to 2 or 3 solar masses. The proposer writes only that it is unlikely to fall much. With 6 solar masses the threshold is 2.3%.
+- **First-generation stars.** They burn and begin with no heavy elements. Stars above 20 or 25 solar masses leave a black hole, except those between 140 and 260, which are disrupted ([stellar model](r-heger-remnants-by-metallicity.md)). This row is not a world. Such stars make heavy elements, and their fates rest on burning carbon. It is shown because it is the only population without heavy elements that has been modelled.
 
-The model for the two comparison worlds:
+**How much the ratio depends on the mass spectrum and on our own count.** Each cell gives the ratio to ours on the Milky Way route and then on the upper bound.
 
-- Collapsed objects have a mass spectrum flat in the logarithm of mass between 0.08 and 500 solar masses. That is what [a review of simulations](r-klessen-primordial-mass-function.md) adopts for stars formed from gas without heavy elements. The review says understanding of that spectrum is still quite limited.
-- With burning but without heavy elements, stars above 20 or 25 solar masses leave a black hole, except those between 140 and 260, which are disrupted ([stellar model](r-heger-remnants-by-metallicity.md)).
-- Without nuclear bound states there is no burning. Every object above the largest mass that degeneracy pressure holds becomes a black hole. That mass is set to 2 or 3 solar masses. The proposer writes that it is unlikely to fall much.
+| Mass spectrum | No nuclear bound states | First-generation stars |
+|---|---|---|
+| Flat in the logarithm, 0.08 to 500 | 5.0 to 5.4, then 1.4 to 1.5 | 2.3 to 2.5, then 0.65 to 0.71 |
+| Flat, top at 100 | 17 to 19, then 4.8 to 5.3 | 6.7 to 7.8, then 1.9 to 2.2 |
+| Flat, top at 1000 | 2.8 to 3.0, then 0.79 to 0.84 | 1.5 to 1.6, then 0.42 to 0.45 |
+| Power law like today's, 0.1 to 100 | 14 to 24, then 3.9 to 6.7 | 0.68 to 0.96, then 0.19 to 0.27 |
 
-Sensitivity:
+Two further sensitivities. If objects formed without heavy elements all had one large mass and not a spread, a world forming the same share of its matter as ours would match us only if those objects were below about 490 solar masses each. And [one model of star formation without heavy elements](r-gurian-worked-examples.md) gives, for single episodes in small early halos, 0.07 to 1.6% of a halo's ordinary matter formed into stars in five worked cases and 43% in a sixth that its authors flag. Those shares are this project's reading of the model's table.
 
-- Upper end of the spectrum. With 100 solar masses in place of 500 the metal-free threshold falls to 0.8 to 0.9%. With 1000 it rises to 3.9 to 4.2%.
-- Our universe's count. The Milky Way figure is from one model. A [cosmic estimate](r-sicilia-black-hole-density.md) puts at most about 1% of ordinary matter in stellar black holes. At an average of 14 solar masses each that allows up to 5.6 times as many black holes as the Milky Way route. On that upper route the thresholds are 14 to 15% for metal-free stars and 6.5 to 7% without nuclear bound states.
-- The spectrum itself. If collapse without heavy elements made objects of one large mass and not a spread, a world that collapsed the same 6% of its matter would match us only if those objects were below about 470 solar masses each. Objects of a hundred thousand solar masses, which the review says can form in extreme conditions, would give far fewer black holes than we have.
+![Share of matter that must form into objects to match our count of black holes](../../docs/examples/black-hole-breakeven.svg)
 
-What follows, as an inference of this project: the test now turns on one quantity. Per unit of collapsed mass, a world without heavy elements leaves more black holes than ours, by a factor of about 2 to 5. The proposal passes its second test only if such a world collapses a correspondingly smaller share of its matter, or collapses it into far larger and fewer objects.
+The figure is drawn by `docs/examples/black_hole_breakeven_figure.py` from this script's output.
+
+What follows, as an inference of this project:
+
+- For the world the proposer names, the count per unit of mass formed is higher than ours on fifteen of the sixteen combinations in the table, because nothing above the degenerate limit can avoid collapse. The exception is the heaviest spectrum on the upper bound.
+- So the proposal passes this test only if such a world forms a much smaller share of its matter into objects than our universe's tenth: below about a fiftieth on the main routes, below about a fifteenth on the upper bound.
+- For first-generation stars the sign is not fixed. The ratio runs from a fifth to eight depending on the spectrum and the route.
+- The test therefore turns on three things no source opened settles: the mass spectrum of objects formed without heavy elements, our own count of black holes and the share of matter such a world would form into objects.
 
 What the result does not show:
 
-- What share of its matter such a world would collapse. No source opened gives it. In our universe, stars without heavy elements formed only for a short time, because the first of them made heavy elements. The review says the effect of their feedback on later star formation carries major uncertainties.
-- What a world without nuclear bound states would do. No simulation of one was found. The spectrum used for it is borrowed from simulations of metal-free gas in our universe.
+- What share of its matter such a world would form into objects. No source opened gives it. In our universe stars without heavy elements formed only briefly, because the first of them made heavy elements.
+- What a world without nuclear bound states would do. No simulation of one was found. Its mass spectrum is borrowed from simulations of the first stars in our universe.
+- The uncertainties on the inputs, which are not propagated. The share of matter in stars is quoted as 6 ± 1% and the mass of the Milky Way's disk to about a fifth.
 - Anything about black holes not made by stars.
 - That counting black holes by number is right. The proposal counts universes, one per black hole.
+
+A fresh-context critic in the session that wrote this found that an earlier version compared mass formed with mass remaining and presented one choice of spectrum as a result. This version is the repair. A critique from inside the author's session does not count as a check.

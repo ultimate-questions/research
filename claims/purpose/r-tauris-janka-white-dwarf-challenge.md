@@ -11,11 +11,19 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sd9e404924
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1909.12318 v3 (listing and PDF). The abstract supports the whole statement and the quote is exact. The source's word is contradictive. A later paper defends the neutron star reading, so the question is open in the literature the checker reached. Journal version not opened.
 ---
 
 Abstract only. Found by a fresh-context checker of r-martinez-asymmetric-binary and then opened here.
 
-It bears on the second system in c-double-neutron-star-asymmetry. If the companion is a white dwarf, that system is not a double neutron star and the criterion in r-brown-lee-rho-two-tests does not apply to it. The first system in that calculation, PSR J1913+1102, is not touched by this paper.
+It bears on the second system in c-double-neutron-star-asymmetry. If the companion is a white dwarf, that system is not a double neutron star and the criterion in r-brown-lee-rho-two-tests does not apply to it. The first system in that calculation, PSR J1913+1102, is not named in the abstract. A fresh-context checker reports that the paper asks in closing whether other binaries classed as double neutron stars could have formed the same way.
 
-The abstract leaves the matter open in both directions. Later papers on the question were listed by the checker's search and were not opened.
+The abstract leaves the matter open in both directions. A later paper, read in abstract only (source key muller2025), reports simulations that give a neutron star of 1.192 solar masses and concludes that a neutron star origin for the companion remains plausible.

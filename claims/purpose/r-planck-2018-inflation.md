@@ -11,13 +11,21 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s687727d60
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1807.06211 v2 (listing and PDF) and the v1 listing. Every number matches the abstract shown on the v2 listing and the quote is exact. The statement drops the pivot scale of the tensor limit and the words non-parametric and consistently. The PDF abstract is worded differently and adds the range of scales. Later results shift the numbers. The publisher page was refused by the proxy.
 ---
 
-Abstract only. The body of the paper, with its comparison of named models, was not opened.
+Abstract only, as shown on the arXiv listing of version 2. The body of the paper, with its comparison of named models, was not opened. The tensor limit is at the paper's pivot scale of 0.002 per megaparsec. A fresh-context checker reports that later data shift these numbers somewhat.
 
-Why it is in the ledger: it is the kind of observation the test in r-smolin-inflation-test waits on. That test is met against the proposal only if one model of inflation is confirmed and has a parameter that could be changed to make more black holes without shrinking the inflated region.
+Why it is in the ledger: it is the kind of observation the test in r-smolin-inflation-test waits on. That test is met against the proposal only if one model of inflation is confirmed and has a parameter that can be changed to increase the total number of black holes.
 
-What the abstract gives toward that, read by this project and not stated by the source. It favours a class of models and does not confirm one model. It reports no sign of the departures from a simple power law that models with extra freedom on small scales could show on the scales it measures. A spectral index below one means slightly less fluctuation on small scales than on large ones across the measured range. The microwave background measures only large scales, far from those on which primordial black holes would form, so it does not say what the spectrum does there.
+What the abstract gives toward that, read by this project and not stated by the source. It favours a class of models and does not confirm one model. It reports no sign of the departures from a simple power law that models with extra freedom on small scales could show on the scales it measures. A spectral index below one means slightly less fluctuation on small scales than on large ones across the measured range. The microwave background measures a limited range of large scales. That primordial black holes would form on much smaller ones is general knowledge of this project and has no source here.
 
 So on this abstract the refuting condition has not been met, and the stronger positive claim, that inflation is governed by a single parameter, has not been shown either. The percent signs in the statement are confidence levels of the source's measurements.
