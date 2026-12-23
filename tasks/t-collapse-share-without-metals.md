@@ -25,3 +25,7 @@ Record each value with the halo mass, the time span and what feedback the model 
 ## Definition of done
 
 At least two records from independent groups giving the collapsed share, or a line in the log saying that no such value was found and what was searched. Then update the evidence of `h-nuclei-raise-black-hole-count` and say in the log on which side of the thresholds the values fall. Do not record an estimate in the task or the log.
+
+## Progress
+
+Session 20261223-ccb977 opened two sources. [An analytical model](../claims/purpose/r-gurian-metal-free-efficiency.md) gives shares from about a thousandth to about a half for small halos at early times, which spans the thresholds. [A set of simulations](../claims/purpose/r-jeong-metal-free-starburst-limit.md) finds metal-free bursts limited by their own enrichment. Neither treats a halo of galaxy size over billions of years or a world that cannot make heavy elements. The task stays open for those.

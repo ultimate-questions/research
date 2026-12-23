@@ -67,7 +67,7 @@ Two things follow from the dates and are inferences of this project. The propose
 
 **What was at stake.** [On measured neutron star masses, a limit of 1.5 would turn between 3% and 57% of neutron stars into black holes and raise the number of black holes from massive stars by a factor of 1.1 to 4.8](../claims/purpose/c-black-hole-gain-lower-limit.md). The physicists said [about five times more light black holes](../claims/purpose/r-brown-lee-rho-lowest-limit.md) and gave a reason the limit would not go below 1.5.
 
-**Where that leaves the test.** The scenario the proposal relied on from 1997 to 2008, a kaon condensate with a limit of 1.5 to 1.6, is excluded by radio timing. What survives is a weaker scenario in which a condensate exists and the limit is near or above 2. Whether the measurements count against a local maximum then depends on a step the ledger holds only in the proposer's words: that a lighter strange quark would produce a condensate and lower the limit. Neither independent source opened says so.
+**Where that leaves the test.** The scenario the proposal relied on from 1997 to 2008, a kaon condensate with a limit of 1.5 to 1.6, is excluded by radio timing. What survives is a weaker scenario in which a condensate exists and the limit is near or above 2. Whether the measurements count against a local maximum then depends on a step the ledger holds only in the proposer's words: that a lighter strange quark would produce a condensate and lower the limit. [An independent nuclear model](../claims/purpose/r-thorsson-kaon-condensate-masses.md) shows that the strange quark mass enters the condition for condensation and that a condensate lowers the maximum mass by a few tenths of a solar mass. It does not vary the strange quark mass, and no source opened says which way a lighter one moves the threshold.
 
 ## The other two tests the proposer named
 
@@ -93,5 +93,5 @@ Each of the first three removes the prediction that made the proposal testable. 
 
 ## Sub-questions still to pose
 
-- Does lowering the strange quark mass lower the upper mass limit of neutron stars? Two independent sources were opened (t-kaon-mass-limit) and neither says so. A source in nuclear theory that varies the strange quark mass is still needed.
+- Does lowering the strange quark mass lower the upper mass limit of neutron stars? Three independent sources were opened (t-kaon-mass-limit). One shows that the strange quark mass enters the condition for condensation. None varies it. A source in nuclear theory that does is still needed.
 - Does the pattern of fluctuations in the microwave background allow a change that makes more primordial black holes?

@@ -43,6 +43,9 @@ evidence:
 - item: r-lattimer-prakash-two-solar-mass
   direction: context
   note: An independent review. Stars near 2 solar masses do not exclude a kaon condensate. A confirmed 2.4 would exclude significant exotic matter. Says nothing about the strange quark mass.
+- item: r-thorsson-kaon-condensate-masses
+  direction: context
+  note: An independent nuclear model. A condensate lowers the maximum mass by a few tenths of a solar mass. The strange quark mass enters the condition for condensation, but the paper does not vary it.
 - item: r-romani-2025-mass-bound
   direction: against
   note: Raises the bound from all pulsars to 2.12 at three standard errors. Also gives the bound from radio timing alone, 1.93, and says that is the cautious one. Above 1.6 either way.
@@ -99,6 +102,6 @@ checks: []
 
 The statement is about our neighbourhood in the space of parameters. It says nothing about universes far from ours and nothing about why the number would be at a peak. Cosmological natural selection is one proposed reason. The statement could hold without it and the proposal's other hypotheses, that black holes give birth to universes with slightly changed constants, are not part of what is assessed here.
 
-Why the neutron star masses bear on it: the proposer argues that if neutron stars heavier than a certain level exist, then lowering the strange quark mass would lower the mass at which neutron stars collapse and so give more black holes, while leaving stars and chemistry as they are. Two independent sources confirm that a kaon condensate lowers the limit and that the scenario the proposal relied on put it near 1.5 solar masses. Neither says that the strange quark mass decides whether kaons condense. That step is still only the proposer's.
+Why the neutron star masses bear on it: the proposer argues that if neutron stars heavier than a certain level exist, then lowering the strange quark mass would lower the mass at which neutron stars collapse and so give more black holes, while leaving stars and chemistry as they are. Independent sources confirm that a kaon condensate lowers the limit and that the scenario the proposal relied on put it near 1.5 solar masses. One shows that the strange quark mass enters the condition for condensation. None says that a lighter strange quark would produce a condensate. That step is still only the proposer's.
 
 This hypothesis is narrower than h-universe-optimized-beyond-observers. It names the quantity and says the optimum is local. It does not say that observer selection fails to explain the optimum, so neither implies the other.

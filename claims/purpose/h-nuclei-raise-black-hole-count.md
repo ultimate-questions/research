@@ -22,6 +22,12 @@ evidence:
 - item: r-fukugita-baryons-in-stars
   direction: context
   note: The share our universe has collapsed into stars, which the comparison world has to be measured against.
+- item: r-gurian-metal-free-efficiency
+  direction: context
+  note: A model of metal-free star formation in which the share of a small halo's matter that becomes stars runs from far below the break-even share to far above it. Does not decide the comparison.
+- item: r-jeong-metal-free-starburst-limit
+  direction: context
+  note: Simulated bursts of metal-free stars are limited by enrichment from their own supernovae. That limit is absent in a world where no heavy elements can form.
 - item: r-bramante-raj-status
   direction: against
   note: Authors friendly to the proposal judge this prediction to be on uncertain footing and cite early bright galaxies. A judgment in an appendix, with no calculation.

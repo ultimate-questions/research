@@ -103,3 +103,16 @@ fukugita2004:
   url: https://arxiv.org/abs/astro-ph/0406095
   doi: 10.1086/425155
   note: Opened as arXiv version 2. The journal version at the DOI was not opened.
+gurian2026:
+  cite: 'Gurian J, Liu B, Jeong D, Hosokawa T, Hirano S, Bromm V, Yoshida N (2026). Towards a universal analytical model of Population III star formation: a bridge between cosmological scales and protostars. arXiv:2604.26006.'
+  url: https://arxiv.org/abs/2604.26006
+  note: Opened as arXiv version 1. A preprint with no journal reference on its listing.
+jeong2026:
+  cite: 'Jeong TB, Venditti A, Bromm V, Jeon M, Hsiao TY-Y, Finkelstein SL, Chisholm J (2026). How massive can a Population III starburst be? Simulating the first galaxies with high Lyman-Werner background. arXiv:2603.23209.'
+  url: https://arxiv.org/abs/2603.23209
+  note: Opened as arXiv version 3, which the listing says is accepted for publication in the Astrophysical Journal. No journal version was opened.
+thorsson1994:
+  cite: 'Thorsson V, Prakash M, Lattimer JM (1994). Composition, structure and evolution of neutron stars with kaon condensates. Nucl Phys A 572:693-731.'
+  url: https://arxiv.org/abs/nucl-th/9305006
+  doi: 10.1016/0375-9474(94)90407-3
+  note: Opened as the TeX source of arXiv version 1, from arxiv.org/e-print/nucl-th/9305006, because the PDF did not download. The figures were not rendered. The arXiv listing gives an erratum, Nucl Phys A 574:851, which was not opened.

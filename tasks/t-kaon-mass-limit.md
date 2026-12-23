@@ -25,12 +25,14 @@ One record for each source opened, with the figures as the source gives them. A 
 
 ## Result
 
-Done in session 20261223-ccb977. Two sources independent of the proposer were opened.
+Done in session 20261223-ccb977. Three sources independent of the proposer were opened.
 
 - [Brown, Lee and Rho (2008)](../claims/purpose/r-brown-lee-rho-two-tests.md), the nuclear physicists whose limit the proposal used. A kaon condensate at about three times nuclear density gives an upper limit of about 1.5 solar masses. They named a star of about 2 solar masses or more as a serious obstacle to their scenario and to the proposal, two years before such a star was measured. They also give [a reason why the limit would not be lower than 1.5](../claims/purpose/r-brown-lee-rho-lowest-limit.md).
 - [Lattimer and Prakash (2010)](../claims/purpose/r-lattimer-prakash-two-solar-mass.md). Some published models with a kaon condensate reach 2 solar masses, so a star of 1.97 does not exclude a condensate. A confirmed star of 2.4 would exclude significant amounts of any exotic matter.
 
-Neither source says that the strange quark mass controls whether kaons condense. That link remains only in the proposer's words.
+- [Thorsson, Prakash and Lattimer (1994)](../claims/purpose/r-thorsson-kaon-condensate-masses.md), opened after the first two. Tabulated maximum masses are 1.41 to 1.95 solar masses without a condensate and 0.88 to 1.78 with one. The strange quark mass enters the condition for condensation through the kaon-nucleon sigma term.
+
+None of the three varies the strange quark mass or says that a lighter one would produce a condensate. That link remains only in the proposer's words.
 
 Which level the independent sources support: both readings in the task are partly right. For the scenario the proposal relied on, the level is 1.5 with 2 "to be safe", stated before the data. For excluding a condensate of every kind the level is about 2.4. [The comparison](../claims/purpose/c-pulsar-masses-against-limits.md) gives the measurements against each.
 
