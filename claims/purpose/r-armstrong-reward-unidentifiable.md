@@ -2,10 +2,10 @@
 id: r-armstrong-reward-unidentifiable
 kind: record
 question: q-purpose-optimal-aim
-statement: 'Armstrong and Mindermann (2018) model an agent as a planner that maps a reward function to a policy and prove that for every policy and every reward function some planner yields that policy from that reward (Theorem 1). For any policy, three pairs are compatible with it: a planner that returns the policy whatever the reward, with zero reward; a greedy planner with reward 1 for the policy''s own actions and 0 otherwise; and an anti-greedy planner with the negative of that reward (Lemma 6). They conclude that normative assumptions are needed, which cannot be deduced from observations alone.'
+statement: 'Armstrong and Mindermann (2018) model an agent as a reward function paired with a planner, a function from reward functions to policies, and prove that for any policy and any reward function some planner yields that policy from that reward (Theorem 1). Three pairs fit any policy: a planner that returns the policy whatever the reward, with zero reward; a greedy planner with reward 1 for the policy''s own actions and 0 otherwise; and an anti-greedy planner with the negative of that reward (Lemma 6). They conclude that normative assumptions are needed and cannot be deduced from observations alone.'
 evidence:
 - source: armstrong2018
-  locator: Abstract; Section 4.1.1, Theorem 1, p. 4; Section 5.1.1, Lemma 6, p. 6; arXiv version 6
+  locator: Abstract; Section 3.1, p. 3; Section 4.1.1, Theorem 1, p. 4; Section 5.1.1, Lemma 6, p. 6; arXiv version 6
   quote: it is impossible to uniquely decompose a policy into a planning algorithm and reward function
 created:
   session: 20261223-ccb977

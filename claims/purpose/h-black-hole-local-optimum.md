@@ -18,7 +18,7 @@ evidence:
   note: A second level for the same test.
 - item: r-smolin-mass-limit-2012
   direction: context
-  note: A third level, set after a star near that level had been measured.
+  note: A third level from the proposer. It cites a review written in the light of the first measurement near 2 solar masses.
 - item: r-psr-j0740-mass
   direction: against
   note: Above the level stated in 2006. Above the level stated in 2012 by about one standard error. Below the decisive level stated in 1997.
@@ -30,7 +30,46 @@ evidence:
   note: A published lower bound on the highest neutron star mass. By its authors' own analysis it is above the level stated in 2012 at three standard errors. It is below the decisive level stated in 1997.
 - item: c-pulsar-masses-against-limits
   direction: context
-  note: The distances of the two masses from the three levels.
+  note: The distances of three measured masses and two published bounds from four stated levels.
+- item: r-smolin-2004-conditions
+  direction: context
+  note: The general form of the prediction, that the limit be as low as the other conditions allow, and a limit below 1.6 named as what makes the theory falsifiable.
+- item: r-brown-lee-rho-two-tests
+  direction: against
+  note: The physicists whose limit the proposal used named, before the data, two observations that would falsify their scenario and the proposal with it. Both kinds have since been reported.
+- item: r-brown-lee-rho-lowest-limit
+  direction: context
+  note: Why the best value of the limit would be about 1.5 and not lower, and a factor of five in light black holes at stake.
+- item: r-lattimer-prakash-two-solar-mass
+  direction: context
+  note: An independent review. Stars near 2 solar masses do not exclude a kaon condensate. A confirmed 2.4 would exclude significant exotic matter. Says nothing about the strange quark mass.
+- item: r-romani-2025-mass-bound
+  direction: against
+  note: Raises the bound from all pulsars to 2.12 at three standard errors. Also gives the bound from radio timing alone, 1.93, and says that is the cautious one. Above 1.6 either way.
+- item: r-ferdman-asymmetric-binary
+  direction: against
+  note: A double neutron star with masses that differ by about a fifth, far beyond the small difference named as a criterion in 2008. Bears through the scenario of a 1.5 limit.
+- item: r-martinez-asymmetric-binary
+  direction: against
+  note: A second such system, if its companion is a neutron star.
+- item: c-double-neutron-star-asymmetry
+  direction: context
+  note: The two mass differences against the criterion stated in 2008.
+- item: c-black-hole-gain-lower-limit
+  direction: context
+  note: How many more black holes a limit of 1.5 or 1.6 would give, on measured neutron star masses. Sizes what the heavy stars cost.
+- item: r-smolin-early-stars-test
+  direction: context
+  note: A second test named by the proposer. Posed as q-purpose-optimal-blackholes-nonuclei.
+- item: c-black-hole-breakeven
+  direction: context
+  note: Turns the second test into a threshold on the share of matter a world without heavy elements must collapse.
+- item: r-bramante-raj-status
+  direction: against
+  note: Authors who build on the proposal judge one of its three predictions in tension with data and another on uncertain footing. They also argue that such local tests are not good tests, which cuts both ways.
+- item: r-altenberg-compromise
+  direction: context
+  note: A reason from within the proposal why selected constants need not sit at a local maximum. If right, the statement can be false with the proposal standing.
 - item: r-vilenkin-lambda-black-holes
   direction: against
   note: Bears only if black holes that nucleate in an unbounded future are counted, or stars that fluctuate into being. Rests on semiclassical gravity far beyond tested scales.
@@ -38,7 +77,9 @@ evidence:
   direction: context
   note: The count the statement needs is ambiguous when black holes merge.
 cruxes:
-- A neutron star mass above 2.5 solar masses with a small uncertainty, the level the proposer called decisive before any heavy star was known (fc-neutron-star-above-2p5-2032).
+- A neutron star mass above 2.5 solar masses with a small uncertainty, the level the proposer called decisive before any heavy star was known (fc-neutron-star-above-2p5-2032), or above 2.4 by radio timing, the level an independent review names for excluding exotic matter.
+- A radio timing mass above 2 solar masses at three standard errors, which would remove the dependence on masses from modelling a heated companion.
+- The share of matter that collapses in a world without heavy elements (t-collapse-share-without-metals).
 - A calculation from quantum chromodynamics of whether kaons condense in neutron star cores and what upper mass limit follows, so that the level no longer depends on the proposer's choice among nuclear models.
 - The sign of the change in the number of black holes for each constant in a list fixed beforehand, in both directions.
 created:
@@ -58,6 +99,6 @@ checks: []
 
 The statement is about our neighbourhood in the space of parameters. It says nothing about universes far from ours and nothing about why the number would be at a peak. Cosmological natural selection is one proposed reason. The statement could hold without it and the proposal's other hypotheses, that black holes give birth to universes with slightly changed constants, are not part of what is assessed here.
 
-Why the neutron star masses bear on it: the proposer argues that if neutron stars heavier than a certain level exist, then lowering the strange quark mass would lower the mass at which neutron stars collapse and so give more black holes, while leaving stars and chemistry as they are. That argument is the proposer's and rests on nuclear physics the ledger has not checked.
+Why the neutron star masses bear on it: the proposer argues that if neutron stars heavier than a certain level exist, then lowering the strange quark mass would lower the mass at which neutron stars collapse and so give more black holes, while leaving stars and chemistry as they are. Two independent sources confirm that a kaon condensate lowers the limit and that the scenario the proposal relied on put it near 1.5 solar masses. Neither says that the strange quark mass decides whether kaons condense. That step is still only the proposer's.
 
 This hypothesis is narrower than h-universe-optimized-beyond-observers. It names the quantity and says the optimum is local. It does not say that observer selection fails to explain the optimum, so neither implies the other.

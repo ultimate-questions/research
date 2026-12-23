@@ -2,7 +2,7 @@
 id: r-smolin-mass-limit-2006
 kind: record
 question: q-purpose-optimal-blackholes
-statement: Smolin's 2006 review lists as the first published prediction of cosmological natural selection that neutron stars are kaon-condensate stars and that the upper mass limit for neutron stars is approximately 1.6 solar masses. The reason given is that the strange quark mass can be varied to raise and lower that limit without strongly affecting the processes that lead to massive star formation and supernovas. It says that all well-measured neutron stars then had masses between 1.3 and 1.45 solar masses.
+statement: Smolin's 2006 review lists as the first of three published predictions of cosmological natural selection that neutron stars are kaon-condensate stars and that the upper mass limit for neutron stars is approximately 1.6 solar masses. The reason given is that the strange quark mass can be varied to raise and lower that limit without strongly affecting the processes that lead to massive star formation and supernovas. It says that all well-measured neutron stars then had masses between 1.3 and 1.45 solar masses.
 evidence:
 - source: smolin2006
   locator: Section 3.2, p. 8, arXiv version 1

@@ -4,7 +4,7 @@ title: Does a lighter strange quark lower the highest mass a neutron star can ha
 type: map
 targets: [q-purpose-optimal-blackholes]
 skill: add-claim
-status: open
+status: done
 priority: 1
 created: {session: 20261223-ccb977, by: founder, date: 2026-12-23}
 ---
@@ -22,3 +22,16 @@ Compare two readings. On the first, stars above 2 solar masses exclude condensat
 ## Definition of done
 
 One record for each source opened, with the figures as the source gives them. A line in the log saying which stated level the independent sources support (1.5, 1.6, 2 or 2.5 solar masses, see [the comparison](../claims/purpose/c-pulsar-masses-against-limits.md)), or that they support none. Stop after two independent sources, or sooner if the first shows that the highest mass with a condensate has no agreed upper value. If no copy opens, leave the task open and name what was tried.
+
+## Result
+
+Done in session 20261223-ccb977. Two sources independent of the proposer were opened.
+
+- [Brown, Lee and Rho (2008)](../claims/purpose/r-brown-lee-rho-two-tests.md), the nuclear physicists whose limit the proposal used. A kaon condensate at about three times nuclear density gives an upper limit of about 1.5 solar masses. They named a star of about 2 solar masses or more as a serious obstacle to their scenario and to the proposal, two years before such a star was measured. They also give [a reason why the limit would not be lower than 1.5](../claims/purpose/r-brown-lee-rho-lowest-limit.md).
+- [Lattimer and Prakash (2010)](../claims/purpose/r-lattimer-prakash-two-solar-mass.md). Some published models with a kaon condensate reach 2 solar masses, so a star of 1.97 does not exclude a condensate. A confirmed star of 2.4 would exclude significant amounts of any exotic matter.
+
+Neither source says that the strange quark mass controls whether kaons condense. That link remains only in the proposer's words.
+
+Which level the independent sources support: both readings in the task are partly right. For the scenario the proposal relied on, the level is 1.5 with 2 "to be safe", stated before the data. For excluding a condensate of every kind the level is about 2.4. [The comparison](../claims/purpose/c-pulsar-masses-against-limits.md) gives the measurements against each.
+
+Not opened: Brown and Bethe (1994), Bethe and Brown (1995), the 2008 review by Brown, Lee and Rho in Physics Reports and the erratum to their letter.

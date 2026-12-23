@@ -37,3 +37,69 @@ bousso2007:
   url: https://arxiv.org/abs/hep-th/0702115
   doi: 10.1103/PhysRevD.76.043513
   note: Opened as arXiv version 3. The journal version at the DOI was not opened.
+brown2008:
+  cite: 'Brown GE, Lee C-H, Rho M (2008). Kaon condensation, black holes and cosmological natural selection. Phys Rev Lett 101, 091101.'
+  url: https://arxiv.org/abs/0802.2997
+  doi: 10.1103/PhysRevLett.101.091101
+  note: Opened as arXiv version 2. The arXiv listing gives a second journal reference, Phys Rev Lett 101, 119901, which reads as an erratum. Neither journal page was opened.
+lattimer2010:
+  cite: 'Lattimer JM, Prakash M (2010). What a two solar mass neutron star really means. arXiv:1012.3208. In: Lee S (ed), From Nuclei to Stars, World Scientific, 2011, p. 275.'
+  url: https://arxiv.org/abs/1012.3208
+  note: Opened as arXiv version 1. The book chapter was not opened.
+romani2025:
+  cite: 'Romani RW, Beleznay M, Filippenko AV, Brink TG, Zheng W (2025). PSR J0952-0607: tightening a record-high neutron star mass. arXiv:2512.05099.'
+  url: https://arxiv.org/abs/2512.05099
+  note: Opened as arXiv version 1. The arXiv listing says it is to appear in the Astrophysical Journal. No journal version was opened.
+martinez2015:
+  cite: 'Martinez JG, Stovall K, Freire PCC, Deneva JS, Jenet FA, McLaughlin MA, Bagchi M, Bates SD, Ridolfi A (2015). Pulsar J0453+1559: a double neutron star system with a large mass asymmetry. arXiv:1509.08805.'
+  url: https://arxiv.org/abs/1509.08805
+  doi: 10.1088/0004-637X/812/2/143
+  note: Opened as arXiv version 1. The journal version at the DOI was not opened.
+ferdman2020:
+  cite: 'Ferdman RD, Freire PCC, Perera BBP, et al. (2020). Asymmetric mass ratios for bright double neutron-star mergers. Nature, published 9 July 2020.'
+  url: https://arxiv.org/abs/2007.04175
+  doi: 10.1038/s41586-020-2439-x
+  note: Opened as arXiv version 1, which the listing describes as the authors' final submitted version before review. The journal version at the DOI was not opened.
+smolin2004:
+  cite: 'Smolin L (2004). Scientific alternatives to the anthropic principle. arXiv:hep-th/0407213.'
+  url: https://arxiv.org/abs/hep-th/0407213
+  note: Opened as arXiv version 3. The listing describes it as a contribution to "Universe or Multiverse", edited by Bernard Carr, Cambridge University Press. The book chapter was not opened.
+bramante2024:
+  cite: 'Bramante J, Raj N (2024). Cosmology of self-replicating universes in black holes formed by dark matter-seeded stellar collapse. arXiv:2405.12277.'
+  url: https://arxiv.org/abs/2405.12277
+  note: Opened as arXiv version 2, whose listing says references were added to the version in Physical Review D. The journal version was not opened.
+altenberg2013:
+  cite: 'Altenberg L (2013). Implications of the reduction principle for cosmological natural selection. arXiv:1302.1293.'
+  url: https://arxiv.org/abs/1302.1293
+maor2008:
+  cite: 'Maor I, Kephart TW, Krauss LM, Ng YJ, Starkman GD (2008). Replacing anthropy with entropy: does it work? arXiv:0812.1015.'
+  url: https://arxiv.org/abs/0812.1015
+klessen2023:
+  cite: 'Klessen RS, Glover SCO (2023). The first stars: formation, properties, and impact. arXiv:2303.12500.'
+  url: https://arxiv.org/abs/2303.12500
+  note: Opened as arXiv version 2. The listing says it is to appear in Annual Reviews of Astronomy and Astrophysics. The journal version was not opened.
+heger2003:
+  cite: 'Heger A, Fryer CL, Woosley SE, Langer N, Hartmann DH (2003). How massive single stars end their life. Astrophys J 591:288-300.'
+  url: https://arxiv.org/abs/astro-ph/0212469
+  doi: 10.1086/375341
+  note: Opened as arXiv version 1, the submitted version. The journal version at the DOI was not opened.
+ozel2016:
+  cite: 'Özel F, Freire P (2016). Masses, radii, and equation of state of neutron stars. Annu Rev Astron Astrophys 2016. arXiv:1603.02698.'
+  url: https://arxiv.org/abs/1603.02698
+  doi: 10.1146/annurev-astro-081915-023322
+  note: Opened as arXiv version 1. The journal version at the DOI was not opened.
+sicilia2021:
+  cite: 'Sicilia A, Lapi A, Boco L, Spera M, Di Carlo UN, Mapelli M, Shankar F, Alexander DM, Bressan A, Danese L (2021). The black hole mass function across cosmic times I. Stellar black holes and light seed distribution. arXiv:2110.15607.'
+  url: https://arxiv.org/abs/2110.15607
+  doi: 10.3847/1538-4357/ac34fb
+  note: Opened as arXiv version 1, accepted by the Astrophysical Journal according to the listing. The journal version at the DOI was not opened.
+olejak2020:
+  cite: 'Olejak A, Belczynski K, Bulik T, Sobolewska M (2020). Synthetic catalog of black holes in the Milky Way. Astron Astrophys 638, A94.'
+  url: https://arxiv.org/abs/1908.08775
+  doi: 10.1051/0004-6361/201936557
+  note: Opened as arXiv version 3. The journal version at the DOI was not opened.
+fukugita2004:
+  cite: 'Fukugita M, Peebles PJE (2004). The cosmic energy inventory. Astrophys J 616:643-668.'
+  url: https://arxiv.org/abs/astro-ph/0406095
+  doi: 10.1086/425155
+  note: Opened as arXiv version 2. The journal version at the DOI was not opened.

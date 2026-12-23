@@ -39,16 +39,59 @@ It is the one candidate in q-purpose-optimal for which a blind process, with no 
 | Constants that observers depend on | set where stars and carbon exist | set where stars and carbon exist |
 | A constant that black holes depend on and observers do not | set where black holes are most numerous | set anywhere |
 
-The separating case is a constant of the second kind. The proposer named one: the strange quark mass. If it were low enough for kaons to condense in neutron star cores, neutron stars would collapse to black holes at a lower mass and there would be more black holes. Chemistry does not care about its value over a wide range. So a local maximum predicts a low upper mass for neutron stars and observer selection predicts nothing about it.
+The separating case is a constant of the second kind. The proposer named one: the strange quark mass. If it were low enough for kaons to condense in neutron star cores, neutron stars would collapse to black holes at a lower mass and there would be more black holes. Chemistry does not care about its value over a wide range. So a local maximum predicts a low upper mass for neutron stars and observer selection predicts nothing about it. [The proposer states the general form](../claims/purpose/r-smolin-2004-conditions.md): the limit should be as low as the other conditions for black holes allow.
 
-The level that would count against the proposal was stated three times and moved: [about 1.5 solar masses with clean refutation above 2.5 in 1997](../claims/purpose/r-smolin-heavy-pulsar-1997.md), [about 1.6 in 2006](../claims/purpose/r-smolin-mass-limit-2006.md) and [below 2 in 2012](../claims/purpose/r-smolin-mass-limit-2012.md). [Two measured pulsars lie above 1.5 and 1.6, above 2 by about one and two standard errors and below 2.5](../claims/purpose/c-pulsar-masses-against-limits.md). [The team that measured the heavier one puts the highest neutron star mass above 2.09 solar masses at three standard errors](../claims/purpose/r-romani-maximum-mass-bound.md). So whether the measurements count against a local maximum depends on which stated level is used: yes at 1.6, yes at 2 on the measurers' own bound, no at 2.5.
+## The neutron star test and where it stands
+
+**The levels, in the order they were stated.**
+
+| Year | Who | Level in solar masses | Record |
+|---|---|---|---|
+| 1997 | Smolin | limit about 1.5, clean refutation above 2.5 | [record](../claims/purpose/r-smolin-heavy-pulsar-1997.md) |
+| 2004 | Smolin | limit "less than 1.6", with 2.5 "certainly" sufficient | [record](../claims/purpose/r-smolin-2004-conditions.md) |
+| 2006 | Smolin | limit about 1.6 | [record](../claims/purpose/r-smolin-mass-limit-2006.md) |
+| 2008 | Brown, Lee and Rho | limit about 1.5, and a star of 2 or more "to be safe" a serious obstacle | [record](../claims/purpose/r-brown-lee-rho-two-tests.md) |
+| 2010 | first star measured near 2 (1.97) | | [record](../claims/purpose/r-lattimer-prakash-two-solar-mass.md) |
+| 2010 | Lattimer and Prakash | 1.97 excludes no exotic matter, a confirmed 2.4 would | [record](../claims/purpose/r-lattimer-prakash-two-solar-mass.md) |
+| 2012 | Smolin | limit below 2 | [record](../claims/purpose/r-smolin-mass-limit-2012.md) |
+
+Two things follow from the dates and are inferences of this project. The proposer's limit of 2 was stated after the 1.97 measurement. A level of 2 was also stated before it, by the physicists whose limit the proposal used. So the level of 2 does not rest only on a statement made after the fact.
+
+**The measurements.** [Three stars against four levels](../claims/purpose/c-pulsar-masses-against-limits.md):
+
+- 1.5 and 1.6 are exceeded by radio timing alone, by three stars, one of them by 24 standard errors.
+- 2.0 is exceeded if masses from modelling a heated companion are accepted: [the measurers' bound from all pulsars is 2.12 at three standard errors](../claims/purpose/r-romani-2025-mass-bound.md). On radio timing alone the bound at three standard errors is 1.93, and the measurers say that is the one a cautious reader should use.
+- 2.4 and 2.5 are not reached. The heaviest star, at 2.35 ± 0.11, is within one standard error of 2.4.
+
+**A second criterion stated beforehand.** The same 2008 paper named a double neutron star whose two masses differ by more than 4%. [Two such systems have since been measured, at 22 and 25%](../claims/purpose/c-double-neutron-star-asymmetry.md). That criterion tests the scenario of a 1.5 limit and reaches the proposal through it.
+
+**What was at stake.** [On measured neutron star masses, a limit of 1.5 would turn between 3% and 57% of neutron stars into black holes and raise the number of black holes from massive stars by a factor of 1.1 to 4.8](../claims/purpose/c-black-hole-gain-lower-limit.md). The physicists said [about five times more light black holes](../claims/purpose/r-brown-lee-rho-lowest-limit.md) and gave a reason the limit would not go below 1.5.
+
+**Where that leaves the test.** The scenario the proposal relied on from 1997 to 2008, a kaon condensate with a limit of 1.5 to 1.6, is excluded by radio timing. What survives is a weaker scenario in which a condensate exists and the limit is near or above 2. Whether the measurements count against a local maximum then depends on a step the ledger holds only in the proposer's words: that a lighter strange quark would produce a condensate and lower the limit. Neither independent source opened says so.
+
+## The other two tests the proposer named
+
+[In 2004 the proposer listed three observations that could refute the claim](../claims/purpose/r-smolin-2004-conditions.md).
+
+- **Early star formation.** If a world without nuclear bound states makes more black holes than ours, the claim is refuted. This is its own leaf, q-purpose-optimal-blackholes-nonuclei. [Per unit of collapsed mass such a world leaves about 2 to 5 times as many black holes as ours](../claims/purpose/c-black-hole-breakeven.md). What share of its matter it would collapse is not known.
+- **The pattern of fluctuations in the microwave background.** If inflation is confirmed in a form with a parameter that could be changed to make more primordial black holes, the claim is refuted. No record yet. [A 2024 paper says currently favoured models have a single coupling](../claims/purpose/r-bramante-raj-status.md).
+
+## Ways out, and what they cost
+
+- [The proposer allows that one exception would not end interest in the idea](../claims/purpose/r-smolin-most-parameters.md).
+- [Parameters selected for faithful inheritance as well as fitness may be compromises and not local optima](../claims/purpose/r-altenberg-compromise.md).
+- [Small changes of one parameter are not a good test, since a local gain need not raise fitness over generations](../claims/purpose/r-bramante-raj-status.md). The same authors hold that the gain from a lower limit would be small, which [the calculation above](../claims/purpose/c-black-hole-gain-lower-limit.md) supports only if neutron stars are born with masses like those in double neutron star systems.
+- Masses from modelling a heated companion may be biased. [One star once put at 2.01 is now measured at 1.81](../claims/purpose/r-romani-2025-mass-bound.md).
+
+Each of the first three removes the prediction that made the proposal testable. If no small change can count against a local maximum, the earlier claim that [all three predictions hold up](../claims/purpose/r-smolin-mass-limit-2006.md) could not have counted for it. That is the symmetry test of `docs/evidence.md` applied to the proposal's own evidence.
 
 ## Known approaches
 
 - Neutron star masses, as above. The open forecast fc-neutron-star-above-2p5-2032 uses the 1997 level.
-- The cosmological constant. [Vilenkin argues a larger one gives more black holes](../claims/purpose/r-vilenkin-lambda-black-holes.md). [Smolin grants the step and disputes the assumptions](../claims/purpose/r-smolin-most-parameters.md).
-- Not opened this session: the earlier objections by Rothman and Ellis (1993), Harrison (1995), Silk (1997) and Rees (1997), which the 2006 review says concern Newton's constant, the baryon density and the initial mass function and answers by reference to a book.
+- The cosmological constant. [Vilenkin argues a larger one gives more black holes](../claims/purpose/r-vilenkin-lambda-black-holes.md). [Smolin grants the step and disputes the assumptions](../claims/purpose/r-smolin-most-parameters.md). In 2004 he conjectured that the present value maximises the formation of black holes through a competition between two effects of galaxy mergers. No calculation of that was found.
+- Not opened: the earlier objections by Rothman and Ellis (1993), Harrison (1995), Silk (1997) and Rees (1997), which the 2006 review says concern Newton's constant, the baryon density and the initial mass function and answers by reference to a book.
 
 ## Sub-questions still to pose
 
-- Does lowering the strange quark mass lower the upper mass limit of neutron stars? The whole test rests on this piece of nuclear physics and the ledger holds only the proposer's account of it.
+- Does lowering the strange quark mass lower the upper mass limit of neutron stars? Two independent sources were opened (t-kaon-mass-limit) and neither says so. A source in nuclear theory that varies the strange quark mass is still needed.
+- Does the pattern of fluctuations in the microwave background allow a change that makes more primordial black holes?

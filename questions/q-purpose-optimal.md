@@ -39,7 +39,7 @@ So the sharpest test of "beyond observer selection" varies only constants that o
 |---|---|---|---|
 | Black holes produced | Smolin | [prediction](../claims/purpose/r-smolin-master-prediction.md), [a measured comparison](../claims/purpose/c-pulsar-masses-against-limits.md) | q-purpose-optimal-blackholes |
 | Habitable planets | the plain reading of fine-tuning | [a review that answers no](../claims/purpose/r-adams-not-optimized.md) | q-purpose-optimal-life |
-| Entropy produced in a causally connected region | Bousso and others, as a stand-in for observers | [abstract only](../claims/purpose/r-bousso-entropy-production.md) | none yet |
+| Entropy produced in a causally connected region | Bousso and others, as a stand-in for observers | [abstract only](../claims/purpose/r-bousso-entropy-production.md), with [a critique](../claims/purpose/r-maor-entropy-critique.md) | none yet |
 | Energy rate density | Chaisson | [values for six systems](../claims/purpose/r-chaisson-energy-rate-density.md), no variation with the constants | none yet |
 | Ease of scientific discovery | Collins, as named in the legacy report | no source opened | none yet |
 | Diversity of phenomena | Leibniz and Dyson, as named in the legacy report | no source opened | none yet |

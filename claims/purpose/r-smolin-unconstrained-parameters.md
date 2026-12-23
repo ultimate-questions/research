@@ -2,7 +2,7 @@
 id: r-smolin-unconstrained-parameters
 kind: record
 question: q-purpose-optimal
-statement: 'Smolin (2012) divides the properties of a universe into two classes: those that play a role in making a universe friendly to life, such as the values of the fine structure constant and the proton-neutron mass difference, and those that do not strongly influence this, such as the masses of the second and third generation fermions. He argues that the second class is assumed to be randomly distributed in the ensemble of universes and so will be randomly distributed among the life-friendly ones, and that no prediction can be made for them.'
+statement: 'Smolin (2012) divides the properties of a universe into two classes: those that play a role in making a universe friendly to life, such as the fine structure constant and the proton-neutron mass difference, and those that do not strongly influence this, such as the masses of the second and third generation fermions (so long as they stay sufficiently heavier than the first generation). He argues that the second class is assumed to be randomly distributed in the ensemble of universes and so will be randomly distributed among the life-friendly ones, and that no prediction can be made for them.'
 evidence:
 - source: smolin2012
   locator: Section 4.3, p. 22, arXiv version 1

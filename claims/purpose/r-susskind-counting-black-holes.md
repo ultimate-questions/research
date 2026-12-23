@@ -2,7 +2,7 @@
 id: r-susskind-counting-black-holes
 kind: record
 question: q-purpose-optimal-blackholes
-statement: Susskind (2004) objects to cosmological natural selection that the number of black holes formed is ambiguous, since two black holes that coalesce count strictly as one and all the stars of a galaxy may fall into its central black hole; that eternal inflation is an extremely efficient way for universes to reproduce and, by the same logic, would favor the maximum cosmological constant; and that if black holes do not lose information, the quantum state of a universe created inside one can have no memory of the initial state, which would preclude the slow mutation rate the theory envisions.
+statement: Susskind (2004) objects to cosmological natural selection that the number of black holes formed is somewhat ambiguous, since two that coalesce count as one and all the stars of a galaxy may fall into its central black hole; that eternal inflation is an extremely efficient way to reproduce and, by the same logic, would favor the maximum cosmological constant; and that black holes do not lose information, so that the quantum state of a universe created inside one is completely unique and can have no memory of the initial state, which would preclude the slow mutation rate the theory envisions.
 evidence:
 - source: susskind2004
   locator: pp. 1-2, arXiv version 1
@@ -13,8 +13,8 @@ created:
 checks: []
 ---
 
-A two-page note of comments by a critic. It says of itself that the astrophysics behind the estimates is too complicated for its author to judge and that it addresses the theoretical assumptions only.
+A short note of comments by a critic. Its text runs over two pages and a few lines of a third. It says of itself that the astrophysics behind the estimates is too complicated for its author to judge and that the basic theoretical assumptions can be evaluated. That it addresses those assumptions and nothing else is this record's summary.
 
 It also doubts that the cosmological constant would change only slightly at a bounce.
 
-The proposer's replies were not looked for, beyond the 2006 review recorded in r-smolin-most-parameters.
+The proposer's replies to this note were not opened. The 2006 review recorded in r-smolin-most-parameters does not cite the note. It answers an objection from eternal inflation that it credits to a personal communication from Linde. A 2004 exchange between the two authors on edge.org is cited by Brown, Lee and Rho (r-brown-lee-rho-two-tests) and was not opened.
