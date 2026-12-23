@@ -22,6 +22,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Replaced the 2022 uncertainty on PSR J0952-0607 (0.17) by the 2025 one (0.11), which moved the calc value from 2.059 to 3.182. Added PSR J1614-2230, the level of 2.4 and the measurers' two bounds at three standard errors to the statement, and four records to depends_on."}
 checks: []
 ---
 

@@ -10,6 +10,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Changed 'ambiguous' to the source's 'somewhat ambiguous', made the sentence on information loss unconditional as the source has it and added 'completely unique', after a fresh checker's note."}
 checks:
   - type: source-verified
     result: pass

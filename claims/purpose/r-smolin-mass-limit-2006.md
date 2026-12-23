@@ -10,6 +10,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Changed 'the first published prediction' to 'the first of three published predictions', which is what the review lists."}
 checks:
   - type: source-verified
     result: pass

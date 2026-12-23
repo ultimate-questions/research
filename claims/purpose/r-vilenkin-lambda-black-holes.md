@@ -11,15 +11,7 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks:
-  - type: source-verified
-    result: pass
-    of: s8d0a1b230
-    session: 20261223-116603
-    by: founder
-    date: '2026-12-23'
-    fresh_context: true
-    note: Fresh-context subagent opened arXiv hep-th/0610051 v2 (listing and PDF). Abstract and pp. 2-3 match the statement and the quote, including the infinite count in eternal de Sitter space, the exponential growth of the rate with the cosmological constant and the sentence on a slight increase. Body claims found on p. 3. No journal reference on the listing; the known reply is Smolin's 2006 review.
+checks: []
 ---
 
 A theoretical argument in a four-page preprint. No observation is involved. The source says that at the observed value of the constant the rate is extremely small.

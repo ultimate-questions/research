@@ -11,15 +11,7 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks:
-- type: source-verified
-  result: pass
-  of: s46c25a958
-  session: 20261223-116603
-  by: founder
-  date: '2026-12-23'
-  fresh_context: true
-  note: 'Fresh-context subagent opened arXiv hep-th/0612185 v1 (listing, PDF and TeX source). Section 2.2 p. 6 carries hypotheses I and II, the prediction M and the remark that M is local only. Statement, locator and quote match; the PDF text layer shows ''f (p)'' where the TeX has f(p). Remarks on the body only: the source lists three hypotheses (O, I, II) and the second was paraphrased. No later version or journal reference on the listing.'
+checks: []
 ---
 
 The author of the proposal states what it predicts. This is not a test of the prediction.

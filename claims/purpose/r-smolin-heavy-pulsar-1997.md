@@ -11,6 +11,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Reworded so that the two mass limits and the step from the strange quark mass read as the author's reasoning and not as reported fact, after a fresh checker's note. No figure changed."}
 checks:
   - type: source-verified
     result: pass

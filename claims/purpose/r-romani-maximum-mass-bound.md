@@ -10,15 +10,7 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks:
-  - type: source-verified
-    result: pass
-    of: s07be2870b
-    session: 20261223-116603
-    by: founder
-    date: '2026-12-23'
-    fresh_context: true
-    note: 'Fresh-context subagent opened arXiv 2207.05124 v1 (listing and PDF, abstract plus Section 4 and Figure 5). The abstract gives the bound above 2.19 at 1 sigma and 2.09 at 3 sigma and about 0.15 above the radio bound, as stated. Recomputed from the Figure 5 legend: 2.19-2.05 and 2.09-1.94. Figure 5 shows the bound comes from seven pulsars, two radio-timed and five spiders. A December 2025 follow-up by the same group, arXiv 2512.05099, revises the bound upward and reports one input superseded.'
+checks: []
 ---
 
 The abstract and Section 4 were read. The bound comes from seven pulsars: two measured by radio timing with white dwarf companions and five measured by modelling a heated companion. The analysis takes masses to be spread evenly between 1.8 solar masses and the maximum.

@@ -11,6 +11,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Added the source's qualifier that the heavier fermions must stay sufficiently heavier than the first generation, after a fresh checker's note."}
 checks:
   - type: source-verified
     result: pass

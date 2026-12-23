@@ -11,15 +11,7 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks:
-- type: source-verified
-  result: pass
-  of: sebeddd5af
-  session: 20261223-116603
-  by: founder
-  date: '2026-12-23'
-  fresh_context: true
-  note: 'Fresh-context subagent opened arXiv 1202.3373 v1 (listing and PDF). Section 4.2.2 p. 20 matches the statement and the quote: 1.6 used initially after Bethe and Brown, range upwards to two solar masses credited to Lattimer and Prakash, prediction below 2, the 1.97 star just inside, stars near 2.4 inconsistent if confirmed. Remark on the body: the source does not itself state that the limit was raised after the 1.97 measurement; the order is implied. Journal version not opened.'
+checks: []
 ---
 
 The source presents the revised level together with the measurement of a star of 1.97 solar masses and says of it: "it is disappointing that the observation of a 1.97 solar mass neutron star cannot be taken as a falsification". It does not itself state the order of events. The order follows from two other records: the review it credits for the range was written in the light of that measurement (r-lattimer-prakash-two-solar-mass), and two years before the measurement the authors of the 1.5 limit had named a star of about 2 solar masses as what would falsify the chain (r-brown-lee-rho-two-tests).

@@ -10,15 +10,7 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks:
-- type: source-verified
-  result: pass
-  of: sd5263def0
-  session: 20261223-116603
-  by: founder
-  date: '2026-12-23'
-  fresh_context: true
-  note: 'Fresh-context subagent opened arXiv hep-th/0702115 v3 (listing and abstract page of the PDF). The abstract matches the statement sentence by sentence. Remark on the body: that entropy production stands in for observers and is not offered as a purpose is the record''s reading and not the abstract''s wording. One critique found and opened at its listing: Maor et al., arXiv 0812.1015. Journal version not opened.'
+checks: []
 ---
 
 Abstract only. The calculation, its assumptions and how close the observed value lies to the peak were not read.

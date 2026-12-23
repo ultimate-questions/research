@@ -11,6 +11,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Dropped 'strictly speaking', added that the author says it is not necessary to answer Vilenkin this way and that he put the argument in a somewhat stronger form than Vilenkin did, after a fresh checker's note."}
 checks:
   - type: source-verified
     result: pass
