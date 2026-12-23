@@ -43,6 +43,9 @@ evidence:
 - item: r-lattimer-prakash-two-solar-mass
   direction: context
   note: An independent review. Stars near 2 solar masses do not exclude a kaon condensate. A confirmed 2.4 would exclude significant exotic matter. Says nothing about the strange quark mass.
+- item: r-smolin-inflation-test
+  direction: context
+  note: The proposer's test from inflation. It needs one model of inflation to be confirmed first. The satellite team's abstract (r-planck-2018-inflation) favours a class of single-field models and confirms no single model, so the test has not come due.
 - item: r-thorsson-kaon-condensate-masses
   direction: context
   note: An independent nuclear model. A condensate lowers the maximum mass by a few tenths of a solar mass. The strange quark mass enters the condition for condensation, but the paper does not vary it.

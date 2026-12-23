@@ -125,3 +125,8 @@ tauris2019:
   url: https://arxiv.org/abs/1909.12318
   doi: 10.3847/2041-8213/ab5642
   note: Opened as the arXiv listing of version 3. The listing says it is accepted for publication in a journal of letters. The published version was not opened.
+planck2018inflation:
+  cite: 'Planck Collaboration (2020). Planck 2018 results. X. Constraints on inflation. Astron Astrophys 641:A10.'
+  url: https://arxiv.org/abs/1807.06211
+  doi: 10.1051/0004-6361/201833887
+  note: Opened as the arXiv listing of version 2. The journal reference is taken from that listing. The paper itself was not opened.
