@@ -10,3 +10,7 @@ resolution: Evidence of memory or character persisting without the brain would f
 ---
 
 
+
+## Which sense of persistence?
+
+A pattern could be instantiated in two places. Ask separately whether the new systems have experiences and whether either experience belongs to the original subject. [Would I wake up as a single reconstruction?](q-mind-copy.md) tests that distinction even when complete psychological resemblance and consciousness are granted.

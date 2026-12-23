@@ -149,3 +149,19 @@ muller2025:
   cite: 'Müller B, Heger A, Powell J (2025). The minimum neutron star mass in neutrino-driven supernova explosions. arXiv:2407.08407.'
   url: https://arxiv.org/abs/2407.08407
   note: Opened as the arXiv listing of version 2, which says it is accepted for publication in a journal of letters. The paper itself was not opened.
+landsman2015:
+  cite: 'Landsman K (2015). The fine-tuning argument. arXiv:1505.05359v2. Written for Landsman K, van Wolde E (eds), The Challenge of Chance, Springer.'
+  url: https://arxiv.org/abs/1505.05359
+barnes2017:
+  cite: 'Barnes LA (2017). Testing the multiverse: Bayes, fine-tuning and typicality. arXiv:1704.01680v1. Written for Chamcham K, Silk J, Barrow JD, Saunders S (eds), The Philosophy of Cosmology, Cambridge University Press.'
+  url: https://arxiv.org/abs/1704.01680
+trotta2008:
+  cite: 'Trotta R (2008). Bayes in the sky: Bayesian inference and model selection in cosmology. Contemp Phys 49:71-104.'
+  url: https://arxiv.org/abs/0803.4089
+  doi: 10.1080/00107510802066753
+  note: The arXiv version was read. Its listing says it has expanded references with respect to the published version.
+martel1998:
+  cite: 'Martel H, Shapiro PR, Weinberg S (1998). Likely values of the cosmological constant. Astrophys J 492:29.'
+  url: https://arxiv.org/abs/astro-ph/9701099
+  doi: 10.1086/305016
+  note: Only the abstract was read. The text layer of the arXiv PDF lacks its Greek letters.
