@@ -175,3 +175,23 @@ alexandrou2020:
   url: https://arxiv.org/abs/1909.00485
   doi: 10.1103/PhysRevD.102.054517
   note: Opened as the arXiv listing and the PDF of its current version. The listing gives the journal reference and the DOI and describes the last version, dated 1 October 2020, as the expanded version accepted by the journal. The listing's author field has seven names. The title page of the PDF has eight, with J. Finkenrath fourth, and the citation follows the title page. The journal page is on a host this session could not reach and was not opened, so the journal's own author list is unconfirmed.
+maruyama2006:
+  cite: 'Maruyama T, Tatsumi T, Voskresensky DN, Tanigawa T, Endo T, Chiba S (2006). Finite size effects on kaonic pasta structures. Phys Rev C 73:035802.'
+  url: https://arxiv.org/abs/nucl-th/0505063
+  doi: 10.1103/PhysRevC.73.035802
+  note: Opened as the arXiv listing and the PDF of version 2, 11 pages. The six authors are those of the title page. The journal reference and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+norsen2001:
+  cite: 'Norsen T, Reddy S (2001). First order kaon condensation in neutron stars: finite size effects in the mixed phase. Phys Rev C 63:065804.'
+  url: https://arxiv.org/abs/nucl-th/0010075
+  doi: 10.1103/PhysRevC.63.065804
+  note: Opened as the arXiv listing and the PDF of version 1, 18 pages. The two authors are those of the title page. The journal reference and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+kubis2004:
+  cite: 'Kubis S (2004). The diffusive instability of kaon condensate in neutron star matter. Phys Rev C 70:065804.'
+  url: https://arxiv.org/abs/astro-ph/0407530
+  doi: 10.1103/PhysRevC.70.065804
+  note: Opened as the arXiv listing and the PDF of version 2, 10 pages. One author, as on the title page. The journal reference and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
+pons2000:
+  cite: 'Pons JA, Reddy S, Ellis PJ, Prakash M, Lattimer JM (2000). Kaon condensation in proto-neutron star matter. Phys Rev C 62:035803.'
+  url: https://arxiv.org/abs/nucl-th/0003008
+  doi: 10.1103/PhysRevC.62.035803
+  note: Opened as the arXiv listing and the PDF of version 2, 44 pages. The five authors are those of the listing. The journal reference and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.
