@@ -1,0 +1,23 @@
+---
+id: r-armstrong-reward-unidentifiable
+kind: record
+question: q-purpose-optimal-aim
+statement: 'Armstrong and Mindermann (2018) model an agent as a planner that maps a reward function to a policy and prove that for every policy and every reward function some planner yields that policy from that reward (Theorem 1). For any policy, three pairs are compatible with it: a planner that returns the policy whatever the reward, with zero reward; a greedy planner with reward 1 for the policy''s own actions and 0 otherwise; and an anti-greedy planner with the negative of that reward (Lemma 6). They conclude that normative assumptions are needed, which cannot be deduced from observations alone.'
+evidence:
+- source: armstrong2018
+  locator: Abstract; Section 4.1.1, Theorem 1, p. 4; Section 5.1.1, Lemma 6, p. 6; arXiv version 6
+  quote: it is impossible to uniquely decompose a policy into a planning algorithm and reward function
+created:
+  session: 20261223-ccb977
+  by: founder
+  date: '2026-12-23'
+checks: []
+---
+
+A mathematical result in a conference paper on machine learning. The proofs of Theorem 1 and Lemma 6 are a few lines each and the source calls the first trivial.
+
+The setting: a discrete Markov decision process without a reward, a human who follows a fixed policy and an observer who knows that policy perfectly.
+
+The paper's main claim goes further: that a simplicity prior does not remove the ambiguity. That part depends on a measure of complexity and on judgments about human behaviour and is not recorded here.
+
+What carries over to q-purpose-optimal-aim and what does not is stated in that question's file. It is this project's reading and not the authors'.
