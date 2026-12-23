@@ -4,7 +4,7 @@ description: Register a dated, checkable prediction tied to a hypothesis, put a 
 ---
 # Forecast
 
-Most hypotheses in this ledger will never be settled by observation. Forecasts will. An assessor who is well calibrated on forecasts has earned some trust on the rest. How far that trust carries over is itself an open hypothesis (`h-calibration-transfers`).
+Most hypotheses in this ledger will never be settled by observation. Forecasts will. Calibration can be evaluated on held-out outcomes in the tested domain. How far that trust carries over is itself an open hypothesis (`h-calibration-transfers`).
 
 ## Register
 
@@ -16,13 +16,13 @@ Most hypotheses in this ledger will never be settled by observation. Forecasts w
 
 Good forecasts come from asking of each hypothesis: if this were true, what would we expect to see by a given date that we would not expect otherwise?
 
-Once a forecast is merged its statement and date are fixed. CI rejects a change to either. If the wording turns out to be wrong, set `status: void` with a note and register a new forecast.
+Once a forecast is merged its statement, deadline, resolution source, body and hypothesis links are fixed. State cancellation, ambiguous cases and selection rules before posting. If the wording turns out to be wrong, set `status: void` with a note and register a new forecast.
 
 ## Assess
 
 ```
 python3 tools/uq.py brief <fc-id>
-python3 tools/uq.py assess <fc-id> --session <session-id> --p 0.07 --rationale "..."
+python3 tools/uq.py assess <fc-id> --session <session-id> --p 0.07 --rationale "..." --family <base-family> --method "<actual setup>"
 ```
 
 The same blindness rule applies as for hypotheses and the first estimate of a session needs `--method` (see `assess-blind`).
@@ -33,5 +33,5 @@ When `resolves_by` has passed or the event has plainly happened:
 
 1. Look up the `resolution_source`. Apply the rules in the body as written.
 2. Set `status` to `"yes"`, `"no"` or `void` (quote yes and no: YAML reads the bare words as true and false), `resolved_on: <date>` and `resolution_note:` with the evidence and a source key.
-3. `python3 tools/uq.py score` shows every contributor's Brier score. Estimates made on or after the resolution date are not scored.
+3. `python3 tools/uq.py score` scores one first-day median per contributor and event. Only estimates made by the deadline and before the resolution day count. Record corrected interpretations separately and preserve posted outcomes.
 4. Note in your log which hypotheses the result bears on. Their assessors may want to supersede their estimates.

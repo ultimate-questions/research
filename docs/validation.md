@@ -14,16 +14,16 @@ No. What can be reached without validation is an opinion.
 
 The useful observation is that validation is not one thing. A claim about ultimate reality is surrounded by other claims that can be checked: that an argument is valid, that a number follows from its inputs, that a study reported what is said of it, that a set of beliefs is consistent, that a forecaster has been right before, that independent reviewers reach the same result. This framework checks each of those with the strongest tool available and then states what is left over as a probability with its provenance attached. It never rounds what is left over up to a conclusion.
 
-Recent AI research is sometimes summarised as showing that models can reach answers without validation. The cases looked at so far show validation being moved, not removed. A model trained on its own mutually consistent labels was scored against benchmarks with known answers (`r-unsupervised-elicitation-2025`). A system for research mathematics worked in natural language throughout, with a verifier built into the system and grading by human experts where a proof assistant would have been (`r-autonomous-math-2026`). Debate between models helped weaker judges on questions whose answers the experimenters knew (`r-debate-helps-judges-2024`). In each case something outside the answering model did the checking. Those records are in the ledger and are open to the same checks as everything else. The summary above is this project's reading of them and it is a hypothesis like any other.
+The studies under `q-access-validation` give reasons to test the method. Consistency can reveal mistakes without knowing all the answers (`r-consistency-checks-2023`). Debate helped judges on a particular reading task with known answers (`r-debate-helps-judges-2024`). Label generation in `r-unsupervised-elicitation-2025` was evaluated on benchmarks. None measures how well repeated AI sessions answer metaphysical questions. See the [audit](audit-20261217.md) for the failed check on `r-autonomous-math-2026` and the [trial plan](../tasks/t-blind-source-trial.md) for a test against independent answers.
 
 ## Six validators
 
 | | Validator | What it establishes | What it cannot establish | Where |
 |---|---|---|---|---|
-| 1 | **Proof checking** | An argument is valid. Exactly these premises and this logic are needed. | That any premise is true. That the formal text means what the English says. | `formal/`, `arguments/` |
+| 1 | **Proof checking** | A derivation works under these premises and logic. Necessity requires separate testing. | That any premise is true. That the formal text means what the English says. | `formal/`, `arguments/` |
 | 2 | **Recomputation** | A number follows from stated inputs by a stated method. | That the model behind the method is right. | `calc/`, computed claims |
 | 3 | **Source verification** | A source says what the ledger reports it as saying. | That the source is right. | records |
-| 4 | **Coherence** | A set of probabilities does not contradict itself or a proved theorem. | That a coherent set is true. Coherent error is possible. | `constraints/`, `uq.py validate` |
+| 4 | **Coherence** | Whether the assessed entries obey implemented bounds for declared relationships. | That a coherent set is true. Coherent error is possible. | `constraints/`, `uq.py validate` |
 | 5 | **Forecast resolution** | An assessor's probabilities have matched outcomes on questions that resolved. | That the skill carries over to questions that never resolve. | `forecasts/`, `uq.py score` |
 | 6 | **Independent replication and adversarial review** | A result survives people and contexts that had no part in producing it and tried to break it. | Independence from errors all reviewers share. | checks, blind assessments |
 
@@ -40,14 +40,14 @@ Every claim and argument has a validation level from L0 to L4. Levels are **comp
 | L0 | stated | entered | entered | entered | informal only |
 | L1 | supported | every evidence entry has a source and a locator or quote | a script is declared | has cruxes and one assessment with a rationale | formal text declared, not yet clean |
 | L2 | checked | source-verified, independence tier 1 or more | the script reproduces the stated value (machine) | assessed in 2 sessions, at least 1 blind | theorem present with no `sorry` and no `axiom`; CI builds it and asks Lean which axioms it rests on |
-| L3 | challenged | source-verified at tier 2 or more and a red-team pass at tier 2 or more | recomputed, tier 2 or more | 3 sessions, 2 contributors, 2 blind, red-team pass at tier 2 or more | faithfulness check, tier 2 or more |
-| L4 | settled | as L3, with the source check at tier 3 | recomputed at tier 3 and every input at L2 or more | 5 assessments from 3 contributors, all above 0.95 or all below 0.05, pooled beyond 0.99 or 0.01, red-team pass at tier 3 | faithfulness check at tier 3 |
+| L3 | challenged | source-verified at tier 2 or more and a red-team pass at tier 2 or more | recomputed, tier 2 or more | 3 sessions, a diverse blind pair and a red-team pass at tier 2 or more | faithfulness check, tier 2 or more |
+| L4 | converged | as L3, with the source check at tier 3 | recomputed at tier 3 and every input at L2 or more | L3 plus the agreement and evidence requirements below | faithfulness check at tier 3 |
 
-So the top level always needs more than one person: two contributors for a record, a calculation or an argument and three for a hypothesis.
+Read levels by kind. A record can faithfully report an erroneous paper. A calculation can faithfully reproduce an implausible model. A proof can be impeccable under false premises. A hypothesis level describes the review and concentration of judgments. **No level establishes metaphysical truth.**
 
-Read the levels by kind. "L4" for a record means the source says so and the claim survived attack. "L4" for an argument means it is valid and faithfully formalised. Neither means its content is true of the world. Only a hypothesis at L4 asserts that and the bar for it is the same for every hypothesis: common descent has to clear it in the same way a claim about angels would.
+A diverse blind pair consists of active blind assessments by two different contributors with different declared model families, or an unaided person and another contributor using a known family, or two unaided people. Legacy or unknown origins cannot supply this pair. Distinct families still share information. These are minimum safeguards chosen for this project, with no measured guarantee of independence or accuracy.
 
-Most hypotheses about ultimate questions will never reach L4. That is the honest outcome, not a defect. For them the product of the project is the pooled credence, its spread, the located disagreement and the list of what would move it.
+For L4 a hypothesis also needs at least five active assessments from at least three contributors, all at or above 0.95 with a pool at or above 0.99, or all at or below 0.05 with a pool at or below 0.01. It needs a tier 3 red-team pass and a direct evidence link on the agreed side to a record at L3 or higher or an argument at L3 or higher with that exact signed conclusion. A vote, a context link or a reproduced computation alone cannot supply this. Check the relevance of the record and the premises of any argument manually. The link is a review requirement, never a measure of evidential strength.
 
 ### Independence tiers
 
@@ -68,12 +68,13 @@ Tier 1 rests on a declaration. The tool cannot see whether a subagent really sta
 
 Every check and every assessment carries `of:`, a short hash of the content it was made against:
 
-- for a record, its statement, its evidence entries and the registry entries of the sources it cites,
-- for a hypothesis, its statement and the hypothesis it is conditional on,
-- for a calculation, the stated value and the script,
-- for an argument, its premises, its conclusion and all the Lean code its theorem rests on, imported files included, with comments and layout left out.
+- A record covers its statement, evidence including locators and quotes, and the citation and URL for each source key.
+- A hypothesis assessment covers its statement and conditioning ID. A red-team review also covers its evidence links, notes, body, cruxes and logical links. New evidence calls for reassessment even when earlier estimates of the proposition remain in the historical pool.
+- A calculation covers its statement, script, output key, value, tolerance and input IDs. Review the data behind those IDs separately.
+- An argument covers the logic, prose, signed references, linked proposition stamps and code from the detected Lean imports, with comments removed and whitespace normalised.
+- Forecast estimates cover the statement and deadline. The guard also freezes posted decision rules and outcomes.
 
-If that content changes, the check or assessment stops counting and the tool says so. Nothing can be approved and then altered. Whoever revises an item is added to its authors, so they cannot approve their own revision. CI refuses a change to checked content that comes without a `revisions` entry.
+When the stamp changes the old check or assessment no longer counts. Add a revision to each affected item including arguments whose linked propositions changed. Reviewers still need to inspect unstamped fields, including source metadata outside the citation and URL. See [the audit](audit-20261217.md).
 
 ### Failed checks
 
@@ -81,18 +82,9 @@ A `fail` blocks an item at L1, whoever recorded it. The block ends when the cont
 
 ## What a proof checker does for an argument about God
 
-`formal/UQ/Ontological.lean` contains the modal ontological argument: if it is possible that a maximally great being exists and such a being would exist necessarily, then it exists. Lean accepts the proof. That settles the argument's validity for good and it settles nothing about God, because the same file contains the mirror argument: if it is possible that no such being exists, then none does. Lean accepts that too.
+Under the shared boxed conditional in `formal/UQ/Ontological.lean`, symmetry suffices for the forward implication and reflexivity suffices for the reverse argument from possible absence. The two possibilities clash when both frame conditions hold under that same interpretation. The project has no automatic way to establish those conditions for metaphysical possibility.
 
-The formalisation still produced knowledge that reading the argument does not:
-
-- The forward argument needs the accessibility relation between possible worlds to be **symmetric** (axiom B). The file gives a two-world countermodel showing it fails without that, even in the modal system S4.
-- The mirror argument needs **reflexivity** (axiom T) and does not need symmetry. The two conditions are independent: neither implies the other. Nearly every account of necessity accepts T while B is disputed, so the mirror argument rests on the less contested of the two.
-- Given both conditions and the premise about necessity, the two possibility premises are **jointly inconsistent**. This is a theorem (`UQ.possibility_premises_clash`).
-- None of the three proofs uses any axiom, classical or otherwise. `uq.py validate --lean` asks Lean for the axioms behind every theorem the ledger cites and accepts only the three standard ones.
-
-So the entire dispute is located: it is the choice between two possibility premises and no amount of work on the rest of the argument can help either side. That is what "validation" means for a deductive argument here. The same was done for the kalam argument, whose formal conclusion turns out to be only "the universe has a cause" and for the logical problem of evil, which stands or falls with a single bridge premise.
-
-Others have done this at greater depth. Gödel's ontological proof was verified by automated theorem provers, which also confirmed that its axioms make every truth a necessary truth (`r-godel-proof-automated`).
+The [audit](audit-20261217.md) gives a Lean counterexample to an additional claim in the prose and reports two other disputed mappings. A static scan can find some forbidden constructs and declaration names. Only `validate --lean` actually builds the code and asks Lean which axioms the theorems use. CI must run both the validator and the Lean job. A faithfulness pass still needs a comparison of meanings.
 
 ### From proofs to bounds on belief
 
@@ -116,7 +108,9 @@ A bound starts to bind when its argument reaches L3, that is, when someone in an
 | A session belongs to one contributor | `uq.py validate` |
 | A calculation reproduces its stated value, twice, identically | `uq.py validate` |
 | A cited theorem exists, builds and uses no extra axiom | `uq.py validate --lean`, run in CI |
-| Your own session's credences are coherent | `uq.py validate --session`, `uq.py guard` |
+| Available intra-session entries obey enforced bounds | `uq.py validate --session`, `uq.py guard` |
+| Cross-session and pooled coherence | diagnostic warnings in `uq.py validate` |
+| One new session at most, preserved claims, arguments, posted forecast rules and outcomes | `uq.py guard` |
 | Logs and assessments of merged sessions are never rewritten | `uq.py guard`, run in CI from the default branch's copy of the tool |
 | Checks and revisions are only ever appended and `created` never changes | `uq.py guard` |
 | New items, checks and assessments belong to a session the change itself adds | `uq.py guard` |

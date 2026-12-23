@@ -6,13 +6,18 @@ statement: At least once, a person in cardiac arrest or in an out-of-body state 
 evidence:
 - item: r-aware1-awareness
   direction: context
-  note: The planned test did not take place, so this is neither for nor against.
+  note: The abstract does not report whether the people who recalled events had an opportunity to see a target. Exposure remains unverified.
 cruxes:
 - A hidden-target hit in a prospective blinded study.
 created:
   session: 20261217-seed
   by: founder
   date: '2026-12-17'
+revisions:
+- session: 20261223-c4e105
+  by: founder
+  date: '2026-12-17'
+  note: Restricted the evidence note to the abstract actually checked.
 checks: []
 ---
 

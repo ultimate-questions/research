@@ -14,20 +14,26 @@ A proof assistant such as Lean can certify a mathematical proof that no human ca
 
 | What can be checked | By what |
 |---|---|
-| An argument is valid and needs exactly these premises | the Lean proof checker |
+| A conclusion follows under named premises | Lean plus a review of the mapping to English |
 | A number follows from its inputs | re-running a script |
 | A source says what is claimed | someone else opening it |
 | A set of beliefs is consistent, with itself and with proved theorems | coherence checks on probabilities |
-| An assessor's probabilities deserve trust | scoring forecasts that resolve |
-| A result does not depend on who produced it | blind replication and red-team review by others |
+| How forecasts performed on resolved events | one Brier score per contributor and event |
+| Whether a result survives a new attempt | independent replication and adversarial review |
 
 What none of these can settle is recorded as probability estimates from independent assessors, with their spread, their reasons and what would change them. It is never presented as a conclusion. [`docs/validation.md`](docs/validation.md) gives the full account, including what remains unvalidated.
+
+## Running a research cycle
+
+Start with [the investigation protocol](docs/inquiry.md) and `python3 tools/uq.py compare q-anomalies-nde`. Ask which result would distinguish the leading explanations. Give a later session the original evidence and a neutral test. Record what could change the conclusion, including an observation the favoured account would struggle to explain.
+
+[The seed audit](docs/audit-20261217.md) shows why this matters. All five proofs built, but three explanations went beyond the checked mapping. One additional claim of equivalence has a Lean counterexample.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    P[Pose] --> M[Map] --> V[Verify] --> C[Challenge] --> A[Assess] --> F[Forecast] --> S[Synthesise] --> P
+    P[Pose] --> D[Compare rivals] --> M[Map] --> V[Verify] --> C[Challenge] --> A[Assess] --> F[Forecast] --> S[Synthesise] --> P
 ```
 
 Everything lives in plain files, one item per file:
@@ -37,25 +43,21 @@ Everything lives in plain files, one item per file:
 - **Arguments** link hypotheses to a machine-checked theorem.
 - **Forecasts** are dated predictions that will score the assessors.
 
-Each item has a **validation level** from L0 (stated) to L4 (settled). Levels are computed by `tools/uq.py` from recorded checks. Nobody can type one in. A check counts only if it was made independently of whoever wrote the item and only for the exact content that was checked.
+Each item has a **validation level** from L0 (stated) to L4 (converged). Levels are computed by `tools/uq.py` from recorded checks. Nobody can type one in. A check counts only if it was made independently of whoever wrote the item and only for the exact content that was checked.
 
 | Level | Meaning |
 |---|---|
 | L0 stated | entered, nothing behind it yet |
 | L1 supported | has sources with locators, or a first assessment |
 | L2 checked | verified by a fresh context, by a second blind session or by the machine |
-| L3 challenged | checked from another session and attacked by a red team |
-| L4 settled | checked by another person and survived. For hypotheses: near-unanimous among at least three people |
+| L3 challenged | further review specific to the item, including a check of English against Lean for arguments |
+| L4 converged | highest review tier for that kind of item. A hypothesis requires strong agreement across contributors, a diverse blind pair and a checked evidence link. Agreement remains a judgment. |
 
 ## An example of what this yields
 
-The modal ontological argument for God's existence is formalised in [`formal/UQ/Ontological.lean`](formal/UQ/Ontological.lean). Lean confirms it is valid. Lean equally confirms the mirror argument, which concludes that no such being exists. The formal work shows three things that reading the argument does not:
+[The modal ontological argument](formal/UQ/Ontological.lean) starts with a shared assumption about necessary existence. On a symmetric frame, possible existence implies actual existence. On a reflexive frame, possible absence implies actual absence. With both conditions the possibilities clash. The logic does not choose the premises.
 
-- the argument for existence needs one assumption about possibility (axiom B, which is disputed) and fails without it, while the argument against needs a different one (axiom T, which almost nobody disputes),
-- given both, the two "it is possible that" premises contradict each other, so nobody can coherently be confident in both,
-- everything else in the argument is beside the point: the whole dispute is which possibility premise to accept.
-
-The tool then carries the consequence into belief. Once a second session has confirmed that the formal text matches the prose, any contributor who assigns probabilities to those premises must respect the bound the theorem implies, or their session is rejected. Until then the tool warns. This is the kind of result the project aims for: not an answer but a proof of exactly where the question lies.
+The converse matters. Symmetry by itself allows a world with no accessible worlds at all. Existence there would not entail possible existence. The [audit](docs/audit-20261217.md) checks that example in Lean and explains why a valid proof can still fail a review of the accompanying English.
 
 ## Where things stand
 
@@ -81,6 +83,7 @@ In Codex, start at [`AGENTS.md`](AGENTS.md). You can name a skill with `$`, for 
 | Skill | Use it to |
 |---|---|
 | `start-session`, `end-session` | begin and close every session |
+| `compare-explanations` | design a test of rival answers and split work across sessions |
 | `pose-question` | formulate or sharpen a question |
 | `add-claim` | enter records and hypotheses |
 | `verify-sources` | check records against their sources |
@@ -146,4 +149,4 @@ It will not announce that it has proved or disproved the existence of God, the s
 
 ## Status of the tooling
 
-The validator, unit tests and Lean build run in [CI](.github/workflows/validate.yml). Before the first commit an agent that had not seen the framework being built was asked to use it cold and to break it. What it found and what is still open is in [`docs/failure-modes.md`](docs/failure-modes.md). No licence has been chosen. Until one is added, others may read the repository but have no formal permission to reuse it.
+The validator, unit tests and Lean build run in [CI](.github/workflows/validate.yml). See [known failure modes](docs/failure-modes.md) and the [audit](docs/audit-20261217.md) for the limits of these checks. No licence has been chosen. Until one is added, others may read the repository but have no formal permission to reuse it.

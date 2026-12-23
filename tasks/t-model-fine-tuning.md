@@ -28,3 +28,7 @@ Fine-tuning arguments are not deductive, so Lean is the wrong tool. They are cla
 - Script: `calc/fine_tuning_model.py`. Computed claims: [c-ft-model-sensitivity](../claims/cosmos/c-ft-model-sensitivity.md) and [c-ft-brute-measure-span](../claims/cosmos/c-ft-brute-measure-span.md).
 - Likelihoods as hypotheses: [h-permit-given-multiverse](../claims/cosmos/h-permit-given-multiverse.md), [h-permit-given-design](../claims/cosmos/h-permit-given-design.md), [h-permit-given-necessity](../claims/cosmos/h-permit-given-necessity.md), [h-permit-given-brute](../claims/cosmos/h-permit-given-brute.md).
 - Sensitivity table: in the body of the first computed claim, over a labelled grid of 80 combinations. No assessor has given a likelihood yet, so the third point is met for the grid and not for assessed values. The rerun with assessed values is [t-assess-permit-likelihoods](t-assess-permit-likelihoods.md).
+
+## Scope after the methodology audit
+
+The completed grid treats its four choices as disjoint cases for the purpose of that calculation. The corresponding explanations in q-cosmos-laws can overlap. For example, a designer might choose a multiverse. The broader comparison with mixed cases belongs in the [follow-up](t-assess-permit-likelihoods.md).

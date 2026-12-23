@@ -4,7 +4,7 @@ title: Check coherence across all of a contributor's sessions
 type: infra
 targets: []
 skill: null
-status: open
+status: done
 priority: 2
 created:
   session: 20261217-seed
@@ -12,7 +12,7 @@ created:
   date: '2026-12-17'
 ---
 
-Coherence is checked inside each session. A contributor can assess one member of a partition in each of several sessions and never be checked.
+Completed in 20261217-30d7f4. The latest active day per contributor and claim is checked across sessions. Ties use a median. These composites can mix different investigators or models and generate warnings only. See docs/credences.md.
 
 ## Definition of done
 

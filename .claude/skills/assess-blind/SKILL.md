@@ -14,6 +14,12 @@ A blind assessment is worth something only because it is independent. Once you h
 
 Better still, hand each hypothesis to the `blind-assessor` subagent, which starts with a clean context. Record its answer yourself and say in `--method` that a subagent made it.
 
+## Identify the assessor
+
+Use one handle for a person across all agents. On the first estimate supply `--family` with the base model family (for example `gpt` or `claude`), `human` for unaided judgment, or `unknown` when uncertain or mixed. Record the actual model version, assistance, source access and prior exposure in `--method`. A prompt, model version or new context does not create a new family. A new session cannot make a previously exposed human blind.
+
+Read `docs/inquiry.md`. Group dependent reports before weighing them. Do not infer truth from a validation level. When a comparison depends on an undefended likelihood, state the dependency and consider abstaining.
+
 ## For each hypothesis
 
 1. `python3 tools/uq.py brief <h-id>`. The briefing gives the statement, the question, the linked evidence with its validation level, related arguments, forecasts and constraints. It hides every credence. If it lists hypotheses to assess in the same session, assess them all: coherence is checked within a session and a partition assessed in pieces is never checked.
@@ -29,7 +35,7 @@ Better still, hand each hypothesis to the `blind-assessor` subagent, which start
 ```
 python3 tools/uq.py assess <h-id> --session <session-id> --p 0.12 --lo 0.04 --hi 0.30 \
     --rationale "Two or three sentences naming the evidence that moved you and the best case against." \
-    --method "Blind. One hypothesis per fresh subagent, briefed with uq.py brief."
+    --family <base-family> --method "<actual assessor, version, evidence access and exposure>"
 ```
 
 - `--method` is needed with the first estimate of a session. It says whether the estimates are blind and who or what made them: a person unaided, an agent, a subagent with a fresh context. Readers weigh the estimates by it.
@@ -39,7 +45,7 @@ python3 tools/uq.py assess <h-id> --session <session-id> --p 0.12 --lo 0.04 --hi
 
 ## Coherence
 
-`assess` tells you at once when your numbers contradict each other and `python3 tools/uq.py validate --session <session-id>` must pass before you finish. Partitions must sum to one, a hypothesis cannot get more credence than one it implies and the conclusion of a reviewed, machine-checked argument cannot get less than its premises jointly force. A violation means you hold beliefs that cannot all be right. Decide which number you trust least and change that one with `--replace`. Do not nudge numbers until the message goes away.
+`assess` tells you at once when your numbers contradict each other and `python3 tools/uq.py validate --session <session-id>` must pass before you finish. Check first that a proposed partition really excludes overlap and covers every case. Valid partitions must sum to one, a hypothesis cannot get more credence than one it implies and the conclusion of a reviewed, machine-checked argument cannot get less than its premises jointly force. A violation means you hold beliefs that cannot all be right. Decide which number you trust least and change that one with `--replace`. Do not nudge numbers until the message goes away.
 
 ## After
 

@@ -10,16 +10,17 @@ Reading pooled credences ends your blindness for the session. Give any blind est
 
 ## Steps
 
-1. `python3 tools/uq.py status` and read every claim, argument and forecast under the question.
+1. Run `python3 tools/uq.py compare <q-id>` and group reused observations and assumptions. Then run `python3 tools/uq.py status` and read every claim, argument and forecast under the question.
 2. Write `syntheses/<q-id>.md`:
    - **The question** and what would count as an answer.
-   - **What is established** (L3 and L4), each sentence followed by the item id.
+   - **What survived review**. Give item IDs and computed levels. Separate observations, conditional entailments, analyst judgments and value assumptions. State every unresolved failure affecting the conclusion.
+   - **Which rivals remain**. Explain what each predicts. Report what changes after removing a shared source or varying a contested assumption. Give the strongest surviving alternative and the observation or premise that separates it.
    - **What is supported but unchecked** (L1 and L2), marked as such.
    - **Where assessors disagree**: the hypotheses with the widest spread and which crux or premise the disagreement comes down to.
    - **What the formal work shows**: which arguments are valid, which premises carry them, which bounds on credence follow.
    - **What would change the picture**: open forecasts and untried tests.
    - **What cannot be decided at present** and why.
-3. Quote pooled credences with their spread and the number of independent contributors behind them. "4 percent (one assessor, not blind)" and "4 percent (seven assessors, five blind, range 1 to 12)" are different facts. Several sessions by one contributor are one voice.
+3. Quote pooled credences with their spread, distinct handles, blind sessions and declared model families. Flag unknown provenance and shared inputs. Do not infer independence from counts. "4 percent (one assessor, not blind)" and "4 percent (seven assessors, five blind, range 1 to 12)" are different facts. Several sessions by one contributor are one voice.
 4. Never round a judgment up to a finding. A pooled credence is a summary of opinions. Say "assessors put this at" and never "the probability is".
 5. Have another session red-team the synthesis before the question's `status` is set to `synthesized`.
 

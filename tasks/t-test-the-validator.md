@@ -22,3 +22,5 @@ docs/validation.md claims the checks catch certain kinds of error. That claim sh
 - Open tasks for every miss.
 
 A first round was run in the seed session by an agent that had not seen the framework being written. It found about twenty ways past the tool. Most are closed and have unit tests. The ones still open are listed in docs/failure-modes.md and have tasks. This task stays open for a second round by someone else.
+
+Session 20261217-30d7f4 tested fourteen cases under the owner's handle. See [results and remaining gaps](../docs/audit-20261217.md). An independent contributor should use new cases and a concealed key. The two citation misses feed into t-blind-source-trial.

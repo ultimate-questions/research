@@ -41,7 +41,7 @@ A session is one continuous piece of work by one contributor. Everything you add
 
 6. **Claim the task**, if you took one: set `status: claimed`, `claimed_by: <handle>`, `claimed_on: <today>` in its file. If there is a remote, commit and push that one change right away so parallel sessions see it.
 
-7. **Tell the human the plan** in two or three sentences, in their language, then start. Use the skill that matches the work: `pose-question`, `add-claim`, `verify-sources`, `red-team`, `assess-blind`, `formalize-argument`, `check-faithfulness`, `add-calc`, `forecast`, `synthesize`.
+7. **Tell the human the plan** in two or three sentences, in their language, then start. For a new investigation begin with `compare-explanations`. Then use the matching skill among `pose-question`, `add-claim`, `verify-sources`, `red-team`, `assess-blind`, `formalize-argument`, `check-faithfulness`, `add-calc`, `forecast`, `synthesize`.
 
 ## Rules that hold all session
 
