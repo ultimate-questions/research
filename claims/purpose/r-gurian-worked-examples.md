@@ -8,14 +8,14 @@ evidence:
   locator: Section 2.1 and Figure 2, p. 4; Section 2.2, p. 7; Table 4, p. 12; Section 3 and Table 5, pp. 14-16; arXiv version 1
   quote: this halo is in fact gas dominated due to the specific dark matter density profile we have adopted
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s26e61f343
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

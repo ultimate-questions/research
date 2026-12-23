@@ -8,7 +8,7 @@ evidence:
   locator: Section 3.1.2, p. 12; category IV (eclipsing X-ray pulsars), p. 7, with Table 6, p. 8; caption of Figure 5, p. 9, for the two slow pulsars; arXiv version 2
   quote: the dispersion becomes less constrained and is even statistically consistent with that of double neutron stars
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

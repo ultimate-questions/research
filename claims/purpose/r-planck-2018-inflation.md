@@ -8,14 +8,14 @@ evidence:
   locator: Abstract, arXiv version 2
   quote: find no evidence for dynamics beyond slow roll
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s687727d60
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

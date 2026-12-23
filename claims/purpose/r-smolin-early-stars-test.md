@@ -8,14 +8,14 @@ evidence:
   locator: Section 6.5, pp. 35-36, arXiv version 3
   quote: If the conclusion is that the number of black holes formed is greater in world without nuclear bound states than in our own then S would be refuted.
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s7d0813ecc
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

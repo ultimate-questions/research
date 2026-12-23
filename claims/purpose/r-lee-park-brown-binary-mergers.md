@@ -8,7 +8,7 @@ evidence:
   locator: Abstract; Section 1, p. 1; pp. 3-4 with the caption of Figure 2; Tables 1 and 2; arXiv version 3
   quote: the two giant progenitors be within 4% of each other in ZAMS mass
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

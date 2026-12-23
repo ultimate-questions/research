@@ -8,14 +8,14 @@ evidence:
   locator: Section II, p. 2; Section V, p. 9; Appendix A, pp. 11-12; arXiv version 2
   quote: at no epoch is organic chemistry needed for star formation
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: sf35e764fd
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

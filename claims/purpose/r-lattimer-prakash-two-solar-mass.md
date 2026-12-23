@@ -8,14 +8,14 @@ evidence:
   locator: Abstract; Section 1, p. 1; Section 4, pp. 20-21; Section 6, p. 23; arXiv version 1
   quote: it is at present not possible to rule out any form
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: sa56c1fe15
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

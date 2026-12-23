@@ -8,14 +8,14 @@ evidence:
   locator: Abstract; Section 1, first sentence, for the gas being metal-free; Section 3, equations 3.1 and 3.2, p. 14, for the definitions; arXiv version 1
   quote: varies by more than two orders of magnitude
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: fail
     of: s1edcb498d
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

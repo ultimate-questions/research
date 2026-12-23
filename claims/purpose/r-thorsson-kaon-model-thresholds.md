@@ -8,7 +8,7 @@ evidence:
   locator: Section 2.1 (the Lagrangian, the kaon mass term, the baryon mass relations and the proton mass relation); Section 2.2 (equilibrium conditions); Section 2.3 and Table 1; TeX source of arXiv version 1
   quote: The second term is the meson mass term
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

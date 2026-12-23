@@ -8,14 +8,14 @@ evidence:
   locator: Section I, p. 1; Section IV, pp. 2-3; arXiv version 2
   quote: lowering it would get in the way of carbon (and, therefore, oxygen) production
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s27ec4837c
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

@@ -8,7 +8,7 @@ evidence:
   locator: Table 1, p. 3, with its unit defined in Section 2, p. 4; Section 2.3.1, pp. 8-10 (equation 28 on p. 9, Table 2 and the quote on p. 10); arXiv version 2
   quote: 1.6 times the mass in observed stars was used (and reused) in star formation
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

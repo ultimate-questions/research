@@ -6,7 +6,7 @@ targets: [q-purpose-optimal-blackholes-nonuclei, h-nuclei-raise-black-hole-count
 skill: add-claim
 status: open
 priority: 1
-created: {session: 20261223-ccb977, by: founder, date: 2026-12-23}
+created: {session: 20261223-116603, by: founder, date: 2026-12-23}
 ---
 
 ## Test

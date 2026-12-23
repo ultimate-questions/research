@@ -8,14 +8,14 @@ evidence:
   locator: Abstract, arXiv version 3
   quote: as strong internal metal enrichment occurs after the first
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s75ed0c93c
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

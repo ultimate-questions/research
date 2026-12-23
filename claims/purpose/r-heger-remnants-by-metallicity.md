@@ -7,14 +7,14 @@ evidence:
 - source: heger2003
   locator: Section 5, p. 7; Table 1, p. 15; arXiv version 1
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s1f8961da1
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

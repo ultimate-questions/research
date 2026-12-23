@@ -8,14 +8,14 @@ evidence:
   locator: Section 2 (sigma term and critical density); Section 3; Tables 6 and 7; TeX source of arXiv version 1
   quote: It is somewhat surprising that the maximum mass is only
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s09a2c0011
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

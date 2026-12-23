@@ -45,7 +45,7 @@ cruxes:
 - Whether gas without heavy elements in large halos fragments into objects of stellar mass or collapses into few objects above a thousand solar masses.
 - Whether radiation from the first black holes halts further collapse in a world with no other feedback.
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

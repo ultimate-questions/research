@@ -8,14 +8,14 @@ evidence:
   locator: Section 6.1, p. 31; Section 6.3, pp. 33-34; Section 7, p. 38; arXiv version 3
   quote: the upper mass limit of neutron stars is less than 1.6 solar masses
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s6ce476780
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

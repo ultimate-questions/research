@@ -8,14 +8,14 @@ evidence:
   locator: Abstract; Section 4, pp. 4-5; arXiv version 1
   quote: so the cautious theorist should adopt these bounds for EoS constraints
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s1179cabb5
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

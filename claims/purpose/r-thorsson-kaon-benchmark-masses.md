@@ -8,7 +8,7 @@ evidence:
   locator: Section 3.1 (the equation of state, the low-density choices and the Maxwell construction); Section 3.2; Table 2 (force parameters); Tables 6, 7 and 8; TeX source of arXiv version 1
   quote: These choices have almost no bearing on our results.
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

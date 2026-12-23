@@ -8,14 +8,14 @@ evidence:
   locator: Section 6.4, pp. 34-35, arXiv version 3
   quote: This effect overwhelms the possibility of making primordial black holes.
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s80da1dc0c
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

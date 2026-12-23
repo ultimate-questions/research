@@ -8,14 +8,14 @@ evidence:
   locator: Abstract, arXiv version 3
   quote: Here we challenge the neutron star interpretation by reasoning that the lower-mass component could instead be a white dwarf
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: sd9e404924
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

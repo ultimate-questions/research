@@ -15,7 +15,7 @@ depends_on:
 - r-martinez-asymmetric-binary
 - r-tauris-janka-white-dwarf-challenge
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks: []

@@ -8,14 +8,14 @@ evidence:
   locator: Abstract, arXiv version 1
   quote: possibly to densities higher than those encountered in stable neutron stars
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: sca8a59f13
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

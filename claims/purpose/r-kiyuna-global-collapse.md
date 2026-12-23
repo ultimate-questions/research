@@ -8,14 +8,14 @@ evidence:
   locator: Abstract, arXiv version 1
   quote: internal stellar feedback can trigger, rather than prevent, SMS formation
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s2a59b505e
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

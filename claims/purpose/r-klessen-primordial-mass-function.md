@@ -8,14 +8,14 @@ evidence:
   locator: Abstract; Sections 3.2.3 and 3.2.4, p. 19; Section 4.4, pp. 44-46; arXiv version 2
   quote: the IMF of primordial stars is often called top-heavy in comparison
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s2ca8e617b
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true

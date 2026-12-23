@@ -8,14 +8,14 @@ evidence:
   locator: Section 3, p. 32, arXiv version 2
   quote: 6 ± 1% of the baryons are in stars and stellar remnants
 created:
-  session: 20261223-ccb977
+  session: 20261223-116603
   by: founder
   date: '2026-12-23'
 checks:
   - type: source-verified
     result: pass
     of: s5744b1909
-    session: 20261223-ccb977
+    session: 20261223-116603
     by: founder
     date: '2026-12-23'
     fresh_context: true
