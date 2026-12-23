@@ -38,3 +38,6 @@ plantinga1974:
 wen2025:
   cite: 'Wen J, et al. (2025). Unsupervised elicitation of language models. arXiv:2506.10139.'
   url: https://arxiv.org/abs/2506.10139
+armstrong2018:
+  cite: 'Armstrong S, Mindermann S (2018). Occam''s razor is insufficient to infer the preferences of irrational agents. NeurIPS 2018. arXiv:1712.05812.'
+  url: https://arxiv.org/abs/1712.05812

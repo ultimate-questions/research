@@ -18,3 +18,22 @@ garciasaenz2024:
   cite: Garcia-Saenz S, Hua J, Zhao Y (2024). Geodesic completeness, cosmological bounces, and inflation. Phys Rev D 110, L061304.
   url: https://arxiv.org/abs/2405.04062
   doi: 10.1103/PhysRevD.110.L061304
+smolin2006:
+  cite: 'Smolin L (2006). The status of cosmological natural selection. arXiv:hep-th/0612185.'
+  url: https://arxiv.org/abs/hep-th/0612185
+smolin2012:
+  cite: 'Smolin L (2012). A perspective on the landscape problem. arXiv:1202.3373.'
+  url: https://arxiv.org/abs/1202.3373
+  doi: 10.1007/s10701-012-9652-x
+  note: Opened as arXiv version 1. The journal version at the DOI was not opened.
+vilenkin2006:
+  cite: 'Vilenkin A (2006). On cosmic natural selection. arXiv:hep-th/0610051.'
+  url: https://arxiv.org/abs/hep-th/0610051
+susskind2004:
+  cite: 'Susskind L (2004). Cosmic natural selection. arXiv:hep-th/0407266.'
+  url: https://arxiv.org/abs/hep-th/0407266
+bousso2007:
+  cite: 'Bousso R, Harnik R, Kribs GD, Perez G (2007). Predicting the cosmological constant from the causal entropic principle. Phys Rev D 76, 043513.'
+  url: https://arxiv.org/abs/hep-th/0702115
+  doi: 10.1103/PhysRevD.76.043513
+  note: Opened as arXiv version 3. The journal version at the DOI was not opened.
