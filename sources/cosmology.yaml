@@ -139,7 +139,7 @@ ozel2012:
   cite: 'Özel F, Psaltis D, Narayan R, Sierra Villarreal A (2012). On the mass distribution and birth masses of neutron stars. Astrophys J 757:55.'
   url: https://arxiv.org/abs/1201.1006
   doi: 10.1088/0004-637X/757/1/55
-  note: Opened as the listing and the PDF of arXiv version 2, which says it matches the published version. The fourth author is given as printed on that copy, Antonia Sierra Villarreal. The listing's own metadata splits the name the other way, as Villarreal with initials A S, so the split in the cite is not settled by the arXiv copy. The journal reference is taken from the listing. The journal page was not opened.
+  note: Opened as the listing and the PDF of arXiv version 2, which says it matches the published version. The fourth author is given as printed on that copy, Antonia Sierra Villarreal. The listing's own metadata splits the name the other way, as Villarreal with initials A S, so the split in the cite is not settled by the arXiv copy. A 2016 review by the first author lists this paper with the fourth author as Santos Villarreal A, so the journal may print the name differently. The journal reference is taken from the listing. The journal page was not opened.
 pandharipande1995:
   cite: 'Pandharipande VR, Pethick CJ, Thorsson V (1995). Kaon energies in dense matter. arXiv:nucl-th/9507023.'
   url: https://arxiv.org/abs/nucl-th/9507023
@@ -165,3 +165,8 @@ martel1998:
   url: https://arxiv.org/abs/astro-ph/9701099
   doi: 10.1086/305016
   note: Only the abstract was read. The text layer of the arXiv PDF lacks its Greek letters.
+glendenning1999:
+  cite: 'Glendenning NK, Schaffner-Bielich J (1999). First order kaon condensate. Phys Rev C 60:025803.'
+  url: https://arxiv.org/abs/astro-ph/9810290
+  doi: 10.1103/PhysRevC.60.025803
+  note: Opened as the listing and the PDF of arXiv version 1, dated 19 October 1998, 27 pages. The journal reference and the DOI are taken from the listing. The journal page is on a host this session could not reach and was not opened. Page numbers in records are pages of the arXiv PDF.

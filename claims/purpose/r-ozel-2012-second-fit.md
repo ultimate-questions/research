@@ -2,7 +2,7 @@
 id: r-ozel-2012-second-fit
 kind: record
 question: q-purpose-optimal-blackholes
-statement: Özel and colleagues (2012) give a second fit for the accreting and slow pulsars, the class their abstract describes as near their birth masses. Using their own analytic mass estimates in place of the numerical results of Rawls and colleagues, they find most likely values of 1.24 solar masses for the central mass and 0.20 for the dispersion. They write that the central mass remains unchanged but the dispersion becomes less constrained and is even statistically consistent with that of double neutron stars. The class is six eclipsing X-ray pulsars and two slow pulsars.
+statement: Özel and colleagues (2012) give a second fit for the accreting and slow pulsars, the class their abstract describes as believed to be near their birth masses. Using their own analytic mass estimates in place of the numerical results of Rawls and colleagues, they find most likely values of 1.24 solar masses for the central mass and 0.20 for the dispersion. They write that the central mass remains unchanged but the dispersion becomes less constrained and is even statistically consistent with that of double neutron stars. The class is six eclipsing X-ray pulsars and two slow pulsars.
 evidence:
 - source: ozel2012
   locator: Abstract; Section 3.1, p. 10, for the make-up of the sample; Section 3.1.2, p. 12; category IV (eclipsing X-ray pulsars), p. 7, with Table 6, p. 8; caption of Figure 5, p. 9, for the two slow pulsars; arXiv version 2
@@ -11,7 +11,15 @@ created:
   session: 20261223-116603
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: fail
+    of: s45dfefd18
+    session: 20261223-116603
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the arXiv listing of 1201.1006 and the PDF of version 2. One clause fails: the statement says the abstract describes the class as near their birth masses, where the abstract says ''which are all believed to be near their birth masses'' and Section 3.1.2 says ''likely to be''. The hedge was dropped. Everything else matches: 1.24 and 0.20 and the quote on p. 12, the sample on p. 10, the six eclipsing pulsars on p. 7 with Table 6 on p. 8, and the two slow pulsars in the caption of Figure 5 on p. 9. Every page number in the locator is right.'
 ---
 
 Found by a fresh-context checker of r-ozel-2012-birth-masses, which rests on the abstract alone, and then opened here in the full text.
