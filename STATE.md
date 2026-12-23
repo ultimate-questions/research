@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 61 | 1 | 25 | 24 | 11 | 0 |
-| Computed | 21 | 1 | 0 | 11 | 9 | 0 |
-| Hypotheses | 65 | 19 | 46 | 0 | 0 | 0 |
-| Arguments | 8 | 0 | 0 | 7 | 1 | 0 |
+| Records | 68 | 1 | 32 | 24 | 11 | 0 |
+| Computed | 24 | 1 | 0 | 14 | 9 | 0 |
+| Hypotheses | 67 | 21 | 46 | 0 | 0 | 0 |
+| Arguments | 10 | 0 | 0 | 9 | 1 | 0 |
 
-- Questions: 43
-- Sources: 389
+- Questions: 44
+- Sources: 392
 - Forecasts: 7 open, 0 resolved
-- Tasks: 32 open, 0 claimed
-- Sessions logged: 12, contributors: 2
+- Tasks: 33 open, 0 claimed
+- Sessions logged: 13, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -54,7 +54,8 @@ flowchart LR
     q_cosmos_life["q-cosmos-life<br/>mapped, 6 items"]
     q_cosmos_origin["q-cosmos-origin<br/>mapped, 21 items"]
     q_cosmos_quantum["q-cosmos-quantum<br/>posed, 1 item"]
-    q_death["q-death<br/>mapped, 3 items"]
+    q_death["q-death<br/>mapped, 17 items"]
+    q_death_identity["q-death-identity<br/>mapped, 14 items"]
     q_ground["q-ground<br/>posed, 10 items"]
     q_ground_occupancy["q-ground-occupancy<br/>mapped, 9 items"]
     q_ground_options["q-ground-options<br/>posed, 9 items"]
@@ -98,6 +99,7 @@ flowchart LR
     q_cosmos --> q_cosmos_origin
     q_cosmos --> q_cosmos_quantum
     root --> q_death
+    q_death --> q_death_identity
     root --> q_ground
     q_ground_options --> q_ground_occupancy
     q_ground --> q_ground_options
@@ -144,7 +146,8 @@ flowchart LR
   - **q-cosmos-life** How common is life and was its appearance to be expected? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 20 claims, 1 argument)
   - **q-cosmos-quantum** What does quantum mechanics say about what is real? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
-- **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments)
+- **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments; 14 more under its sub-questions)
+  - **q-death-identity** Under what conditions could answers alone establish that a respondent after death is the same person? (mixed; decidable: in-principle; mapped; 12 claims, 2 arguments)
 - **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments; 9 more under its sub-questions)
   - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; 9 more under its sub-questions)
     - **q-ground-occupancy** Which pattern of existence holds across the ways reality could have been? (conceptual; decidable: no-known-method; mapped; 7 claims, 2 arguments)
@@ -206,6 +209,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [h-sustained-past-expansion](claims/cosmos/h-sustained-past-expansion.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-universe-began-to-exist](claims/cosmos/h-universe-began-to-exist.md) | L1 | 40% | ████░░░░░░ |  | 1 | 1 | 0 |
 | [h-universe-larger-than-observable](claims/cosmos/h-universe-larger-than-observable.md) | L1 | 97% | ██████████ |  | 1 | 1 | 0 |
+| [h-death-answer-id](claims/death/h-death-answer-id.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-death-answer-overlap](claims/death/h-death-answer-overlap.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-experience-continues-after-death](claims/death/h-experience-continues-after-death.md) | L1 | 6.5% | █░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-personal-survival](claims/death/h-natural-personal-survival.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-survival-any-form](claims/death/h-natural-survival-any-form.md) | L1 | 4% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
@@ -235,6 +240,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | Argument | Conclusion | Machine-checked | Level |
 |---|---|---|---|
 | [arg-affine-bound](arguments/arg-affine-bound.md) | h-finite-null-past | yes | L3 |
+| [arg-death-answer-overlap](arguments/arg-death-answer-overlap.md) | not h-death-answer-id | yes | L2 |
+| [arg-death-answer-separation](arguments/arg-death-answer-separation.md) | h-death-answer-id | yes | L2 |
 | [arg-ground-fixed-occupant](arguments/arg-ground-fixed-occupant.md) | h-ground-fixed-occupant | yes | L2 |
 | [arg-ground-joint-absence](arguments/arg-ground-joint-absence.md) | h-ground-empty-possible | yes | L2 |
 | [arg-kalam](arguments/arg-kalam.md) | h-universe-has-cause | yes | L2 |
@@ -251,6 +258,9 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [c-bodien-technique-overlap](claims/mind/c-bodien-technique-overlap.md) | computed | L2 |
 | [c-constants-message-capacity](claims/agency/c-constants-message-capacity.md) | computed | L0 |
 | [c-covert-chance-budget](claims/mind/c-covert-chance-budget.md) | computed | L2 |
+| [c-death-match-bound](claims/death/c-death-match-bound.md) | computed | L2 |
+| [c-death-match-count](claims/death/c-death-match-count.md) | computed | L2 |
+| [c-death-match-flag](claims/death/c-death-match-flag.md) | computed | L2 |
 | [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L3 |
 | [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L3 |
 | [c-earth-mass-fraction](claims/cosmos/c-earth-mass-fraction.md) | computed | L2 |
@@ -310,7 +320,14 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
 | [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
 | [r-noirhomme-binomial-null](claims/mind/r-noirhomme-binomial-null.md) | record | L2 |
+| [r-olson-fission](claims/death/r-olson-fission.md) | record | L1 |
 | [r-olszowy-null-rates](claims/mind/r-olszowy-null-rates.md) | record | L2 |
+| [r-park-combined](claims/death/r-park-combined.md) | record | L1 |
+| [r-park-interview](claims/death/r-park-interview.md) | record | L1 |
+| [r-park-interview-spread](claims/death/r-park-interview-spread.md) | record | L1 |
+| [r-park-items](claims/death/r-park-items.md) | record | L1 |
+| [r-park-retest](claims/death/r-park-retest.md) | record | L1 |
+| [r-park-retest-spread](claims/death/r-park-retest-spread.md) | record | L1 |
 | [r-philpapers-god](claims/agency/r-philpapers-god.md) | record | L1 |
 | [r-philpapers-meaning](claims/purpose/r-philpapers-meaning.md) | record | L1 |
 | [r-philpapers-mind](claims/mind/r-philpapers-mind.md) | record | L2 |
@@ -349,6 +366,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-assess-why-these-constants](tasks/t-assess-why-these-constants.md) First assessments of the four answers to "why these constants" | assess | 1 | open |
 | [t-build-calibration-set](tasks/t-build-calibration-set.md) Register at least thirty forecasts that resolve within three years | forecast | 1 | open |
 | [t-covert-response-chance-budget](tasks/t-covert-response-chance-budget.md) Find the measured false-positive rate of each covert command-following method | map | 1 | open |
+| [t-death-match-controls](tasks/t-death-match-controls.md) Does revealing which survey item was answered improve source recognition? | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
@@ -389,13 +407,13 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 19 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 21 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
-- **L1, 25 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
-- **L2, 7 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
+- **L1, 32 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L2, 9 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
 - **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 11 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L2, 14 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 1 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
