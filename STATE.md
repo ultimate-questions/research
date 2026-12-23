@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 55 | 1 | 19 | 24 | 11 | 0 |
-| Computed | 21 | 1 | 0 | 11 | 9 | 0 |
-| Hypotheses | 65 | 19 | 46 | 0 | 0 | 0 |
-| Arguments | 8 | 0 | 0 | 7 | 1 | 0 |
+| Records | 68 | 1 | 32 | 24 | 11 | 0 |
+| Computed | 24 | 1 | 0 | 14 | 9 | 0 |
+| Hypotheses | 67 | 21 | 46 | 0 | 0 | 0 |
+| Arguments | 10 | 0 | 0 | 9 | 1 | 0 |
 
-- Questions: 43
-- Sources: 379
+- Questions: 44
+- Sources: 392
 - Forecasts: 7 open, 0 resolved
-- Tasks: 32 open, 0 claimed
-- Sessions logged: 11, contributors: 2
+- Tasks: 33 open, 0 claimed
+- Sessions logged: 13, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -24,15 +24,15 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 settled. See [doc
 ```mermaid
 flowchart LR
     root(["ultimate questions"])
-    q_access["q-access<br/>posed, 11 items"]
+    q_access["q-access<br/>posed, 17 items"]
     q_access_ascent["q-access-ascent<br/>posed, 0 items"]
     q_access_eckankar["q-access-eckankar<br/>posed, 3 items"]
     q_access_inner_sound["q-access-inner-sound<br/>posed, 0 items"]
     q_access_limits["q-access-limits<br/>posed, 0 items"]
     q_access_methods["q-access-methods<br/>posed, 0 items"]
     q_access_modern_meditation["q-access-modern-meditation<br/>posed, 0 items"]
-    q_access_mysticism["q-access-mysticism<br/>posed, 5 items"]
-    q_access_self_language["q-access-self-language<br/>posed, 0 items"]
+    q_access_mysticism["q-access-mysticism<br/>posed, 11 items"]
+    q_access_self_language["q-access-self-language<br/>mapped, 6 items"]
     q_access_soul_travel["q-access-soul-travel<br/>posed, 1 item"]
     q_access_sufi["q-access-sufi<br/>posed, 0 items"]
     q_access_validation["q-access-validation<br/>mapped, 6 items"]
@@ -54,7 +54,8 @@ flowchart LR
     q_cosmos_life["q-cosmos-life<br/>mapped, 6 items"]
     q_cosmos_origin["q-cosmos-origin<br/>mapped, 21 items"]
     q_cosmos_quantum["q-cosmos-quantum<br/>posed, 1 item"]
-    q_death["q-death<br/>mapped, 3 items"]
+    q_death["q-death<br/>mapped, 17 items"]
+    q_death_identity["q-death-identity<br/>mapped, 14 items"]
     q_ground["q-ground<br/>posed, 10 items"]
     q_ground_occupancy["q-ground-occupancy<br/>mapped, 9 items"]
     q_ground_options["q-ground-options<br/>posed, 9 items"]
@@ -98,6 +99,7 @@ flowchart LR
     q_cosmos --> q_cosmos_origin
     q_cosmos --> q_cosmos_quantum
     root --> q_death
+    q_death --> q_death_identity
     root --> q_ground
     q_ground_options --> q_ground_occupancy
     q_ground --> q_ground_options
@@ -114,13 +116,13 @@ flowchart LR
 
 ## Questions
 
-- **q-access** By which methods can these questions be answered and where are the limits of knowledge? (conceptual; decidable: in-principle; posed; 11 more under its sub-questions)
-  - **q-access-mysticism** Which features of mystical experience recur across traditions after accounting for how reports travel? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments; 4 more under its sub-questions)
+- **q-access** By which methods can these questions be answered and where are the limits of knowledge? (conceptual; decidable: in-principle; posed; 17 more under its sub-questions)
+  - **q-access-mysticism** Which features of mystical experience recur across traditions after accounting for how reports travel? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments; 10 more under its sub-questions)
     - **q-access-ascent** What warrant does each selected author offer for knowledge beyond ordinary perception? (conceptual; decidable: in-principle; posed; nothing recorded yet)
     - **q-access-eckankar** Does a dated source connect Paul Twitchell’s account of divine sound to Kirpal Singh’s teaching? (empirical; decidable: in-principle; posed; 3 claims, 0 arguments)
     - **q-access-inner-sound** Do the three teaching texts use sound to describe the same kind of event? (conceptual; decidable: in-principle; posed; nothing recorded yet)
     - **q-access-modern-meditation** Which current meditation teachings specify an experience a reader could distinguish from ordinary relaxation? (mixed; decidable: in-principle; posed; nothing recorded yet)
-    - **q-access-self-language** Which descriptions of selfhood actually report a loss of the boundary between observer and observed? (conceptual; decidable: in-principle; posed; nothing recorded yet)
+    - **q-access-self-language** Which descriptions of selfhood actually report a loss of the boundary between observer and observed? (conceptual; decidable: in-principle; mapped; 6 claims, 0 arguments)
     - **q-access-soul-travel** Which Eckankar accounts of Soul Travel make a checkable claim about a distant event? (empirical; decidable: in-principle; posed; 1 claim, 0 arguments)
     - **q-access-sufi** When does a Sufi passage warrant attributing a first-person experience to its author? (conceptual; decidable: in-principle; posed; nothing recorded yet)
     - **q-access-visions** Does the language of vision in the selected Christian and Jewish texts describe sensory perception? (conceptual; decidable: in-principle; posed; nothing recorded yet)
@@ -144,7 +146,8 @@ flowchart LR
   - **q-cosmos-life** How common is life and was its appearance to be expected? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 20 claims, 1 argument)
   - **q-cosmos-quantum** What does quantum mechanics say about what is real? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
-- **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments)
+- **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments; 14 more under its sub-questions)
+  - **q-death-identity** Under what conditions could answers alone establish that a respondent after death is the same person? (mixed; decidable: in-principle; mapped; 12 claims, 2 arguments)
 - **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments; 9 more under its sub-questions)
   - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; 9 more under its sub-questions)
     - **q-ground-occupancy** Which pattern of existence holds across the ways reality could have been? (conceptual; decidable: no-known-method; mapped; 7 claims, 2 arguments)
@@ -206,6 +209,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [h-sustained-past-expansion](claims/cosmos/h-sustained-past-expansion.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-universe-began-to-exist](claims/cosmos/h-universe-began-to-exist.md) | L1 | 40% | ████░░░░░░ |  | 1 | 1 | 0 |
 | [h-universe-larger-than-observable](claims/cosmos/h-universe-larger-than-observable.md) | L1 | 97% | ██████████ |  | 1 | 1 | 0 |
+| [h-death-answer-id](claims/death/h-death-answer-id.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-death-answer-overlap](claims/death/h-death-answer-overlap.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-experience-continues-after-death](claims/death/h-experience-continues-after-death.md) | L1 | 6.5% | █░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-personal-survival](claims/death/h-natural-personal-survival.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-natural-survival-any-form](claims/death/h-natural-survival-any-form.md) | L1 | 4% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
@@ -235,6 +240,8 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | Argument | Conclusion | Machine-checked | Level |
 |---|---|---|---|
 | [arg-affine-bound](arguments/arg-affine-bound.md) | h-finite-null-past | yes | L3 |
+| [arg-death-answer-overlap](arguments/arg-death-answer-overlap.md) | not h-death-answer-id | yes | L2 |
+| [arg-death-answer-separation](arguments/arg-death-answer-separation.md) | h-death-answer-id | yes | L2 |
 | [arg-ground-fixed-occupant](arguments/arg-ground-fixed-occupant.md) | h-ground-fixed-occupant | yes | L2 |
 | [arg-ground-joint-absence](arguments/arg-ground-joint-absence.md) | h-ground-empty-possible | yes | L2 |
 | [arg-kalam](arguments/arg-kalam.md) | h-universe-has-cause | yes | L2 |
@@ -251,6 +258,9 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [c-bodien-technique-overlap](claims/mind/c-bodien-technique-overlap.md) | computed | L2 |
 | [c-constants-message-capacity](claims/agency/c-constants-message-capacity.md) | computed | L0 |
 | [c-covert-chance-budget](claims/mind/c-covert-chance-budget.md) | computed | L2 |
+| [c-death-match-bound](claims/death/c-death-match-bound.md) | computed | L2 |
+| [c-death-match-count](claims/death/c-death-match-count.md) | computed | L2 |
+| [c-death-match-flag](claims/death/c-death-match-flag.md) | computed | L2 |
 | [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L3 |
 | [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L3 |
 | [c-earth-mass-fraction](claims/cosmos/c-earth-mass-fraction.md) | computed | L2 |
@@ -290,6 +300,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L1 |
 | [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L3 |
+| [r-dogen-forgetting](claims/access/r-dogen-forgetting.md) | record | L1 |
 | [r-eckankar-compilation](claims/access/r-eckankar-compilation.md) | record | L1 |
 | [r-eckankar-sant-mat](claims/access/r-eckankar-sant-mat.md) | record | L1 |
 | [r-eckankar-soul-travel](claims/access/r-eckankar-soul-travel.md) | record | L1 |
@@ -309,16 +320,28 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
 | [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
 | [r-noirhomme-binomial-null](claims/mind/r-noirhomme-binomial-null.md) | record | L2 |
+| [r-olson-fission](claims/death/r-olson-fission.md) | record | L1 |
 | [r-olszowy-null-rates](claims/mind/r-olszowy-null-rates.md) | record | L2 |
+| [r-park-combined](claims/death/r-park-combined.md) | record | L1 |
+| [r-park-interview](claims/death/r-park-interview.md) | record | L1 |
+| [r-park-interview-spread](claims/death/r-park-interview-spread.md) | record | L1 |
+| [r-park-items](claims/death/r-park-items.md) | record | L1 |
+| [r-park-retest](claims/death/r-park-retest.md) | record | L1 |
+| [r-park-retest-spread](claims/death/r-park-retest-spread.md) | record | L1 |
 | [r-philpapers-god](claims/agency/r-philpapers-god.md) | record | L1 |
 | [r-philpapers-meaning](claims/purpose/r-philpapers-meaning.md) | record | L1 |
 | [r-philpapers-mind](claims/mind/r-philpapers-mind.md) | record | L2 |
 | [r-planck-baryon-density](claims/cosmos/r-planck-baryon-density.md) | record | L1 |
 | [r-planck-curvature](claims/cosmos/r-planck-curvature.md) | record | L3 |
+| [r-plotinus-return](claims/access/r-plotinus-return.md) | record | L1 |
+| [r-plotinus-voice](claims/access/r-plotinus-voice.md) | record | L1 |
 | [r-psr-j0740-mass](claims/purpose/r-psr-j0740-mass.md) | record | L2 |
 | [r-psr-j0952-mass](claims/purpose/r-psr-j0952-mass.md) | record | L2 |
 | [r-scott-zibin-cmb-capacity](claims/agency/r-scott-zibin-cmb-capacity.md) | record | L2 |
+| [r-shankara-sleep](claims/access/r-shankara-sleep.md) | record | L1 |
 | [r-shcherbak-genetic-code](claims/agency/r-shcherbak-genetic-code.md) | record | L1 |
+| [r-sn-consciousness](claims/access/r-sn-consciousness.md) | record | L1 |
+| [r-sn-five-release](claims/access/r-sn-five-release.md) | record | L1 |
 | [r-step-prayer](claims/anomalies/r-step-prayer.md) | record | L1 |
 | [r-unsupervised-elicitation-2025](claims/access/r-unsupervised-elicitation-2025.md) | record | L1 |
 | [r-yokoo-oshima-search](claims/agency/r-yokoo-oshima-search.md) | record | L0 |
@@ -343,6 +366,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-assess-why-these-constants](tasks/t-assess-why-these-constants.md) First assessments of the four answers to "why these constants" | assess | 1 | open |
 | [t-build-calibration-set](tasks/t-build-calibration-set.md) Register at least thirty forecasts that resolve within three years | forecast | 1 | open |
 | [t-covert-response-chance-budget](tasks/t-covert-response-chance-budget.md) Find the measured false-positive rate of each covert command-following method | map | 1 | open |
+| [t-death-match-controls](tasks/t-death-match-controls.md) Does revealing which survey item was answered improve source recognition? | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
@@ -351,7 +375,6 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-mystic-eckankar](tasks/t-mystic-eckankar.md) Trace one proposed link between Eckankar and Sant Mat | map | 1 | open |
 | [t-mystic-inner-sound](tasks/t-mystic-inner-sound.md) Compare HU, Shabd and inner listening in three contemporary teachings | map | 1 | open |
 | [t-mystic-modern-meditation](tasks/t-mystic-modern-meditation.md) Compare Sahaja Yoga and Transcendental Meditation against a relaxation account | map | 1 | open |
-| [t-mystic-self-language](tasks/t-mystic-self-language.md) Contrast Śaṅkara and early Buddhism, then try a Zen or Daoist passage | map | 1 | open |
 | [t-mystic-soul-travel](tasks/t-mystic-soul-travel.md) Separate changes of awareness from distant-event claims in Eckankar testimonies | map | 1 | open |
 | [t-mystic-sufi](tasks/t-mystic-sufi.md) Check who speaks in Rumi and Ibn ʿArabī before comparing their experiences | map | 1 | open |
 | [t-mystic-visions](tasks/t-mystic-visions.md) Read Teresa of Ávila and a Zohar passage for different senses of seeing | map | 1 | open |
@@ -367,6 +390,7 @@ Pooled credence is the median over sessions. It is a summary of judgments, not a
 | [t-formalize-kalam-second-stage](tasks/t-formalize-kalam-second-stage.md) Add the second stage of the kalam argument | formalize | 2 | open |
 | [t-ground-common-time](tasks/t-ground-common-time.md) Which time premise would the Third Way need to rule out overlapping lives? | formalize | 2 | open |
 | [t-model-evidential-evil](tasks/t-model-evidential-evil.md) Model the evidential problem of evil | calc | 2 | open |
+| [t-mystic-first-person](tasks/t-mystic-first-person.md) Does Plotinus describe observer and observed becoming indistinguishable in his own account of returning? | map | 2 | open |
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
 | [t-independent-lean-replay](tasks/t-independent-lean-replay.md) Replay the Lean proofs with an independent checker | infra | 3 | open |
@@ -383,13 +407,13 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 19 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 21 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
-- **L1, 19 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
-- **L2, 7 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
+- **L1, 32 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L2, 9 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 1 items** need: a red-team pass from another session (skill: `red-team`)
 - **L2, 23 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 11 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L2, 14 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 1 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
