@@ -28,6 +28,10 @@ Run `python3 calc/pulsar_mass_limits.py`. Each figure is the measured mass minus
 | [PSR J0740+6620](r-psr-j0740-mass.md) | +6.9 | +1.1 | −6.0 |
 | [PSR J0952-0607](r-psr-j0952-mass.md) | +4.4 | +2.1 | −0.9 |
 
+![Three stated limits and two measured neutron star masses](../../docs/examples/pulsar-mass-limits.svg)
+
+The figure is drawn by `docs/examples/pulsar_mass_limits_figure.py` from the inputs of the script.
+
 A measured star is a lower bound on the true upper limit, so one star above a level is enough to exceed it.
 
 The script also reads each quoted uncertainty as the width of a normal distribution. On that reading the share of the distribution above 2.0 is 0.87 for the first pulsar and 0.98 for the second, and the share above 2.5 is 0.19 for the second and nil for the first. These are properties of the two measurements under one reading of their errors. They are not anyone's estimate of a hypothesis.
