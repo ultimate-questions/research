@@ -26,3 +26,7 @@ Before freezing an archive, specify exactly what the reconstruction can access. 
 ## Fixed test for the two hypotheses
 
 Use one particular writer and a signed letter with a final sentence, for which a copy is accessible to a possible imitator. Hold the writer's history up to death and the letter fixed. After death an intermediary asks one purported respondent once, “What was the last sentence of your letter?” The judge receives the question, the reference sentence and the verbatim written reply or a blank for abstention. No handwriting, timing, provenance or follow-up is visible. Judge the identity of the respondent, independently of how the text reaches the page. Include every physically possible run with a respondent under these conditions. This is a proposed thought experiment. No observation of a surviving respondent is assumed.
+
+## Does the answer fit this particular person?
+
+An interview-based simulation in a living sample [matched the intended respondent more often than other people](../claims/death/c-death-other-person.md). Its advantage was [smaller than the minimum consistent with human retest](../claims/death/c-death-interview-share.md). This is a concrete rival explanation for apparent recognition. For a proposed contact test, first ask how well a reconstruction using the same archive could pick out the family. Then ask what new observation would distinguish the two accounts.
