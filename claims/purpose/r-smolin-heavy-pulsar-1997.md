@@ -11,7 +11,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s4e308f5be
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv astro-ph/9712189 v2 (listing and PDF). Abstract p. 1, Section 1 p. 2 and Section 2 p. 4 support every part of the statement and the quote is exact. No discrepancy. No journal reference or erratum on the listing. A first fresh-context check this session passed the earlier wording and found it imprecise. The statement was repaired and this second check is on the repaired wording.
 ---
 
 The author of the proposal says what would count against it. The nuclear physics is taken from Bethe and Brown, whose papers were not opened. The source itself says their calculations involve approximations and may be inaccurate enough that the condensate does not form. Its literal wording at that point repeats the inequality it means to deny, which reads as a slip in the source.

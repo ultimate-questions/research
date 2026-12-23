@@ -11,14 +11,22 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sa56c1fe15
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1012.3208 v1 (listing and PDF). Abstract, Section 1 p. 1, Section 4 pp. 20-21 and Section 6 p. 23 support the statement and the quote is exact. The text says Gerry and the surname comes from the listing. One body sentence had dropped the conditions the source attaches and was corrected afterwards.
 ---
 
 This is the review that r-smolin-mass-limit-2012 credits for the range of predictions. It was written for a volume in honour of Brown.
 
 It supports two things in that record and qualifies a third. It confirms that the limit of 1.5 to 1.6 was Brown's long-held view. It confirms that some published models with a kaon condensate reach 2 solar masses. It does not state a limit of 2 for stars with a condensate. Its own level for excluding significant amounts of exotic matter is a confirmed 2.4.
 
-The review says the models suffer from a great deal of model dependence. Its conclusion adds that the true maximum mass is likely at least a few tenths of a solar mass above the largest observed one, and that its survey of models indicates that stars with significant proportions of exotic matter "would be almost impossible".
+The review says the models suffer from a great deal of model dependence. Its conclusion adds a conditional: if newly formed neutron stars are no heavier than about 1.5 solar masses, as supernova models imply, the true maximum mass is likely at least a few tenths of a solar mass above the largest observed one, and in that case its survey of models indicates that stars with significant proportions of exotic matter "would be almost impossible".
 
 The review does not discuss the strange quark mass as what controls the outcome, and does not mention cosmological natural selection.
 

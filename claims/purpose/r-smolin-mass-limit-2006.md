@@ -10,7 +10,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s778c4bea2
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv hep-th/0612185 v1. Section 3.2 p. 8 gives the three published predictions, the limit of about 1.6 solar masses, the measured range of 1.3 to 1.45 and the one dangerous case at less than one sigma. No discrepancy. A first fresh-context check this session passed the earlier wording and found it imprecise. The statement was repaired and this second check is on the repaired wording.
 ---
 
 The figure is credited to Brown and Bethe, whose papers were not opened.

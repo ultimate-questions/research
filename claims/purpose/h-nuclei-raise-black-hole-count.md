@@ -28,6 +28,9 @@ evidence:
 - item: r-jeong-metal-free-starburst-limit
   direction: context
   note: Simulated bursts of metal-free stars are limited by enrichment from their own supernovae. That limit is absent in a world where no heavy elements can form.
+- item: r-kiyuna-global-collapse
+  direction: for
+  note: Simulated metal-free gas in larger halos collapses globally into objects of tens of thousands of solar masses, each one black hole, with a cluster of massive stars around them. Fewer black holes per unit mass than a spread of stellar masses gives. The split between the two is not in the abstract.
 - item: r-bramante-raj-status
   direction: against
   note: Authors friendly to the proposal judge this prediction to be on uncertain footing and cite early bright galaxies. A judgment in an appendix, with no calculation.

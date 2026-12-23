@@ -11,10 +11,18 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s6ce476780
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: 'Fresh-context subagent opened arXiv hep-th/0407213 v3 (listing and PDF). Conditions 2 and 5 are in Section 6.1 p. 31, the heavy pulsar argument in Section 6.3 pp. 33-34 and the sentence on 1.6 solar masses in Section 7 p. 38. Quote exact, no discrepancy in the statement. Two errors in the body were reported and corrected afterwards: the account of the conjecture on the cosmological constant and the word ''fullest''.'
 ---
 
-The proposer's fullest statement of what his proposal requires, in a contribution to a volume on the multiverse.
+A summary by the proposer of what his proposal requires, in a contribution to a volume on the multiverse. It refers to his earlier work for details.
 
 The fifth condition is the general form of the neutron star prediction: the limit should be as low as the other conditions allow. r-brown-lee-rho-lowest-limit gives a reason why that would be about 1.5 solar masses.
 
@@ -22,4 +30,4 @@ The paper says the first four conditions explain the values of the parameters of
 
 In repeating the heavy pulsar argument the paper says that without a condensate the limit is "almost certainly above 2" solar masses, that with one it is about 1.5 and that a sufficiently high mass "is certainly" 2.5. It adds that any value above 1.5 "would be troubling" for someone fully confident of the lower figure.
 
-On the cosmological constant the paper conjectures that the present value maximises the formation of black holes, by a competition between two effects of galaxy mergers. That conjecture is not recorded here.
+On the cosmological constant the paper conjectures that the present value maximises the formation of black holes, by a competition between two effects: a larger value stops galaxies forming or growing large enough, and a smaller value increases the mergers that turn spiral galaxies into ellipticals and cut off the formation of massive stars. That conjecture is not recorded here.

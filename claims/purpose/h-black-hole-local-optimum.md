@@ -36,7 +36,7 @@ evidence:
   note: The general form of the prediction, that the limit be as low as the other conditions allow, and a limit below 1.6 named as what makes the theory falsifiable.
 - item: r-brown-lee-rho-two-tests
   direction: against
-  note: The physicists whose limit the proposal used named, before the data, two observations that would falsify their scenario and the proposal with it. Both kinds have since been reported.
+  note: Brown, whose limit with Bethe the proposal used, and two co-authors named, before the first precise measurement near 2 solar masses, two observations that would falsify their scenario and the proposal with it. Both kinds have since been reported.
 - item: r-brown-lee-rho-lowest-limit
   direction: context
   note: Why the best value of the limit would be about 1.5 and not lower, and a factor of five in light black holes at stake.

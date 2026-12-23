@@ -10,7 +10,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s732df6f7b
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv hep-th/0407266 v1 (listing and PDF). The passages on eternal inflation, on the count being 'somewhat ambiguous' and on information loss are on printed pp. 1-2, which are PDF sheets 2-3 because the title sheet is unnumbered. No discrepancy in the statement. No correction found. A first fresh-context check this session passed the earlier wording and found it imprecise. The statement was repaired and this second check is on the repaired wording.
 ---
 
 A short note of comments by a critic. Its text runs over two pages and a few lines of a third. It says of itself that the astrophysics behind the estimates is too complicated for its author to judge and that the basic theoretical assumptions can be evaluated. That it addresses those assumptions and nothing else is this record's summary.

@@ -11,7 +11,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s778bd3d48
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1202.3373 v1 (listing and PDF). Section 4.3 p. 22 supports the statement, including the qualifier on the heavier generations, and the quote is exact. The journal page was not reachable. A first fresh-context check this session passed the earlier wording and found it imprecise. The statement was repaired and this second check is on the repaired wording.
 ---
 
 The author is a critic of anthropic reasoning and makes the point against it. A statement of the same point by a proponent of anthropic reasoning was not looked for and would be the better source.

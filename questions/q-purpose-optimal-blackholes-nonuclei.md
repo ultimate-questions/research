@@ -44,9 +44,9 @@ The proposer's two reasons for expecting little collapse were that without nucle
 
 ## The mirror
 
-Three considerations point the other way and none has been checked against a source.
+Three considerations point the other way. The first now has a source and the other two do not.
 
-- Without heavy elements gas may collapse into few very large objects. The review says objects of a hundred thousand solar masses can form in extreme conditions. Each counts as one black hole. [The calculation gives the mass above which this defeats the comparison world](../claims/purpose/c-black-hole-breakeven.md).
+- Without heavy elements gas may collapse into few very large objects. [Simulations of metal-free gas in larger halos find global collapse into objects of tens of thousands of solar masses](../claims/purpose/r-kiyuna-global-collapse.md), with a cluster of massive stars around them. Each very large object counts as one black hole. [The calculation gives the mass above which this defeats the comparison world](../claims/purpose/c-black-hole-breakeven.md).
 - Radiation from accreting black holes may stop further collapse in a world where nothing else does.
 - The spectrum of masses used for the comparison world is borrowed from simulations of the first stars in our universe, which have helium and burn.
 

@@ -40,7 +40,7 @@ The figure is drawn by `docs/examples/pulsar_mass_limits_figure.py` from the inp
 
 Where the four levels come from:
 
-- **1.6.** The limit the proposal stated in [2004](r-smolin-2004-conditions.md) ("less than 1.6") and [2006](r-smolin-mass-limit-2006.md). The nuclear physicists it relied on put it at [about 1.5](r-brown-lee-rho-two-tests.md).
+- **1.6.** The limit the proposal stated in [2004](r-smolin-2004-conditions.md) ("less than 1.6") and [2006](r-smolin-mass-limit-2006.md). The Brown-Bethe scenario it relied on put it at [about 1.5](r-brown-lee-rho-two-tests.md).
 - **2.0.** The level those physicists named in 2008 as the one that "to be safe" would be a serious obstacle, and the limit the proposer stated in [2012](r-smolin-mass-limit-2012.md).
 - **2.4.** The mass at which an [independent review](r-lattimer-prakash-two-solar-mass.md) says significant amounts of exotic matter, a kaon condensate included, would be excluded.
 - **2.5.** The mass the proposer called certainly sufficient in [1997](r-smolin-heavy-pulsar-1997.md) and 2004.
@@ -55,7 +55,7 @@ Read level by level, this is what the measurements show:
 
 What the result does not show:
 
-- Which level is the right one. Records in the ledger fix the order of events. The level of 2.0 "to be safe" was written down in 2008, before the first star near 2 solar masses was measured in 2010. The proposer's own statement of a limit of 2 dates from 2012 and cites a review written in the light of that measurement.
+- Which level is the right one. Records in the ledger fix the order of events. The level of 2.0 "to be safe" was written down in 2008, before the first precise measurement of a star near 2 solar masses in 2010. The proposer's own statement of a limit of 2 dates from 2012 and cites a review written in the light of that measurement.
 - That the uncertainties are normal. The mass of PSR J1614-2230 is taken from the 2025 paper, which cites a radio timing study that was not opened.
 - That the companion-model masses are right. The measurers say the cautious reader should use the radio bounds, and one star once put at 2.01 by an optical method has been revised to 1.81.
 - That a heavy neutron star means more black holes were possible. That step is the proposer's nuclear physics. Its size is estimated in c-black-hole-gain-lower-limit and disputed in r-bramante-raj-status.

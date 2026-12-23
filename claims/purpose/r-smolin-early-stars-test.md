@@ -11,15 +11,23 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s7d0813ecc
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv hep-th/0407213 v3. Section 6.5 pp. 35-36 supports the statement and the quote is exact, including 'in world'. The source says the collapse 'seems to depend' on cooling where the statement says he argues that it depends, which the checker judged covered by the attribution. Body wording on dust and on the order of the tests was corrected afterwards.
 ---
 
-The proposer names a second astrophysical test. It has the same form as the neutron star test: he says beforehand which result would count against him.
+The proposer names a further test, the third of three in the source after the heavy pulsar and the microwave background. It has the same form as the neutron star test: he says beforehand which result would count against him.
 
 The comparison the source makes is with a universe that has no nuclear bound states at all. Such a universe has no carbon and no nuclear burning. The source says that in such a world "many more massive collapsed objects would become black holes than do in our universe, where the collapse is delayed" by nuclear burning in stars, if massive objects formed as readily, and that the laboratory for the question is our own universe before it was enriched with heavy elements.
 
-The source gives two reasons to expect little collapse without nuclei. Without them there are no dust grains, which it calls the primary catalysts for forming molecular hydrogen. And molecular hydrogen cools less well than CO. On the first reason see r-klessen-primordial-mass-function, which reports how molecular hydrogen forms in gas without dust.
+The source gives two reasons to expect little collapse without nuclei. Without them there are no dust grains, which it says appear to be the primary catalysts for forming molecular hydrogen. And molecular hydrogen cools less well than CO. On the first reason see r-klessen-primordial-mass-function, which reports how molecular hydrogen forms in gas without dust.
 
 The source says the test was not yet possible in 2004 because models of star formation with and without heavy elements were not developed enough to separate the two contributions. What models say now is recorded in r-klessen-primordial-mass-function and r-heger-remnants-by-metallicity. A later assessment by authors friendly to the proposal is in r-bramante-raj-status. c-black-hole-breakeven turns the test into a threshold.
 
-The quote keeps the source's wording, "in world".
+The quote keeps the source's wording, "in world". The sentence that gives the two reasons has a slip in the source, "with nuclear bound states" where "without" is meant, and is read here in the sense the argument needs. The section repeats text from the 1997 preprint, so the remark that models were not yet good enough dates from then.

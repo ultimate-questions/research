@@ -11,7 +11,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sd15d5c8c8
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1712.05812 v6 (listing and PDF). Abstract, Section 3.1 p. 3, Theorem 1 in Section 4.1.1 p. 4 and Lemma 6 in Section 5.1.1 p. 6 support the statement and the quote is exact. The paper calls the modelled party the human in Section 3. No erratum found. A first fresh-context check this session passed the earlier wording and found it imprecise. The statement was repaired and this second check is on the repaired wording.
 ---
 
 A mathematical result in a conference paper on machine learning. The proofs of Theorem 1 and Lemma 6 are a few lines each and the source calls the first trivial.

@@ -116,3 +116,7 @@ thorsson1994:
   url: https://arxiv.org/abs/nucl-th/9305006
   doi: 10.1016/0375-9474(94)90407-3
   note: Opened as the TeX source of arXiv version 1, from arxiv.org/e-print/nucl-th/9305006, because the PDF did not download. The figures were not rendered. The arXiv listing gives an erratum, Nucl Phys A 574:851, which was not opened.
+kiyuna2026:
+  cite: 'Kiyuna M, Chon S, Omukai K, Schneider R (2026). Internal radiative feedback triggers global collapse and direct-collapse black hole formation in metal-free atomic-cooling haloes. arXiv:2610.03877.'
+  url: https://arxiv.org/abs/2610.03877
+  note: Opened as arXiv version 1. A preprint, marked on its listing as submitted to a journal.

@@ -51,11 +51,11 @@ The separating case is a constant of the second kind. The proposer named one: th
 | 2004 | Smolin | limit "less than 1.6", with 2.5 "certainly" sufficient | [record](../claims/purpose/r-smolin-2004-conditions.md) |
 | 2006 | Smolin | limit about 1.6 | [record](../claims/purpose/r-smolin-mass-limit-2006.md) |
 | 2008 | Brown, Lee and Rho | limit about 1.5, and a star of 2 or more "to be safe" a serious obstacle | [record](../claims/purpose/r-brown-lee-rho-two-tests.md) |
-| 2010 | first star measured near 2 (1.97) | | [record](../claims/purpose/r-lattimer-prakash-two-solar-mass.md) |
+| 2010 | first precise measurement of a star near 2 (1.97) | | [record](../claims/purpose/r-lattimer-prakash-two-solar-mass.md) |
 | 2010 | Lattimer and Prakash | 1.97 excludes no exotic matter, a confirmed 2.4 would | [record](../claims/purpose/r-lattimer-prakash-two-solar-mass.md) |
 | 2012 | Smolin | limit below 2 | [record](../claims/purpose/r-smolin-mass-limit-2012.md) |
 
-Two things follow from the dates and are inferences of this project. The proposer's limit of 2 was stated after the 1.97 measurement. A level of 2 was also stated before it, by the physicists whose limit the proposal used. So the level of 2 does not rest only on a statement made after the fact.
+Two things follow from the dates and are inferences of this project. The proposer's limit of 2 was stated after the 1.97 measurement. A level of 2 was also stated before it, in a paper whose first author is the Brown of the Brown-Bethe limit the proposal used. Less precise estimates near or above 2 existed before 2010, so "before the data" means before the first precise measurement. So the level of 2 does not rest only on a statement made after the fact.
 
 **The measurements.** [Three stars against four levels](../claims/purpose/c-pulsar-masses-against-limits.md):
 
@@ -65,7 +65,7 @@ Two things follow from the dates and are inferences of this project. The propose
 
 **A second criterion stated beforehand.** The same 2008 paper named a double neutron star whose two masses differ by more than 4%. [Two such systems have since been measured, at 22 and 25%](../claims/purpose/c-double-neutron-star-asymmetry.md). That criterion tests the scenario of a 1.5 limit and reaches the proposal through it.
 
-**What was at stake.** [On measured neutron star masses, a limit of 1.5 would turn between 3% and 57% of neutron stars into black holes and raise the number of black holes from massive stars by a factor of 1.1 to 4.8](../claims/purpose/c-black-hole-gain-lower-limit.md). The physicists said [about five times more light black holes](../claims/purpose/r-brown-lee-rho-lowest-limit.md) and gave a reason the limit would not go below 1.5.
+**What was at stake.** [On measured neutron star masses, a limit of 1.5 would turn between 3% and 57% of neutron stars into black holes and raise the number of black holes from massive stars by a factor of 1.1 to 4.8](../claims/purpose/c-black-hole-gain-lower-limit.md). The 2008 paper says [about five times more light black holes](../claims/purpose/r-brown-lee-rho-lowest-limit.md) and gave a reason the limit would not go below 1.5.
 
 **Where that leaves the test.** The scenario the proposal relied on from 1997 to 2008, a kaon condensate with a limit of 1.5 to 1.6, is excluded by radio timing. What survives is a weaker scenario in which a condensate exists and the limit is near or above 2. Whether the measurements count against a local maximum then depends on a step the ledger holds only in the proposer's words: that a lighter strange quark would produce a condensate and lower the limit. [An independent nuclear model](../claims/purpose/r-thorsson-kaon-condensate-masses.md) shows that the strange quark mass enters the condition for condensation and that a condensate lowers the maximum mass by a few tenths of a solar mass. It does not vary the strange quark mass, and no source opened says which way a lighter one moves the threshold.
 
