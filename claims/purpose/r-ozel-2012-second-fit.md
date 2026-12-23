@@ -5,7 +5,7 @@ question: q-purpose-optimal-blackholes
 statement: Özel and colleagues (2012) give a second fit for the accreting and slow pulsars, the class their abstract describes as near their birth masses. Using their own analytic mass estimates in place of the numerical results of Rawls and colleagues, they find most likely values of 1.24 solar masses for the central mass and 0.20 for the dispersion. They write that the central mass remains unchanged but the dispersion becomes less constrained and is even statistically consistent with that of double neutron stars. The class is six eclipsing X-ray pulsars and two slow pulsars.
 evidence:
 - source: ozel2012
-  locator: Section 3.1.2, p. 12; category IV (eclipsing X-ray pulsars), p. 7, with Table 6, p. 8; caption of Figure 5, p. 9, for the two slow pulsars; arXiv version 2
+  locator: Abstract; Section 3.1, p. 10, for the make-up of the sample; Section 3.1.2, p. 12; category IV (eclipsing X-ray pulsars), p. 7, with Table 6, p. 8; caption of Figure 5, p. 9, for the two slow pulsars; arXiv version 2
   quote: the dispersion becomes less constrained and is even statistically consistent with that of double neutron stars
 created:
   session: 20261223-116603
@@ -18,6 +18,6 @@ Found by a fresh-context checker of r-ozel-2012-birth-masses, which rests on the
 
 Why it matters. c-black-hole-gain-lower-limit asks what share of neutron stars born would be black holes under a limit of 1.5 solar masses. The abstract's fit, a mean of 1.28 and a dispersion of 0.24, puts about 18 in 100 of this class above 1.5. This second fit puts about 10 in 100 there. Those two shares are this project's arithmetic on a normal curve and are in the calculation. The paper itself draws no such conclusion.
 
-The class is small: eight objects. The masses of the six eclipsing pulsars carry errors of 0.1 to 0.4 solar masses in the paper's own table. A share above 1.5 read off a normal curve fitted to eight uncertain masses is a weak number on either fit.
+The class is small: eight objects. The masses of the six eclipsing pulsars carry errors of 0.12 to 0.36 solar masses in the paper's own analysis, and 0.05 to 0.36 in the column of the same table that gives the numerical results of Rawls and colleagues. A share above 1.5 read off a normal curve fitted to eight uncertain masses is a weak number on either fit.
 
 The paper says the central mass "remains unchanged" between the two fits while printing 1.28 for one and 1.24 for the other. The record reports both as printed.

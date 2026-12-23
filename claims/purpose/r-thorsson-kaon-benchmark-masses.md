@@ -2,10 +2,10 @@
 id: r-thorsson-kaon-benchmark-masses
 kind: record
 question: q-purpose-optimal-blackholes
-statement: Thorsson, Prakash and Lattimer (1994) tabulate, for a symmetry energy linear in density, maximum neutron star masses of 1.723 and 1.937 solar masses without a kaon condensate at compression moduli of 180 and 240 MeV, 1.428 and 1.752 with a condensate at the weakest coupling they consider and 1.441 and 1.576 at a stronger one. For the stronger coupling at 240 MeV they hold the pressure constant between 2.26 and 5.47 times nuclear density. They call solutions where that region starts below nuclear density unrealistic and write that their low-density choices have almost no bearing on the results.
+statement: Thorsson, Prakash and Lattimer (1994) tabulate, with the potential part of the symmetry energy linear in density (F(u) = u), maximum neutron star masses of 1.723 and 1.937 solar masses without a kaon condensate at compression moduli of 180 and 240 MeV, 1.428 and 1.752 with a condensate at their weakest coupling and 1.441 and 1.576 at a stronger one. For the stronger one at 240 MeV they hold the pressure constant between 2.26 and 5.47 times nuclear density. They call solutions where it starts below nuclear density unrealistic and say their low-density choices have almost no bearing on results.
 evidence:
 - source: thorsson1994
-  locator: Section 3.1 (the equation of state, the low-density choices and the Maxwell construction); Section 3.2; Table 2 (force parameters); Tables 6, 7 and 8; TeX source of arXiv version 1
+  locator: Section 2.2 (the definition of F(u)); Section 3.1 (the equation of state, the low-density choices and the Maxwell construction); Section 3.2; Table 2 (force parameters); Tables 6, 7 and 8; TeX source of arXiv version 1
   quote: These choices have almost no bearing on our results.
 created:
   session: 20261223-116603
@@ -14,12 +14,12 @@ created:
 checks: []
 ---
 
-The numbers c-kaon-strange-quark-mass-limit is benchmarked against. r-thorsson-kaon-condensate-masses gives the range of the same tables. This record gives the six individual values for the one form of the symmetry energy the calculation uses, with the radii and central densities beside them in the tables: 9.922 km and 8.855 times nuclear density, 10.565 and 7.283, 7.975 and 14.063, 11.622 and 5.882, 6.62 and 16.25, 7.55 and 13.13, in the order of the statement.
+The numbers c-kaon-strange-quark-mass-limit is benchmarked against. r-thorsson-kaon-condensate-masses gives the range of the same tables. This record gives the six individual values for the one form the calculation uses, F(u) = u. The paper calls F(u) the potential contribution to the symmetry energy. Its full symmetry energy keeps a kinetic term as well, so "linear in density" holds for the potential part and for the whole only at high density. The values are given with the radii and central densities beside them in the tables: 9.922 km and 8.855 times nuclear density, 10.565 and 7.283, 7.975 and 14.063, 11.622 and 5.882, 6.62 and 16.25, 7.55 and 13.13, in the order of the statement.
 
-The construction. Where the pressure would fall with rising density the paper follows Migdal and holds it constant between two densities. It notes that this construction is normally applied to transitions that are first order, whereas the transition here is of second order. A fresh-context checker of the sister record reported a 1998 paper arguing that the construction fails to assure equilibrium. That paper was not opened here.
+The construction. Where the pressure would fall with rising density the paper follows Migdal and holds it constant between two densities. It notes that this construction is normally applied to transitions that are first order, whereas the transition here is of second order. A 1998 preprint by Glendenning and Schaffner-Bielich, arXiv astro-ph/9810290, says in its abstract: "We demonstrate explicitly why the Maxwell construction fails to assure equilibrium in multicomponent substances." Its abstract describes a mixed phase that occupies some kilometres of the star in place of a region of constant pressure. Only its arXiv listing was opened here, on a lead from two fresh-context checkers. It has no entry in the source registry and whether it names this paper was not established.
 
-The low-density choices. Below 0.08 per cubic femtometre the paper uses two published equations of state for the crust. The calculation replaces them with a simple power law, which is one likely reason its masses come out higher than the tabulated ones by a constant 0.012 to 0.016 solar masses.
+The low-density choices. Below 0.08 per cubic femtometre the paper uses two published equations of state, one down to 0.001 and one below that. It does not use the word crust. The calculation replaces them with a simple power law. That this is a reason its masses come out higher than the tabulated ones by 0.012 to 0.016 solar masses is this project's conjecture. The paper's own sentence, quoted above, says these choices hardly matter, so it gives the conjecture no support, and the offset is unexplained.
 
-The force parameters of Table 2 for compression moduli of 180 and 240 MeV are the ones the calculation uses. The table also has a set for 120 MeV, which was reproduced in a scratch run and left out of the ledger calculation because its stars are far below every measured mass.
+The force parameters of Table 2 for compression moduli of 180 and 240 MeV are the ones the calculation uses. The table also has a set for 120 MeV, which was reproduced in a scratch run and left out of the ledger calculation. For it the paper tabulates 1.458 solar masses without a condensate and 1.152 with the weakest one. The second is below the 1.44 that the paper says any model must exceed, and the paper concludes that with a condensate the compression modulus must be greater than about 180 MeV.
 
 The erratum listed on arXiv was not opened.

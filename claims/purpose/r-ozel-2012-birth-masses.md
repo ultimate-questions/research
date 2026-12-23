@@ -11,7 +11,15 @@ created:
   session: 20261223-116603
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sb605c7855
+    session: 20261223-116603
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened the arXiv listing of 1201.1006 and the PDF of version 2. The abstract carries all three fits and the quote verbatim. Title, year, url, doi and journal reference match the listing. The fourth author is printed as Antonia Sierra Villarreal on that copy; the listing's own metadata splits the name as Villarreal, Antonia Sierra, so the split in the cite is not settled by the arXiv copy. The journal page was not opened; one web search found no erratum.
 ---
 
 The statement rests on the abstract. By the first author of r-ozel-freire-mass-distributions, four years earlier. The full text was opened afterwards and holds a second fit for the same class, with a lower mean and a smaller dispersion, which is in r-ozel-2012-second-fit.
