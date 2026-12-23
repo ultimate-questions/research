@@ -10,13 +10,21 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s1f8961da1
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv astro-ph/0212469 v1 (listing and PDF). Table 1 p. 15 gives every figure in the statement and the columns sum to about 100 with pair supernovae added. The table prints no unit and the sentence that says it holds population fractions is on p. 8, outside the locator, which the checker passed as a judgment call. A body sentence about binaries had no source and was removed afterwards. Journal version not opened.
 ---
 
-A model of single stars with a simplified prescription for mass loss, opened as the submitted version on arXiv. The paper calls its treatment of mass loss simplified. Binary stars, which are most massive stars, are not treated.
+A model of single stars with a simplified prescription for mass loss, opened as the submitted version on arXiv. The paper calls its treatment of mass loss simplified. Binary stars are not treated. The sentence that says what the table holds, population fractions, is on p. 8, one page past the locator.
 
 The two mass limits for black holes formed by fallback are 25 and 20 solar masses (note to Table 1). A further row gives very massive black holes: about 1 to 3 percent at zero metallicity and none at solar.
 
-The direction of the result is the opposite of what the proposal needs. Among stars that are massive, heavy elements lower the share that end as black holes, because winds driven by those elements remove mass.
+The direction of the result is the opposite of what the proposal needs. Among stars that are massive, heavy elements at the level of the Sun lower the share that end as black holes, because winds driven by those elements remove mass. The source adds a detail: going up from zero, the share first rises slightly, as explosions that leave no remnant shut off, and then falls near the Sun's level.
 
 Later models of stellar collapse were not opened. Whether the shares hold up was not checked.

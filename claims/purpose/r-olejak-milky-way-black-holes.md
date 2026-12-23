@@ -10,11 +10,19 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: se4c9a53db
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 1908.08775 v3 (listing and PDF). The abstract gives the black hole counts and mean masses, Section 2.5.1 p. 4 the bulge mass and Section 2.5.2 p. 5 the disk mass. The statement omits the two quoted uncertainties. The checker noted that the counts include the halo while the two masses do not. Journal version not opened.
 ---
 
 A model result. Nobody has counted the black holes of the Milky Way, and the paper offers its catalog as a prediction for surveys.
 
-The two masses are inputs the paper takes from an earlier study, which was not opened. The halo adds little stellar mass in the model and its figure was not read.
+The two masses are inputs the paper takes from an earlier study, which was not opened. The black hole counts cover disk, bulge and halo. The paper puts the stellar mass of the halo at around 2 x 10^9 solar masses (Section 2.5.3, p. 5), about a thirtieth of bulge plus disk.
 
 Used in c-black-hole-breakeven for the number of black holes per unit mass of stars in a galaxy like ours.

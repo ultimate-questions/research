@@ -10,9 +10,17 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sb216ce6db
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 2007.04175 v1 (listing and PDF) and the bibliographic record of the published paper through Europe PMC (PMID 32641814). The v1 abstract gives 1.62 ± 0.03 and 1.27 ± 0.03 solar masses, mass ratio 0.78 ± 0.03 and the 2 to 30 percent range at 90 percent confidence, and the published abstract gives the same figures. No discrepancy. No correction on the record.
 ---
 
-Abstract only. The arXiv listing describes this version as the authors' final submitted version before review. The published version was not opened and figures may differ.
+Abstract only. The arXiv listing describes this version as the authors' final submitted version before review. The published version was not opened here. A fresh-context checker compared the abstract of the published paper through a bibliographic database and reported the same masses, mass ratio and range.
 
 A radio timing measurement. The paper's own interest is in gravitational wave sources and it does not mention kaon condensation or the tests in r-brown-lee-rho-two-tests.

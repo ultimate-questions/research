@@ -11,7 +11,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sf35e764fd
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 2405.12277 v2 (listing and PDF). Section II B p. 2 and Appendix A pp. 11-12 support the statement and the quote is exact apart from a line break. No discrepancy. Journal version not opened.
 ---
 
 Authors who build on the proposal assess its tests. Their assessment of two of the three predictions is unfavourable and their reply is to change the test.
@@ -24,4 +32,4 @@ On the middle prediction they write that currently favoured models of inflation 
 
 Their reply draws on evolutionary biology: raising the number of offspring by changing one parameter often lowers the number of grandchildren. They propose a different test, a link between the time over which stars produce entropy and the production of black holes by dark matter. That proposal is not recorded here. If black holes from such a process dominated the count, the stellar count the three predictions use would not be the relevant one.
 
-This is the mirror of the result in c-pulsar-masses-against-limits. If no local test can count against the proposal, the pulsar masses do not count against it, and the earlier claim that all three predictions "hold up" (r-smolin-mass-limit-2006) could not have counted for it.
+This is the mirror of the result in c-pulsar-masses-against-limits. If no local test can count against the proposal, the pulsar masses do not count against it, and the earlier claim that all three predictions "hold up" could not have counted for it. That phrase is in Section 3.2 of the source of r-smolin-mass-limit-2006 and is not quoted in that record.

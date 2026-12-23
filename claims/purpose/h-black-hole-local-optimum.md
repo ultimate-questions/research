@@ -54,7 +54,7 @@ evidence:
   note: A double neutron star with masses that differ by about a fifth, far beyond the small difference named as a criterion in 2008. Bears through the scenario of a 1.5 limit.
 - item: r-martinez-asymmetric-binary
   direction: against
-  note: A second such system, if its companion is a neutron star.
+  note: A second such system, if its companion is a neutron star. A later paper argues it could be a white dwarf (r-tauris-janka-white-dwarf-challenge).
 - item: c-double-neutron-star-asymmetry
   direction: context
   note: The two mass differences against the criterion stated in 2008.

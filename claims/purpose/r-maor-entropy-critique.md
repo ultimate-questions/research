@@ -10,7 +10,15 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s83d2bb59e
+    session: 20261223-ccb977
+    by: founder
+    date: '2026-12-23'
+    fresh_context: true
+    note: Fresh-context subagent opened arXiv 0812.1015 v1 (listing and PDF). The abstract supports the statement and the quotation inside it is exact. Its reference 1 is the paper it criticises. No journal reference on the listing and no reply found.
 ---
 
 Abstract only. A critique of the proposal in r-bousso-entropy-production, on arXiv with no journal reference on its listing. The calculations behind the four mechanisms were not read and no reply was looked for.

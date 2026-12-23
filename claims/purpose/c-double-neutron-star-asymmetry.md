@@ -34,7 +34,7 @@ Modelling choices:
 What the result does not show:
 
 - That the criterion applies as stated. The source attaches a qualifier, "modulo some small additional shift" from one stage of binary evolution, and takes the criterion from a review that was not opened. A shift of the size of the 4% itself would not change the result. A much larger one would.
-- That the second system counts. Its abstract says "if this companion is also a neutron star".
+- That the second system counts. Its abstract says "if this companion is also a neutron star", and [a later paper argues the companion could be a white dwarf](r-tauris-janka-white-dwarf-challenge.md). The result rests on the first system alone.
 - That the proposal fails with the criterion. The criterion tests a scenario for how double neutron stars form when the upper limit is about 1.5 solar masses. The source's abstract chains it to cosmological natural selection. The link is the source's.
 
 The first system's abstract estimates that such asymmetric pairs are 2 to 30 percent of merging double neutron stars, so it is not presented as a freak.
