@@ -5,7 +5,9 @@ type: map
 targets:
 - q-access-self-language
 skill: add-claim
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2026-12-23
 priority: 1
 created:
   session: 20261222-6326b8
