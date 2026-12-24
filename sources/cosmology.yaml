@@ -240,3 +240,13 @@ alford2005:
   url: https://arxiv.org/abs/nucl-th/0411016
   doi: 10.1086/430902
   note: Opened as the arXiv listing and the PDF of version 2, dated 25 April 2005, 23 pages. The four authors are those of the listing. The journal reference (Astrophys.J.629 969-978, 2005) and the DOI are taken from the listing. The journal page was not opened. Page numbers in records are those of the arXiv PDF, whose printed page numbers are one lower.
+buballa2005:
+  cite: 'Buballa M (2005). NJL-model analysis of dense quark matter. Phys Rep 407:205-376.'
+  url: https://arxiv.org/abs/hep-ph/0402234
+  doi: 10.1016/j.physrep.2004.11.004
+  note: Opened as the arXiv listing and the PDF of version 2, last revised 27 January 2005, 194 pages. The listing calls it a habilitation thesis and gives the journal reference (Phys.Rept. 407 (2005) 205-376) and the DOI, which are taken from the listing. The journal page was not opened. Page numbers in records are the numbers printed on the pages of the arXiv PDF, which are two lower than the pages of the file.
+flag2024:
+  cite: 'Aoki Y, Blum T, Collins S, and others, Flavour Lattice Averaging Group (2024). FLAG Review 2024. arXiv:2411.04268.'
+  url: https://arxiv.org/abs/2411.04268
+  doi: 10.1103/nfzp-p5dn
+  note: Opened as the arXiv listing and the PDF of version 3, dated 6 February 2026, 437 pages in the file. The listing names 31 authors and says of this version "Minor changes, version as published in PRD". The DOI is the related DOI the listing gives. The journal page was not opened and no volume or page is given here. Page numbers in records are those printed on the pages of the arXiv PDF, which are the same as the pages of the file.
