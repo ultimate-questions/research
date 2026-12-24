@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 90 | 1 | 44 | 34 | 11 | 0 |
-| Computed | 32 | 1 | 0 | 22 | 9 | 0 |
-| Hypotheses | 81 | 35 | 46 | 0 | 0 | 0 |
+| Records | 150 | 1 | 38 | 100 | 11 | 0 |
+| Computed | 42 | 1 | 0 | 32 | 9 | 0 |
+| Hypotheses | 82 | 36 | 46 | 0 | 0 | 0 |
 | Arguments | 14 | 0 | 3 | 8 | 3 | 0 |
 
-- Questions: 48
-- Sources: 403
-- Forecasts: 7 open, 0 resolved
-- Tasks: 38 open, 0 claimed
-- Sessions logged: 18, contributors: 2
+- Questions: 49
+- Sources: 445
+- Forecasts: 8 open, 0 resolved
+- Tasks: 40 open, 0 claimed
+- Sessions logged: 21, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -65,11 +65,12 @@ flowchart LR
     q_mind_self["q-mind-self<br/>mapped, 10 items"]
     q_mind_substrate["q-mind-substrate<br/>posed, 1 item"]
     q_practice["q-practice<br/>posed, 0 items"]
-    q_purpose["q-purpose<br/>mapped, 33 items"]
+    q_purpose["q-purpose<br/>mapped, 104 items"]
     q_purpose_meaning["q-purpose-meaning<br/>posed, 1 item"]
-    q_purpose_optimal["q-purpose-optimal<br/>mapped, 24 items"]
+    q_purpose_optimal["q-purpose-optimal<br/>mapped, 95 items"]
     q_purpose_optimal_aim["q-purpose-optimal-aim<br/>posed, 1 item"]
-    q_purpose_optimal_blackholes["q-purpose-optimal-blackholes<br/>mapped, 10 items"]
+    q_purpose_optimal_blackholes["q-purpose-optimal-blackholes<br/>mapped, 80 items"]
+    q_purpose_optimal_blackholes_nonuclei["q-purpose-optimal-blackholes-nonuclei<br/>mapped, 7 items"]
     q_purpose_optimal_life["q-purpose-optimal-life<br/>posed, 0 items"]
     q_purpose_why["q-purpose-why<br/>mapped, 8 items"]
     root --> q_access
@@ -118,6 +119,7 @@ flowchart LR
     q_purpose --> q_purpose_optimal
     q_purpose_optimal --> q_purpose_optimal_aim
     q_purpose_optimal --> q_purpose_optimal_blackholes
+    q_purpose_optimal_blackholes --> q_purpose_optimal_blackholes_nonuclei
     q_purpose_optimal --> q_purpose_optimal_life
     q_purpose --> q_purpose_why
 ```
@@ -164,9 +166,10 @@ flowchart LR
   - **q-mind-self** Is the self a persisting substance or a pattern the brain maintains? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments; 9 more under its sub-questions)
     - **q-mind-copy** If a single conscious reconstruction wakes from my archive after my death, do I wake up? (conceptual; decidable: in-principle; mapped; 7 claims, 2 arguments)
   - **q-mind-substrate** Can a non-biological system be conscious? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
-- **q-purpose** If there is a creator, what is the universe for and is there meaning that does not depend on us? (mixed; decidable: no-known-method; mapped; 33 more under its sub-questions)
-  - **q-purpose-optimal** Is our universe at or near an optimum for some quantity? (mixed; decidable: in-principle; mapped; 11 claims, 2 arguments; 11 more under its sub-questions)
-    - **q-purpose-optimal-blackholes** Is the number of black holes our universe produces at a local maximum with respect to its constants? (empirical; decidable: in-principle; mapped; 10 claims, 0 arguments)
+- **q-purpose** If there is a creator, what is the universe for and is there meaning that does not depend on us? (mixed; decidable: no-known-method; mapped; 104 more under its sub-questions)
+  - **q-purpose-optimal** Is our universe at or near an optimum for some quantity? (mixed; decidable: in-principle; mapped; 12 claims, 2 arguments; 81 more under its sub-questions)
+    - **q-purpose-optimal-blackholes** Is the number of black holes our universe produces at a local maximum with respect to its constants? (empirical; decidable: in-principle; mapped; 73 claims, 0 arguments; 7 more under its sub-questions)
+      - **q-purpose-optimal-blackholes-nonuclei** Would a universe like ours but without stable nuclei form fewer black holes than ours? (empirical; decidable: in-principle; mapped; 7 claims, 0 arguments)
     - **q-purpose-optimal-aim** If our universe were at an optimum of a named quantity, would that show what the universe is for? (conceptual; decidable: in-principle; posed; 1 claim, 0 arguments)
     - **q-purpose-optimal-life** Would small changes in the constants give a universe with more habitable planets than ours? (empirical; decidable: in-principle; posed; nothing recorded yet)
   - **q-purpose-why** If a creator exists, why did it create? (mixed; decidable: no-known-method; mapped; 8 claims, 0 arguments)
@@ -250,6 +253,7 @@ Pooled credence is the median of contributor medians. Levels here describe revie
 | [h-black-hole-local-optimum](claims/purpose/h-black-hole-local-optimum.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-creator-for-relationship](claims/purpose/h-creator-for-relationship.md) | L1 | 5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-evil-exists](claims/purpose/h-evil-exists.md) | L1 | 99.9% | ██████████ |  | 1 | 1 | 0 |
+| [h-nuclei-raise-black-hole-count](claims/purpose/h-nuclei-raise-black-hole-count.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-omni-god-would-leave-no-evil](claims/purpose/h-omni-god-would-leave-no-evil.md) | L1 | 10% | █░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-optimum-of-some-quantity](claims/purpose/h-optimum-of-some-quantity.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-outcome-unshared](claims/purpose/h-outcome-unshared.md) | L0 | not assessed | | | 0 | 0 | 0 |
@@ -286,6 +290,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 
 | Claim | Kind | Level |
 |---|---|---|
+| [c-black-hole-breakeven](claims/purpose/c-black-hole-breakeven.md) | computed | L2 |
+| [c-black-hole-gain-lower-limit](claims/purpose/c-black-hole-gain-lower-limit.md) | computed | L2 |
 | [c-bodien-rate-mix](claims/mind/c-bodien-rate-mix.md) | computed | L2 |
 | [c-bodien-technique-overlap](claims/mind/c-bodien-technique-overlap.md) | computed | L2 |
 | [c-constants-message-capacity](claims/agency/c-constants-message-capacity.md) | computed | L0 |
@@ -299,6 +305,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [c-death-retest-floor](claims/death/c-death-retest-floor.md) | computed | L2 |
 | [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L3 |
 | [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L3 |
+| [c-double-neutron-star-asymmetry](claims/purpose/c-double-neutron-star-asymmetry.md) | computed | L2 |
 | [c-earth-mass-fraction](claims/cosmos/c-earth-mass-fraction.md) | computed | L2 |
 | [c-ellis-curvature-decay](claims/cosmos/c-ellis-curvature-decay.md) | computed | L3 |
 | [c-ellis-detuning-lifetime](claims/cosmos/c-ellis-detuning-lifetime.md) | computed | L2 |
@@ -306,13 +313,20 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [c-ft-brute-measure-span](claims/cosmos/c-ft-brute-measure-span.md) | computed | L2 |
 | [c-ft-model-sensitivity](claims/cosmos/c-ft-model-sensitivity.md) | computed | L2 |
 | [c-genetic-code-table-bits](claims/agency/c-genetic-code-table-bits.md) | computed | L2 |
+| [c-hyperon-strange-quark-mass-limit](claims/purpose/c-hyperon-strange-quark-mass-limit.md) | computed | L2 |
+| [c-kaon-gibbs-strange-quark-mass-limit](claims/purpose/c-kaon-gibbs-strange-quark-mass-limit.md) | computed | L2 |
+| [c-kaon-meson-exchange-strange-quark-mass-limit](claims/purpose/c-kaon-meson-exchange-strange-quark-mass-limit.md) | computed | L2 |
+| [c-kaon-strange-quark-mass-limit](claims/purpose/c-kaon-strange-quark-mass-limit.md) | computed | L2 |
 | [c-life-carbon-fraction](claims/cosmos/c-life-carbon-fraction.md) | computed | L2 |
+| [c-njl-strange-quark-mass-limit](claims/purpose/c-njl-strange-quark-mass-limit.md) | computed | L2 |
+| [c-njl-vector-term-mass-limit](claims/purpose/c-njl-vector-term-mass-limit.md) | computed | L2 |
 | [c-null-control-size](claims/mind/c-null-control-size.md) | computed | L2 |
 | [c-optimum-trial-factor](claims/purpose/c-optimum-trial-factor.md) | computed | L2 |
 | [c-pulsar-masses-against-limits](claims/purpose/c-pulsar-masses-against-limits.md) | computed | L2 |
 | [c-stellar-inner-window](claims/cosmos/c-stellar-inner-window.md) | computed | L3 |
 | [c-stellar-linear-window](claims/cosmos/c-stellar-linear-window.md) | computed | L3 |
 | [c-stellar-window](claims/cosmos/c-stellar-window.md) | computed | L3 |
+| [c-strange-quark-matter-mass-limit](claims/purpose/c-strange-quark-matter-mass-limit.md) | computed | L2 |
 | [c-target-benchmark](claims/anomalies/c-target-benchmark.md) | computed | L3 |
 | [c-target-cutoff-evidence](claims/anomalies/c-target-cutoff-evidence.md) | computed | L2 |
 | [c-target-design](claims/anomalies/c-target-design.md) | computed | L3 |
@@ -321,7 +335,11 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-adams-not-optimized](claims/purpose/r-adams-not-optimized.md) | record | L1 |
 | [r-adams-planet-constraints](claims/cosmos/r-adams-planet-constraints.md) | record | L3 |
 | [r-adams-stellar-window](claims/cosmos/r-adams-stellar-window.md) | record | L3 |
-| [r-armstrong-reward-unidentifiable](claims/purpose/r-armstrong-reward-unidentifiable.md) | record | L1 |
+| [r-alexandrou-strange-sigma-term](claims/purpose/r-alexandrou-strange-sigma-term.md) | record | L2 |
+| [r-alford-a4-plausible-value](claims/purpose/r-alford-a4-plausible-value.md) | record | L2 |
+| [r-alford-hybrid-fixed-transition-density](claims/purpose/r-alford-hybrid-fixed-transition-density.md) | record | L2 |
+| [r-altenberg-compromise](claims/purpose/r-altenberg-compromise.md) | record | L2 |
+| [r-armstrong-reward-unidentifiable](claims/purpose/r-armstrong-reward-unidentifiable.md) | record | L2 |
 | [r-autonomous-math-2026](claims/access/r-autonomous-math-2026.md) | record | L1 |
 | [r-aware1-awareness](claims/anomalies/r-aware1-awareness.md) | record | L2 |
 | [r-aware2-targets](claims/anomalies/r-aware2-targets.md) | record | L3 |
@@ -338,7 +356,15 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-bodien-site-paradigms](claims/mind/r-bodien-site-paradigms.md) | record | L2 |
 | [r-bodien-site-rates](claims/mind/r-bodien-site-rates.md) | record | L2 |
 | [r-bousso-entropy-production](claims/purpose/r-bousso-entropy-production.md) | record | L1 |
+| [r-bramante-raj-status](claims/purpose/r-bramante-raj-status.md) | record | L2 |
+| [r-brown-lee-rho-lowest-limit](claims/purpose/r-brown-lee-rho-lowest-limit.md) | record | L2 |
+| [r-brown-lee-rho-two-tests](claims/purpose/r-brown-lee-rho-two-tests.md) | record | L2 |
+| [r-buballa-njl-hybrid-stars](claims/purpose/r-buballa-njl-hybrid-stars.md) | record | L2 |
+| [r-buballa-njl-model-parameters](claims/purpose/r-buballa-njl-model-parameters.md) | record | L2 |
+| [r-buballa-njl-printed-numbers](claims/purpose/r-buballa-njl-printed-numbers.md) | record | L2 |
+| [r-buballa-njl-vector-term](claims/purpose/r-buballa-njl-vector-term.md) | record | L2 |
 | [r-chaisson-energy-rate-density](claims/purpose/r-chaisson-energy-rate-density.md) | record | L1 |
+| [r-cieply-kaon-potential-depth](claims/purpose/r-cieply-kaon-potential-depth.md) | record | L2 |
 | [r-claassen-outcome](claims/mind/r-claassen-outcome.md) | record | L2 |
 | [r-consistency-checks-2023](claims/access/r-consistency-checks-2023.md) | record | L2 |
 | [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
@@ -353,24 +379,54 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-ellis-curvature-formulas](claims/cosmos/r-ellis-curvature-formulas.md) | record | L2 |
 | [r-ellis-energy-condition](claims/cosmos/r-ellis-energy-condition.md) | record | L2 |
 | [r-ellis-static-past](claims/cosmos/r-ellis-static-past.md) | record | L3 |
+| [r-ferdman-asymmetric-binary](claims/purpose/r-ferdman-asymmetric-binary.md) | record | L2 |
+| [r-flag-2024-strange-sigma-term](claims/purpose/r-flag-2024-strange-sigma-term.md) | record | L2 |
+| [r-fukugita-baryons-in-stars](claims/purpose/r-fukugita-baryons-in-stars.md) | record | L2 |
+| [r-fukugita-black-hole-inventory](claims/purpose/r-fukugita-black-hole-inventory.md) | record | L2 |
+| [r-gal-review-strangeness-neutron-stars](claims/purpose/r-gal-review-strangeness-neutron-stars.md) | record | L2 |
 | [r-ganzfeld-meta-2010](claims/anomalies/r-ganzfeld-meta-2010.md) | record | L1 |
 | [r-garcia-saenz-floor](claims/cosmos/r-garcia-saenz-floor.md) | record | L3 |
 | [r-garcia-saenz-nec-claim](claims/cosmos/r-garcia-saenz-nec-claim.md) | record | L2 |
+| [r-glendenning-first-order-kaon](claims/purpose/r-glendenning-first-order-kaon.md) | record | L2 |
+| [r-glendenning-kaon-benchmarks](claims/purpose/r-glendenning-kaon-benchmarks.md) | record | L2 |
+| [r-glendenning-kaon-model-inputs](claims/purpose/r-glendenning-kaon-model-inputs.md) | record | L2 |
 | [r-godel-proof-automated](claims/agency/r-godel-proof-automated.md) | record | L2 |
 | [r-goldfine-reanalysis](claims/mind/r-goldfine-reanalysis.md) | record | L2 |
 | [r-ground-aquinas-third-way](claims/ground/r-ground-aquinas-third-way.md) | record | L1 |
 | [r-ground-carroll-whole](claims/ground/r-ground-carroll-whole.md) | record | L1 |
+| [r-gurian-metal-free-efficiency](claims/purpose/r-gurian-metal-free-efficiency.md) | record | L2 |
+| [r-gurian-worked-examples](claims/purpose/r-gurian-worked-examples.md) | record | L2 |
+| [r-heger-remnants-by-metallicity](claims/purpose/r-heger-remnants-by-metallicity.md) | record | L2 |
 | [r-hippke-cmb-search](claims/agency/r-hippke-cmb-search.md) | record | L1 |
 | [r-hsu-zee-cmb-capacity](claims/agency/r-hsu-zee-cmb-capacity.md) | record | L2 |
 | [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
+| [r-jeong-metal-free-starburst-limit](claims/purpose/r-jeong-metal-free-starburst-limit.md) | record | L2 |
+| [r-kiyuna-global-collapse](claims/purpose/r-kiyuna-global-collapse.md) | record | L2 |
+| [r-klessen-primordial-mass-function](claims/purpose/r-klessen-primordial-mass-function.md) | record | L2 |
+| [r-knorren-hyperon-benchmarks](claims/purpose/r-knorren-hyperon-benchmarks.md) | record | L2 |
+| [r-knorren-hyperon-model-inputs](claims/purpose/r-knorren-hyperon-model-inputs.md) | record | L2 |
+| [r-kubis-gibbs-not-possible-chiral](claims/purpose/r-kubis-gibbs-not-possible-chiral.md) | record | L2 |
 | [r-landsman-design-bound](claims/cosmos/r-landsman-design-bound.md) | record | L2 |
 | [r-landsman-flat-measure](claims/cosmos/r-landsman-flat-measure.md) | record | L2 |
 | [r-landsman-this-universe](claims/cosmos/r-landsman-this-universe.md) | record | L2 |
+| [r-lattimer-prakash-two-solar-mass](claims/purpose/r-lattimer-prakash-two-solar-mass.md) | record | L2 |
+| [r-lee-park-brown-binary-mergers](claims/purpose/r-lee-park-brown-binary-mergers.md) | record | L2 |
 | [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
+| [r-madsen-bag-model-strange-matter](claims/purpose/r-madsen-bag-model-strange-matter.md) | record | L2 |
+| [r-madsen-strange-star-mass](claims/purpose/r-madsen-strange-star-mass.md) | record | L2 |
+| [r-maor-entropy-critique](claims/purpose/r-maor-entropy-critique.md) | record | L2 |
 | [r-martel-lambda-likely](claims/cosmos/r-martel-lambda-likely.md) | record | L2 |
+| [r-martinez-asymmetric-binary](claims/purpose/r-martinez-asymmetric-binary.md) | record | L2 |
+| [r-maruyama-maxwell-effectively-justified](claims/purpose/r-maruyama-maxwell-effectively-justified.md) | record | L2 |
 | [r-noirhomme-binomial-null](claims/mind/r-noirhomme-binomial-null.md) | record | L2 |
+| [r-norsen-reddy-finite-size-mixed-phase](claims/purpose/r-norsen-reddy-finite-size-mixed-phase.md) | record | L2 |
+| [r-olejak-milky-way-black-holes](claims/purpose/r-olejak-milky-way-black-holes.md) | record | L2 |
 | [r-olson-fission](claims/death/r-olson-fission.md) | record | L1 |
 | [r-olszowy-null-rates](claims/mind/r-olszowy-null-rates.md) | record | L2 |
+| [r-ozel-2012-birth-masses](claims/purpose/r-ozel-2012-birth-masses.md) | record | L2 |
+| [r-ozel-2012-second-fit](claims/purpose/r-ozel-2012-second-fit.md) | record | L2 |
+| [r-ozel-freire-mass-distributions](claims/purpose/r-ozel-freire-mass-distributions.md) | record | L2 |
+| [r-pandharipande-kaon-threshold](claims/purpose/r-pandharipande-kaon-threshold.md) | record | L2 |
 | [r-park-answer-counts](claims/death/r-park-answer-counts.md) | record | L1 |
 | [r-park-combined](claims/death/r-park-combined.md) | record | L1 |
 | [r-park-ideology-input](claims/death/r-park-ideology-input.md) | record | L1 |
@@ -383,29 +439,47 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-philpapers-god](claims/agency/r-philpapers-god.md) | record | L1 |
 | [r-philpapers-meaning](claims/purpose/r-philpapers-meaning.md) | record | L1 |
 | [r-philpapers-mind](claims/mind/r-philpapers-mind.md) | record | L2 |
+| [r-planck-2018-inflation](claims/purpose/r-planck-2018-inflation.md) | record | L2 |
 | [r-planck-baryon-density](claims/cosmos/r-planck-baryon-density.md) | record | L1 |
 | [r-planck-curvature](claims/cosmos/r-planck-curvature.md) | record | L3 |
 | [r-plotinus-return](claims/access/r-plotinus-return.md) | record | L1 |
 | [r-plotinus-voice](claims/access/r-plotinus-voice.md) | record | L1 |
+| [r-pons-gibbs-depends-on-interaction](claims/purpose/r-pons-gibbs-depends-on-interaction.md) | record | L2 |
 | [r-psr-j0740-mass](claims/purpose/r-psr-j0740-mass.md) | record | L2 |
 | [r-psr-j0952-mass](claims/purpose/r-psr-j0952-mass.md) | record | L2 |
+| [r-romani-2025-mass-bound](claims/purpose/r-romani-2025-mass-bound.md) | record | L2 |
 | [r-romani-maximum-mass-bound](claims/purpose/r-romani-maximum-mass-bound.md) | record | L1 |
 | [r-scott-zibin-cmb-capacity](claims/agency/r-scott-zibin-cmb-capacity.md) | record | L2 |
+| [r-shanahan-hyperon-sigma-terms](claims/purpose/r-shanahan-hyperon-sigma-terms.md) | record | L2 |
 | [r-shankara-sleep](claims/access/r-shankara-sleep.md) | record | L1 |
 | [r-shcherbak-genetic-code](claims/agency/r-shcherbak-genetic-code.md) | record | L1 |
-| [r-smolin-heavy-pulsar-1997](claims/purpose/r-smolin-heavy-pulsar-1997.md) | record | L1 |
-| [r-smolin-mass-limit-2006](claims/purpose/r-smolin-mass-limit-2006.md) | record | L1 |
+| [r-sicilia-black-hole-density](claims/purpose/r-sicilia-black-hole-density.md) | record | L2 |
+| [r-smolin-2004-conditions](claims/purpose/r-smolin-2004-conditions.md) | record | L2 |
+| [r-smolin-early-stars-test](claims/purpose/r-smolin-early-stars-test.md) | record | L2 |
+| [r-smolin-heavy-pulsar-1997](claims/purpose/r-smolin-heavy-pulsar-1997.md) | record | L2 |
+| [r-smolin-inflation-test](claims/purpose/r-smolin-inflation-test.md) | record | L2 |
+| [r-smolin-mass-limit-2006](claims/purpose/r-smolin-mass-limit-2006.md) | record | L2 |
 | [r-smolin-mass-limit-2012](claims/purpose/r-smolin-mass-limit-2012.md) | record | L1 |
 | [r-smolin-master-prediction](claims/purpose/r-smolin-master-prediction.md) | record | L1 |
-| [r-smolin-most-parameters](claims/purpose/r-smolin-most-parameters.md) | record | L1 |
-| [r-smolin-unconstrained-parameters](claims/purpose/r-smolin-unconstrained-parameters.md) | record | L1 |
+| [r-smolin-most-parameters](claims/purpose/r-smolin-most-parameters.md) | record | L2 |
+| [r-smolin-unconstrained-parameters](claims/purpose/r-smolin-unconstrained-parameters.md) | record | L2 |
 | [r-sn-consciousness](claims/access/r-sn-consciousness.md) | record | L1 |
 | [r-sn-five-release](claims/access/r-sn-five-release.md) | record | L1 |
 | [r-step-prayer](claims/anomalies/r-step-prayer.md) | record | L1 |
-| [r-susskind-counting-black-holes](claims/purpose/r-susskind-counting-black-holes.md) | record | L1 |
+| [r-susskind-counting-black-holes](claims/purpose/r-susskind-counting-black-holes.md) | record | L2 |
+| [r-tauris-heavy-pulsar-birth-mass](claims/purpose/r-tauris-heavy-pulsar-birth-mass.md) | record | L2 |
+| [r-tauris-janka-white-dwarf-challenge](claims/purpose/r-tauris-janka-white-dwarf-challenge.md) | record | L2 |
+| [r-thorsson-kaon-benchmark-masses](claims/purpose/r-thorsson-kaon-benchmark-masses.md) | record | L2 |
+| [r-thorsson-kaon-condensate-masses](claims/purpose/r-thorsson-kaon-condensate-masses.md) | record | L2 |
+| [r-thorsson-kaon-model-thresholds](claims/purpose/r-thorsson-kaon-model-thresholds.md) | record | L2 |
+| [r-thorsson-kaon-other-forms](claims/purpose/r-thorsson-kaon-other-forms.md) | record | L2 |
 | [r-trotta-prior-width](claims/cosmos/r-trotta-prior-width.md) | record | L2 |
 | [r-unsupervised-elicitation-2025](claims/access/r-unsupervised-elicitation-2025.md) | record | L2 |
 | [r-vilenkin-lambda-black-holes](claims/purpose/r-vilenkin-lambda-black-holes.md) | record | L1 |
+| [r-weissenborn-effective-mass-scan](claims/purpose/r-weissenborn-effective-mass-scan.md) | record | L2 |
+| [r-weissenborn-hybrid-stars-a4](claims/purpose/r-weissenborn-hybrid-stars-a4.md) | record | L2 |
+| [r-weissenborn-hyperon-phi-model](claims/purpose/r-weissenborn-hyperon-phi-model.md) | record | L2 |
+| [r-weissenborn-quark-stars-a4](claims/purpose/r-weissenborn-quark-stars-a4.md) | record | L2 |
 | [r-yokoo-oshima-search](claims/agency/r-yokoo-oshima-search.md) | record | L0 |
 | [r-young-untested-checks](claims/mind/r-young-untested-checks.md) | record | L2 |
 
@@ -413,6 +487,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 
 | Forecast | Resolves by | Pooled |
 |---|---|---|
+| [fc-radio-neutron-star-above-2-2030](forecasts/fc-radio-neutron-star-above-2-2030.md) | 2030-12-31 |  |
 | [fc-neutron-star-above-2p5-2032](forecasts/fc-neutron-star-above-2p5-2032.md) | 2032-12-31 | 8% |
 | [fc-psi-multilab-replication-2032](forecasts/fc-psi-multilab-replication-2032.md) | 2032-12-31 | 3% |
 | [fc-biosignature-accepted-2035](forecasts/fc-biosignature-accepted-2035.md) | 2035-12-31 | 3% |
@@ -429,13 +504,13 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-assess-why-these-constants](tasks/t-assess-why-these-constants.md) First assessments of the four answers to "why these constants" | assess | 1 | open |
 | [t-blind-source-trial](tasks/t-blind-source-trial.md) Test whether extra review sessions catch more source errors at equal effort | infra | 1 | open |
 | [t-build-calibration-set](tasks/t-build-calibration-set.md) Register at least thirty forecasts that resolve within three years | forecast | 1 | open |
+| [t-collapse-share-without-metals](tasks/t-collapse-share-without-metals.md) What share of gas collapses into compact objects if it never gains heavy elements? | map | 1 | open |
 | [t-compare-target-studies](tasks/t-compare-target-studies.md) Separate recall from blinded target evidence in resuscitation studies | verify | 1 | open |
 | [t-copy-remote-veto](tasks/t-copy-remote-veto.md) Can a non-branching rule protect an intact original and allow a sole reconstruction? | map | 1 | open |
 | [t-covert-response-chance-budget](tasks/t-covert-response-chance-budget.md) Find the measured false-positive rate of each covert command-following method | map | 1 | open |
 | [t-death-matched-decoys](tasks/t-death-matched-decoys.md) Test whether interview answers distinguish people with the same demographic profile | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
-| [t-kaon-mass-limit](tasks/t-kaon-mass-limit.md) Does a lighter strange quark lower the highest mass a neutron star can have? | map | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
 | [t-mystic-ascent](tasks/t-mystic-ascent.md) Compare the Book of Ardā Wīrāz with Plotinus or Suhrawardī on knowledge | map | 1 | open |
 | [t-mystic-eckankar](tasks/t-mystic-eckankar.md) Trace one proposed link between Eckankar and Sant Mat | map | 1 | open |
@@ -452,12 +527,14 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-test-the-validator](tasks/t-test-the-validator.md) Plant errors and see whether the framework catches them | infra | 1 | open |
 | [t-bind-premises-to-theorem](tasks/t-bind-premises-to-theorem.md) Tie each premise of an argument to a hypothesis of its Lean theorem | infra | 2 | open |
 | [t-choose-license](tasks/t-choose-license.md) Choose a licence for text, data and code | infra | 2 | open |
+| [t-continuation-session-tier](tasks/t-continuation-session-tier.md) Stop a continued session from counting as a different session for its own earlier work | infra | 2 | open |
 | [t-design-message-search](tasks/t-design-message-search.md) Design a systematic search for a message in contingent structure | map | 2 | open |
 | [t-formalize-goedel](tasks/t-formalize-goedel.md) Formalise the Goedel and Scott ontological argument | formalize | 2 | open |
 | [t-formalize-kalam-second-stage](tasks/t-formalize-kalam-second-stage.md) Add the second stage of the kalam argument | formalize | 2 | open |
 | [t-ground-common-time](tasks/t-ground-common-time.md) Which time premise would the Third Way need to rule out overlapping lives? | formalize | 2 | open |
 | [t-model-evidential-evil](tasks/t-model-evidential-evil.md) Model the evidential problem of evil | calc | 2 | open |
 | [t-mystic-first-person](tasks/t-mystic-first-person.md) Does Plotinus describe observer and observed becoming indistinguishable in his own account of returning? | map | 2 | open |
+| [t-nucleon-mass-scale-reading](tasks/t-nucleon-mass-scale-reading.md) Read the runs in which the nucleon mass follows the strange quark mass against the mass scale of stars | calc | 2 | open |
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
 | [t-independent-lean-replay](tasks/t-independent-lean-replay.md) Replay the Lean proofs with an independent checker | infra | 3 | open |
@@ -474,15 +551,15 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 35 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 36 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
 - **L1, 1 items** need: a failed check is unresolved: correct the record (and add yourself to revisions) or have another session recheck it (skill: `verify-sources`)
 - **L1, 3 items** need: a failed faithfulness or red-team check is unresolved (skill: `formalize-argument`)
-- **L1, 43 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
+- **L1, 37 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 8 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 8 items** need: a red-team pass from another session (skill: `red-team`)
-- **L2, 26 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 22 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L2, 92 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 32 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 3 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
