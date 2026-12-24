@@ -1,0 +1,240 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 900' width='1000' height='900' role='img' aria-labelledby='t1 d1'>
+<title id='t1'>The highest star mass and its answer to the strange quark mass when quarks repel through a vector term</title>
+<desc id='d1'>Top left: the highest mass rises with the strength of the vector term to the value for nucleons alone. Top right: with the nucleon mass fixed, the fall of the limit for a lighter strange quark shrinks to zero as the term grows. Bottom left: when the nucleon mass follows by 41 MeV, the limit in solar masses rises for a lighter strange quark at every strength above zero. Bottom right: measured against the mass scale of stars the same change is a fall at every strength.</desc>
+<rect width='1000' height='900' fill='#ffffff'/>
+<text x='24.0' y='34.0' font-size='17' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Repulsion between quarks closes the quark route. The sign of what is left depends on the yardstick.</text>
+<text x='24.0' y='56.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The quark model of the sixth calculation with a vector term of three strengths. Strength zero is the sixth calculation itself.</text>
+<line x1='24' y1='84' x2='50' y2='84' stroke='#257de0' stroke-width='2'/>
+<text x='56.0' y='88.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>RKH, GM1</text>
+<line x1='142' y1='84' x2='168' y2='84' stroke='#f47230' stroke-width='2'/>
+<text x='174.0' y='88.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>HK, GM1</text>
+<line x1='260' y1='84' x2='286' y2='84' stroke='#257de0' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='292.0' y='88.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>RKH, GM3</text>
+<line x1='378' y1='84' x2='404' y2='84' stroke='#f47230' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='410.0' y='88.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>HK, GM3</text>
+<circle cx='504' cy='84' r='3.2' fill='#666666' stroke='#666666' stroke-width='1.5'/>
+<text x='513.0' y='88.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>quark matter sets the limit</text>
+<circle cx='676' cy='84' r='3.2' fill='#ffffff' stroke='#666666' stroke-width='1.5'/>
+<text x='685.0' y='88.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>nucleons alone</text>
+<text x='70.0' y='134.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Highest star mass</text>
+<text x='70.0' y='150.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses, fitted strange quark mass</text>
+<line x1='70' y1='400' x2='470' y2='400' stroke='#9a9a9a' stroke-width='1'/>
+<text x='88.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='179.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<text x='270.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.5</text>
+<text x='452.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
+<text x='270.0' y='438.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>vector coupling over scalar coupling</text>
+<line x1='70' y1='400.0' x2='470' y2='400.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='404.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='70' y1='326.0' x2='470' y2='326.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='330.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='70' y1='252.0' x2='470' y2='252.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='256.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<line x1='70' y1='178.0' x2='470' y2='178.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='182.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.4</text>
+<line x1='70' y1='349.3' x2='470' y2='349.3' stroke='#191919' stroke-width='1'/>
+<text x='466.0' y='364.3' font-size='11' fill='#191919' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>PSR J1614-2230: 1.937</text>
+<polyline points='88.0,291.2 179.0,211.3 270.0,192.4 452.0,192.4' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='88.0,356.8 179.0,230.0 270.0,193.2 452.0,192.4' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='88.0,350.6 179.0,320.0 270.0,320.0 452.0,320.0' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<polyline points='88.0,361.2 179.0,320.1 270.0,320.0 452.0,320.0' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='88.0' cy='291.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0: 2.094 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='291.2' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='211.3' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.25: 2.310 solar masses, quark matter sets the limit</title></circle>
+<circle cx='179.0' cy='211.3' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='192.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.5: 2.361 solar masses, a star of nucleons alone</title></circle>
+<circle cx='270.0' cy='192.4' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='192.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 1: 2.361 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='192.4' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='88.0' cy='356.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0: 1.917 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='356.8' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='230.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.25: 2.260 solar masses, quark matter sets the limit</title></circle>
+<circle cx='179.0' cy='230.0' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='193.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.5: 2.359 solar masses, quark matter sets the limit</title></circle>
+<circle cx='270.0' cy='193.2' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='192.4' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 1: 2.361 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='192.4' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='88.0' cy='350.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0: 1.934 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='350.6' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='320.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.25: 2.016 solar masses, a star of nucleons alone</title></circle>
+<circle cx='179.0' cy='320.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='320.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.5: 2.016 solar masses, a star of nucleons alone</title></circle>
+<circle cx='270.0' cy='320.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='320.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 1: 2.016 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='320.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='88.0' cy='361.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0: 1.905 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='361.2' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='320.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.25: 2.016 solar masses, quark matter sets the limit</title></circle>
+<circle cx='179.0' cy='320.1' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='320.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.5: 2.016 solar masses, a star of nucleons alone</title></circle>
+<circle cx='270.0' cy='320.0' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='320.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 1: 2.016 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='320.0' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<text x='560.0' y='134.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Change for a strange quark one tenth lighter</text>
+<text x='560.0' y='150.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses, nucleon mass held fixed</text>
+<line x1='560' y1='400' x2='960' y2='400' stroke='#9a9a9a' stroke-width='1'/>
+<text x='578.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='669.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<text x='760.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.5</text>
+<text x='942.0' y='418.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
+<text x='760.0' y='438.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>vector coupling over scalar coupling</text>
+<line x1='560' y1='400.0' x2='960' y2='400.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='552.0' y='404.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.04</text>
+<line x1='560' y1='326.0' x2='960' y2='326.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='552.0' y='330.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.02</text>
+<line x1='560' y1='252.0' x2='960' y2='252.0' stroke='#191919' stroke-width='1'/>
+<text x='552.0' y='256.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='560' y1='178.0' x2='960' y2='178.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='552.0' y='182.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.02</text>
+<polyline points='578.0,370.4 669.0,316.4 760.0,252.4 942.0,252.0' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='578.0,360.8 669.0,323.0 760.0,266.8 942.0,252.0' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='578.0,353.4 669.0,252.0 760.0,252.0 942.0,252.0' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<polyline points='578.0,374.5 669.0,260.1 760.0,252.0 942.0,252.0' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='578.0' cy='370.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0: -0.0320 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='370.4' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='316.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.25: -0.0174 solar masses, quark matter sets the limit</title></circle>
+<circle cx='669.0' cy='316.4' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='252.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.5: -0.0001 solar masses, a star of nucleons alone</title></circle>
+<circle cx='760.0' cy='252.4' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='252.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 1: +0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='578.0' cy='360.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0: -0.0294 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='360.8' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='323.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.25: -0.0192 solar masses, quark matter sets the limit</title></circle>
+<circle cx='669.0' cy='323.0' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='266.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.5: -0.0040 solar masses, quark matter sets the limit</title></circle>
+<circle cx='760.0' cy='266.8' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='252.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 1: +0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='578.0' cy='353.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0: -0.0274 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='353.4' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='252.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.25: -0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='669.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='252.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.5: +0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='760.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='252.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 1: +0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='578.0' cy='374.5' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0: -0.0331 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='374.5' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='260.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.25: -0.0022 solar masses, quark matter sets the limit</title></circle>
+<circle cx='669.0' cy='260.1' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='252.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.5: +0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='760.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='252.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 1: +0.0000 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='252.0' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<text x='956.0' y='190.9' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit higher</text>
+<text x='956.0' y='390.8' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit lower</text>
+<text x='70.0' y='476.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The same when the nucleon mass follows</text>
+<text x='70.0' y='492.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses, strange content 41 MeV (a lattice average)</text>
+<line x1='70' y1='742' x2='470' y2='742' stroke='#9a9a9a' stroke-width='1'/>
+<text x='88.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='179.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<text x='270.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.5</text>
+<text x='452.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
+<text x='270.0' y='780.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>vector coupling over scalar coupling</text>
+<line x1='70' y1='742.0' x2='470' y2='742.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='746.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.04</text>
+<line x1='70' y1='668.0' x2='470' y2='668.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='672.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.02</text>
+<line x1='70' y1='594.0' x2='470' y2='594.0' stroke='#191919' stroke-width='1'/>
+<text x='62.0' y='598.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='70' y1='520.0' x2='470' y2='520.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='524.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.02</text>
+<polyline points='88.0,605.8 179.0,593.6 270.0,551.5 452.0,551.5' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='88.0,538.5 179.0,581.8 270.0,560.7 452.0,551.5' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='88.0,626.6 179.0,556.6 270.0,556.6 452.0,556.6' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<polyline points='88.0,631.0 179.0,561.4 270.0,556.6 452.0,556.6' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='88.0' cy='605.8' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0: -0.0032 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='605.8' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='593.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.25: +0.0001 solar masses, quark matter sets the limit</title></circle>
+<circle cx='179.0' cy='593.6' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='551.5' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.5: +0.0115 solar masses, a star of nucleons alone</title></circle>
+<circle cx='270.0' cy='551.5' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='551.5' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 1: +0.0115 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='551.5' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='88.0' cy='538.5' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0: +0.0150 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='538.5' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='581.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.25: +0.0033 solar masses, quark matter sets the limit</title></circle>
+<circle cx='179.0' cy='581.8' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='560.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.5: +0.0090 solar masses, quark matter sets the limit</title></circle>
+<circle cx='270.0' cy='560.7' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='551.5' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 1: +0.0115 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='551.5' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='88.0' cy='626.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0: -0.0088 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='626.6' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='556.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.25: +0.0101 solar masses, a star of nucleons alone</title></circle>
+<circle cx='179.0' cy='556.6' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='556.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.5: +0.0101 solar masses, a star of nucleons alone</title></circle>
+<circle cx='270.0' cy='556.6' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='556.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 1: +0.0101 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='556.6' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='88.0' cy='631.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0: -0.0100 solar masses, quark matter sets the limit</title></circle>
+<circle cx='88.0' cy='631.0' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='179.0' cy='561.4' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.25: +0.0088 solar masses, quark matter sets the limit</title></circle>
+<circle cx='179.0' cy='561.4' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='270.0' cy='556.6' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.5: +0.0101 solar masses, a star of nucleons alone</title></circle>
+<circle cx='270.0' cy='556.6' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='452.0' cy='556.6' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 1: +0.0101 solar masses, a star of nucleons alone</title></circle>
+<circle cx='452.0' cy='556.6' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<text x='466.0' y='533.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit higher</text>
+<text x='466.0' y='732.8' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit lower</text>
+<text x='560.0' y='476.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>That change against the mass scale of stars</text>
+<text x='560.0' y='492.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses of our world, strange content 41 MeV</text>
+<line x1='560' y1='742' x2='960' y2='742' stroke='#9a9a9a' stroke-width='1'/>
+<text x='578.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='669.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.25</text>
+<text x='760.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.5</text>
+<text x='942.0' y='760.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
+<text x='760.0' y='780.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>vector coupling over scalar coupling</text>
+<line x1='560' y1='742.0' x2='960' y2='742.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='552.0' y='746.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.04</text>
+<line x1='560' y1='668.0' x2='960' y2='668.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='552.0' y='672.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.02</text>
+<line x1='560' y1='594.0' x2='960' y2='594.0' stroke='#191919' stroke-width='1'/>
+<text x='552.0' y='598.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='560' y1='520.0' x2='960' y2='520.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='552.0' y='524.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.02</text>
+<polyline points='578.0,673.2 669.0,668.0 760.0,628.0 942.0,628.0' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='578.0,601.0 669.0,654.7 760.0,637.3 942.0,628.0' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='578.0,688.7 669.0,622.1 760.0,622.1 942.0,622.1' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<polyline points='578.0,692.0 669.0,626.6 760.0,622.1 942.0,622.1' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='578.0' cy='673.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0: -0.0214 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='673.2' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='668.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.25: -0.0200 solar masses, quark matter sets the limit</title></circle>
+<circle cx='669.0' cy='668.0' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='628.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 0.5: -0.0092 solar masses, a star of nucleons alone</title></circle>
+<circle cx='760.0' cy='628.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='628.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strength 1: -0.0092 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='628.0' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='578.0' cy='601.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0: -0.0019 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='601.0' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='654.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.25: -0.0164 solar masses, quark matter sets the limit</title></circle>
+<circle cx='669.0' cy='654.7' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='637.3' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 0.5: -0.0117 solar masses, quark matter sets the limit</title></circle>
+<circle cx='760.0' cy='637.3' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='628.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strength 1: -0.0092 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='628.0' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='578.0' cy='688.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0: -0.0256 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='688.7' r='3.2' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='622.1' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.25: -0.0076 solar masses, a star of nucleons alone</title></circle>
+<circle cx='669.0' cy='622.1' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='622.1' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 0.5: -0.0076 solar masses, a star of nucleons alone</title></circle>
+<circle cx='760.0' cy='622.1' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='622.1' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strength 1: -0.0076 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='622.1' r='3.2' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='578.0' cy='692.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0: -0.0265 solar masses, quark matter sets the limit</title></circle>
+<circle cx='578.0' cy='692.0' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='669.0' cy='626.6' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.25: -0.0088 solar masses, quark matter sets the limit</title></circle>
+<circle cx='669.0' cy='626.6' r='3.2' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='760.0' cy='622.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 0.5: -0.0076 solar masses, a star of nucleons alone</title></circle>
+<circle cx='760.0' cy='622.1' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='942.0' cy='622.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strength 1: -0.0076 solar masses, a star of nucleons alone</title></circle>
+<circle cx='942.0' cy='622.1' r='3.2' fill='#ffffff' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<text x='956.0' y='533.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit higher</text>
+<text x='956.0' y='732.8' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit lower</text>
+<text x='24.0' y='822.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Top: every case with a vector term reaches the measured mass. With the nucleon mass fixed, a lighter strange quark lowers the limit only where</text>
+<text x='24.0' y='838.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>quark matter still sets it. Bottom left: with the nucleon mass following, the limit in solar masses rises at every strength above zero.</text>
+<text x='24.0' y='854.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Bottom right: a lighter nucleon raises every mass that gravity and the nucleon set, as its inverse square. Against that scale the limit falls.</text>
+<text x='24.0' y='870.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Under a pure change of scale the nucleon's share would be nil and the top right panel would stand. The calculation cannot say which holds.</text>
+<text x='24.0' y='886.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Source: calc/njl_vector_term_mass_limit.py. The form of the vector term in three flavours and the strength 0.25 are this project's choices.</text>
+</svg>
