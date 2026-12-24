@@ -124,6 +124,8 @@ created:
   session: 20261223-ccb977
   by: founder
   date: '2026-12-23'
+revisions:
+  - {session: 20261223-116603, by: founder, date: 2026-12-23, note: "Statement unchanged. Evidence links, cruxes and the body were extended as the continuation session went on, with the three tests of the proposal, the measurements and five calculations of the step from the strange quark mass to the neutron star mass limit. The last addition is the calculation with quark matter (c-strange-quark-matter-mass-limit)."}
 checks: []
 ---
 
