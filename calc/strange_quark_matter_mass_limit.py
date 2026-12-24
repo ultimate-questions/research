@@ -7,7 +7,7 @@ sudden change, and that a change of phase to quark matter could.
 
 Here the dense phase is quark matter in the bag model, where the strange quark mass
 is a parameter of the model itself. Two published forms are used. The first is the
-plain bag model as written out by Madsen (1998): free up, down and strange quarks and
+plain bag model as written out by Madsen (1999): free up, down and strange quarks and
 electrons, with a bag constant. The second is the form of Weissenborn, Sagert,
 Pagliara, Hempel and Schaffner-Bielich (2011), which adds one number, a4, for the
 effect of the strong interaction on the quarks. With a4 = 1 it is the plain model.
@@ -33,6 +33,16 @@ quark mass to lower the highest mass. For a given a4 and a given present strange
 quark mass it finds the bag constant at which a strange quark 10 percent lighter and
 one 10 percent heavier give the same highest mass, and reports the highest mass
 there. This is the lowest point of part two, placed at the present strange quark mass.
+It also reports how wide that lowest point is, whether its heaviest star lies on a
+branch of stars cut off from the stars of nucleons, and what the end of the branch of
+nucleon stars does when the strange quark mass changes.
+
+Part four changes the strange quark mass in a rival way, taken from Alford, Braby,
+Paris and Reddy (2005): the density at which the nucleons give way is held fixed and
+the bag constant is retuned. Parts two and three hold the bag constant fixed.
+
+Part five finds the bag constant above which the heaviest star holds no quark matter,
+so that the strange quark mass does nothing.
 
 Standard library only. No input, no clock, no randomness. Prints one JSON object.
 """
@@ -105,6 +115,17 @@ FLOORS = (("gm1", 100.0, "printed", (1.0, 0.9, 0.8, 0.7, 0.6, 0.5)),
           ("gm3", 100.0, "printed", (1.0, 0.8, 0.6)),
           ("gm1", 100.0, "scaled", (0.8, 0.6)))
 BAG_STEP, BAG_ITERATIONS = 8.0, 6   # MeV: the search for the bag constant goes up in these steps, then refines
+OFF_LINE = 0.01                     # part three repeats the two changes with B^(1/4) this share below and above
+BRANCH_GRID = 12                    # central pressures tried between the transition and the heaviest star
+# Part four. r-alford-hybrid-fixed-transition-density: that paper holds the density of the nuclear matter at
+# the transition fixed, at 2 and at 3 saturation densities, and retunes the bag constant. Its values of a4
+# include 1 and 0.7. Its nuclear matter is another one, so none of its numbers is compared with this part.
+RIVAL_SETS = ("gm1", "gm3")
+RIVAL_A4 = (1.0, 0.7)
+RIVAL_DENSITIES = (2.0, 3.0)        # in saturation densities of the nucleon set
+RIVAL_MS = (50.0, 100.0, 150.0, 200.0, 250.0, 300.0)
+# Part five. The values of a4 for which the bag constant without quark matter in the heaviest star is found.
+NO_QUARK_A4 = (1.0, 0.6)
 DENSITIES = [0.02 * (12.0 / 0.02) ** (i / 219) for i in range(220)]   # nucleon phase, in saturation densities
 P_HIGHEST = 2500.0                  # MeV per cubic fm: highest central pressure tried
 FLAT = 5e-5                         # solar masses: a change smaller than this counts as none
@@ -492,21 +513,23 @@ def limit(nuc, ms, b4, a4, scaled=False):
         is_quark = not is_quark
     star = Star([layer[:3] for layer in layers])
     out = {"crossings": len(cuts)}
-    best, where = 0.0, 0
+    best, where, best_pc, best_bottom = 0.0, 0, 0.0, 0.0
     for i, (table, p_lo, p_hi, is_quark) in enumerate(layers):
         if i == 0 and not is_quark:
             # stars of nucleons alone: their mass rises with central pressure up to the heaviest of them
             beyond = p_hi >= nuc.pc
             mass = nuc.mass if beyond else star.mass(p_hi)[0]
+            pc, bottom = (nuc.pc if beyond else p_hi), 0.0
             out["mass_without_quark_matter"] = mass
         else:
             bottom, top = max(p_lo * 1.001, 2.0), min(p_hi, P_HIGHEST if is_quark else nuc.rows[-1][1])
             if bottom >= top:
                 continue
-            mass = star.highest(bottom, top)[0]
+            mass, _, pc = star.highest(bottom, top)
         if mass > best + (1e-4 if i > 0 else 0.0):
-            best, where = mass, i
+            best, where, best_pc, best_bottom = mass, i, pc, bottom
     out["mass"] = best
+    out["star"], out["pc"], out["bottom"] = star, best_pc, best_bottom
     if quark_first:
         out["kind"] = "quark star" if where == 0 else "layered"
     else:
@@ -519,6 +542,19 @@ def limit(nuc, ms, b4, a4, scaled=False):
             out["kind"] = "quark core" if where == 1 else "layered"
             out["beyond_heaviest_star_of_nucleons"] = layers[0][2] >= nuc.pc
     return out
+
+
+def bag_for_transition(nuc, ms, a4, u):
+    """B^(1/4) at which quark matter and the matter of nucleons have equal pressure where the matter of
+    nucleons has the density u, in saturation densities. At a given chemical potential the pressure of quark
+    matter is a function of the strange quark mass and a4, less the bag constant, so the bag constant follows
+    without a search. None if it would be negative."""
+    us = [r[3] for r in nuc.rows]
+    j = min(max(bisect.bisect_right(us, u), 1), len(us) - 1)
+    t = (u - us[j - 1]) / (us[j] - us[j - 1])
+    mu = nuc.mus[j - 1] + t * (nuc.mus[j] - nuc.mus[j - 1])
+    bag = quark(mu, ms, 0.0, a4)[0] - nuc.pressure(mu) * H3
+    return bag ** 0.25 if bag > 0.0 else None
 
 
 def floor_at(nuc, a4, ms0, scaled):
@@ -641,7 +677,7 @@ def main():
         return memo[key]
 
     by_kind = {}
-    floors_inside = floors_reaching = 0
+    floors_inside = floors_reaching = floors_among_quark_stars = 0
     falls = rises = flat = 0
     largest_fall = largest_rise = steepest = 0.0
     for case in CASES:
@@ -660,6 +696,11 @@ def main():
         where = min((k[1] for k in memo if k[0] == case), key=lambda ms: (memo[(case, ms)]["mass"], ms))
         floor = memo[(case, where)]
         inside = 2.0 < where < MS_GRID[-1] - 2.0
+        # a lowest point inside the range can also lie among quark stars: at a large strange quark mass the
+        # strange quarks leave the matter and the star goes back towards the star of massless quarks
+        all_quark = all(r["kind"] == "quark star" for r in curve)
+        out["quark_star_throughout_%s" % label] = all_quark
+        floors_among_quark_stars += inside and all_quark
         out["floor_%s" % label] = round(floor["mass"], 4)
         out["floor_strange_quark_mass_%s" % label] = round(where, 1)
         out["floor_inside_range_%s" % label] = inside
@@ -709,6 +750,7 @@ def main():
         for word in ("falls", "rises", "none"):
             out["%s_when_lighter_%s" % (word, kind.replace(" ", "_"))] = counts[word]
     out["cases_with_floor_inside_range"] = floors_inside
+    out["cases_with_floor_inside_range_among_quark_stars"] = floors_among_quark_stars
     out["floors_inside_range_reaching_measured"] = floors_reaching
     out["largest_change_over_0p2_mev"] = round(steepest, 5)
     out["runs_part_two"] = len(memo)
@@ -718,7 +760,7 @@ def main():
         1 for r in memo.values() if r.get("beyond_heaviest_star_of_nucleons"))
 
     # ---- part three: the bag constant at which the lowest point sits at the present strange quark mass
-    runs = several = found = reaching = 0
+    runs = several = found = reaching = cut_off = traced = 0
     for name, ms0, form, values in FLOORS:
         nuc, scaled = nucleons[name], form == "scaled"
         heights = []
@@ -749,6 +791,24 @@ def main():
                 out["floor_density_jump_" + label] = round(here["density_jump"], 3)
                 out["floor_transition_baryon_density_" + label] = round(nuc.baryon_density(here["p_transition"]), 3)
                 out["floor_quark_core_from_mass_" + label] = round(here["mass_without_quark_matter"], 3)
+            if all("mass_without_quark_matter" in r for r in (here, lighter, heavier)):
+                # the end of the branch of nucleon stars, which would be the limit if no star settled beyond it
+                end = here["mass_without_quark_matter"]
+                out["floor_nucleon_branch_end_change_lighter_" + label] = round(lighter["mass_without_quark_matter"] - end, 4)
+                out["floor_nucleon_branch_end_change_heavier_" + label] = round(heavier["mass_without_quark_matter"] - end, 4)
+                if here["kind"] != "nucleon star at the transition" and here["bottom"] > 0.0:
+                    # masses between the transition and the heaviest star: a dip means a branch cut off
+                    span = [here["bottom"] * (here["pc"] / here["bottom"]) ** (k / BRANCH_GRID) for k in range(BRANCH_GRID + 1)]
+                    lowest_between = min(here["star"].mass(p)[0] for p in span)
+                    out["floor_lowest_mass_before_heaviest_" + label] = round(lowest_between, 4)
+                    out["floor_branch_cut_off_" + label] = lowest_between < end - 1e-4
+                    cut_off += lowest_between < end - 1e-4
+                    traced += 1
+            for word, factor in (("below", 1.0 - OFF_LINE), ("above", 1.0 + OFF_LINE)):
+                off = [limit(nuc, f * ms0, factor * b4, a4, scaled)["mass"] for f in (1.0, 1.0 - CHANGE, 1.0 + CHANGE)]
+                runs += 3
+                out["change_lighter_bag_%s_%s" % (word, label)] = round(off[1] - off[0], 4)
+                out["change_heavier_bag_%s_%s" % (word, label)] = round(off[2] - off[0], 4)
             if is_floor:
                 found += 1
                 reaching += here["mass"] >= MEASURED
@@ -763,8 +823,83 @@ def main():
     out["floors_sought"] = sum(len(f[3]) for f in FLOORS)
     out["floors_found"] = found
     out["floors_found_reaching_measured"] = reaching
+    out["floors_traced_for_a_cut_off_branch"] = traced
+    out["floors_on_a_cut_off_branch"] = cut_off
     out["runs_part_three"] = runs
     out["runs_with_several_crossings_part_three"] = several
+
+    # ---- part four: the rival convention, with the density of the nucleons at the transition held fixed
+    tally = {"falls": 0, "rises": 0, "none": 0}
+    rival_runs = rival_monotone = rival_curves = rival_points = rival_as_set = 0
+    for name in RIVAL_SETS:
+        nuc = nucleons[name]
+        for a4 in RIVAL_A4:
+            lowest = bag_at_energy(E_TWO_FLAVOUR_FLOOR, 0.0, a4, 2)
+            for u in RIVAL_DENSITIES:
+                label = "%s_a4_%s_density_%s" % (name, tag(a4), tag(u))
+
+                def at(ms):
+                    b4 = bag_for_transition(nuc, ms, a4, u)
+                    return b4, (None if b4 is None else limit(nuc, ms, b4, a4))
+
+                curve = []
+                for ms in RIVAL_MS:
+                    b4, r = at(ms)
+                    rival_runs += 1
+                    out["fixed_density_bag_%s_ms_%d" % (label, ms)] = None if b4 is None else round(b4, 2)
+                    if r is None:
+                        continue
+                    out["fixed_density_bag_above_lowest_allowed_%s_ms_%d" % (label, ms)] = round(b4 - lowest, 2)
+                    out["fixed_density_limit_%s_ms_%d" % (label, ms)] = round(r["mass"], 4)
+                    out["fixed_density_kind_%s_ms_%d" % (label, ms)] = r["kind"]
+                    first = nuc.baryon_density(r["p_transition"]) / SATURATION if "p_transition" in r else None
+                    out["fixed_density_first_transition_at_%s_ms_%d" % (label, ms)] = None if first is None else round(first, 3)
+                    # the point is as set when the first transition is at the density asked for and the bag
+                    # constant is above the lowest allowed one
+                    as_set = first is not None and abs(first / u - 1.0) < 2e-3 and b4 > lowest
+                    out["fixed_density_as_set_%s_ms_%d" % (label, ms)] = as_set
+                    rival_points += 1
+                    rival_as_set += as_set
+                    if as_set:
+                        curve.append(r["mass"])
+                rival_curves += 1
+                rival_monotone += all(b >= a - FLAT for a, b in zip(curve, curve[1:]))
+                for ms in MS_PRESENT:
+                    (b0, base), (b1, lighter), (b2, heavier) = at(ms), at((1 - CHANGE) * ms), at((1 + CHANGE) * ms)
+                    rival_runs += 3
+                    if base is None or lighter is None or heavier is None:
+                        continue
+                    change = lighter["mass"] - base["mass"]
+                    out["fixed_density_change_lighter_%s_ms_%d" % (label, ms)] = round(change, 4)
+                    out["fixed_density_change_heavier_%s_ms_%d" % (label, ms)] = round(heavier["mass"] - base["mass"], 4)
+                    out["fixed_density_bag_change_lighter_%s_ms_%d" % (label, ms)] = round(b1 - b0, 2)
+                    tally["none" if abs(change) < FLAT else ("falls" if change < 0 else "rises")] += 1
+    for word in ("falls", "rises", "none"):
+        out["fixed_density_%s_when_lighter_points" % word] = tally[word]
+    out["fixed_density_points"] = rival_points
+    out["fixed_density_points_as_set"] = rival_as_set
+    out["fixed_density_curves"] = rival_curves
+    out["fixed_density_curves_never_falling_with_strange_quark_mass"] = rival_monotone
+    out["runs_part_four"] = rival_runs
+
+    # ---- part five: the bag constant above which the heaviest star holds no quark matter
+    checked = sought = 0
+    for name in RIVAL_SETS:
+        nuc = nucleons[name]
+        u = nuc.baryon_density(nuc.pc) / SATURATION
+        out["central_baryon_density_heaviest_star_of_nucleons_" + name] = round(u * SATURATION, 3)
+        for a4 in NO_QUARK_A4:
+            for ms0 in MS_PRESENT:
+                label = "%s_a4_%s_ms_%d" % (name, tag(a4), ms0)
+                trio = [(1 - CHANGE) * ms0, ms0, (1 + CHANGE) * ms0]
+                b4 = max(bag_for_transition(nuc, ms, a4, u) for ms in trio)
+                out["no_quark_matter_above_bag_" + label] = round(b4, 1)
+                above = [limit(nuc, ms, b4 + 1.0, a4) for ms in trio]
+                ok = all(r["kind"] == "nucleons" and abs(r["mass"] - nuc.mass) < FLAT for r in above)
+                out["no_quark_matter_checked_" + label] = ok
+                sought, checked = sought + 1, checked + ok
+    out["no_quark_matter_bags_sought"] = sought
+    out["no_quark_matter_bags_checked"] = checked
     print(json.dumps(out, indent=1, sort_keys=True))
 
 

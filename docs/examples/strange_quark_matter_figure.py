@@ -1,4 +1,5 @@
-"""Draw strange-quark-matter-valley.svg and strange-quark-matter-floor.svg from the calculation with quark matter.
+"""Draw strange-quark-matter-valley.svg, strange-quark-matter-floor.svg and strange-quark-matter-two-ways.svg
+from the calculation with quark matter.
 
 Standard library only. Run from the repository root:
     python3 docs/examples/strange_quark_matter_figure.py
@@ -6,7 +7,8 @@ First figure: the highest mass of a compact star against the strange quark mass,
 fixed bag constants, without the correction for the strong interaction (a4 = 1) and
 with a strong one (a4 = 0.6). Second figure: the highest mass in a world whose bag
 constant puts the lowest point of such a curve at the present strange quark mass,
-against a4.
+against a4. Third figure: the highest mass against the strange quark mass when the
+density of the transition is held fixed and the bag constant is retuned.
 Every number is an output of calc/strange_quark_matter_mass_limit.py. Nothing here
 is anyone's estimate of a hypothesis.
 """
@@ -238,3 +240,72 @@ parts.append(text(24, H - 14, "Source: calc/strange_quark_matter_mass_limit.py. 
 parts.append("</svg>")
 (HERE / "strange-quark-matter-floor.svg").write_text("\n".join(parts) + "\n", encoding="utf-8")
 print("wrote strange-quark-matter-valley.svg and strange-quark-matter-floor.svg")
+
+# ------------------------------------------------------------------ third figure: the rival way of changing the mass
+W, H = 900, 590
+TOP, BASE = 150, 450
+MLO, MHI = 1.2, 2.2
+FRAMES = ((64, 334), (504, 774))
+RIVAL = (("1", BLUE, "no correction (a4 = 1)"), ("0p7", ORANGE, "a correction (a4 = 0.7)"))
+RIVAL_MS = (50, 100, 150, 200, 250, 300)
+
+
+def ry_of(mass):
+    return BASE - (mass - MLO) / (MHI - MLO) * (BASE - TOP)
+
+
+parts = ["<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 %d %d' width='%d' height='%d' role='img' "
+         "aria-labelledby='t3 d3'>" % (W, H, W, H),
+         "<title id='t3'>The highest star mass against the strange quark mass when the transition density is held fixed</title>",
+         "<desc id='d3'>Two panels, one for each set of nucleon couplings. Each line holds fixed the density at which nucleons "
+         "give way to quark matter and retunes the bag constant. No line falls as the strange quark mass grows.</desc>",
+         "<rect width='%d' height='%d' fill='%s'/>" % (W, H, SURFACE),
+         text(24, 34, "Hold the transition density fixed and the valley is gone", 17, weight="600"),
+         text(24, 56, "Highest mass of a compact star in solar masses, against the strange quark mass. The bag constant is retuned at each point",
+              12, MUTED),
+         text(24, 73, "so that nucleons give way to quark matter at a fixed density: 2 times that of nuclei (dashed) or 3 times (solid).",
+              12, MUTED)]
+for (x0, x1), name in zip(FRAMES, ("gm1", "gm3")):
+    def x_of(ms, x0=x0, x1=x1):
+        return x0 + (ms - 50) / 250.0 * (x1 - x0)
+
+    parts.append(text(x0, TOP - 44, "Nucleon set %s" % name.upper(), 13, weight="600"))
+    for mass in (1.2, 1.4, 1.6, 1.8, 2.0, 2.2):
+        parts.append("<line x1='%d' y1='%.1f' x2='%d' y2='%.1f' stroke='%s' stroke-width='1'/>" % (x0, ry_of(mass), x1, ry_of(mass), GRID))
+        parts.append(text(x0 - 8, ry_of(mass) + 4, "%.1f" % mass, 11, MUTED, "end"))
+    for ms in RIVAL_MS:
+        parts.append(text(x_of(ms), BASE + 18, "%d" % ms, 11, MUTED, "middle"))
+    parts.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-width='1'/>" % (x0, BASE, x1, BASE, GREY))
+    parts.append(text((x0 + x1) / 2, BASE + 38, "strange quark mass in MeV", 12, MUTED, "middle"))
+    ends, labels = [], []
+    for a4, colour, words in RIVAL:
+        for density, dash in ((2, " stroke-dasharray='7 4'"), (3, "")):
+            label = "%s_a4_%s_density_%d" % (name, a4, density)
+            kept = [ms for ms in RIVAL_MS if out.get("fixed_density_as_set_%s_ms_%d" % (label, ms))]
+            masses = [out["fixed_density_limit_%s_ms_%d" % (label, ms)] for ms in kept]
+            pts = " ".join("%.1f,%.1f" % (x_of(ms), ry_of(m)) for ms, m in zip(kept, masses))
+            parts.append("<polyline points='%s' fill='none' stroke='%s' stroke-width='2' stroke-linejoin='round'%s/>" % (pts, colour, dash))
+            for ms, m in zip(kept, masses):
+                tip = ("%s, transition at %d times the density of nuclei, strange quark mass %d MeV: %.3f solar masses, %s, "
+                       "bag constant %.1f MeV" % (words, density, ms, m, SHORT[out["fixed_density_kind_%s_ms_%d" % (label, ms)]],
+                                                  out["fixed_density_bag_%s_ms_%d" % (label, ms)]))
+                parts.append("<circle cx='%.1f' cy='%.1f' r='7' fill='%s' fill-opacity='0'><title>%s</title></circle>"
+                             % (x_of(ms), ry_of(m), colour, tip))
+                parts.append("<circle cx='%.1f' cy='%.1f' r='2.6' fill='%s' stroke='%s' stroke-width='1' pointer-events='none'/>"
+                             % (x_of(ms), ry_of(m), colour, SURFACE))
+            ends.append((x_of(kept[-1]), ry_of(masses[-1])))
+            labels.append((colour, "a4 = %s, %d times" % (a4.replace("p", "."), density)))
+    placed = spread([e[1] for e in ends], 15)
+    for (x_end, y_line), y_text, (colour, words) in zip(ends, placed, labels):
+        parts.append("<line x1='%.1f' y1='%.1f' x2='%d' y2='%.1f' stroke='%s' stroke-width='1'/>" % (x_end + 4, y_line, x1 + 12, y_text, colour))
+        parts.append("<circle cx='%d' cy='%.1f' r='4' fill='%s'/>" % (x1 + 17, y_text, colour))
+        parts.append(text(x1 + 26, y_text + 4, words, 11))
+parts.append(text(24, H - 62, "Blue: no correction from the strong interaction. Orange: a4 = 0.7. No line falls as the strange quark mass grows.", 11, MUTED))
+parts.append(text(24, H - 46, "A line ends where the retuned bag constant is no longer allowed or the transition is no longer where it was set.", 11, MUTED))
+parts.append(text(24, H - 30, "A flat line: the heaviest star is the star of nucleons whose centre has just reached the fixed density, "
+                  "so the strange quark mass does nothing.", 11, MUTED))
+parts.append(text(24, H - 14, "Source: calc/strange_quark_matter_mass_limit.py, part four. Convention of Alford, Braby, Paris and Reddy (2005). "
+                  "Maxwell construction.", 11, MUTED))
+parts.append("</svg>")
+(HERE / "strange-quark-matter-two-ways.svg").write_text("\n".join(parts) + "\n", encoding="utf-8")
+print("wrote strange-quark-matter-two-ways.svg")

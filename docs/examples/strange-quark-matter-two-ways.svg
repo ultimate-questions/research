@@ -1,0 +1,168 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 590' width='900' height='590' role='img' aria-labelledby='t3 d3'>
+<title id='t3'>The highest star mass against the strange quark mass when the transition density is held fixed</title>
+<desc id='d3'>Two panels, one for each set of nucleon couplings. Each line holds fixed the density at which nucleons give way to quark matter and retunes the bag constant. No line falls as the strange quark mass grows.</desc>
+<rect width='900' height='590' fill='#ffffff'/>
+<text x='24.0' y='34.0' font-size='17' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Hold the transition density fixed and the valley is gone</text>
+<text x='24.0' y='56.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Highest mass of a compact star in solar masses, against the strange quark mass. The bag constant is retuned at each point</text>
+<text x='24.0' y='73.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>so that nucleons give way to quark matter at a fixed density: 2 times that of nuclei (dashed) or 3 times (solid).</text>
+<text x='64.0' y='106.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Nucleon set GM1</text>
+<line x1='64' y1='450.0' x2='334' y2='450.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='454.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.2</text>
+<line x1='64' y1='390.0' x2='334' y2='390.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='394.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.4</text>
+<line x1='64' y1='330.0' x2='334' y2='330.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='334.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.6</text>
+<line x1='64' y1='270.0' x2='334' y2='270.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='274.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='64' y1='210.0' x2='334' y2='210.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='214.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='64' y1='150.0' x2='334' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='154.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<text x='64.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>50</text>
+<text x='118.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>100</text>
+<text x='172.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>150</text>
+<text x='226.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>200</text>
+<text x='280.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>250</text>
+<text x='334.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>300</text>
+<line x1='64' y1='450' x2='334' y2='450' stroke='#9a9a9a' stroke-width='1'/>
+<text x='199.0' y='488.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark mass in MeV</text>
+<polyline points='64.0,406.0 118.0,401.6 172.0,393.9 226.0,382.6 280.0,367.4 334.0,347.7' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='64.0' cy='406.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 50 MeV: 1.347 solar masses, a star with a quark core, bag constant 181.2 MeV</title></circle>
+<circle cx='64.0' cy='406.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='118.0' cy='401.6' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 100 MeV: 1.361 solar masses, a star with a quark core, bag constant 178.3 MeV</title></circle>
+<circle cx='118.0' cy='401.6' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='172.0' cy='393.9' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 150 MeV: 1.387 solar masses, a star with a quark core, bag constant 174.0 MeV</title></circle>
+<circle cx='172.0' cy='393.9' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='226.0' cy='382.6' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 200 MeV: 1.425 solar masses, a star with a quark core, bag constant 168.8 MeV</title></circle>
+<circle cx='226.0' cy='382.6' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='280.0' cy='367.4' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 250 MeV: 1.475 solar masses, a star with a quark core, bag constant 163.5 MeV</title></circle>
+<circle cx='280.0' cy='367.4' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='334.0' cy='347.7' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 300 MeV: 1.541 solar masses, a star with a quark core, bag constant 159.1 MeV</title></circle>
+<circle cx='334.0' cy='347.7' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='64.0,230.0 118.0,230.0 172.0,230.0 226.0,230.0 280.0,230.0 334.0,230.0' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='230.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 50 MeV: 1.933 solar masses, a star of nucleons about to form a quark core, bag constant 201.0 MeV</title></circle>
+<circle cx='64.0' cy='230.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='118.0' cy='230.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 100 MeV: 1.933 solar masses, a star of nucleons about to form a quark core, bag constant 198.1 MeV</title></circle>
+<circle cx='118.0' cy='230.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='172.0' cy='230.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 150 MeV: 1.933 solar masses, a star of nucleons about to form a quark core, bag constant 193.6 MeV</title></circle>
+<circle cx='172.0' cy='230.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='226.0' cy='230.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 200 MeV: 1.933 solar masses, a star of nucleons about to form a quark core, bag constant 187.9 MeV</title></circle>
+<circle cx='226.0' cy='230.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='280.0' cy='230.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 250 MeV: 1.933 solar masses, a star of nucleons about to form a quark core, bag constant 181.5 MeV</title></circle>
+<circle cx='280.0' cy='230.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='334.0' cy='230.0' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 300 MeV: 1.933 solar masses, a star of nucleons about to form a quark core, bag constant 175.1 MeV</title></circle>
+<circle cx='334.0' cy='230.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='64.0,305.0 118.0,296.4 172.0,281.2 226.0,258.2 280.0,225.5' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='64.0' cy='305.0' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 50 MeV: 1.683 solar masses, a star with a quark core, bag constant 161.2 MeV</title></circle>
+<circle cx='64.0' cy='305.0' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='118.0' cy='296.4' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 100 MeV: 1.712 solar masses, a star with a quark core, bag constant 157.1 MeV</title></circle>
+<circle cx='118.0' cy='296.4' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='172.0' cy='281.2' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 150 MeV: 1.763 solar masses, a star with a quark core, bag constant 150.7 MeV</title></circle>
+<circle cx='172.0' cy='281.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='226.0' cy='258.2' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 200 MeV: 1.839 solar masses, a star with a quark core, bag constant 142.4 MeV</title></circle>
+<circle cx='226.0' cy='258.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='280.0' cy='225.5' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 250 MeV: 1.948 solar masses, a star with a quark core, bag constant 133.1 MeV</title></circle>
+<circle cx='280.0' cy='225.5' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='64.0,230.0 118.0,229.8 172.0,229.2 226.0,225.4 280.0,210.9' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='230.0' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 50 MeV: 1.933 solar masses, a star with a quark core, bag constant 173.5 MeV</title></circle>
+<circle cx='64.0' cy='230.0' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='118.0' cy='229.8' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 100 MeV: 1.934 solar masses, a star with a quark core, bag constant 168.9 MeV</title></circle>
+<circle cx='118.0' cy='229.8' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='172.0' cy='229.2' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 150 MeV: 1.936 solar masses, a star with a quark core, bag constant 161.4 MeV</title></circle>
+<circle cx='172.0' cy='229.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='226.0' cy='225.4' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 200 MeV: 1.949 solar masses, a star with a quark core, bag constant 151.0 MeV</title></circle>
+<circle cx='226.0' cy='225.4' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='280.0' cy='210.9' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 250 MeV: 1.997 solar masses, a star with a quark core, bag constant 137.6 MeV</title></circle>
+<circle cx='280.0' cy='210.9' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<line x1='338.0' y1='347.7' x2='346' y2='347.7' stroke='#257de0' stroke-width='1'/>
+<circle cx='351' cy='347.7' r='4' fill='#257de0'/>
+<text x='360.0' y='351.7' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 1, 2 times</text>
+<line x1='338.0' y1='230.0' x2='346' y2='237.2' stroke='#257de0' stroke-width='1'/>
+<circle cx='351' cy='237.2' r='4' fill='#257de0'/>
+<text x='360.0' y='241.2' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 1, 3 times</text>
+<line x1='284.0' y1='225.5' x2='346' y2='222.2' stroke='#f47230' stroke-width='1'/>
+<circle cx='351' cy='222.2' r='4' fill='#f47230'/>
+<text x='360.0' y='226.2' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 0.7, 2 times</text>
+<line x1='284.0' y1='210.9' x2='346' y2='207.2' stroke='#f47230' stroke-width='1'/>
+<circle cx='351' cy='207.2' r='4' fill='#f47230'/>
+<text x='360.0' y='211.2' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 0.7, 3 times</text>
+<text x='504.0' y='106.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Nucleon set GM3</text>
+<line x1='504' y1='450.0' x2='774' y2='450.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='496.0' y='454.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.2</text>
+<line x1='504' y1='390.0' x2='774' y2='390.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='496.0' y='394.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.4</text>
+<line x1='504' y1='330.0' x2='774' y2='330.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='496.0' y='334.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.6</text>
+<line x1='504' y1='270.0' x2='774' y2='270.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='496.0' y='274.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='504' y1='210.0' x2='774' y2='210.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='496.0' y='214.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='504' y1='150.0' x2='774' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='496.0' y='154.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<text x='504.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>50</text>
+<text x='558.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>100</text>
+<text x='612.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>150</text>
+<text x='666.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>200</text>
+<text x='720.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>250</text>
+<text x='774.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>300</text>
+<line x1='504' y1='450' x2='774' y2='450' stroke='#9a9a9a' stroke-width='1'/>
+<text x='639.0' y='488.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark mass in MeV</text>
+<polyline points='504.0,399.2 558.0,394.9 612.0,387.6 666.0,376.8 720.0,362.2 774.0,343.2' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='504.0' cy='399.2' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 50 MeV: 1.369 solar masses, a star with a quark core, bag constant 177.6 MeV</title></circle>
+<circle cx='504.0' cy='399.2' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='558.0' cy='394.9' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 100 MeV: 1.383 solar masses, a star with a quark core, bag constant 174.8 MeV</title></circle>
+<circle cx='558.0' cy='394.9' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='612.0' cy='387.6' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 150 MeV: 1.408 solar masses, a star with a quark core, bag constant 170.5 MeV</title></circle>
+<circle cx='612.0' cy='387.6' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='666.0' cy='376.8' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 200 MeV: 1.444 solar masses, a star with a quark core, bag constant 165.4 MeV</title></circle>
+<circle cx='666.0' cy='376.8' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='720.0' cy='362.2' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 250 MeV: 1.493 solar masses, a star with a quark core, bag constant 160.4 MeV</title></circle>
+<circle cx='720.0' cy='362.2' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='774.0' cy='343.2' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 2 times the density of nuclei, strange quark mass 300 MeV: 1.556 solar masses, a star with a quark core, bag constant 156.3 MeV</title></circle>
+<circle cx='774.0' cy='343.2' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='504.0,362.1 558.0,362.1 612.0,362.1 666.0,362.1 720.0,358.3 774.0,338.9' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='504.0' cy='362.1' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 50 MeV: 1.493 solar masses, a star of nucleons about to form a quark core, bag constant 187.8 MeV</title></circle>
+<circle cx='504.0' cy='362.1' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='558.0' cy='362.1' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 100 MeV: 1.493 solar masses, a star of nucleons about to form a quark core, bag constant 184.8 MeV</title></circle>
+<circle cx='558.0' cy='362.1' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='612.0' cy='362.1' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 150 MeV: 1.493 solar masses, a star of nucleons about to form a quark core, bag constant 180.2 MeV</title></circle>
+<circle cx='612.0' cy='362.1' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='666.0' cy='362.1' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 200 MeV: 1.493 solar masses, a star with a quark core, bag constant 174.4 MeV</title></circle>
+<circle cx='666.0' cy='362.1' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='720.0' cy='358.3' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 250 MeV: 1.506 solar masses, a star with a quark core, bag constant 168.2 MeV</title></circle>
+<circle cx='720.0' cy='358.3' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='774.0' cy='338.9' r='7' fill='#257de0' fill-opacity='0'><title>no correction (a4 = 1), transition at 3 times the density of nuclei, strange quark mass 300 MeV: 1.570 solar masses, a star with a quark core, bag constant 162.4 MeV</title></circle>
+<circle cx='774.0' cy='338.9' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='504.0,300.0 558.0,291.7 612.0,276.9 666.0,254.5' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='504.0' cy='300.0' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 50 MeV: 1.700 solar masses, a star with a quark core, bag constant 158.8 MeV</title></circle>
+<circle cx='504.0' cy='300.0' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='558.0' cy='291.7' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 100 MeV: 1.728 solar masses, a star with a quark core, bag constant 154.7 MeV</title></circle>
+<circle cx='558.0' cy='291.7' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='612.0' cy='276.9' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 150 MeV: 1.777 solar masses, a star with a quark core, bag constant 148.4 MeV</title></circle>
+<circle cx='612.0' cy='276.9' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='666.0' cy='254.5' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 2 times the density of nuclei, strange quark mass 200 MeV: 1.852 solar masses, a star with a quark core, bag constant 140.4 MeV</title></circle>
+<circle cx='666.0' cy='254.5' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='504.0,299.6 558.0,291.0 612.0,276.3' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='504.0' cy='299.6' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 50 MeV: 1.701 solar masses, a star with a quark core, bag constant 163.3 MeV</title></circle>
+<circle cx='504.0' cy='299.6' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='558.0' cy='291.0' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 100 MeV: 1.730 solar masses, a star with a quark core, bag constant 158.6 MeV</title></circle>
+<circle cx='558.0' cy='291.0' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='612.0' cy='276.3' r='7' fill='#f47230' fill-opacity='0'><title>a correction (a4 = 0.7), transition at 3 times the density of nuclei, strange quark mass 150 MeV: 1.779 solar masses, a star with a quark core, bag constant 151.0 MeV</title></circle>
+<circle cx='612.0' cy='276.3' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<line x1='778.0' y1='343.2' x2='786' y2='348.5' stroke='#257de0' stroke-width='1'/>
+<circle cx='791' cy='348.5' r='4' fill='#257de0'/>
+<text x='800.0' y='352.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 1, 2 times</text>
+<line x1='778.0' y1='338.9' x2='786' y2='333.5' stroke='#257de0' stroke-width='1'/>
+<circle cx='791' cy='333.5' r='4' fill='#257de0'/>
+<text x='800.0' y='337.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 1, 3 times</text>
+<line x1='670.0' y1='254.5' x2='786' y2='254.5' stroke='#f47230' stroke-width='1'/>
+<circle cx='791' cy='254.5' r='4' fill='#f47230'/>
+<text x='800.0' y='258.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 0.7, 2 times</text>
+<line x1='616.0' y1='276.3' x2='786' y2='276.3' stroke='#f47230' stroke-width='1'/>
+<circle cx='791' cy='276.3' r='4' fill='#f47230'/>
+<text x='800.0' y='280.3' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 0.7, 3 times</text>
+<text x='24.0' y='528.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Blue: no correction from the strong interaction. Orange: a4 = 0.7. No line falls as the strange quark mass grows.</text>
+<text x='24.0' y='544.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A line ends where the retuned bag constant is no longer allowed or the transition is no longer where it was set.</text>
+<text x='24.0' y='560.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A flat line: the heaviest star is the star of nucleons whose centre has just reached the fixed density, so the strange quark mass does nothing.</text>
+<text x='24.0' y='576.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Source: calc/strange_quark_matter_mass_limit.py, part four. Convention of Alford, Braby, Paris and Reddy (2005). Maxwell construction.</text>
+</svg>
