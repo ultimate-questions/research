@@ -14,8 +14,8 @@ created:
 checks: []
 ---
 
-The level was raised after a neutron star near 2 solar masses had been measured. The source says so itself: "it is disappointing that the observation of a 1.97 solar mass neutron star cannot be taken as a falsification". It credits the range of predictions to Lattimer and Prakash, whose paper was not opened.
+The source presents the revised level together with the measurement of a star of 1.97 solar masses and says of it: "it is disappointing that the observation of a 1.97 solar mass neutron star cannot be taken as a falsification". It does not itself state the order of events. The order follows from two other records: the review it credits for the range was written in the light of that measurement (r-lattimer-prakash-two-solar-mass), and two years before the measurement the authors of the 1.5 limit had named a star of about 2 solar masses as what would falsify the chain (r-brown-lee-rho-two-tests).
 
-This confirms from the source what the legacy report said without a check: that the limit was first put near 1.6 and later near 2.
+This confirms from the source what the legacy report said without a check: that the limit was first put near 1.6 and later near 2. "First near 1.6" is the author's account in 2012. His 1997 preprint gives approximately 1.5 (r-smolin-heavy-pulsar-1997) and his 2004 and 2006 papers give 1.6 (r-smolin-2004-conditions, r-smolin-mass-limit-2006). The 1992 paper was not opened.
 
 Only the arXiv version was opened. The journal version at the DOI was not compared.

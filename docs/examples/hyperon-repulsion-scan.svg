@@ -1,0 +1,105 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 500' width='900' height='500' role='img' aria-labelledby='t d'>
+<title id='t'>The response to a lighter strange quark against how much hyperons lower the neutron star mass limit</title>
+<desc id='d'>For two nucleon parts the hyperons are repelled more strongly in nine steps, keeping the binding of the Lambda. The more they are repelled the less they lower the limit, and the less a 10 percent lighter strange quark lowers it. The change is negative in 15 of 18 steps and zero in the 3 steps in which hyperons are absent from the heaviest star. It is never positive. With the nucleon mass moved as well, the points lie about 0.01 higher and cross zero where hyperons lower the limit by about 0.02.</desc>
+<rect width='900' height='500' fill='#ffffff'/>
+<text x='20.0' y='28.0' font-size='16' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The more hyperons lower the limit, the more a lighter strange quark lowers it</text>
+<text x='20.0' y='48.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The 1995 model with hyperons repelled more strongly step by step, the binding of the Lambda kept. Each point is one step.</text>
+<text x='20.0' y='64.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Model results, not measurements. The rule for the strange quark mass is this project's addition.</text>
+<circle cx='30.0' cy='88.0' r='5' fill='#191919' stroke='#ffffff' stroke-width='2'><title>hyperon masses alone</title></circle>
+<text x='42.0' y='92.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>hyperon masses alone</text>
+<circle cx='230.0' cy='88.0' r='4' fill='#ffffff' stroke='#191919' stroke-width='2'><title>nucleon mass moved as well</title></circle>
+<text x='242.0' y='92.0' font-size='12' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>nucleon mass moved as well</text>
+<text x='20.0' y='120.0' font-size='12' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Change in the highest star mass when the strange quark is 10% lighter</text>
+<text x='20.0' y='136.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses; below the line the limit falls</text>
+<line x1='90' y1='410.0' x2='600' y2='410.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='82.0' y='414.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.10</text>
+<line x1='90' y1='366.7' x2='600' y2='366.7' stroke='#e6e6e6' stroke-width='1'/>
+<text x='82.0' y='370.7' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.08</text>
+<line x1='90' y1='323.3' x2='600' y2='323.3' stroke='#e6e6e6' stroke-width='1'/>
+<text x='82.0' y='327.3' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.06</text>
+<line x1='90' y1='280.0' x2='600' y2='280.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='82.0' y='284.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.04</text>
+<line x1='90' y1='236.7' x2='600' y2='236.7' stroke='#e6e6e6' stroke-width='1'/>
+<text x='82.0' y='240.7' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>−0.02</text>
+<line x1='90' y1='193.3' x2='600' y2='193.3' stroke='#666666' stroke-width='1'/>
+<text x='82.0' y='197.3' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='90' y1='150.0' x2='600' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='82.0' y='154.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.02</text>
+<line x1='90.0' y1='410' x2='90.0' y2='415' stroke='#666666' stroke-width='1'/>
+<text x='90.0' y='428.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='192.0' y1='410' x2='192.0' y2='415' stroke='#666666' stroke-width='1'/>
+<text x='192.0' y='428.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.2</text>
+<line x1='294.0' y1='410' x2='294.0' y2='415' stroke='#666666' stroke-width='1'/>
+<text x='294.0' y='428.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.4</text>
+<line x1='396.0' y1='410' x2='396.0' y2='415' stroke='#666666' stroke-width='1'/>
+<text x='396.0' y='428.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.6</text>
+<line x1='498.0' y1='410' x2='498.0' y2='415' stroke='#666666' stroke-width='1'/>
+<text x='498.0' y='428.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.8</text>
+<line x1='600.0' y1='410' x2='600.0' y2='415' stroke='#666666' stroke-width='1'/>
+<text x='600.0' y='428.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.0</text>
+<line x1='90' y1='410' x2='600' y2='410' stroke='#666666' stroke-width='1'/>
+<text x='345.0' y='448.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>How much hyperons lower the highest star mass, in solar masses</text>
+<polyline points='90.0,194.6 90.0,193.3 96.6,214.1 128.2,237.1 190.0,260.5 278.7,290.8 384.8,327.7 492.9,361.9 593.4,387.5' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='90.0,167.1 90.0,165.6 96.6,187.3 128.2,211.5 190.0,235.8 278.7,266.8 384.8,304.1 492.9,338.9 593.4,364.9' fill='none' stroke='#257de0' stroke-width='1' stroke-dasharray='3 3' stroke-linejoin='round'/>
+<circle cx='90.0' cy='167.1' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.30 of the nucleon's: hyperons lower the limit by 0.000, change +0.0121 with the nucleon mass moved as well</title></circle>
+<circle cx='90.0' cy='194.6' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.30 of the nucleon's: hyperons lower the limit by 0.000, change −0.0006</title></circle>
+<circle cx='90.0' cy='165.6' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.44 of the nucleon's: hyperons lower the limit by 0.000, change +0.0128 with the nucleon mass moved as well</title></circle>
+<circle cx='90.0' cy='193.3' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.44 of the nucleon's: hyperons lower the limit by 0.000, change +0.0000</title></circle>
+<circle cx='96.6' cy='187.3' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.17 of the nucleon's: hyperons lower the limit by 0.013, change +0.0028 with the nucleon mass moved as well</title></circle>
+<circle cx='96.6' cy='214.1' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.17 of the nucleon's: hyperons lower the limit by 0.013, change −0.0096</title></circle>
+<circle cx='128.2' cy='211.5' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.04 of the nucleon's: hyperons lower the limit by 0.075, change −0.0084 with the nucleon mass moved as well</title></circle>
+<circle cx='128.2' cy='237.1' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 1.04 of the nucleon's: hyperons lower the limit by 0.075, change −0.0202</title></circle>
+<circle cx='190.0' cy='235.8' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.91 of the nucleon's: hyperons lower the limit by 0.196, change −0.0196 with the nucleon mass moved as well</title></circle>
+<circle cx='190.0' cy='260.5' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.91 of the nucleon's: hyperons lower the limit by 0.196, change −0.0310</title></circle>
+<circle cx='278.7' cy='266.8' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.78 of the nucleon's: hyperons lower the limit by 0.370, change −0.0339 with the nucleon mass moved as well</title></circle>
+<circle cx='278.7' cy='290.8' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.78 of the nucleon's: hyperons lower the limit by 0.370, change −0.0450</title></circle>
+<circle cx='384.8' cy='304.1' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.65 of the nucleon's: hyperons lower the limit by 0.578, change −0.0511 with the nucleon mass moved as well</title></circle>
+<circle cx='384.8' cy='327.7' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.65 of the nucleon's: hyperons lower the limit by 0.578, change −0.0620</title></circle>
+<circle cx='492.9' cy='338.9' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.52 of the nucleon's: hyperons lower the limit by 0.790, change −0.0672 with the nucleon mass moved as well</title></circle>
+<circle cx='492.9' cy='361.9' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.52 of the nucleon's: hyperons lower the limit by 0.790, change −0.0778</title></circle>
+<circle cx='593.4' cy='364.9' r='4' fill='#ffffff' stroke='#257de0' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.39 of the nucleon's: hyperons lower the limit by 0.987, change −0.0792 with the nucleon mass moved as well</title></circle>
+<circle cx='593.4' cy='387.5' r='5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>GM1, omega coupling of the hyperons 0.39 of the nucleon's: hyperons lower the limit by 0.987, change −0.0896</title></circle>
+<polyline points='90.0,193.3 90.0,193.3 93.1,210.0 116.0,233.0 164.5,254.0 237.4,275.2 328.2,301.7 425.6,333.1 516.4,364.1' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<polyline points='90.0,169.1 90.0,169.1 93.1,186.6 116.0,210.5 164.5,232.6 237.4,254.7 328.2,281.9 425.6,313.8 516.4,345.2' fill='none' stroke='#f47230' stroke-width='1' stroke-dasharray='3 3' stroke-linejoin='round'/>
+<circle cx='90.0' cy='169.1' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.37 of the nucleon's: hyperons lower the limit by 0.000, change +0.0112 with the nucleon mass moved as well</title></circle>
+<circle cx='90.0' cy='193.3' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.37 of the nucleon's: hyperons lower the limit by 0.000, change +-0.0000</title></circle>
+<circle cx='90.0' cy='169.1' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.51 of the nucleon's: hyperons lower the limit by 0.000, change +0.0112 with the nucleon mass moved as well</title></circle>
+<circle cx='90.0' cy='193.3' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.51 of the nucleon's: hyperons lower the limit by 0.000, change +0.0000</title></circle>
+<circle cx='93.1' cy='186.6' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.23 of the nucleon's: hyperons lower the limit by 0.006, change +0.0031 with the nucleon mass moved as well</title></circle>
+<circle cx='93.1' cy='210.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.23 of the nucleon's: hyperons lower the limit by 0.006, change −0.0077</title></circle>
+<circle cx='116.0' cy='210.5' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.08 of the nucleon's: hyperons lower the limit by 0.051, change −0.0079 with the nucleon mass moved as well</title></circle>
+<circle cx='116.0' cy='233.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 1.08 of the nucleon's: hyperons lower the limit by 0.051, change −0.0183</title></circle>
+<circle cx='164.5' cy='232.6' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.94 of the nucleon's: hyperons lower the limit by 0.146, change −0.0181 with the nucleon mass moved as well</title></circle>
+<circle cx='164.5' cy='254.0' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.94 of the nucleon's: hyperons lower the limit by 0.146, change −0.0280</title></circle>
+<circle cx='237.4' cy='254.7' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.80 of the nucleon's: hyperons lower the limit by 0.289, change −0.0283 with the nucleon mass moved as well</title></circle>
+<circle cx='237.4' cy='275.2' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.80 of the nucleon's: hyperons lower the limit by 0.289, change −0.0378</title></circle>
+<circle cx='328.2' cy='281.9' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.66 of the nucleon's: hyperons lower the limit by 0.467, change −0.0409 with the nucleon mass moved as well</title></circle>
+<circle cx='328.2' cy='301.7' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.66 of the nucleon's: hyperons lower the limit by 0.467, change −0.0500</title></circle>
+<circle cx='425.6' cy='313.8' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.52 of the nucleon's: hyperons lower the limit by 0.658, change −0.0556 with the nucleon mass moved as well</title></circle>
+<circle cx='425.6' cy='333.1' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.52 of the nucleon's: hyperons lower the limit by 0.658, change −0.0645</title></circle>
+<circle cx='516.4' cy='345.2' r='4' fill='#ffffff' stroke='#f47230' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.38 of the nucleon's: hyperons lower the limit by 0.836, change −0.0701 with the nucleon mass moved as well</title></circle>
+<circle cx='516.4' cy='364.1' r='5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>GM3, omega coupling of the hyperons 0.38 of the nucleon's: hyperons lower the limit by 0.836, change −0.0788</title></circle>
+<text x='105.3' y='335.7' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Nucleon part</text>
+<line x1='105.3' y1='353.7' x2='127.3' y2='353.7' stroke='#257de0' stroke-width='2'/>
+<circle cx='116.3' cy='353.7' r='4' fill='#257de0' stroke='#ffffff' stroke-width='2'/>
+<text x='135.3' y='357.7' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>GM1</text>
+<line x1='105.3' y1='373.7' x2='127.3' y2='373.7' stroke='#f47230' stroke-width='2'/>
+<circle cx='116.3' cy='373.7' r='4' fill='#f47230' stroke='#ffffff' stroke-width='2'/>
+<text x='135.3' y='377.7' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>GM3</text>
+<text x='634.0' y='156.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Towards the left the hyperons are repelled</text>
+<text x='634.0' y='173.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>more strongly. They appear later and</text>
+<text x='634.0' y='190.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>lower the limit less.</text>
+<text x='634.0' y='207.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'></text>
+<text x='634.0' y='224.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>At the far left they are absent from the</text>
+<text x='634.0' y='241.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>heaviest star and a 10% lighter strange</text>
+<text x='634.0' y='258.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>quark changes nothing: 3 of 18 steps.</text>
+<text x='634.0' y='275.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'></text>
+<text x='634.0' y='292.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>In the other 15 the limit falls. With</text>
+<text x='634.0' y='309.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>hyperon masses alone it rises in none.</text>
+<text x='634.0' y='326.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'></text>
+<text x='634.0' y='343.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Open points: the nucleon mass is moved as</text>
+<text x='634.0' y='360.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>well. A lighter nucleon raises the limit in</text>
+<text x='634.0' y='377.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>this model, so the sign turns where</text>
+<text x='634.0' y='394.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>hyperons lower the limit by little.</text>
+<text x='20.0' y='488.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>GM1 and GM3 are two published sets of nucleon couplings. The third point from the right of each line is the published case.</text>
+</svg>

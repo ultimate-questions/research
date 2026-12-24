@@ -1,0 +1,69 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 560' width='900' height='560' role='img' aria-labelledby='t2 d2'>
+<title id='t2'>The highest star mass in a world that sits at the lowest point of the valley, against a4</title>
+<desc id='d2'>The highest mass at the lowest point rises from about 1.4 solar masses without the correction to about 1.9 at a4 = 0.6 and above 2.1 at a4 = 0.5.</desc>
+<rect width='900' height='560' fill='#ffffff'/>
+<text x='24.0' y='34.0' font-size='17' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A world at the bottom of the valley has heavy enough stars only if the correction is strong</text>
+<text x='24.0' y='56.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Highest star mass, in solar masses, when the bag constant is such that neither a 10 percent lighter nor a 10 percent heavier</text>
+<text x='24.0' y='73.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark lowers it. This is where the number of black holes cannot be raised by changing the strange quark mass.</text>
+<rect x='70' y='204.2' width='570' height='37.1' fill='#e6e6e6' fill-opacity='0.55'/>
+<line x1='70' y1='403.0' x2='640' y2='403.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='407.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.4</text>
+<line x1='70' y1='350.0' x2='640' y2='350.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='354.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.6</text>
+<line x1='70' y1='297.0' x2='640' y2='297.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='301.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='70' y1='244.0' x2='640' y2='244.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='248.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='70' y1='191.0' x2='640' y2='191.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='195.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<line x1='70' y1='138.0' x2='640' y2='138.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='62.0' y='142.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.4</text>
+<text x='70.0' y='474.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
+<text x='184.0' y='474.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.9</text>
+<text x='298.0' y='474.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.8</text>
+<text x='412.0' y='474.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.7</text>
+<text x='526.0' y='474.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.6</text>
+<text x='640.0' y='474.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.5</text>
+<line x1='70' y1='456' x2='640' y2='456' stroke='#9a9a9a' stroke-width='1'/>
+<text x='70.0' y='496.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>a4 = 1: no correction</text>
+<text x='640.0' y='496.0' font-size='12' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>stronger correction from the strong interaction →</text>
+<line x1='70' y1='260.7' x2='640' y2='260.7' stroke='#191919' stroke-width='1.5' stroke-dasharray='6 4'/>
+<text x='650.0' y='264.7' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>PSR J1614-2230, 1.937</text>
+<text x='650.0' y='226.8' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>PSR J0740+6620, 2.08 ± 0.07</text>
+<polyline points='70.0,411.3 184.0,385.9 298.0,355.3 412.0,317.6 526.0,269.9 640.0,202.5' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='70.0' cy='411.3' r='5.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>a4 = 1, present strange quark mass 100 MeV: bag constant 176.8 MeV, highest mass 1.369 solar masses</title></circle>
+<circle cx='184.0' cy='385.9' r='5.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>a4 = 0.9, present strange quark mass 100 MeV: bag constant 170.2 MeV, highest mass 1.464 solar masses</title></circle>
+<circle cx='298.0' cy='355.3' r='5.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>a4 = 0.8, present strange quark mass 100 MeV: bag constant 163.0 MeV, highest mass 1.580 solar masses</title></circle>
+<circle cx='412.0' cy='317.6' r='5.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>a4 = 0.7, present strange quark mass 100 MeV: bag constant 155.0 MeV, highest mass 1.722 solar masses</title></circle>
+<circle cx='526.0' cy='269.9' r='5.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>a4 = 0.6, present strange quark mass 100 MeV: bag constant 146.1 MeV, highest mass 1.902 solar masses</title></circle>
+<circle cx='640.0' cy='202.5' r='5.5' fill='#ffffff' stroke='#257de0' stroke-width='2.5'><title>a4 = 0.5, present strange quark mass 100 MeV: bag constant 135.1 MeV, highest mass 2.157 solar masses. The two phases alternate here, a case the 2011 paper leaves out</title></circle>
+<text x='650.0' y='206.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.16</text>
+<text x='76.0' y='431.3' font-size='11' fill='#191919' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.37</text>
+<polyline points='70.0,402.9 298.0,343.7 412.0,303.4 526.0,250.8 640.0,174.7' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='70.0' cy='402.9' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>a4 = 1, present strange quark mass 150 MeV: bag constant 171.3 MeV, highest mass 1.400 solar masses</title></circle>
+<circle cx='298.0' cy='343.7' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>a4 = 0.8, present strange quark mass 150 MeV: bag constant 156.7 MeV, highest mass 1.624 solar masses</title></circle>
+<circle cx='412.0' cy='303.4' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>a4 = 0.7, present strange quark mass 150 MeV: bag constant 148.1 MeV, highest mass 1.776 solar masses</title></circle>
+<circle cx='526.0' cy='250.8' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>a4 = 0.6, present strange quark mass 150 MeV: bag constant 138.0 MeV, highest mass 1.974 solar masses</title></circle>
+<circle cx='640.0' cy='174.7' r='5.5' fill='#ffffff' stroke='#f47230' stroke-width='2.5'><title>a4 = 0.5, present strange quark mass 150 MeV: bag constant 126.6 MeV, highest mass 2.262 solar masses. The two phases alternate here, a case the 2011 paper leaves out</title></circle>
+<text x='650.0' y='178.7' font-size='11' fill='#191919' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.26</text>
+<text x='76.0' y='391.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.40</text>
+<rect x='65.5' y='404.8' width='9' height='9' fill='#00b894' stroke='#ffffff' stroke-width='2' transform='rotate(45 70.0 409.3)'><title>a4 = 1, 100 MeV, softer nucleon set (GM3): bag constant 175.9 MeV, highest mass 1.376 solar masses</title></rect>
+<rect x='293.5' y='348.6' width='9' height='9' fill='#00b894' stroke='#ffffff' stroke-width='2' transform='rotate(45 298.0 353.1)'><title>a4 = 0.8, 100 MeV, softer nucleon set (GM3): bag constant 162.2 MeV, highest mass 1.588 solar masses</title></rect>
+<rect x='521.5' y='261.8' width='9' height='9' fill='#00b894' stroke='#ffffff' stroke-width='2' transform='rotate(45 526.0 266.3)'><title>a4 = 0.6, 100 MeV, softer nucleon set (GM3): bag constant 145.0 MeV, highest mass 1.916 solar masses</title></rect>
+<rect x='293.5' y='352.4' width='9' height='9' fill='#9a9a9a' stroke='#ffffff' stroke-width='2'><title>a4 = 0.8, 100 MeV, a4 applied to each flavour: bag constant 164.0 MeV, highest mass 1.574 solar masses</title></rect>
+<rect x='521.5' y='270.8' width='9' height='9' fill='#9a9a9a' stroke='#ffffff' stroke-width='2'><title>a4 = 0.6, 100 MeV, a4 applied to each flavour: bag constant 148.8 MeV, highest mass 1.882 solar masses</title></rect>
+<circle cx='76.0' cy='96.0' r='5.5' fill='#257de0' stroke='#ffffff' stroke-width='2'><title>present strange quark mass 100 MeV</title></circle>
+<text x='88.0' y='100.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>present strange quark mass 100 MeV</text>
+<circle cx='376.0' cy='96.0' r='5.5' fill='#f47230' stroke='#ffffff' stroke-width='2'><title>present strange quark mass 150 MeV</title></circle>
+<text x='388.0' y='100.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>present strange quark mass 150 MeV</text>
+<rect x='71.5' y='109.5' width='9' height='9' fill='#00b894' stroke='#ffffff' stroke-width='2' transform='rotate(45 76.0 114.0)'><title>100 MeV, softer nucleon set (GM3)</title></rect>
+<text x='88.0' y='118.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>100 MeV, softer nucleon set (GM3)</text>
+<rect x='371.5' y='109.5' width='9' height='9' fill='#9a9a9a' stroke='#ffffff' stroke-width='2'><title>100 MeV, a4 applied to each flavour</title></rect>
+<text x='388.0' y='118.0' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>100 MeV, a4 applied to each flavour</text>
+<circle cx='656.0' cy='396.0' r='5.5' fill='#ffffff' stroke='#666666' stroke-width='2.5'><title>phases alternate</title></circle>
+<text x='668.0' y='400.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>open marker: the two phases</text>
+<text x='668.0' y='414.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>alternate in the star, a case</text>
+<text x='668.0' y='428.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>the 2011 paper leaves out</text>
+<text x='24.0' y='530.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Without the correction a world at the bottom of the valley has no star above about 1.4 solar masses. The measured pulsars need a4 of about 0.6 or less.</text>
+<text x='24.0' y='546.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Source: calc/strange_quark_matter_mass_limit.py. Maxwell construction, nucleon set GM1 unless marked, no hyperons in the outer phase.</text>
+</svg>

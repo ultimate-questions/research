@@ -15,8 +15,8 @@ checks: []
 
 Abstract only. The calculation, its assumptions and how close the observed value lies to the peak were not read.
 
-The abstract gives the motivation: observers must obey the laws of thermodynamics and causality. Entropy production is used as a weight that stands in for observers. It is not put forward as what the universe is for.
+The abstract gives the motivation: observers must obey the laws of thermodynamics and causality. This record reads that as follows, and the reading is not the abstract's wording: entropy production is used as a weight that stands in for observers and is not put forward as what the universe is for.
 
 The abstract compares this with weighting by observers per baryon, which it calls less well defined and says prefers values larger than present experimental bounds.
 
-One group's proposal. Criticism and later work were not looked for.
+One group's proposal. One critique is recorded in r-maor-entropy-critique. Other criticism and later work were not looked for.
