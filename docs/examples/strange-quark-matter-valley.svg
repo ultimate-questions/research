@@ -1,0 +1,365 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 560' width='900' height='560' role='img' aria-labelledby='t1 d1'>
+<title id='t1'>The highest star mass against the strange quark mass when the dense phase is quark matter</title>
+<desc id='d1'>Two panels. Each line is one bag constant. The lines fall with the strange quark mass where the star is mostly quark matter and rise where it is mostly nucleons, with a lowest point between.</desc>
+<rect width='900' height='560' fill='#ffffff'/>
+<text x='24.0' y='34.0' font-size='17' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>With quark matter the highest star mass has a valley in the strange quark mass</text>
+<text x='24.0' y='56.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Highest mass of a compact star in solar masses. Bag model of quark matter joined to matter of nucleons (set GM1).</text>
+<text x='24.0' y='73.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Each line holds the bag constant fixed. Rings mark the lowest point of a line. The dashed line is a measured pulsar.</text>
+<text x='64.0' y='106.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>No correction from the strong interaction (a4 = 1)</text>
+<line x1='64' y1='445.4' x2='364' y2='445.4' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='449.4' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.4</text>
+<line x1='64' y1='396.2' x2='364' y2='396.2' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='400.2' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.6</text>
+<line x1='64' y1='346.9' x2='364' y2='346.9' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='350.9' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='64' y1='297.7' x2='364' y2='297.7' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='301.7' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='64' y1='248.5' x2='364' y2='248.5' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='252.5' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<line x1='64' y1='199.2' x2='364' y2='199.2' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='203.2' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.4</text>
+<line x1='64' y1='150.0' x2='364' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='154.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.6</text>
+<text x='64.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='164.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>100</text>
+<text x='264.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>200</text>
+<text x='364.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>300</text>
+<line x1='64' y1='470' x2='364' y2='470' stroke='#9a9a9a' stroke-width='1'/>
+<text x='214.0' y='508.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark mass in MeV</text>
+<line x1='64' y1='208.8' x2='364' y2='208.8' stroke='#666666' stroke-width='1' stroke-dasharray='2 4'/>
+<line x1='64' y1='313.2' x2='364' y2='313.2' stroke='#191919' stroke-width='1.5' stroke-dasharray='6 4'/>
+<polyline points='64.0,296.5 89.0,298.1 114.0,302.5 139.0,309.2 164.0,317.3 189.0,326.1 214.0,335.1 239.0,343.5 264.0,350.7 289.0,356.3 314.0,359.7 339.0,360.5 364.0,357.9' fill='none' stroke='#84b9f3' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='296.5' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 0 MeV: 2.005 solar masses, a quark star</title></circle>
+<circle cx='64.0' cy='296.5' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='89.0' cy='298.1' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 25 MeV: 1.998 solar masses, a quark star</title></circle>
+<circle cx='89.0' cy='298.1' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='114.0' cy='302.5' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 50 MeV: 1.980 solar masses, a quark star</title></circle>
+<circle cx='114.0' cy='302.5' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='139.0' cy='309.2' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 75 MeV: 1.953 solar masses, a quark star</title></circle>
+<circle cx='139.0' cy='309.2' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='164.0' cy='317.3' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 100 MeV: 1.920 solar masses, a quark star</title></circle>
+<circle cx='164.0' cy='317.3' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='189.0' cy='326.1' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 125 MeV: 1.884 solar masses, a quark star</title></circle>
+<circle cx='189.0' cy='326.1' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='214.0' cy='335.1' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 150 MeV: 1.848 solar masses, a quark star</title></circle>
+<circle cx='214.0' cy='335.1' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='239.0' cy='343.5' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 175 MeV: 1.814 solar masses, a quark star</title></circle>
+<circle cx='239.0' cy='343.5' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='264.0' cy='350.7' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 200 MeV: 1.785 solar masses, a quark star</title></circle>
+<circle cx='264.0' cy='350.7' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='289.0' cy='356.3' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 225 MeV: 1.762 solar masses, a quark star</title></circle>
+<circle cx='289.0' cy='356.3' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='314.0' cy='359.7' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 250 MeV: 1.748 solar masses, a quark star</title></circle>
+<circle cx='314.0' cy='359.7' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='339.0' cy='360.5' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 275 MeV: 1.745 solar masses, a quark star</title></circle>
+<circle cx='339.0' cy='360.5' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='364.0' cy='357.9' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 300 MeV: 1.755 solar masses, a quark star</title></circle>
+<circle cx='364.0' cy='357.9' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='332.7' cy='360.6' r='6' fill='#ffffff' stroke='#84b9f3' stroke-width='2.5'><title>lowest point of the line for bag constant 145 MeV: 1.745 solar masses at a strange quark mass of 269 MeV</title></circle>
+<polyline points='64.0,384.7 89.0,385.8 114.0,388.8 139.0,393.4 164.0,399.1 189.0,405.6 214.0,412.0 239.0,417.6 264.0,421.7 289.0,423.6 314.0,422.6 339.0,418.4 364.0,410.8' fill='none' stroke='#519ced' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='384.7' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 0 MeV: 1.647 solar masses, a quark star</title></circle>
+<circle cx='64.0' cy='384.7' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='89.0' cy='385.8' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 25 MeV: 1.642 solar masses, a quark star</title></circle>
+<circle cx='89.0' cy='385.8' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='114.0' cy='388.8' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 50 MeV: 1.630 solar masses, a quark star</title></circle>
+<circle cx='114.0' cy='388.8' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='139.0' cy='393.4' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 75 MeV: 1.611 solar masses, a quark star</title></circle>
+<circle cx='139.0' cy='393.4' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='164.0' cy='399.1' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 100 MeV: 1.588 solar masses, a quark star</title></circle>
+<circle cx='164.0' cy='399.1' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='189.0' cy='405.6' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 125 MeV: 1.562 solar masses, a star with a quark core</title></circle>
+<circle cx='189.0' cy='405.6' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='214.0' cy='412.0' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 150 MeV: 1.536 solar masses, a star with a quark core</title></circle>
+<circle cx='214.0' cy='412.0' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='239.0' cy='417.6' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 175 MeV: 1.513 solar masses, a star with a quark core</title></circle>
+<circle cx='239.0' cy='417.6' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='264.0' cy='421.7' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 200 MeV: 1.496 solar masses, a star with a quark core</title></circle>
+<circle cx='264.0' cy='421.7' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='289.0' cy='423.6' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 225 MeV: 1.489 solar masses, a star with a quark core</title></circle>
+<circle cx='289.0' cy='423.6' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='314.0' cy='422.6' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 250 MeV: 1.492 solar masses, a star with a quark core</title></circle>
+<circle cx='314.0' cy='422.6' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='339.0' cy='418.4' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 275 MeV: 1.510 solar masses, a star with a quark core</title></circle>
+<circle cx='339.0' cy='418.4' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='364.0' cy='410.8' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 160 MeV, strange quark mass 300 MeV: 1.540 solar masses, a star with a quark core</title></circle>
+<circle cx='364.0' cy='410.8' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='292.1' cy='423.6' r='6' fill='#ffffff' stroke='#519ced' stroke-width='2.5'><title>lowest point of the line for bag constant 160 MeV: 1.488 solar masses at a strange quark mass of 228 MeV</title></circle>
+<polyline points='64.0,446.2 89.0,446.6 114.0,447.8 139.0,449.2 164.0,450.4 189.0,450.7 214.0,449.3 239.0,433.2 264.0,403.1 289.0,376.0 314.0,352.2 339.0,331.8 364.0,314.5' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='446.2' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 0 MeV: 1.397 solar masses, a star with a quark core</title></circle>
+<circle cx='64.0' cy='446.2' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='89.0' cy='446.6' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 25 MeV: 1.395 solar masses, a star with a quark core</title></circle>
+<circle cx='89.0' cy='446.6' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='114.0' cy='447.8' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 50 MeV: 1.390 solar masses, a star with a quark core</title></circle>
+<circle cx='114.0' cy='447.8' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='139.0' cy='449.2' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 75 MeV: 1.385 solar masses, a star with a quark core</title></circle>
+<circle cx='139.0' cy='449.2' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='164.0' cy='450.4' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 100 MeV: 1.380 solar masses, a star with a quark core</title></circle>
+<circle cx='164.0' cy='450.4' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='189.0' cy='450.7' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 125 MeV: 1.379 solar masses, a star with a quark core</title></circle>
+<circle cx='189.0' cy='450.7' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='214.0' cy='449.3' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 150 MeV: 1.384 solar masses, a star with a quark core</title></circle>
+<circle cx='214.0' cy='449.3' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='239.0' cy='433.2' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 175 MeV: 1.450 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='239.0' cy='433.2' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='264.0' cy='403.1' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 200 MeV: 1.572 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='264.0' cy='403.1' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='289.0' cy='376.0' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 225 MeV: 1.682 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='289.0' cy='376.0' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='314.0' cy='352.2' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 250 MeV: 1.778 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='314.0' cy='352.2' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='339.0' cy='331.8' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 275 MeV: 1.862 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='339.0' cy='331.8' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='364.0' cy='314.5' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 300 MeV: 1.932 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='364.0' cy='314.5' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='181.6' cy='450.7' r='6' fill='#ffffff' stroke='#257de0' stroke-width='2.5'><title>lowest point of the line for bag constant 175 MeV: 1.378 solar masses at a strange quark mass of 118 MeV</title></circle>
+<polyline points='64.0,392.3 89.0,390.1 114.0,383.5 139.0,373.5 164.0,361.1 189.0,347.1 214.0,332.6 239.0,318.3 264.0,304.8 289.0,292.3 314.0,281.1 339.0,271.2 364.0,262.6' fill='none' stroke='#1b64be' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='392.3' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 0 MeV: 1.616 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='64.0' cy='392.3' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='89.0' cy='390.1' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 25 MeV: 1.625 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='89.0' cy='390.1' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='114.0' cy='383.5' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 50 MeV: 1.651 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='114.0' cy='383.5' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='139.0' cy='373.5' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 75 MeV: 1.692 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='139.0' cy='373.5' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='164.0' cy='361.1' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 100 MeV: 1.743 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='164.0' cy='361.1' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='189.0' cy='347.1' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 125 MeV: 1.799 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='189.0' cy='347.1' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='214.0' cy='332.6' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 150 MeV: 1.858 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='214.0' cy='332.6' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='239.0' cy='318.3' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 175 MeV: 1.916 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='239.0' cy='318.3' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='264.0' cy='304.8' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 200 MeV: 1.971 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='264.0' cy='304.8' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='289.0' cy='292.3' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 225 MeV: 2.022 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='289.0' cy='292.3' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='314.0' cy='281.1' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 250 MeV: 2.067 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='314.0' cy='281.1' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='339.0' cy='271.2' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 275 MeV: 2.108 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='339.0' cy='271.2' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='364.0' cy='262.6' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 190 MeV, strange quark mass 300 MeV: 2.143 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='364.0' cy='262.6' r='2.2' fill='#1b64be' pointer-events='none'/>
+<polyline points='64.0,283.1 89.0,282.3 114.0,280.0 139.0,276.4 164.0,271.8 189.0,266.6 214.0,261.0 239.0,255.4 264.0,249.9 289.0,244.6 314.0,239.8 339.0,235.4 364.0,231.5' fill='none' stroke='#0e3d7e' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='283.1' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 0 MeV: 2.059 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='64.0' cy='283.1' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='89.0' cy='282.3' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 25 MeV: 2.062 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='89.0' cy='282.3' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='114.0' cy='280.0' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 50 MeV: 2.072 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='114.0' cy='280.0' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='139.0' cy='276.4' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 75 MeV: 2.087 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='139.0' cy='276.4' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='164.0' cy='271.8' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 100 MeV: 2.105 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='164.0' cy='271.8' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='189.0' cy='266.6' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 125 MeV: 2.126 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='189.0' cy='266.6' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='214.0' cy='261.0' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 150 MeV: 2.149 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='214.0' cy='261.0' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='239.0' cy='255.4' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 175 MeV: 2.172 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='239.0' cy='255.4' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='264.0' cy='249.9' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 200 MeV: 2.194 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='264.0' cy='249.9' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='289.0' cy='244.6' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 225 MeV: 2.216 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='289.0' cy='244.6' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='314.0' cy='239.8' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 250 MeV: 2.235 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='314.0' cy='239.8' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='339.0' cy='235.4' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 275 MeV: 2.253 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='339.0' cy='235.4' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='364.0' cy='231.5' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 210 MeV, strange quark mass 300 MeV: 2.269 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='364.0' cy='231.5' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<line x1='367' y1='357.9' x2='376' y2='357.9' stroke='#84b9f3' stroke-width='1'/>
+<circle cx='381' cy='357.9' r='4' fill='#84b9f3'/>
+<text x='390.0' y='361.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>145 MeV</text>
+<line x1='367' y1='410.8' x2='376' y2='410.8' stroke='#519ced' stroke-width='1'/>
+<circle cx='381' cy='410.8' r='4' fill='#519ced'/>
+<text x='390.0' y='414.8' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>160 MeV</text>
+<line x1='367' y1='314.5' x2='376' y2='314.5' stroke='#257de0' stroke-width='1'/>
+<circle cx='381' cy='314.5' r='4' fill='#257de0'/>
+<text x='390.0' y='318.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>175 MeV</text>
+<line x1='367' y1='262.6' x2='376' y2='262.6' stroke='#1b64be' stroke-width='1'/>
+<circle cx='381' cy='262.6' r='4' fill='#1b64be'/>
+<text x='390.0' y='266.6' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>190 MeV</text>
+<line x1='367' y1='231.5' x2='376' y2='231.5' stroke='#0e3d7e' stroke-width='1'/>
+<circle cx='381' cy='231.5' r='4' fill='#0e3d7e'/>
+<text x='390.0' y='235.5' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>210 MeV</text>
+<text x='450.0' y='132.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>bag constant</text>
+<text x='70.0' y='202.8' font-size='11' fill='#666666' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>stars of nucleons alone, 2.36</text>
+<text x='536.0' y='106.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>A strong correction (a4 = 0.6)</text>
+<line x1='536' y1='445.4' x2='836' y2='445.4' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='449.4' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.4</text>
+<line x1='536' y1='396.2' x2='836' y2='396.2' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='400.2' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.6</text>
+<line x1='536' y1='346.9' x2='836' y2='346.9' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='350.9' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='536' y1='297.7' x2='836' y2='297.7' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='301.7' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='536' y1='248.5' x2='836' y2='248.5' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='252.5' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<line x1='536' y1='199.2' x2='836' y2='199.2' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='203.2' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.4</text>
+<line x1='536' y1='150.0' x2='836' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='844.0' y='154.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.6</text>
+<text x='536.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='636.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>100</text>
+<text x='736.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>200</text>
+<text x='836.0' y='488.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>300</text>
+<line x1='536' y1='470' x2='836' y2='470' stroke='#9a9a9a' stroke-width='1'/>
+<text x='686.0' y='508.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark mass in MeV</text>
+<line x1='536' y1='208.8' x2='836' y2='208.8' stroke='#666666' stroke-width='1' stroke-dasharray='2 4'/>
+<line x1='536' y1='313.2' x2='836' y2='313.2' stroke='#191919' stroke-width='1.5' stroke-dasharray='6 4'/>
+<polyline points='536.0,156.8 561.0,160.1 586.0,169.5 611.0,183.6 636.0,200.9 661.0,220.0 686.0,239.7 711.0,258.9 736.0,275.6 761.0,249.0 786.0,229.2 811.0,219.0 836.0,213.4' fill='none' stroke='#84b9f3' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='536.0' cy='156.8' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 0 MeV: 2.572 solar masses, a quark star</title></circle>
+<circle cx='536.0' cy='156.8' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='561.0' cy='160.1' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 25 MeV: 2.559 solar masses, a quark star</title></circle>
+<circle cx='561.0' cy='160.1' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='586.0' cy='169.5' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 50 MeV: 2.521 solar masses, a quark star</title></circle>
+<circle cx='586.0' cy='169.5' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='611.0' cy='183.6' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 75 MeV: 2.464 solar masses, a quark star</title></circle>
+<circle cx='611.0' cy='183.6' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='636.0' cy='200.9' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 100 MeV: 2.393 solar masses, a quark star</title></circle>
+<circle cx='636.0' cy='200.9' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='661.0' cy='220.0' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 125 MeV: 2.316 solar masses, a quark star</title></circle>
+<circle cx='661.0' cy='220.0' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='686.0' cy='239.7' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 150 MeV: 2.236 solar masses, a quark star</title></circle>
+<circle cx='686.0' cy='239.7' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='711.0' cy='258.9' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 175 MeV: 2.158 solar masses, a quark star</title></circle>
+<circle cx='711.0' cy='258.9' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='736.0' cy='275.6' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 200 MeV: 2.090 solar masses, a star with a quark core</title></circle>
+<circle cx='736.0' cy='275.6' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='761.0' cy='249.0' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 225 MeV: 2.198 solar masses, a star with a quark core</title></circle>
+<circle cx='761.0' cy='249.0' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='786.0' cy='229.2' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 250 MeV: 2.278 solar masses, a star with a quark core</title></circle>
+<circle cx='786.0' cy='229.2' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='811.0' cy='219.0' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 275 MeV: 2.320 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='811.0' cy='219.0' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='836.0' cy='213.4' r='7' fill='#84b9f3' fill-opacity='0'><title>bag constant 128 MeV, strange quark mass 300 MeV: 2.342 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='836.0' cy='213.4' r='2.2' fill='#84b9f3' pointer-events='none'/>
+<circle cx='737.4' cy='275.9' r='6' fill='#ffffff' stroke='#84b9f3' stroke-width='2.5'><title>lowest point of the line for bag constant 128 MeV: 2.089 solar masses at a strange quark mass of 201 MeV</title></circle>
+<polyline points='536.0,220.7 561.0,223.4 586.0,231.1 611.0,242.6 636.0,257.0 661.0,273.0 686.0,289.3 711.0,295.2 736.0,262.7 761.0,237.7 786.0,224.2 811.0,216.6 836.0,212.2' fill='none' stroke='#519ced' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='536.0' cy='220.7' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 0 MeV: 2.313 solar masses, a quark star</title></circle>
+<circle cx='536.0' cy='220.7' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='561.0' cy='223.4' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 25 MeV: 2.302 solar masses, a quark star</title></circle>
+<circle cx='561.0' cy='223.4' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='586.0' cy='231.1' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 50 MeV: 2.271 solar masses, a quark star</title></circle>
+<circle cx='586.0' cy='231.1' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='611.0' cy='242.6' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 75 MeV: 2.224 solar masses, a quark star</title></circle>
+<circle cx='611.0' cy='242.6' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='636.0' cy='257.0' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 100 MeV: 2.165 solar masses, a quark star</title></circle>
+<circle cx='636.0' cy='257.0' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='661.0' cy='273.0' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 125 MeV: 2.100 solar masses, a quark star</title></circle>
+<circle cx='661.0' cy='273.0' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='686.0' cy='289.3' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 150 MeV: 2.034 solar masses, a star with a quark core</title></circle>
+<circle cx='686.0' cy='289.3' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='711.0' cy='295.2' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 175 MeV: 2.010 solar masses, a star with a quark core</title></circle>
+<circle cx='711.0' cy='295.2' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='736.0' cy='262.7' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 200 MeV: 2.142 solar masses, a star with a quark core</title></circle>
+<circle cx='736.0' cy='262.7' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='761.0' cy='237.7' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 225 MeV: 2.244 solar masses, a star with a quark core</title></circle>
+<circle cx='761.0' cy='237.7' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='786.0' cy='224.2' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 250 MeV: 2.299 solar masses, a star with a quark core</title></circle>
+<circle cx='786.0' cy='224.2' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='811.0' cy='216.6' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 275 MeV: 2.330 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='811.0' cy='216.6' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='836.0' cy='212.2' r='7' fill='#519ced' fill-opacity='0'><title>bag constant 135 MeV, strange quark mass 300 MeV: 2.347 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='836.0' cy='212.2' r='2.2' fill='#519ced' pointer-events='none'/>
+<circle cx='705.8' cy='296.9' r='6' fill='#ffffff' stroke='#519ced' stroke-width='2.5'><title>lowest point of the line for bag constant 135 MeV: 2.003 solar masses at a strange quark mass of 170 MeV</title></circle>
+<polyline points='536.0,296.5 561.0,298.6 586.0,304.2 611.0,312.0 636.0,318.7 661.0,316.0 686.0,293.8 711.0,262.0 736.0,240.2 761.0,226.9 786.0,218.8 811.0,213.8 836.0,210.8' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='536.0' cy='296.5' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 0 MeV: 2.005 solar masses, a star with a quark core</title></circle>
+<circle cx='536.0' cy='296.5' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='561.0' cy='298.6' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 25 MeV: 1.996 solar masses, a star with a quark core</title></circle>
+<circle cx='561.0' cy='298.6' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='586.0' cy='304.2' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 50 MeV: 1.974 solar masses, a star with a quark core</title></circle>
+<circle cx='586.0' cy='304.2' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='611.0' cy='312.0' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 75 MeV: 1.942 solar masses, a star with a quark core</title></circle>
+<circle cx='611.0' cy='312.0' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='636.0' cy='318.7' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 100 MeV: 1.915 solar masses, a star with a quark core</title></circle>
+<circle cx='636.0' cy='318.7' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='661.0' cy='316.0' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 125 MeV: 1.926 solar masses, a star with a quark core</title></circle>
+<circle cx='661.0' cy='316.0' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='686.0' cy='293.8' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 150 MeV: 2.016 solar masses, a star with a quark core</title></circle>
+<circle cx='686.0' cy='293.8' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='711.0' cy='262.0' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 175 MeV: 2.145 solar masses, a star with a quark core</title></circle>
+<circle cx='711.0' cy='262.0' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='736.0' cy='240.2' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 200 MeV: 2.234 solar masses, a star with a quark core</title></circle>
+<circle cx='736.0' cy='240.2' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='761.0' cy='226.9' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 225 MeV: 2.288 solar masses, a star with a quark core</title></circle>
+<circle cx='761.0' cy='226.9' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='786.0' cy='218.8' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 250 MeV: 2.321 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='786.0' cy='218.8' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='811.0' cy='213.8' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 275 MeV: 2.341 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='811.0' cy='213.8' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='836.0' cy='210.8' r='7' fill='#257de0' fill-opacity='0'><title>bag constant 145 MeV, strange quark mass 300 MeV: 2.353 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='836.0' cy='210.8' r='2.2' fill='#257de0' pointer-events='none'/>
+<circle cx='644.7' cy='319.5' r='6' fill='#ffffff' stroke='#257de0' stroke-width='2.5'><title>lowest point of the line for bag constant 145 MeV: 1.912 solar masses at a strange quark mass of 109 MeV</title></circle>
+<polyline points='536.0,336.1 561.0,335.3 586.0,331.6 611.0,322.3 636.0,303.2 661.0,276.5 686.0,254.4 711.0,238.6 736.0,227.5 761.0,219.9 786.0,214.9 811.0,211.6 836.0,209.8' fill='none' stroke='#1b64be' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='536.0' cy='336.1' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 0 MeV: 1.844 solar masses, a star with a quark core</title></circle>
+<circle cx='536.0' cy='336.1' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='561.0' cy='335.3' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 25 MeV: 1.847 solar masses, a star with a quark core</title></circle>
+<circle cx='561.0' cy='335.3' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='586.0' cy='331.6' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 50 MeV: 1.862 solar masses, a star with a quark core</title></circle>
+<circle cx='586.0' cy='331.6' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='611.0' cy='322.3' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 75 MeV: 1.900 solar masses, a star with a quark core</title></circle>
+<circle cx='611.0' cy='322.3' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='636.0' cy='303.2' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 100 MeV: 1.978 solar masses, a star with a quark core</title></circle>
+<circle cx='636.0' cy='303.2' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='661.0' cy='276.5' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 125 MeV: 2.086 solar masses, a star with a quark core</title></circle>
+<circle cx='661.0' cy='276.5' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='686.0' cy='254.4' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 150 MeV: 2.176 solar masses, a star with a quark core</title></circle>
+<circle cx='686.0' cy='254.4' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='711.0' cy='238.6' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 175 MeV: 2.240 solar masses, a star with a quark core</title></circle>
+<circle cx='711.0' cy='238.6' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='736.0' cy='227.5' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 200 MeV: 2.285 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='736.0' cy='227.5' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='761.0' cy='219.9' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 225 MeV: 2.316 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='761.0' cy='219.9' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='786.0' cy='214.9' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 250 MeV: 2.337 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='786.0' cy='214.9' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='811.0' cy='211.6' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 275 MeV: 2.350 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='811.0' cy='211.6' r='2.2' fill='#1b64be' pointer-events='none'/>
+<circle cx='836.0' cy='209.8' r='7' fill='#1b64be' fill-opacity='0'><title>bag constant 155 MeV, strange quark mass 300 MeV: 2.357 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='836.0' cy='209.8' r='2.2' fill='#1b64be' pointer-events='none'/>
+<polyline points='536.0,250.8 561.0,249.4 586.0,245.8 611.0,240.5 636.0,234.5 661.0,228.5 686.0,223.0 711.0,218.5 736.0,214.8 761.0,212.1 786.0,210.3 811.0,209.2 836.0,208.8' fill='none' stroke='#0e3d7e' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='536.0' cy='250.8' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 0 MeV: 2.191 solar masses, a star with a quark core</title></circle>
+<circle cx='536.0' cy='250.8' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='561.0' cy='249.4' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 25 MeV: 2.196 solar masses, a star with a quark core</title></circle>
+<circle cx='561.0' cy='249.4' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='586.0' cy='245.8' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 50 MeV: 2.211 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='586.0' cy='245.8' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='611.0' cy='240.5' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 75 MeV: 2.232 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='611.0' cy='240.5' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='636.0' cy='234.5' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 100 MeV: 2.257 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='636.0' cy='234.5' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='661.0' cy='228.5' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 125 MeV: 2.281 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='661.0' cy='228.5' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='686.0' cy='223.0' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 150 MeV: 2.303 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='686.0' cy='223.0' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='711.0' cy='218.5' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 175 MeV: 2.322 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='711.0' cy='218.5' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='736.0' cy='214.8' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 200 MeV: 2.337 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='736.0' cy='214.8' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='761.0' cy='212.1' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 225 MeV: 2.348 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='761.0' cy='212.1' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='786.0' cy='210.3' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 250 MeV: 2.355 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='786.0' cy='210.3' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='811.0' cy='209.2' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 275 MeV: 2.359 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='811.0' cy='209.2' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<circle cx='836.0' cy='208.8' r='7' fill='#0e3d7e' fill-opacity='0'><title>bag constant 175 MeV, strange quark mass 300 MeV: 2.361 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='836.0' cy='208.8' r='2.2' fill='#0e3d7e' pointer-events='none'/>
+<line x1='533' y1='156.8' x2='496' y2='156.8' stroke='#84b9f3' stroke-width='1'/>
+<circle cx='491' cy='156.8' r='4' fill='#84b9f3'/>
+<text x='483.0' y='160.8' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>128 MeV</text>
+<line x1='533' y1='220.7' x2='496' y2='220.7' stroke='#519ced' stroke-width='1'/>
+<circle cx='491' cy='220.7' r='4' fill='#519ced'/>
+<text x='483.0' y='224.7' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>135 MeV</text>
+<line x1='533' y1='296.5' x2='496' y2='296.5' stroke='#257de0' stroke-width='1'/>
+<circle cx='491' cy='296.5' r='4' fill='#257de0'/>
+<text x='483.0' y='300.5' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>145 MeV</text>
+<line x1='533' y1='336.1' x2='496' y2='336.1' stroke='#1b64be' stroke-width='1'/>
+<circle cx='491' cy='336.1' r='4' fill='#1b64be'/>
+<text x='483.0' y='340.1' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>155 MeV</text>
+<line x1='533' y1='250.8' x2='496' y2='250.8' stroke='#0e3d7e' stroke-width='1'/>
+<circle cx='491' cy='250.8' r='4' fill='#0e3d7e'/>
+<text x='483.0' y='254.8' font-size='11' fill='#191919' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>175 MeV</text>
+<text x='832.0' y='328.2' font-size='11' fill='#191919' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>pulsar PSR J1614-2230, 1.937</text>
+<text x='24.0' y='530.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The bag constant is given as its fourth root. A lighter strange quark raises the highest mass on the falling side of a line and lowers it on the rising side.</text>
+<text x='24.0' y='546.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Source: calc/strange_quark_matter_mass_limit.py. Maxwell construction, no hyperons in the outer phase.</text>
+</svg>
