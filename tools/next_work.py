@@ -209,7 +209,8 @@ def main():
         parser.error("--item and --note go with --announce.")
     if args.item and args.note:
         parser.error("Give --item or --note, not both.")
-    ledger = uq.Ledger()
+    # Choosing needs no calculation results, and some scripts take a minute or more.
+    ledger = uq.Ledger(run_calc=False)
     if (args.active or args.announce) and not fetch(ledger.root):
         print("Warning: could not fetch every remote. This view may be out of date.")
     if args.active:
