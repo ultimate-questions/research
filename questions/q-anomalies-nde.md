@@ -6,7 +6,7 @@ type: empirical
 decidability: now
 status: mapped
 priority: 1
-resolution: Correct identification of a hidden target in a prospective, blinded study, replicated at a second site.
+resolution: Prospectively specified, above-chance identification of concealed random targets under blinded conditions, independently replicated with documented exposure, timing and controls for information leakage. A negative study bounds the tested effect under those conditions.
 ---
 
 

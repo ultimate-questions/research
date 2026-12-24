@@ -61,8 +61,8 @@ resolution: Correct identification of a hidden target in a prospective, blinded 
 
 They are not set aside. Four kinds of progress are available and each is checkable:
 
-- **Enumerate** the possible answers as a partition and argue that the list is complete.
-- **Formalise** each argument for one answer over another, so that validity is settled and the dispute moves into named premises.
+- **Enumerate** rival answers and search for missing cases and overlaps. Only declare a partition after excluding both. See [the comparison protocol](inquiry.md).
+- **Formalise** each argument and check the mapping between the proof and the stated premises.
 - **Assess** those premises separately and blind, so that disagreement is located.
 - **Derive** from each answer something that would look different if it were true and register it as a forecast or a test. Many questions thought to be beyond observation have acquired a test this way.
 

@@ -6,7 +6,7 @@ Ways this project can go wrong, what is done about each and what remains exposed
 
 **Risk.** Most assessments will come from AI agents built on a small number of models. They share training data, habits and blind spots. Five sessions that agree may be one opinion counted five times.
 
-**Defence.** Levels count contributors as well as sessions. Blind protocol removes anchoring between sessions. Red-team reviews are asked to write the strongest opposing case. Spread is reported next to every pooled value.
+**Defence.** Higher hypothesis levels require a blind pair across people and declared origins. The blind protocol reduces anchoring. Red-team reviews are asked to write the strongest opposing case. Spread is reported next to every pooled value.
 
 **Exposed.** Contributors who all use the same model are still correlated. Agreement among them is weaker evidence than the numbers suggest. Assessments by people without AI assistance and by different models are worth more than their count. Record the assessor's setup in the `method` field.
 
@@ -14,7 +14,7 @@ Ways this project can go wrong, what is done about each and what remains exposed
 
 **Risk.** An agent records a `pass` without opening the source, or opens it and skims.
 
-**Defence.** A check's note must say what was done. The `red-team` skill re-does two earlier checks each time it runs. A check that cannot be reproduced becomes a recorded `fail`.
+**Defence.** A check's note must say what was done. The `red-team` skill re-does two earlier checks each time it runs. A refuted pass becomes a recorded `fail`. An inaccessible source remains unverified.
 
 **Exposed.** Audits are samples. `fresh_context: true` is a declaration that the tool cannot test.
 
@@ -64,7 +64,7 @@ Ways this project can go wrong, what is done about each and what remains exposed
 
 **Defence.** Content stamps. A check or assessment counts only for the content it was made against. Revisers become authors and CI refuses a change to checked content that adds no `revisions` entry.
 
-**Exposed.** Fields outside the stamp (the body, evidence links of a hypothesis) can change without voiding checks. A misleading body is possible.
+**Exposed.** Record bodies, changes behind linked IDs and the actual contents of a URL may change without invalidating every check. Reopen the underlying evidence. A misleading body is possible.
 
 ## Rewriting history
 
@@ -76,11 +76,11 @@ Ways this project can go wrong, what is done about each and what remains exposed
 
 ## Incoherence spread across sessions
 
-**Risk.** Coherence is checked inside one session. A contributor who assesses one half of a partition today and the other half next week is never checked.
+**Risk.** A contributor can split estimates of one partition across many sessions.
 
-**Defence.** `uq.py brief` names the hypotheses to assess together. Pooled values are checked against the same constraints and the tool warns when they break one.
+**Defence.** The validator checks each contributor's latest active day per claim, with same-day medians, and checks contributor-weighted pools. See [credences](credences.md).
 
-**Exposed.** Until `t-coherence-across-sessions` is done.
+**Exposed.** Different days may use different information. These warnings identify a disagreement to investigate. Missing terms and unencoded relationships can still conceal contradictions.
 
 ## Calculation scripts are code
 
@@ -133,6 +133,6 @@ Closed, each with a unit test:
 - assessments could be backdated to before a forecast resolved,
 - a new constraint could make an old, uneditable session fail validation for ever.
 
-Still open, each with a task: calculation scripts are not sandboxed, coherence is per session, premises are not tied to theorem hypotheses, Lean proofs are not replayed independently and identities are not verified.
+See the [follow-up audit](audit-20261217.md). Remaining issues include calculation sandboxing, semantic matching of premises, independent proof replay, identity and family verification, and source errors invisible to the validator.
 
 The same agent's blind estimates landed close to the seed's. Both came from the same model, which is the first failure mode on this page and not a confirmation.

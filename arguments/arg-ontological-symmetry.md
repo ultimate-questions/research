@@ -17,7 +17,14 @@ created:
   session: 20261217-seed
   by: founder
   date: '2026-12-17'
-checks: []
+checks:
+  - type: faithfulness
+    result: pass
+    of: s9a141b8fe
+    session: 20261223-c4e105
+    by: founder
+    date: '2026-12-17'
+    note: 'Lean 4.37.0, #check @UQ.possibility_premises_clash. hT and hB are both listed. The same frame, actual world, G and boxed conditional occur in both derivations. Their two witnesses force G and its negation at that world, giving exactly False. Each possibility separately has a reflexive singleton model. No axioms reported.'
 ---
 
 ## Informal statement

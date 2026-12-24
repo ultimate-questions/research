@@ -22,3 +22,7 @@ The model shows where the work is. A smaller life-permitting share keeps helping
 ## Not part of this task
 
 Evidence that separates design from a multiverse is not in the model. The one test found so far is whether an observed constant is typical of what observers would see ([r-martel-lambda-likely](../claims/cosmos/r-martel-lambda-likely.md)). It is described in the Next section of `log/20261222-6550d1.md`.
+
+## Interpreting a rerun
+
+Keep the original sensitivity grid as a conditional example. Compare explicit generative models, including mixed cases, and condition on the same observer selection rule. Normalise only over disjoint and exhaustive model cases. Otherwise report pairwise likelihoods under stated assumptions. See [the related assessment task](t-assess-why-these-constants.md).

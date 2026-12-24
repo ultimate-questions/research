@@ -4,7 +4,7 @@ description: Turn a philosophical or scientific argument into a machine-checked 
 ---
 # Formalise an argument
 
-A proof checker cannot tell you whether a premise about God or consciousness is true. It can tell you, with certainty, whether the conclusion follows, which premises were used and which logic was needed. That moves the whole dispute into the premises, where it belongs.
+A proof checker cannot tell you whether a premise about God or consciousness is true. It checks a particular derivation under stated assumptions. To show an assumption is necessary, test its removal and look for a countermodel. That moves the whole dispute into the premises, where it belongs.
 
 ## Rules for the formal text
 
@@ -35,7 +35,7 @@ A proof checker cannot tell you whether a premise about God or consciousness is 
 
 ## Changing a formal file
 
-A change to the code of a Lean file, or of a file it imports, changes the stamp of every argument that cites it. Their checks stop counting and CI asks for a `revisions` entry on each. Comments and whitespace do not count as changes.
+A change to the code of a Lean file, or of a file it imports, changes the stamp of every argument that cites it. Their checks stop counting and CI asks for a `revisions` entry on each. Recheck the argument when its English explanation or any linked proposition changes too. The static hash ignores comments and normalises whitespace.
 
 ## Not everything is deductive
 

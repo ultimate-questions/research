@@ -25,6 +25,8 @@ You must be in a different session from everyone who wrote or revised the argume
    - A premise in the ledger that the theorem does not use, or a theorem hypothesis with no ledger premise. Frame conditions count: an assumption such as symmetry of the accessibility relation is a premise and the ledger must say who carries it.
    - A conclusion in the ledger that is stronger than the theorem's goal ("a cause" against "a personal creator").
    - Vacuity: can the hypotheses be satisfied at all? Try to build a small model. If they are inconsistent the theorem proves nothing.
+   - Any extra implication or equivalence in the explanation. Try empty domains where allowed, empty relations and singletons. A valid implication does not establish its converse. Check each use of “only”, “must” and “equivalent”.
+
 4. **Build it yourself.** `python3 tools/uq.py validate --lean` with Lean on your path. It builds the project and asks Lean which axioms each cited theorem rests on.
 5. **Record.**
 

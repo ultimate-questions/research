@@ -7,7 +7,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 ## Every session
 
 1. Begin with the `start-session` skill. End with the `end-session` skill. No exceptions, however small the change.
-2. Use the skill that matches the work. The skills are the procedure. Do not improvise a different one.
+2. For a new investigation, use `compare-explanations` and read `docs/inquiry.md`. Use the skill that matches the work. The skills are the procedure. Do not improvise a different one.
 3. Before you finish, `python3 tools/uq.py validate --session <your-session>` must report zero errors and `python3 tools/uq.py guard <default-branch>` must pass on your committed change.
 
 ## Hard rules
@@ -43,6 +43,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 | What exists and what is missing | `python3 tools/uq.py status --blind`, `python3 tools/uq.py gaps` |
 | What the last sessions left | `python3 tools/uq.py log --next` |
 | Field-by-field schema | `docs/ledger.md` |
+| How to distinguish rival explanations and plan independent sessions | `docs/inquiry.md` |
 | How to pose a question | `docs/questions.md` |
 | How to weigh evidence | `docs/evidence.md` |
 | How credences and coherence work | `docs/credences.md` |
@@ -58,8 +59,9 @@ python3 tools/uq.py log --next [-n N]
 python3 tools/uq.py gaps [--skill S] [--question Q] [--not-by HANDLE]
 python3 tools/uq.py session start --by HANDLE
 python3 tools/uq.py new KIND ID [--question Q] [--parent Q] [--session S]
+python3 tools/uq.py compare Q
 python3 tools/uq.py brief ID
-python3 tools/uq.py assess ID --session S --p P [--lo L --hi H] [--rationale "..."] [--method "..."] [--not-blind] [--supersedes S0] [--replace]
+python3 tools/uq.py assess ID --session S --p P [--lo L --hi H] [--rationale "..."] [--method "..."] [--family FAMILY] [--not-blind] [--supersedes S0] [--replace]
 python3 tools/uq.py check ID --type T --result pass|fail --session S --note "..." [--fresh-context] --write
 python3 tools/uq.py validate [--session S] [--lean] [--no-calc]
 python3 tools/uq.py guard BASE

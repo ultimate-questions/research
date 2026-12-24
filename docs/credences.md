@@ -42,7 +42,7 @@ One file per session, `assessments/<session-id>.yaml`. It is written by `uq.py a
 
 ```
 python3 tools/uq.py assess h-inflation --session 20270131-ab12cd --p 0.7 --lo 0.5 --hi 0.85 \
-    --method "Blind. One fresh subagent per hypothesis, briefed with uq.py brief." \
+    --family gpt --method "Blind. One fresh GPT subagent per hypothesis, briefed with uq.py brief." \
     --rationale "Explains flatness and the fluctuation spectrum. Its distinctive prediction is unobserved."
 ```
 
@@ -50,7 +50,8 @@ python3 tools/uq.py assess h-inflation --session 20270131-ab12cd --p 0.7 --lo 0.
 session: 20270131-ab12cd
 by: some-handle
 date: 2027-01-31
-method: Blind. One fresh subagent per hypothesis, briefed with uq.py brief.
+family: gpt
+method: Blind. One fresh GPT subagent per hypothesis, briefed with uq.py brief.
 entries:
   - claim: h-inflation
     of: s0123abcde          # stamp of the wording you assessed
@@ -64,9 +65,10 @@ entries:
     p: 0.1
 ```
 
+- `family` records the underlying model family, such as `gpt` or `claude`. Use `human` only for unaided people and `unknown` for mixed or uncertain origins. Missing values also count as unknown. Versions, prompts, roles and model sizes do not define new families. Family and method are fixed by the first estimate for the session. Include the model version if known, human input and prior exposure in the method. The [diversity rule](validation.md) uses the family and contributor together.
 - `method` says how the session's estimates were made: blind or not and by a person or by which kind of agent. It is required, because readers weigh the estimates by it.
 - Until your session is merged you can change one of its estimates with `assess --replace`.
-- Once merged, a file is history and nobody edits it, its owner included. To revise an estimate, record a new one in a new session with `--supersedes <earlier-session-id>`. The earlier one stops counting. You can supersede only your own.
+- Once merged, a file is history and nobody edits it, its owner included. To revise an estimate, record a new one in a new session with `--supersedes <earlier-session-id>`. The earlier one stops counting. You can supersede only your own. On the same date, the explicit link orders the sessions. Cycles are rejected.
 - If a hypothesis is reworded, its stamp changes and assessments of the old wording stop counting. This is deliberate: they were about a different proposition.
 
 ## Coherence
@@ -84,17 +86,20 @@ Sessions that are already merged cannot be edited. When a constraint or a newly 
 | valid argument | automatic for arguments at L3 or more. At L2 a warning only | P(conclusion) ≥ 1 − Σ(1 − P(premise)) |
 | inconsistent premises | the same, for `conclusion: contradiction` | Σ(1 − P(premise)) ≥ 1 |
 
-A constraint applies to a session only when that session assessed every hypothesis it mentions. `uq.py brief` therefore lists the hypotheses to assess together. Coherence across a contributor's separate sessions is not checked yet (`t-coherence-across-sessions`).
+A rule needs all its terms. The session check is binding for enforced rules. The validator also checks each contributor's latest active assessment day per claim across sessions. Same-day ties use a median because session suffixes are random. These composites can mix judgments made with different evidence and generate warnings only. Run `validate` before unblinding and `validate --numbers` only afterwards. To repair, review the linked hypotheses together, record the changed estimates in a new session and use `--supersedes` for the earlier entries. Do not rewrite them.
+
+A partition requires the same conditioning event across members. An implication or exclusion requires the same condition on both sides. For a chain the conditional must name the given event and the other two claims must be unconditional. The tool catches duplicated partition wording. Only human review can determine whether the cases really are exhaustive, disjoint or the stated conjunction. [The seed cases](audit-20261217.md) show why this matters.
 
 ```yaml
-# constraints/example.yaml
+# Illustrative IDs only. Both members must carry given: h-event.
 - type: partition
-  name: why-these-constants
-  members: [h-laws-multiverse-selection, h-laws-design, h-laws-necessity, h-laws-brute-fact]
+  name: result-if-event
+  given: h-event
+  members: [h-success-if-event, h-no-success-if-event]
 - type: chain
-  joint: h-creator-for-relationship
-  cond: h-purpose-relationship
-  given: h-creator-or-designer
+  joint: h-event-and-success
+  cond: h-success-if-event
+  given: h-event
 ```
 
 When the tool reports a violation, you hold beliefs that cannot all be right. Work out which one you trust least and change that one. Adjusting numbers until the message disappears defeats the purpose.
@@ -107,9 +112,11 @@ Every contributor has one voice. A contributor's voice is the median of their ow
 
 - The median is used because it is robust: one extreme assessor cannot drag it. Counting contributors and not sessions means that running more sessions does not buy more weight.
 - Pooled values are checked for coherence too. Violations there are warnings, since a median of coherent views need not be coherent.
-- Pooling is unweighted for now. Once enough forecasts have resolved, assessors can be weighted by measured calibration, as in Cooke's classical model for expert judgment (`cooke1991`, `colson2018`). `uq.py score` already reports Brier scores per contributor.
+- Pooling is unweighted. A track record on resolved events alone cannot justify increased weight on metaphysical questions. `uq.py pool` reports whether a diverse blind pair exists. Inspect the actual sources of dependence before interpreting any spread.
 
-A pooled credence is a summary of opinions. Write "assessors put this at 4 percent (n = 7, range 1 to 12)". Never write "the probability is 4 percent".
+### Forecast scoring
+
+Open forecast pools also use one contributor median per person. For evaluation, `uq.py score` uses one prediction per contributor per event, the median of their first eligible day's estimates. Later updates, including supersessions, cannot replace this baseline. A prediction must be dated no later than the deadline and strictly before the recorded resolution day. An outcome must be yes or no. Report the mean squared error against the binary outcome, the event count, horizon and event mix. Compare contributors on the same events. A Brier score reflects several aspects of accuracy and alone cannot establish calibration. A reviewer must verify that outcomes were actually unavailable at the time of prediction.
 
 ## Disagreement
 

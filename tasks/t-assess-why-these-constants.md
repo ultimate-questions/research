@@ -16,9 +16,9 @@ created:
   date: '2026-12-17'
 ---
 
-The four hypotheses are declared a partition and nobody has assessed them.
+The four hypotheses can overlap. Use compare-explanations to identify joint cases and differences in predictions before assessing them.
 
 ## Definition of done
 
-- One session assesses all four, blind, so the partition check applies.
-- The session log says whether the four are really exclusive and exhaustive and proposes a fix to constraints/seed.yaml if not.
+- Assess the four claims blind as separate propositions, with the observer selection assumptions explicit.
+- Record a discriminating observation or explain why rival models make the same prediction. Do not normalise across overlapping claims.

@@ -6,7 +6,7 @@ type: mixed
 decidability: no-known-method
 status: mapped
 priority: 2
-resolution: Conditional credences over a declared partition of purposes, with each purpose scored against observed features of the universe by independent assessors.
+resolution: Separate empirical predictions conditional on a creator from judgments about value. Identify which observations would distinguish proposed purposes, which can coexist and what remains undecidable.
 ---
 
 
