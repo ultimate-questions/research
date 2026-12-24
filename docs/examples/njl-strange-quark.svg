@@ -1,0 +1,259 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 920 600' width='920' height='600' role='img' aria-labelledby='t1 d1'>
+<title id='t1'>The highest star mass against the strange quark mass when the vacuum term of quark matter is computed</title>
+<desc id='d1'>Left: four lines, all rising with the strange quark mass. Right: the change for a strange quark one tenth lighter rises with the strange content of the nucleon and crosses zero between 27 and 61 MeV. The two lattice averages, 41.0 and 44.9 MeV, lie among the crossings.</desc>
+<rect width='920' height='600' fill='#ffffff'/>
+<text x='24.0' y='34.0' font-size='17' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>With the vacuum term computed, a lighter strange quark lowers the limit, until the nucleon follows it</text>
+<text x='24.0' y='56.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Quark matter from the model of Nambu and Jona-Lasinio, with two parameter sets (blue RKH, orange HK), joined to nucleon matter</text>
+<text x='24.0' y='73.0' font-size='12' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>with two sets of couplings (solid GM1, dashed GM3). Only the strange quark mass of the Lagrangian is changed.</text>
+<text x='64.0' y='106.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Highest star mass, nucleon mass held fixed</text>
+<text x='64.0' y='122.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses</text>
+<line x1='64' y1='450.0' x2='344' y2='450.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='454.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.4</text>
+<line x1='64' y1='375.0' x2='344' y2='375.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='379.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.6</text>
+<line x1='64' y1='300.0' x2='344' y2='300.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='304.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.8</text>
+<line x1='64' y1='225.0' x2='344' y2='225.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='229.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.0</text>
+<line x1='64' y1='150.0' x2='344' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='56.0' y='154.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>2.2</text>
+<text x='64.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.5</text>
+<text x='134.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0.75</text>
+<text x='204.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1</text>
+<text x='274.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.25</text>
+<text x='344.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>1.5</text>
+<line x1='64' y1='450' x2='344' y2='450' stroke='#9a9a9a' stroke-width='1'/>
+<text x='204.0' y='488.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange quark mass, in units of the fitted one</text>
+<line x1='204.0' y1='150' x2='204.0' y2='450' stroke='#9a9a9a' stroke-width='1' stroke-dasharray='2 3'/>
+<line x1='64' y1='248.6' x2='344' y2='248.6' stroke='#191919' stroke-width='1'/>
+<text x='70.0' y='242.6' font-size='11' fill='#191919' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>PSR J1614-2230: 1.937</text>
+<polyline points='64.0,344.7 92.0,288.4 120.0,249.1 148.0,221.1 176.0,201.8 204.0,189.8 232.0,183.2 260.0,178.7 288.0,175.0 316.0,171.5 344.0,168.6' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='344.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 0.5 times the fitted strange quark mass: 1.681 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='64.0' cy='344.7' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='92.0' cy='288.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 0.6 times the fitted strange quark mass: 1.831 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='92.0' cy='288.4' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='120.0' cy='249.1' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 0.7 times the fitted strange quark mass: 1.936 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='120.0' cy='249.1' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='148.0' cy='221.1' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 0.8 times the fitted strange quark mass: 2.010 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='148.0' cy='221.1' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='176.0' cy='201.8' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 0.9 times the fitted strange quark mass: 2.062 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='176.0' cy='201.8' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='204.0' cy='189.8' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 1 times the fitted strange quark mass: 2.094 solar masses, a star with a quark core</title></circle>
+<circle cx='204.0' cy='189.8' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='232.0' cy='183.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 1.1 times the fitted strange quark mass: 2.112 solar masses, a star with a quark core</title></circle>
+<circle cx='232.0' cy='183.2' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='260.0' cy='178.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 1.2 times the fitted strange quark mass: 2.123 solar masses, a star with a quark core</title></circle>
+<circle cx='260.0' cy='178.7' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='288.0' cy='175.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 1.3 times the fitted strange quark mass: 2.133 solar masses, a star with a quark core</title></circle>
+<circle cx='288.0' cy='175.0' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='316.0' cy='171.5' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 1.4 times the fitted strange quark mass: 2.143 solar masses, a star with a quark core</title></circle>
+<circle cx='316.0' cy='171.5' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='344.0' cy='168.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, 1.5 times the fitted strange quark mass: 2.151 solar masses, a star with a quark core</title></circle>
+<circle cx='344.0' cy='168.6' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<polyline points='64.0,435.0 92.0,362.1 120.0,314.6 148.0,285.0 176.0,267.2 204.0,256.2 232.0,246.9 260.0,239.1 288.0,232.1 316.0,226.2 344.0,220.7' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='64.0' cy='435.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 0.5 times the fitted strange quark mass: 1.440 solar masses, a star with a quark core</title></circle>
+<circle cx='64.0' cy='435.0' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='92.0' cy='362.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 0.6 times the fitted strange quark mass: 1.634 solar masses, a star with a quark core</title></circle>
+<circle cx='92.0' cy='362.1' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='120.0' cy='314.6' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 0.7 times the fitted strange quark mass: 1.761 solar masses, a star with a quark core</title></circle>
+<circle cx='120.0' cy='314.6' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='148.0' cy='285.0' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 0.8 times the fitted strange quark mass: 1.840 solar masses, a star with a quark core</title></circle>
+<circle cx='148.0' cy='285.0' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='176.0' cy='267.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 0.9 times the fitted strange quark mass: 1.887 solar masses, a star with a quark core</title></circle>
+<circle cx='176.0' cy='267.2' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='204.0' cy='256.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 1 times the fitted strange quark mass: 1.917 solar masses, a star with a quark core</title></circle>
+<circle cx='204.0' cy='256.2' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='232.0' cy='246.9' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 1.1 times the fitted strange quark mass: 1.942 solar masses, a star with a quark core</title></circle>
+<circle cx='232.0' cy='246.9' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='260.0' cy='239.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 1.2 times the fitted strange quark mass: 1.962 solar masses, a star with a quark core</title></circle>
+<circle cx='260.0' cy='239.1' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='288.0' cy='232.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 1.3 times the fitted strange quark mass: 1.981 solar masses, a star with a quark core</title></circle>
+<circle cx='288.0' cy='232.1' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='316.0' cy='226.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 1.4 times the fitted strange quark mass: 1.997 solar masses, a star with a quark core</title></circle>
+<circle cx='316.0' cy='226.2' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='344.0' cy='220.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, 1.5 times the fitted strange quark mass: 2.011 solar masses, a star with a quark core</title></circle>
+<circle cx='344.0' cy='220.7' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<polyline points='64.0,370.5 92.0,324.4 120.0,294.6 148.0,274.4 176.0,260.2 204.0,249.9 232.0,242.3 260.0,236.7 288.0,232.7 316.0,230.5 344.0,229.6' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='64.0' cy='370.5' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 0.5 times the fitted strange quark mass: 1.612 solar masses, a star with a quark core</title></circle>
+<circle cx='64.0' cy='370.5' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='92.0' cy='324.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 0.6 times the fitted strange quark mass: 1.735 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='92.0' cy='324.4' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='120.0' cy='294.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 0.7 times the fitted strange quark mass: 1.814 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='120.0' cy='294.6' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='148.0' cy='274.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 0.8 times the fitted strange quark mass: 1.868 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='148.0' cy='274.4' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='176.0' cy='260.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 0.9 times the fitted strange quark mass: 1.906 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='176.0' cy='260.2' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='204.0' cy='249.9' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 1 times the fitted strange quark mass: 1.934 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='204.0' cy='249.9' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='232.0' cy='242.3' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 1.1 times the fitted strange quark mass: 1.954 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='232.0' cy='242.3' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='260.0' cy='236.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 1.2 times the fitted strange quark mass: 1.969 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='260.0' cy='236.7' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='288.0' cy='232.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 1.3 times the fitted strange quark mass: 1.980 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='288.0' cy='232.7' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='316.0' cy='230.5' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 1.4 times the fitted strange quark mass: 1.985 solar masses, a star of nucleons about to form a quark core</title></circle>
+<circle cx='316.0' cy='230.5' r='3' fill='#ffffff' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<circle cx='344.0' cy='229.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, 1.5 times the fitted strange quark mass: 1.988 solar masses, a star with a quark core</title></circle>
+<circle cx='344.0' cy='229.6' r='3' fill='#257de0' stroke='#257de0' stroke-width='1.5' pointer-events='none'/>
+<polyline points='64.0,429.9 92.0,361.7 120.0,318.9 148.0,291.5 176.0,273.1 204.0,260.7 232.0,252.5 260.0,247.8 288.0,245.4 316.0,243.8 344.0,242.4' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='64.0' cy='429.9' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 0.5 times the fitted strange quark mass: 1.454 solar masses, a star with a quark core</title></circle>
+<circle cx='64.0' cy='429.9' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='92.0' cy='361.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 0.6 times the fitted strange quark mass: 1.635 solar masses, a star with a quark core</title></circle>
+<circle cx='92.0' cy='361.7' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='120.0' cy='318.9' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 0.7 times the fitted strange quark mass: 1.750 solar masses, a star with a quark core</title></circle>
+<circle cx='120.0' cy='318.9' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='148.0' cy='291.5' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 0.8 times the fitted strange quark mass: 1.823 solar masses, a star with a quark core</title></circle>
+<circle cx='148.0' cy='291.5' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='176.0' cy='273.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 0.9 times the fitted strange quark mass: 1.872 solar masses, a star with a quark core</title></circle>
+<circle cx='176.0' cy='273.1' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='204.0' cy='260.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 1 times the fitted strange quark mass: 1.905 solar masses, a star with a quark core</title></circle>
+<circle cx='204.0' cy='260.7' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='232.0' cy='252.5' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 1.1 times the fitted strange quark mass: 1.927 solar masses, a star with a quark core</title></circle>
+<circle cx='232.0' cy='252.5' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='260.0' cy='247.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 1.2 times the fitted strange quark mass: 1.939 solar masses, a star with a quark core</title></circle>
+<circle cx='260.0' cy='247.8' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='288.0' cy='245.4' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 1.3 times the fitted strange quark mass: 1.946 solar masses, a star with a quark core</title></circle>
+<circle cx='288.0' cy='245.4' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='316.0' cy='243.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 1.4 times the fitted strange quark mass: 1.950 solar masses, a star with a quark core</title></circle>
+<circle cx='316.0' cy='243.8' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<circle cx='344.0' cy='242.4' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, 1.5 times the fitted strange quark mass: 1.954 solar masses, a star with a quark core</title></circle>
+<circle cx='344.0' cy='242.4' r='3' fill='#f47230' stroke='#f47230' stroke-width='1.5' pointer-events='none'/>
+<line x1='348.0' y1='168.6' x2='354' y2='168.6' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='357' y1='168.6' x2='379' y2='168.6' stroke='#257de0' stroke-width='2'/>
+<text x='385.0' y='172.6' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>RKH, GM1</text>
+<line x1='348.0' y1='220.7' x2='354' y2='215.9' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='357' y1='215.9' x2='379' y2='215.9' stroke='#f47230' stroke-width='2'/>
+<text x='385.0' y='219.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>HK, GM1</text>
+<line x1='348.0' y1='229.6' x2='354' y2='230.9' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='357' y1='230.9' x2='379' y2='230.9' stroke='#257de0' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='385.0' y='234.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>RKH, GM3</text>
+<line x1='348.0' y1='242.4' x2='354' y2='245.9' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='357' y1='245.9' x2='379' y2='245.9' stroke='#f47230' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='385.0' y='249.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>HK, GM3</text>
+<text x='520.0' y='106.0' font-size='13' fill='#191919' text-anchor='start' font-weight='600' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Change for a strange quark one tenth lighter</text>
+<text x='520.0' y='122.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>solar masses, against how far the nucleon mass follows</text>
+<rect x='736.3' y='150' width='19.2' height='300' fill='#f1f1f1'/>
+<line x1='520' y1='450.0' x2='800' y2='450.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='512.0' y='454.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.04</text>
+<line x1='520' y1='390.0' x2='800' y2='390.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='512.0' y='394.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>-0.02</text>
+<line x1='520' y1='330.0' x2='800' y2='330.0' stroke='#191919' stroke-width='1'/>
+<text x='512.0' y='334.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<line x1='520' y1='270.0' x2='800' y2='270.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='512.0' y='274.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.02</text>
+<line x1='520' y1='210.0' x2='800' y2='210.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='512.0' y='214.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.04</text>
+<line x1='520' y1='150.0' x2='800' y2='150.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='512.0' y='154.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>+0.06</text>
+<text x='520.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>0</text>
+<text x='590.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>20</text>
+<text x='660.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>40</text>
+<text x='730.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>60</text>
+<text x='800.0' y='468.0' font-size='11' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>80</text>
+<line x1='520' y1='450' x2='800' y2='450' stroke='#9a9a9a' stroke-width='1'/>
+<text x='660.0' y='488.0' font-size='12' fill='#666666' text-anchor='middle' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>strange content of the nucleon in MeV</text>
+<line x1='592.5' y1='150' x2='592.5' y2='450' stroke='#9a9a9a' stroke-width='1' stroke-dasharray='2 3'/>
+<text x='587.5' y='162.0' font-size='11' fill='#666666' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>20.7</text>
+<line x1='679.6' y1='150' x2='679.6' y2='450' stroke='#9a9a9a' stroke-width='1' stroke-dasharray='2 3'/>
+<text x='684.6' y='162.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>45.6</text>
+<text x='760.5' y='442.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>62 to 67</text>
+<path d='M663.5,450 l-5,-9 l10,0 z' fill='#191919'/>
+<path d='M677.1,450 l-5,-9 l10,0 z' fill='#191919'/>
+<text x='654.5' y='442.0' font-size='11' fill='#191919' text-anchor='end' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>averages 41.0, 44.9</text>
+<polyline points='520.0,426.0 555.0,405.0 590.0,384.0 625.0,362.7 660.0,341.7 695.0,321.0 730.0,300.6 765.0,280.2 800.0,260.1' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='520.0' cy='426.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 0 MeV: -0.0320 solar masses</title></circle>
+<circle cx='520.0' cy='426.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='555.0' cy='405.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 10 MeV: -0.0250 solar masses</title></circle>
+<circle cx='555.0' cy='405.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='590.0' cy='384.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 20 MeV: -0.0180 solar masses</title></circle>
+<circle cx='590.0' cy='384.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='625.0' cy='362.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 30 MeV: -0.0109 solar masses</title></circle>
+<circle cx='625.0' cy='362.7' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='660.0' cy='341.7' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 40 MeV: -0.0039 solar masses</title></circle>
+<circle cx='660.0' cy='341.7' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='695.0' cy='321.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 50 MeV: +0.0030 solar masses</title></circle>
+<circle cx='695.0' cy='321.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='730.0' cy='300.6' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 60 MeV: +0.0098 solar masses</title></circle>
+<circle cx='730.0' cy='300.6' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='765.0' cy='280.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 70 MeV: +0.0166 solar masses</title></circle>
+<circle cx='765.0' cy='280.2' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='800.0' cy='260.1' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM1, strange content 80 MeV: +0.0233 solar masses</title></circle>
+<circle cx='800.0' cy='260.1' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='520.0,418.2 555.0,384.9 590.0,352.2 625.0,319.8 660.0,288.3 695.0,257.1 730.0,224.7 765.0,192.3 800.0,161.1' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='520.0' cy='418.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 0 MeV: -0.0294 solar masses</title></circle>
+<circle cx='520.0' cy='418.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='555.0' cy='384.9' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 10 MeV: -0.0183 solar masses</title></circle>
+<circle cx='555.0' cy='384.9' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='590.0' cy='352.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 20 MeV: -0.0074 solar masses</title></circle>
+<circle cx='590.0' cy='352.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='625.0' cy='319.8' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 30 MeV: +0.0034 solar masses</title></circle>
+<circle cx='625.0' cy='319.8' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='660.0' cy='288.3' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 40 MeV: +0.0139 solar masses</title></circle>
+<circle cx='660.0' cy='288.3' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='695.0' cy='257.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 50 MeV: +0.0243 solar masses</title></circle>
+<circle cx='695.0' cy='257.1' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='730.0' cy='224.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 60 MeV: +0.0351 solar masses</title></circle>
+<circle cx='730.0' cy='224.7' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='765.0' cy='192.3' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 70 MeV: +0.0459 solar masses</title></circle>
+<circle cx='765.0' cy='192.3' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='800.0' cy='161.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM1, strange content 80 MeV: +0.0563 solar masses</title></circle>
+<circle cx='800.0' cy='161.1' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='520.0,412.2 555.0,398.4 590.0,384.9 625.0,371.4 660.0,357.9 695.0,344.4 730.0,331.2 765.0,318.0 800.0,304.5' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='520.0' cy='412.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 0 MeV: -0.0274 solar masses</title></circle>
+<circle cx='520.0' cy='412.2' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='555.0' cy='398.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 10 MeV: -0.0228 solar masses</title></circle>
+<circle cx='555.0' cy='398.4' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='590.0' cy='384.9' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 20 MeV: -0.0183 solar masses</title></circle>
+<circle cx='590.0' cy='384.9' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='625.0' cy='371.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 30 MeV: -0.0138 solar masses</title></circle>
+<circle cx='625.0' cy='371.4' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='660.0' cy='357.9' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 40 MeV: -0.0093 solar masses</title></circle>
+<circle cx='660.0' cy='357.9' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='695.0' cy='344.4' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 50 MeV: -0.0048 solar masses</title></circle>
+<circle cx='695.0' cy='344.4' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='730.0' cy='331.2' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 60 MeV: -0.0004 solar masses</title></circle>
+<circle cx='730.0' cy='331.2' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='765.0' cy='318.0' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 70 MeV: +0.0040 solar masses</title></circle>
+<circle cx='765.0' cy='318.0' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='800.0' cy='304.5' r='8' fill='#257de0' fill-opacity='0'><title>RKH, GM3, strange content 80 MeV: +0.0085 solar masses</title></circle>
+<circle cx='800.0' cy='304.5' r='2.6' fill='#257de0' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<polyline points='520.0,429.3 555.0,412.2 590.0,395.1 625.0,378.3 660.0,361.5 695.0,344.7 730.0,328.2 765.0,312.3 800.0,296.4' fill='none' stroke='#f47230' stroke-width='2' stroke-linejoin='round' stroke-dasharray='7 4'/>
+<circle cx='520.0' cy='429.3' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 0 MeV: -0.0331 solar masses</title></circle>
+<circle cx='520.0' cy='429.3' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='555.0' cy='412.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 10 MeV: -0.0274 solar masses</title></circle>
+<circle cx='555.0' cy='412.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='590.0' cy='395.1' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 20 MeV: -0.0217 solar masses</title></circle>
+<circle cx='590.0' cy='395.1' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='625.0' cy='378.3' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 30 MeV: -0.0161 solar masses</title></circle>
+<circle cx='625.0' cy='378.3' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='660.0' cy='361.5' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 40 MeV: -0.0105 solar masses</title></circle>
+<circle cx='660.0' cy='361.5' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='695.0' cy='344.7' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 50 MeV: -0.0049 solar masses</title></circle>
+<circle cx='695.0' cy='344.7' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='730.0' cy='328.2' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 60 MeV: +0.0006 solar masses</title></circle>
+<circle cx='730.0' cy='328.2' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='765.0' cy='312.3' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 70 MeV: +0.0059 solar masses</title></circle>
+<circle cx='765.0' cy='312.3' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<circle cx='800.0' cy='296.4' r='8' fill='#f47230' fill-opacity='0'><title>HK, GM3, strange content 80 MeV: +0.0112 solar masses</title></circle>
+<circle cx='800.0' cy='296.4' r='2.6' fill='#f47230' stroke='#ffffff' stroke-width='1' pointer-events='none'/>
+<line x1='804.0' y1='260.1' x2='810' y2='260.1' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='813' y1='260.1' x2='835' y2='260.1' stroke='#257de0' stroke-width='2'/>
+<text x='841.0' y='264.1' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>RKH, GM1</text>
+<line x1='804.0' y1='161.1' x2='810' y2='161.1' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='813' y1='161.1' x2='835' y2='161.1' stroke='#f47230' stroke-width='2'/>
+<text x='841.0' y='165.1' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>HK, GM1</text>
+<line x1='804.0' y1='304.5' x2='810' y2='307.9' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='813' y1='307.9' x2='835' y2='307.9' stroke='#257de0' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='841.0' y='311.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>RKH, GM3</text>
+<line x1='804.0' y1='296.4' x2='810' y2='292.9' stroke='#9a9a9a' stroke-width='1'/>
+<line x1='813' y1='292.9' x2='835' y2='292.9' stroke='#f47230' stroke-width='2' stroke-dasharray='7 4'/>
+<text x='841.0' y='296.9' font-size='11' fill='#191919' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>HK, GM3</text>
+<text x='526.0' y='304.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit higher</text>
+<text x='600.5' y='423.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' stroke='#ffffff' stroke-width='4' paint-order='stroke' stroke-linejoin='round' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>limit lower</text>
+<text x='24.0' y='522.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Left: filled marks are stars with a quark core, open marks stars of nucleons about to form one. Every line rises with the strange quark mass.</text>
+<text x='24.0' y='538.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Right: at zero the nucleon mass does not move. Dotted lines: the two values of the nucleon's strange content named in the plan.</text>
+<text x='24.0' y='554.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Triangles: the two lattice averages of the FLAG review. Grey band: what the quark model itself gives for three light quarks.</text>
+<text x='24.0' y='570.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>The lines cross zero between 27 and 61 MeV. Apart from the two dotted values, the right panel was computed after the planned numbers were seen. It is exploratory.</text>
+<text x='24.0' y='586.0' font-size='11' fill='#666666' text-anchor='start' font-weight='400' font-family='system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif'>Source: calc/njl_strange_quark_mass_limit.py. Model and parameter sets as printed in Buballa (2005). No quark pairing, no vector term. Maxwell construction.</text>
+</svg>
