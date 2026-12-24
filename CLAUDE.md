@@ -7,8 +7,9 @@ You are working in a research ledger on the hardest questions there are. Many pe
 ## Every session
 
 1. Begin with the `start-session` skill. End with the `end-session` skill. No exceptions, however small the change.
-2. For a new investigation, use `compare-explanations` and read `docs/inquiry.md`. Use the skill that matches the work. The skills are the procedure. Do not improvise a different one.
-3. Before you finish, `python3 tools/uq.py validate --session <your-session>` must report zero errors and `python3 tools/uq.py guard <default-branch>` must pass on your committed change.
+2. Announce what you are working on before you start: `python3 tools/next_work.py --session <your-session> --announce`. It pushes your session branch so that sessions in other tools can see it. This is the owner's standing permission to push that branch.
+3. For a new investigation, use `compare-explanations` and read `docs/inquiry.md`. Use the skill that matches the work. The skills are the procedure. Do not improvise a different one.
+4. Before you finish, `python3 tools/uq.py validate --session <your-session>` must report zero errors and `python3 tools/uq.py guard <default-branch>` must pass on your committed change.
 
 ## Hard rules
 
@@ -42,6 +43,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 |---|---|
 | What exists and what is missing | `python3 tools/uq.py status --blind`, `python3 tools/uq.py gaps` |
 | Which questions come first now | `FOCUS.md`, `python3 tools/next_work.py --session <your-session>` |
+| What other sessions are doing now | `python3 tools/next_work.py --active` |
 | What the last sessions left | `python3 tools/uq.py log --next` |
 | Field-by-field schema | `docs/ledger.md` |
 | How to distinguish rival explanations and plan independent sessions | `docs/inquiry.md` |
@@ -59,6 +61,8 @@ python3 tools/uq.py status --blind
 python3 tools/uq.py log --next [-n N]
 python3 tools/uq.py gaps [--skill S] [--question Q] [--not-by HANDLE]
 python3 tools/uq.py session start --by HANDLE
+python3 tools/next_work.py --active
+python3 tools/next_work.py --session S --announce [--item ID | --note "..."]
 python3 tools/uq.py new KIND ID [--question Q] [--parent Q] [--session S]
 python3 tools/uq.py compare Q
 python3 tools/uq.py brief ID

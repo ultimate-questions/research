@@ -36,6 +36,7 @@ The ledger is built so that parallel sessions rarely touch the same file.
 - **Per-session files.** Each session writes only its own `log/<id>.md` and `assessments/<id>.yaml`. Each contributor has their own file under `contributors/`.
 - **`STATE.md` is generated** on the default branch and left out of pull requests.
 - **Checks are appended** to an item's `checks:` list with `uq.py check --write`. Two sessions checking the same item will conflict in git. The conflict is trivial (keep both entries) and it is rare if work is chosen with `gaps` and tasks are claimed.
+- **Work is announced.** Each session pushes its branch with one line saying what it is on before it starts. `python3 tools/next_work.py --active` lists them all. See [CONTINUE.md](../CONTINUE.md).
 - **Tasks are claimed** by setting `status: claimed` and pushing that change first. A claim older than 14 days is stale and anyone may take it over.
 
 Branch per session: `s/<session-id>`. One pull request per session.

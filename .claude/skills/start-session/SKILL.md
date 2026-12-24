@@ -25,7 +25,7 @@ A session is one continuous piece of work by one contributor. Everything you add
 
 4. **Choose work.** In this order:
    - What the human asked for. Translate a request in any language into question ids, task ids or a new question.
-   - Otherwise work under a question listed in `FOCUS.md`. `python3 tools/next_work.py --session <session-id>` picks it once the session exists (step 5). A suggestion in an older log does not outrank the focus.
+   - Otherwise work under a question listed in `FOCUS.md`. `python3 tools/next_work.py --session <session-id> --announce` picks it once the session exists (step 7). A suggestion in an older log does not outrank the focus.
    - Otherwise an open task from the status output, highest priority first.
    - Otherwise the top of `gaps --not-by <handle>`. Checking other people's items raises the ledger more than adding new ones while most items sit at L0 or L1.
 
@@ -42,7 +42,18 @@ A session is one continuous piece of work by one contributor. Everything you add
 
 6. **Claim the task**, if you took one: set `status: claimed`, `claimed_by: <handle>`, `claimed_on: <today>` in its file. If there is a remote, commit and push that one change right away so parallel sessions see it.
 
-7. **Tell the human the plan** in two or three sentences, in their language, then start. For a new investigation begin with `compare-explanations`. Then use the matching skill among `pose-question`, `add-claim`, `verify-sources`, `red-team`, `assess-blind`, `formalize-argument`, `check-faithfulness`, `add-calc`, `forecast`, `synthesize`.
+7. **Announce the work before starting it**, in every session, also when the human chose it:
+
+   ```
+   python3 tools/next_work.py --active                                       # what others are doing
+   python3 tools/next_work.py --session <session-id> --announce              # let the tool choose
+   python3 tools/next_work.py --session <session-id> --announce --item <id>  # the human named an item
+   python3 tools/next_work.py --session <session-id> --announce --note "..." # work without an id
+   ```
+
+   This writes one line in your log, commits that file and pushes your branch. Everyone else sees it from then on. No probabilities in a note. If someone else already announced the same item, tell the human before going on.
+
+8. **Tell the human the plan** in two or three sentences, in their language, then start. For a new investigation begin with `compare-explanations`. Then use the matching skill among `pose-question`, `add-claim`, `verify-sources`, `red-team`, `assess-blind`, `formalize-argument`, `check-faithfulness`, `add-calc`, `forecast`, `synthesize`.
 
 ## Rules that hold all session
 
