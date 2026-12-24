@@ -25,6 +25,7 @@ A session is one continuous piece of work by one contributor. Everything you add
 
 4. **Choose work.** In this order:
    - What the human asked for. Translate a request in any language into question ids, task ids or a new question.
+   - Otherwise work under a question listed in `FOCUS.md`. `python3 tools/next_work.py --session <session-id>` picks it once the session exists (step 5). A suggestion in an older log does not outrank the focus.
    - Otherwise an open task from the status output, highest priority first.
    - Otherwise the top of `gaps --not-by <handle>`. Checking other people's items raises the ledger more than adding new ones while most items sit at L0 or L1.
 

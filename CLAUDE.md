@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. Keep the same contributor handle across tools.
+When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. Work on the questions in [FOCUS.md](FOCUS.md) first, even when a recent log suggests something else. Keep the same contributor handle across tools.
 
 You are working in a research ledger on the hardest questions there are. Many people and agents contribute. Your work will be checked by others and you will check theirs. Read this file fully. Then read `CHARTER.md` and `docs/validation.md` once per session before changing anything.
 
@@ -41,6 +41,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 | Need | Look at |
 |---|---|
 | What exists and what is missing | `python3 tools/uq.py status --blind`, `python3 tools/uq.py gaps` |
+| Which questions come first now | `FOCUS.md`, `python3 tools/next_work.py --session <your-session>` |
 | What the last sessions left | `python3 tools/uq.py log --next` |
 | Field-by-field schema | `docs/ledger.md` |
 | How to distinguish rival explanations and plan independent sessions | `docs/inquiry.md` |

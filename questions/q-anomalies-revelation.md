@@ -5,7 +5,7 @@ parent: q-anomalies
 type: empirical
 decidability: now
 status: mapped
-priority: 2
+priority: 1
 resolution: A specific prediction or fact recorded before the event or discovery, with a date that textual scholarship accepts and no ordinary route to the knowledge.
 ---
 

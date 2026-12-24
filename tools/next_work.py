@@ -17,31 +17,44 @@ def marker(body):
     return match.groups() if match else None
 
 
+def focus(ledger):
+    """Question ids the owner put first, from the Focus: lines of FOCUS.md."""
+    path = ledger.root / "FOCUS.md"
+    text = path.read_text(encoding="utf-8") if path.exists() else ""
+    return re.findall(r"^Focus: (\S+)[ \t]*$", text, re.MULTILINE)
+
+
 def reservations(ledger):
-    """Read fetched session branches without running code from them."""
+    """Read unmerged logs on fetched branches, whatever the branch is called, without
+    running code from them. Some tools choose their own branch names."""
     def git(*args):
         return subprocess.run(["git", *args], cwd=ledger.root, stdout=subprocess.PIPE,
                               text=True, errors="replace").stdout
 
-    refs = git("for-each-ref", "--format=%(refname)", "refs/remotes").splitlines()
-    for ref in refs:
-        match = re.fullmatch(r"refs/remotes/[^/]+/s/(\d{8}-[a-f0-9]+)", ref)
-        if not match or match[1] in ledger.logs:
-            continue
-        date = match[1][:8]
-        start = uq.as_date(f"{date[:4]}-{date[4:6]}-{date[6:]}")
-        if start and 0 <= (ledger.today - start).days <= uq.STALE_CLAIM_DAYS:
-            work = marker(git("show", f"{ref}:log/{match[1]}.md"))
-            if work:
-                yield work[1]
+    seen = set(ledger.logs)
+    for ref in git("for-each-ref", "--format=%(refname)", "refs/remotes").splitlines():
+        for path in git("ls-tree", "--name-only", ref, "log/").splitlines():
+            match = re.fullmatch(r"log/((\d{4})(\d{2})(\d{2})-[a-f0-9]+)\.md", path)
+            if not match or match[1] in seen:
+                continue
+            seen.add(match[1])
+            start = uq.as_date("-".join(match.groups()[1:]))
+            if start and 0 <= (ledger.today - start).days <= uq.STALE_CLAIM_DAYS:
+                work = marker(git("show", f"{ref}:{path}"))
+                if work:
+                    yield work[1]
 
 
-def choose(ledger, session, skip, topic=None):
+def choose(ledger, session, skip, topic=None, first=()):
+    """Pick one item. Work under a question in 'first' goes before all other work."""
+    def area(chain):
+        return next((q for q in chain if q in first), chain[-1])
+
     by = ledger.logs[session]["by"]
     history = [m for log in ledger.logs.values() if (m := marker(log["_body"]))]
     kinds = Counter(m[0] for m in history)
     used = Counter(m[1] for m in history)
-    roots = Counter(chain[-1] for _, _, q in history if (chain := ledger.question_chain(q)))
+    areas = Counter(area(chain) for _, _, q in history if (chain := ledger.question_chain(q)))
     busy = set()
     rows = []
 
@@ -50,7 +63,8 @@ def choose(ledger, session, skip, topic=None):
         if not chain or key in busy or key in skip or (topic and topic not in chain):
             return
         tie = hashlib.sha256(f"{session}/{key}".encode()).hexdigest()
-        rank = (kinds[kind], roots[chain[-1]], used[key], priority, tie)
+        outside = not any(q in first for q in chain)
+        rank = (outside, kinds[kind], areas[area(chain)], used[key], priority, tie)
         rows.append((rank, kind, key, q, skill))
 
     items = {**ledger.claims, **ledger.arguments}
@@ -88,17 +102,25 @@ def main():
     parser.add_argument("--session", required=True)
     parser.add_argument("--skip", action="append", default=[])
     parser.add_argument("--question")
+    parser.add_argument("--all", action="store_true", help="ignore FOCUS.md")
     args = parser.parse_args()
     ledger = uq.Ledger()
     if ledger.errors or args.session not in ledger.logs:
         parser.error("Validate the ledger and start a session first.")
     skips = set(args.skip) | set(reservations(ledger))
-    result = choose(ledger, args.session, skips, args.question)
+    first = [] if args.all else focus(ledger)
+    if unknown := [q for q in first if q not in ledger.questions]:
+        parser.error("FOCUS.md names unknown questions: " + ", ".join(unknown))
+    result = choose(ledger, args.session, skips, args.question, first)
     if not result:
         parser.error("No eligible work. Check the question filter and current reservations.")
     kind, key, q, skill = result
     print(f"Work: {kind} {key} {q}")
     print(ledger.questions[q]["title"])
+    if first:
+        inside = any(x in first for x in ledger.question_chain(q))
+        print("In the current focus. Read FOCUS.md." if inside else
+              "Outside the current focus: nothing eligible is left inside it, or --question led here.")
     print(f"Use .claude/skills/{skill}/SKILL.md")
     if kind == "task":
         print(f"Follow tasks/{key}.md and its completion criteria.")

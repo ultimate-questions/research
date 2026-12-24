@@ -2216,7 +2216,8 @@ def _materialise(root, ref, dest):
 
 REVIEW_PATHS = ("tools", ".github", ".claude", ".agents", ".codex",
                 "contributors", "constraints", "calc", "formal",
-                "sources", "CLAUDE.md", "AGENTS.md", "CHARTER.md", "CONTRIBUTING.md", "docs")
+                "sources", "CLAUDE.md", "AGENTS.md", "CHARTER.md", "CONTRIBUTING.md", "CONTINUE.md",
+                "FOCUS.md", "docs")
 
 
 def guard_compare(base, head, changed, base_date, today):

@@ -1,6 +1,6 @@
 import unittest
 from types import SimpleNamespace
-from tools.next_work import choose, marker
+from tools.next_work import choose, focus, marker
 
 
 class Routing(unittest.TestCase):
@@ -45,10 +45,42 @@ class Routing(unittest.TestCase):
         self.ledger.today = date(2026, 12, 19)
         self.ledger.root = "."
         self.ledger.logs["20261218-aaaa"] = {}
-        refs = ["refs/remotes/origin/s/20261218-aaaa",
-                "refs/remotes/origin/s/20261001-bbbb",
-                "refs/remotes/upstream/s/20261219-cccc"]
-        with patch("tools.next_work.subprocess.run", side_effect=[
-                SimpleNamespace(stdout="\n".join(refs)),
-                SimpleNamespace(stdout="## Goal\n\nWork: review r-life q-life\n")]):
+        shown = {"origin/main": ["20261218-aaaa"], "origin/s/20261001-bbbb": ["20261001-bbbb"],
+                 "origin/claude/any-name": ["20261218-aaaa", "20261219-cccc"],
+                 "origin/s/20261219-cccc": ["20261219-cccc"]}
+
+        def git(args, **kwargs):
+            if args[1] == "for-each-ref":
+                out = "\n".join(f"refs/remotes/{r}" for r in shown)
+            elif args[1] == "ls-tree":
+                out = "\n".join(f"log/{i}.md" for i in shown[args[3][len("refs/remotes/"):]])
+                out += "\nlog/README.md"
+            else:
+                self.assertIn("20261219-cccc", args[2])
+                out = "## Goal\n\nWork: review r-life q-life\n"
+            return SimpleNamespace(stdout=out)
+        with patch("tools.next_work.subprocess.run", side_effect=git):
             self.assertEqual(list(reservations(self.ledger)), ["r-life"])
+
+    def test_focus_comes_first(self):
+        # History would otherwise send the session to q-life.
+        self.ledger.logs["older"] = {"_body": "Work: task t-time q-time"}
+        self.assertEqual(choose(self.ledger, "s", [])[2], "q-life")
+        self.assertEqual(choose(self.ledger, "s", [], first=["q-time"])[2], "q-time")
+        self.assertEqual(choose(self.ledger, "s", [], "q-life", ["q-time"])[2], "q-life")
+        used_up = ["q-time", "t-time"]
+        self.assertEqual(choose(self.ledger, "s", used_up, first=["q-time"])[2], "q-life")
+
+    def test_focus_reaches_descendants(self):
+        self.ledger.questions["q-hour"] = {"status": "posed", "parent": "q-time"}
+        self.ledger.question_chain = lambda q: ["q-hour", "q-time"] if q == "q-hour" else [q]
+        self.assertEqual(choose(self.ledger, "s", ["t-time"], first=["q-time"])[2], "q-hour")
+
+    def test_focus_file(self):
+        import pathlib
+        import tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            self.ledger.root = pathlib.Path(folder)
+            self.assertEqual(focus(self.ledger), [])
+            (self.ledger.root / "FOCUS.md").write_text("`Focus:` lines\n\nFocus: q-time\nFocus: q-life\n")
+            self.assertEqual(focus(self.ledger), ["q-time", "q-life"])
