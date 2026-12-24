@@ -1,4 +1,5 @@
 __pycache__/
+.uq_cache/
 *.pyc
 formal/.lake/
 formal/.uq_*.lean

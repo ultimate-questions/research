@@ -22,6 +22,7 @@ carries the stamp of the content it was made against, so editing an item
 after it was checked makes those checks stop counting. See docs/validation.md.
 """
 import argparse
+import concurrent.futures
 import datetime
 import hashlib
 import io
@@ -92,6 +93,8 @@ TASK_TYPES = {"pose", "map", "verify", "red-team", "assess", "formalize",
 DIRECTIONS = {"for", "against", "context"}
 CONSTRAINT_TYPES = {"partition", "implies", "excludes", "chain"}
 STALE_CLAIM_DAYS = 14
+CALC_TIMEOUT = 600      # seconds for one run of a calc script
+CALC_CACHE = ".uq_cache"
 MAX_STATEMENT = 600
 ALLOWED_AXIOMS = {"propext", "Classical.choice", "Quot.sound"}
 LEAN_NAME_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_.']*$")
@@ -235,9 +238,11 @@ class Ledger:
     """Loads the ledger, validates it and computes levels and coherence."""
 
     def __init__(self, root=DEFAULT_ROOT, run_calc=True, lean=False, today=None,
-                 strict_sessions=(), numbers=False):
+                 strict_sessions=(), numbers=False, fresh_calc=False):
         self.root = pathlib.Path(root)
         self.run_calc = run_calc
+        self.fresh_calc = fresh_calc                   # rerun every script, trust no kept result
+        self.calcs_reused = 0
         self.lean = lean
         self.strict_sessions = set(strict_sessions)    # sessions that must be coherent
         self.numbers = numbers                         # show credences in messages
@@ -1155,33 +1160,76 @@ class Ledger:
                 failures.clear()
         return best, blocked
 
-    def run_calc_script(self, script):
-        """Run a calc script twice in isolated mode. It must print the same JSON object both times."""
-        if script in self._calc_cache:
-            return self._calc_cache[script]
-        result = None
+    def _calc_store(self, script):
+        """Where a script's result is kept: a name that changes with its bytes, the tool's rules
+        for running it and the Python that ran it."""
+        h = hashlib.sha256(b"uq-calc-1\0" + sys.version.encode() + b"\0" + script.encode() + b"\0")
+        h.update((self.root / script).read_bytes())
+        return self.root / CALC_CACHE / (h.hexdigest() + ".json")
+
+    def _run_once(self, script):
+        """Run a script in isolated mode. Returns (output, problem)."""
         try:
-            outs = []
-            for _ in range(2):
-                out = subprocess.run([sys.executable, "-I", str(self.root / script)],
-                                     capture_output=True, text=True, timeout=120, cwd=str(self.root))
-                if out.returncode != 0:
-                    self.err(script, "calc script failed: %s" % out.stderr.strip()[-300:])
-                    outs = None
-                    break
-                outs.append(out.stdout)
-            if outs and outs[0] != outs[1]:
-                self.err(script, "calc script printed different output on two runs; "
-                                 "it must be deterministic")
-            elif outs:
-                result = json.loads(outs[0])
-                if not isinstance(result, dict):
-                    self.err(script, "calc script must print one JSON object")
-                    result = None
+            out = subprocess.run([sys.executable, "-I", str(self.root / script)],
+                                 capture_output=True, text=True, timeout=CALC_TIMEOUT,
+                                 cwd=str(self.root))
         except Exception as e:  # noqa: BLE001
-            self.err(script, "calc script could not run or did not print JSON: %s" % e)
-            result = None
-        self._calc_cache[script] = result
+            return None, "calc script could not run: %s" % e
+        if out.returncode != 0:
+            return None, "calc script failed: %s" % out.stderr.strip()[-300:]
+        return out.stdout, None
+
+    def run_calcs(self, scripts):
+        """Fill self._calc_cache. Each script runs twice and must print the same JSON object both
+        times. An unchanged script that already passed is not run again unless fresh_calc is set.
+        Different scripts run side by side, at most one process per processor."""
+        todo = []
+        for script in sorted(set(scripts) - set(self._calc_cache)):
+            store = self._calc_store(script)
+            if not self.fresh_calc and store.is_file():
+                try:
+                    kept = json.loads(store.read_text(encoding="utf-8"))
+                except (OSError, ValueError):
+                    kept = None
+                if isinstance(kept, dict):
+                    self._calc_cache[script] = kept
+                    self.calcs_reused += 1
+                    continue
+            todo.append((script, store))
+        if not todo:
+            return
+        with concurrent.futures.ThreadPoolExecutor(max_workers=os.cpu_count() or 1) as pool:
+            runs = [[pool.submit(self._run_once, script) for _ in range(2)] for script, _ in todo]
+            runs = [[f.result() for f in pair] for pair in runs]
+        for (script, store), pair in zip(todo, runs):
+            self._calc_cache[script] = result = self._calc_verdict(script, pair)
+            if result is None or store != self._calc_store(script):     # edited while it ran
+                continue
+            try:
+                store.parent.mkdir(exist_ok=True)
+                part = store.with_suffix(".%d.tmp" % os.getpid())
+                part.write_text(json.dumps(result), encoding="utf-8")
+                os.replace(part, store)
+            except OSError:
+                pass            # a read-only checkout still validates, only more slowly
+
+    def _calc_verdict(self, script, pair):
+        problem = next((p for _, p in pair if p), None)
+        if problem:
+            self.err(script, problem)
+            return None
+        if pair[0][0] != pair[1][0]:
+            self.err(script, "calc script printed different output on two runs; "
+                             "it must be deterministic")
+            return None
+        try:
+            result = json.loads(pair[0][0])
+        except ValueError as e:
+            self.err(script, "calc script did not print JSON: %s" % e)
+            return None
+        if not isinstance(result, dict):
+            self.err(script, "calc script must print one JSON object")
+            return None
         return result
 
     def _level_record(self, c):
@@ -1213,7 +1261,7 @@ class Ledger:
             return 0, "add a reproducible script under calc/ and reference it", "add-calc"
         if not self.run_calc:
             return 1, "calc not run in this invocation", "add-calc"
-        result = self.run_calc_script(calc["script"])
+        result = self._calc_cache.get(calc["script"])
         got = result.get(calc["key"]) if isinstance(result, dict) else None
         tol = calc.get("rel_tol", 0.01)
         want = calc["value"]
@@ -1391,6 +1439,9 @@ class Ledger:
         return result
 
     def _compute_levels(self):
+        if self.run_calc:
+            self.run_calcs(c["calc"]["script"] for c in self.claims.values()
+                           if c["kind"] == "computed" and c.get("calc"))
         # A hypothesis can depend on a reviewed argument, never on a vote for another hypothesis.
         for aid, a in self.arguments.items():
             a["_id"] = aid
@@ -1762,7 +1813,7 @@ def constraint_ids(c):
 def cmd_validate(args):
     strict = list(args.session or [])
     led = Ledger(args.root, run_calc=not args.no_calc, lean=args.lean,
-                 strict_sessions=strict, numbers=args.numbers)
+                 strict_sessions=strict, numbers=args.numbers, fresh_calc=args.fresh)
     for s in strict:
         if s not in led.logs:
             print("error: --session %s has no log/%s.md" % (s, s))
@@ -1773,6 +1824,8 @@ def cmd_validate(args):
         print("error: " + e)
     print("%d items, %d sources, %d session logs: %d errors, %d warnings" % (
         len(led.paths), len(led.sources), len(led.logs), len(led.errors), len(led.warnings)))
+    if led.calcs_reused:
+        print("%d unchanged calc scripts not rerun; use --fresh to rerun them" % led.calcs_reused)
     return 1 if led.errors else 0
 
 
@@ -1780,7 +1833,7 @@ def cmd_status(args):
     if args.write and args.blind:
         print("--write and --blind cannot be combined")
         return 1
-    led = Ledger(args.root, run_calc=not args.no_calc)
+    led = Ledger(args.root, run_calc=not args.no_calc, fresh_calc=args.write)
     text = led.render_state(blind=args.blind)
     if args.write:
         (led.root / "STATE.md").write_text(text + "\n", encoding="utf-8")
@@ -2615,7 +2668,10 @@ def main(argv=None):
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     p = sub.add_parser("validate", help="check everything; exit 1 on errors")
-    p.add_argument("--no-calc", action="store_true", help="skip running calc scripts")
+    how = p.add_mutually_exclusive_group()
+    how.add_argument("--no-calc", action="store_true", help="skip running calc scripts")
+    how.add_argument("--fresh", action="store_true",
+                     help="rerun every calc script, also those unchanged since they last passed")
     p.add_argument("--lean", action="store_true",
                    help="also build formal/ and ask Lean which axioms each theorem uses")
     p.add_argument("--session", action="append", metavar="ID",

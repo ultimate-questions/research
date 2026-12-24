@@ -106,7 +106,7 @@ A bound starts to bind when its argument reaches L3, that is, when someone in an
 | Levels follow from recorded checks and assessments | computed, never stored |
 | A check or assessment counts only for the content it was made against | stamps, in `uq.py validate` |
 | A session belongs to one contributor | `uq.py validate` |
-| A calculation reproduces its stated value, twice, identically | `uq.py validate` |
+| A calculation reproduces its stated value, twice, identically | `uq.py validate --fresh`, run in CI. Without `--fresh` an unchanged script that passed on this machine is not rerun |
 | A cited theorem exists, builds and uses no extra axiom | `uq.py validate --lean`, run in CI |
 | Available intra-session entries obey enforced bounds | `uq.py validate --session`, `uq.py guard` |
 | Cross-session and pooled coherence | diagnostic warnings in `uq.py validate` |

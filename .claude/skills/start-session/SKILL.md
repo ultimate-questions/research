@@ -21,6 +21,8 @@ A session is one continuous piece of work by one contributor. Everything you add
    python3 tools/uq.py gaps --not-by <handle>
    ```
 
+   The first run on a new machine runs every calculation script, which takes minutes. Later runs reuse the results. If your tool stops long commands, run it in the background or add `--no-calc` to `status` and `gaps`. Then every calculation shows a level that is too low, so do not report those levels.
+
    Until you have recorded every blind estimate you mean to give this session, do not open or search `STATE.md`, `assessments/` or `syntheses/` and do not run `uq.py pool`, `uq.py status` without `--blind` or `uq.py validate --numbers`. Seeing other people's numbers first makes your estimate worthless as independent evidence.
 
 4. **Choose work.** In this order:

@@ -312,6 +312,56 @@ class ComputedLevels(Base):
         self.computed(42)
         self.assertTrue(any("deterministic" in e for e in self.m.ledger().errors))
 
+    def counting(self):
+        """A script that leaves a mark outside its output each time it runs."""
+        marks = self.m.root / "marks"
+        (self.m.root / "calc" / "x.py").write_text(
+            "import json\nopen(%r, 'a').write('x')\nprint(json.dumps({'x': 42.0}))\n" % str(marks))
+        self.computed(42)
+        return lambda: len(marks.read_text())
+
+    def test_unchanged_script_is_not_rerun(self):
+        runs = self.counting()
+        self.assertEqual(self.m.ledger().calcs_reused, 0)
+        self.assertEqual(runs(), 2)
+        led = self.m.ledger()
+        self.assertEqual((led.calcs_reused, led.levels["c-x"][0], runs()), (1, 2, 2))
+        self.m.ledger(run_calc=False)
+        self.assertEqual(runs(), 2)
+
+    def test_fresh_ignores_kept_results(self):
+        runs = self.counting()
+        self.m.ledger()
+        for kept in (self.m.root / uq.CALC_CACHE).iterdir():
+            kept.write_text('{"x": 41.0}')
+        self.assertTrue(any("calc gives" in e for e in self.m.ledger().errors))
+        led = self.m.ledger(fresh_calc=True)
+        self.assertEqual((led.errors, led.calcs_reused, runs()), ([], 0, 4))
+        self.assertEqual(self.m.ledger().errors, [])
+
+    def test_changed_script_is_rerun(self):
+        self.computed(42)
+        self.assertEqual(self.m.ledger().errors, [])
+        (self.m.root / "calc" / "x.py").write_text('import json\nprint(json.dumps({"x": 41.0}))\n')
+        self.assertTrue(any("calc gives" in e for e in self.m.ledger().errors))
+
+    def test_failed_script_is_not_kept(self):
+        self.computed(42)
+        for body in ("raise SystemExit(1)", "print('no json')", "print('[1]')",
+                     "import os, json\nprint(json.dumps({'x': 42, 'p': os.getpid()}))"):
+            (self.m.root / "calc" / "x.py").write_text(body + "\n")
+            for _ in range(2):
+                led = self.m.ledger()
+                self.assertTrue(any(e.startswith("calc/x.py: ") for e in led.errors), body)
+                self.assertEqual(led.calcs_reused, 0)
+
+    def test_slow_script_is_stopped(self):
+        from unittest.mock import patch
+        self.computed(42)
+        (self.m.root / "calc" / "x.py").write_text("while True: pass\n")
+        with patch.object(uq, "CALC_TIMEOUT", 0.5):
+            self.assertTrue(any("timed out" in e for e in self.m.ledger().errors))
+
     def test_tolerance_is_capped(self):
         self.m.item("claims/test", {
             "id": "c-x", "kind": "computed", "question": "q-test", "statement": "x is 1.",

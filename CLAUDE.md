@@ -68,7 +68,7 @@ python3 tools/uq.py compare Q
 python3 tools/uq.py brief ID
 python3 tools/uq.py assess ID --session S --p P [--lo L --hi H] [--rationale "..."] [--method "..."] [--family FAMILY] [--not-blind] [--supersedes S0] [--replace]
 python3 tools/uq.py check ID --type T --result pass|fail --session S --note "..." [--fresh-context] --write
-python3 tools/uq.py validate [--session S] [--lean] [--no-calc]
+python3 tools/uq.py validate [--session S] [--lean] [--no-calc | --fresh]
 python3 tools/uq.py guard BASE
 python3 tools/uq.py score
 python3 -m unittest discover -s tools/tests
