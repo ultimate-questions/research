@@ -4,7 +4,9 @@ title: Fix a rule for dated revelation claims before testing any
 type: pose
 targets: [q-anomalies-revelation]
 skill: pose-question
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2026-12-25
 priority: 1
 created: {session: 20261224-eea5bd, by: founder, date: 2026-12-24}
 ---
