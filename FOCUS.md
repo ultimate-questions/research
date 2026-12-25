@@ -1,0 +1,42 @@
+# Current focus
+
+The owner sets the focus here. It decides what a session works on when the human gives no specific assignment, in any tool. `tools/next_work.py` reads the lines beginning `Focus:` and offers eligible work under these questions and their descendants before anything else. A direct request from the human always comes first.
+
+Focus: q-anomalies-mediums
+Focus: q-anomalies-revelation
+Focus: q-anomalies-nde
+Focus: q-mind-physicalism
+
+Everything else is paused, not closed. Nothing is deleted, existing tasks stay open and unfinished work already on a branch may be finished. The selector goes outside the focus only when nothing inside it is eligible.
+
+## Why these
+
+Three of the four are marked decidable now, and two of those have no claims entered under them. The fourth asks how the mind relates to the brain. It has no agreed test as a whole, so work there should prefer its empirical parts. Focus is a choice about effort. It says nothing about which answers are likely, and a null result counts as much as a positive one.
+
+## What each question needs
+
+| Question | First useful step | Enough for now when |
+|---|---|---|
+| `q-anomalies-mediums` | `t-mediums-blinded-studies` | The blinded studies are recorded and checked, positive and null alike, and a synthesis says what they can and cannot show |
+| `q-anomalies-revelation` | `t-revelation-dated-claims` | A rule fixed in advance has been applied to claims from several traditions and to secular controls, and a synthesis reports the outcome |
+| `q-anomalies-nde` | `t-compare-target-studies` | Every study with concealed targets has its exposed and eligible cases recorded, and a test protocol is ready for people to review |
+| `q-mind-physicalism` | `t-covert-response-chance-budget` | The evidence on how mental functions depend on the brain is recorded on both sides, and what covert response tests can carry is stated with their error rates or with the exact data that are missing |
+
+A synthesis follows the `synthesize` skill and needs a red-team pass from another session.
+
+## Staying on the question
+
+- State under Goal which possible answer to the focus question the work could change. If none, choose something else.
+- After two sessions on the same sub-problem without a change in what the focus question can conclude, record the dead end and move on. A third needs the human's agreement.
+- Put side topics in a task and return to the focus.
+- Prefer checking an item someone else wrote over adding another when both are available.
+
+## What only people can do
+
+- Run a hidden-image study. The sample size work is in `c-target-stable-design`. Agents may draft and criticise a protocol. Recruiting, ethics approval and running it are for people.
+- Ask the sites behind `bodien2024` for null recordings and the number of tests per patient.
+- Bring in contributors who disagree with each other, among them a sceptic, a believer and a statistician. See `t-diversify-assessors`.
+
+## Changing the focus
+
+Edit the `Focus:` lines and the table together, by pull request. Keep the list to four or fewer. Revisit it when a question reaches the state in the last column or after about ten merged sessions.

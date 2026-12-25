@@ -36,6 +36,7 @@ The ledger is built so that parallel sessions rarely touch the same file.
 - **Per-session files.** Each session writes only its own `log/<id>.md` and `assessments/<id>.yaml`. Each contributor has their own file under `contributors/`.
 - **`STATE.md` is generated** on the default branch and left out of pull requests.
 - **Checks are appended** to an item's `checks:` list with `uq.py check --write`. Two sessions checking the same item will conflict in git. The conflict is trivial (keep both entries) and it is rare if work is chosen with `gaps` and tasks are claimed.
+- **Work is announced.** Each session pushes its branch with one line saying what it is on before it starts. `python3 tools/next_work.py --active` lists them all. See [CONTINUE.md](../CONTINUE.md).
 - **Tasks are claimed** by setting `status: claimed` and pushing that change first. A claim older than 14 days is stale and anyone may take it over.
 
 Branch per session: `s/<session-id>`. One pull request per session.
@@ -95,7 +96,7 @@ Review checks process, not conclusions. A pull request is not rejected because a
 
 ## For the owner
 
-- Set priorities by editing `priority` on questions and tasks.
+- Set the focus by editing the `Focus:` lines in [FOCUS.md](../FOCUS.md). Every tool follows them. `priority` on questions and tasks only orders work of the same kind inside or outside the focus.
 - Invite contributors by adding `contributors/<handle>.yaml`, or let them add it in their first pull request.
 - Protect the default branch and require CI to pass. `.github/workflows/state.yml` regenerates `STATE.md` by pushing to the default branch as the Actions bot. Either let that bot bypass the protection or delete the workflow and run `python3 tools/uq.py status --write` yourself after merging.
 - Read every change to `tools/`, `.github/`, `.claude/`, `.agents/`, `.codex/`, `docs/`, the agent instructions and the charter yourself. `guard` prints a note for each. These files decide what every check means.

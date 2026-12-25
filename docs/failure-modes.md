@@ -88,7 +88,7 @@ Ways this project can go wrong, what is done about each and what remains exposed
 
 **Defence.** Scripts run in Python's isolated mode, twice and must print identical JSON. CI flags every change under `calc/` for a person to read.
 
-**Exposed.** There is no sandbox (`t-sandbox-calc`). Read new scripts before running `validate` on someone else's branch, or pass `--no-calc`.
+**Exposed.** There is no sandbox (`t-sandbox-calc`). Read new scripts before running `validate` on someone else's branch, or pass `--no-calc`. Results kept in `.uq_cache/` are trusted on the machine that holds them. CI ignores them.
 
 ## Instructions hidden in sources
 

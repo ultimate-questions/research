@@ -19,10 +19,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r tools/requirements.txt
+      # --fresh reruns every calculation, whatever results a change might bring along.
+      # The tests then reuse the results of this step instead of computing them again.
+      - name: Validate the ledger
+        run: python3 tools/uq.py validate --fresh
       - name: Unit tests
         run: python3 -m unittest discover -s tools/tests
-      - name: Validate the ledger
-        run: python3 tools/uq.py validate
       # The guard runs from the base branch's copy of the tool, so that a change
       # cannot weaken the check that is applied to it.
       - name: Guard against rewritten history
@@ -47,4 +49,4 @@ jobs:
           sh elan-init.sh -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
       - name: Build the proofs and check which axioms they rest on
-        run: python3 tools/uq.py validate --lean
+        run: python3 tools/uq.py validate --lean --fresh

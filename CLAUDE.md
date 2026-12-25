@@ -1,14 +1,15 @@
 # Instructions for AI agents
 
-When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. Keep the same contributor handle across tools.
+When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. Work on the questions in [FOCUS.md](FOCUS.md) first, even when a recent log suggests something else. Keep the same contributor handle across tools.
 
 You are working in a research ledger on the hardest questions there are. Many people and agents contribute. Your work will be checked by others and you will check theirs. Read this file fully. Then read `CHARTER.md` and `docs/validation.md` once per session before changing anything.
 
 ## Every session
 
 1. Begin with the `start-session` skill. End with the `end-session` skill. No exceptions, however small the change.
-2. For a new investigation, use `compare-explanations` and read `docs/inquiry.md`. Use the skill that matches the work. The skills are the procedure. Do not improvise a different one.
-3. Before you finish, `python3 tools/uq.py validate --session <your-session>` must report zero errors and `python3 tools/uq.py guard <default-branch>` must pass on your committed change.
+2. Announce what you are working on before you start: `python3 tools/next_work.py --session <your-session> --announce`. It pushes your session branch so that sessions in other tools can see it. This is the owner's standing permission to push that branch.
+3. For a new investigation, use `compare-explanations` and read `docs/inquiry.md`. Use the skill that matches the work. The skills are the procedure. Do not improvise a different one.
+4. Before you finish, `python3 tools/uq.py validate --session <your-session>` must report zero errors and `python3 tools/uq.py guard <default-branch>` must pass on your committed change.
 
 ## Hard rules
 
@@ -41,6 +42,8 @@ You are working in a research ledger on the hardest questions there are. Many pe
 | Need | Look at |
 |---|---|
 | What exists and what is missing | `python3 tools/uq.py status --blind`, `python3 tools/uq.py gaps` |
+| Which questions come first now | `FOCUS.md`, `python3 tools/next_work.py --session <your-session>` |
+| What other sessions are doing now | `python3 tools/next_work.py --active` |
 | What the last sessions left | `python3 tools/uq.py log --next` |
 | Field-by-field schema | `docs/ledger.md` |
 | How to distinguish rival explanations and plan independent sessions | `docs/inquiry.md` |
@@ -58,12 +61,14 @@ python3 tools/uq.py status --blind
 python3 tools/uq.py log --next [-n N]
 python3 tools/uq.py gaps [--skill S] [--question Q] [--not-by HANDLE]
 python3 tools/uq.py session start --by HANDLE
+python3 tools/next_work.py --active
+python3 tools/next_work.py --session S --announce [--item ID | --note "..."]
 python3 tools/uq.py new KIND ID [--question Q] [--parent Q] [--session S]
 python3 tools/uq.py compare Q
 python3 tools/uq.py brief ID
 python3 tools/uq.py assess ID --session S --p P [--lo L --hi H] [--rationale "..."] [--method "..."] [--family FAMILY] [--not-blind] [--supersedes S0] [--replace]
 python3 tools/uq.py check ID --type T --result pass|fail --session S --note "..." [--fresh-context] --write
-python3 tools/uq.py validate [--session S] [--lean] [--no-calc]
+python3 tools/uq.py validate [--session S] [--lean] [--no-calc | --fresh]
 python3 tools/uq.py guard BASE
 python3 tools/uq.py score
 python3 -m unittest discover -s tools/tests

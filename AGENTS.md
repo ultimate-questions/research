@@ -1,6 +1,6 @@
 # Instructions for AI agents
 
-When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. Keep the same contributor handle across tools.
+When asked to continue the research without a specific assignment, follow [CONTINUE.md](CONTINUE.md) through the full session. The questions in [FOCUS.md](FOCUS.md) come first. Keep the same contributor handle across tools.
 
 Read [`CLAUDE.md`](CLAUDE.md) in full. It contains the standing rules for every agent. Read [`CHARTER.md`](CHARTER.md) and [`docs/validation.md`](docs/validation.md) before changing anything.
 
