@@ -15,8 +15,8 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 - Questions: 49
 - Sources: 445
 - Forecasts: 8 open, 0 resolved
-- Tasks: 40 open, 0 claimed
-- Sessions logged: 21, contributors: 2
+- Tasks: 42 open, 0 claimed
+- Sessions logged: 22, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -144,11 +144,11 @@ flowchart LR
   - **q-agency-message** Is there a message or signature in the structure of the universe? (empirical; decidable: now; mapped; 8 claims, 0 arguments)
   - **q-agency-simulation** Is our universe a simulation run by other minds? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
 - **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 18 more under its sub-questions)
-  - **q-anomalies-nde** Has anyone accurately perceived something without the senses during cardiac arrest or an out-of-body experience? (empirical; decidable: now; mapped; 12 claims, 0 arguments)
   - **q-anomalies-mediums** Do mediums obtain information they could not have by ordinary means? (empirical; decidable: now; mapped; nothing recorded yet)
+  - **q-anomalies-nde** Has anyone accurately perceived something without the senses during cardiac arrest or an out-of-body experience? (empirical; decidable: now; mapped; 12 claims, 0 arguments)
+  - **q-anomalies-revelation** Has any revelation delivered checkable information its recipient could not have had? (empirical; decidable: now; mapped; nothing recorded yet)
   - **q-anomalies-prayer** Do prayer or claimed miracles produce effects that controlled studies can detect? (empirical; decidable: now; mapped; 1 claim, 0 arguments)
   - **q-anomalies-psi** Is telepathy, clairvoyance or precognition real? (empirical; decidable: now; mapped; 3 claims, 0 arguments)
-  - **q-anomalies-revelation** Has any revelation delivered checkable information its recipient could not have had? (empirical; decidable: now; mapped; nothing recorded yet)
   - **q-anomalies-spirits** Do spirits, jinn or angels interact with people in ways that leave a trace? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
 - **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 56 more under its sub-questions)
   - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 22 claims, 0 arguments)
@@ -511,6 +511,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-death-matched-decoys](tasks/t-death-matched-decoys.md) Test whether interview answers distinguish people with the same demographic profile | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
+| [t-mediums-blinded-studies](tasks/t-mediums-blinded-studies.md) Record the blinded studies of mediums, positive and null alike | map | 1 | open |
 | [t-migrate-legacy-part1](tasks/t-migrate-legacy-part1.md) Migrate the legacy evidence review of anomalous experiences into records | map | 1 | open |
 | [t-mystic-ascent](tasks/t-mystic-ascent.md) Compare the Book of Ardā Wīrāz with Plotinus or Suhrawardī on knowledge | map | 1 | open |
 | [t-mystic-eckankar](tasks/t-mystic-eckankar.md) Trace one proposed link between Eckankar and Sant Mat | map | 1 | open |
@@ -523,6 +524,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-pose-ground-options](tasks/t-pose-ground-options.md) Turn "why is there something" into a partition of options | pose | 1 | open |
 | [t-repair-proof-scope](tasks/t-repair-proof-scope.md) Repair the three gaps between proofs and linked claims | formalize | 1 | open |
 | [t-repair-source-scope](tasks/t-repair-source-scope.md) Correct the stopping rule in Aletheia and check a caveat about the CMB | map | 1 | open |
+| [t-revelation-dated-claims](tasks/t-revelation-dated-claims.md) Fix a rule for dated revelation claims before testing any | pose | 1 | open |
 | [t-survey-optimality](tasks/t-survey-optimality.md) Map what has been computed about what the universe is optimal for | map | 1 | open |
 | [t-test-the-validator](tasks/t-test-the-validator.md) Plant errors and see whether the framework catches them | infra | 1 | open |
 | [t-bind-premises-to-theorem](tasks/t-bind-premises-to-theorem.md) Tie each premise of an argument to a hypothesis of its Lean theorem | infra | 2 | open |
