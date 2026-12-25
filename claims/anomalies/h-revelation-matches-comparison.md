@@ -8,7 +8,14 @@ cruxes:
   - The counts of survivors in the two arms once both are scored by two scorers working apart.
   - Whether the comparison sources were named before any revealed text was scored.
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
-checks: []
+checks:
+  - type: red-team
+    result: fail
+    of: s4035f3bed
+    session: 20261225-0a6914
+    by: founder
+    date: '2026-12-25'
+    note: Version 3 compares fulfilled statements with predictions but the body restricts both to timed predictions. Ranking five before versus after filtering can change the sample. Passing five gates could include composition-only cases excluded by the resolution. Zero survivors on both sides need not mean equal shares if one arm has zero definite verdicts (0/0). Two definite but conflicting verdicts also leave an ambiguous numerator. Fix eligibility, agreement and empty arms. Even a well-defined observed inequality is not implied by ordinary causation or by a nonsignificant test. No evidence linked.
 ---
 
 **Survivor.** A statement that passes the five gates of the [rule](../../questions/q-anomalies-revelation.md): wording, date, reading, outcome and ordinary routes.

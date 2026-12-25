@@ -9,7 +9,14 @@ cruxes:
   - An excess of such statements among traditions' most cited cases over the most celebrated predictions of sources that claim no revelation.
   - No such statement among the most cited cases of several traditions, which would bound the claim for those cases and leave uncited statements open.
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
-checks: []
+checks:
+  - type: red-team
+    result: fail
+    of: s52600f0de
+    session: 20261225-0a6914
+    by: founder
+    date: '2026-12-25'
+    note: Version 3 asks what supplied the information but defines ordinary routes by availability. An independent disclosure could coincide with a public expectation. Access alone does not show reliance. Conversely an ordinary inference from public data can survive with no recorded parallel, and a common lucky hit can survive too. The body treats survival itself as positive evidence without a chance or comparison check. Specify causal use versus an evidential screen and restrict support to qualifying community texts, including registrations only on those terms. No case evidence linked.
 ---
 
 **Held to be revealed.** The community that preserves the text holds it to carry knowledge from beyond its human speaker. The community's own account decides what is included.

@@ -6,7 +6,14 @@ statement: With 30 scored statements in each of two arms and no statement passin
 calc: {script: calc/revelation_thresholds.py, key: n30_c0_p01, value: 7, rel_tol: 1.0e-06}
 depends_on: []
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: sd530ecb29
+    session: 20261225-0a6914
+    by: founder
+    date: '2026-12-25'
+    note: Before reading the script I allocated arm membership among fixed successes and failures with denominator C(a+b,a). Exact minima at 30 for .05/.01 were 5/7 and 7/9 with zero and one control hit. Checked every n=10..300 (switch at 20), all unequal arms and tails. Bernoulli convolution gave joint powers .195653 and .224123 and matched all four fixed-control powers. Log inversion gave 299/2995/29956. Then read and ran the script. All reported outputs agree. This checks the conditional arithmetic only. least starts at c, safe for the reported tables but unsafe for general unequal arms with positive c.
 ---
 
 Run `python3 calc/revelation_thresholds.py`. The counts use exact fractions. No input comes from a source.
