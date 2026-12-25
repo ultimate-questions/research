@@ -39,10 +39,28 @@ def class_size(chances, level=0.01, conf=0.05):
     return ceil(log(conf) / log(1 - level / chances))
 
 
+def joint(n, level, rate, rate2):
+    """P(the exact test reaches level) when each of n statements passes at rate in the
+    first arm and at rate2 in the comparison arm."""
+    total = Fraction(0)
+    for c in range(n + 1):
+        need = least(n, c, level)
+        if need is None:
+            continue
+        pc = comb(n, c) * rate2 ** c * (1 - rate2) ** (n - c)
+        total += pc * sum(comb(n, j) * rate ** j * (1 - rate) ** (n - j) for j in range(need, n + 1))
+    return float(total)
+
+
 P01, P05 = Fraction(1, 100), Fraction(1, 20)
 out = {
     "n30_c0_p01": least(30, 0, P01),
     "n30_c0_p05": least(30, 0, P05),
+    "n40_c0_p01": least(40, 0, P01),
+    "n20_c0_p01": least(20, 0, P01),
+    # 7 of 30 in the first arm and none of 30 in the comparison arm, each arm with its own rate
+    "power_rates_0p20_vs_0p033": joint(30, P01, Fraction(1, 5), Fraction(1, 30)),
+    "power_rates_0p30_vs_0p10": joint(30, P01, Fraction(3, 10), Fraction(1, 10)),
     "n30_c1_p01": least(30, 1, P01),
     "n30_c1_p05": least(30, 1, P05),
     "n30_c2_p01": least(30, 2, P01),
