@@ -8,15 +8,15 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
 | Records | 150 | 1 | 38 | 100 | 11 | 0 |
-| Computed | 42 | 1 | 0 | 32 | 9 | 0 |
-| Hypotheses | 82 | 36 | 46 | 0 | 0 | 0 |
+| Computed | 43 | 1 | 0 | 33 | 9 | 0 |
+| Hypotheses | 84 | 38 | 46 | 0 | 0 | 0 |
 | Arguments | 14 | 0 | 3 | 8 | 3 | 0 |
 
 - Questions: 49
 - Sources: 445
 - Forecasts: 8 open, 0 resolved
 - Tasks: 42 open, 0 claimed
-- Sessions logged: 22, contributors: 2
+- Sessions logged: 23, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -41,12 +41,12 @@ flowchart LR
     q_agency_creator["q-agency-creator<br/>mapped, 17 items"]
     q_agency_message["q-agency-message<br/>mapped, 8 items"]
     q_agency_simulation["q-agency-simulation<br/>mapped, 1 item"]
-    q_anomalies["q-anomalies<br/>mapped, 18 items"]
+    q_anomalies["q-anomalies<br/>mapped, 21 items"]
     q_anomalies_mediums["q-anomalies-mediums<br/>mapped, 0 items"]
     q_anomalies_nde["q-anomalies-nde<br/>mapped, 12 items"]
     q_anomalies_prayer["q-anomalies-prayer<br/>mapped, 1 item"]
     q_anomalies_psi["q-anomalies-psi<br/>mapped, 3 items"]
-    q_anomalies_revelation["q-anomalies-revelation<br/>mapped, 0 items"]
+    q_anomalies_revelation["q-anomalies-revelation<br/>posed, 3 items"]
     q_anomalies_spirits["q-anomalies-spirits<br/>mapped, 2 items"]
     q_cosmos["q-cosmos<br/>mapped, 56 items"]
     q_cosmos_fabric["q-cosmos-fabric<br/>mapped, 6 items"]
@@ -143,10 +143,10 @@ flowchart LR
   - **q-agency-creator** Does a creator or designer of the laws of our universe exist? (mixed; decidable: no-known-method; mapped; 12 claims, 5 arguments)
   - **q-agency-message** Is there a message or signature in the structure of the universe? (empirical; decidable: now; mapped; 8 claims, 0 arguments)
   - **q-agency-simulation** Is our universe a simulation run by other minds? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
-- **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 18 more under its sub-questions)
+- **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 21 more under its sub-questions)
   - **q-anomalies-mediums** Do mediums obtain information they could not have by ordinary means? (empirical; decidable: now; mapped; nothing recorded yet)
   - **q-anomalies-nde** Has anyone accurately perceived something without the senses during cardiac arrest or an out-of-body experience? (empirical; decidable: now; mapped; 12 claims, 0 arguments)
-  - **q-anomalies-revelation** Has any revelation delivered checkable information its recipient could not have had? (empirical; decidable: now; mapped; nothing recorded yet)
+  - **q-anomalies-revelation** Has any revelation delivered checkable information its recipient could not have had? (empirical; decidable: now; posed; 3 claims, 0 arguments)
   - **q-anomalies-prayer** Do prayer or claimed miracles produce effects that controlled studies can detect? (empirical; decidable: now; mapped; 1 claim, 0 arguments)
   - **q-anomalies-psi** Is telepathy, clairvoyance or precognition real? (empirical; decidable: now; mapped; 3 claims, 0 arguments)
   - **q-anomalies-spirits** Do spirits, jinn or angels interact with people in ways that leave a trace? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
@@ -201,6 +201,8 @@ Pooled credence is the median of contributor medians. Levels here describe revie
 | [h-beings-in-other-dimensions](claims/anomalies/h-beings-in-other-dimensions.md) | L1 | 0.1% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-hidden-target-rate](claims/anomalies/h-hidden-target-rate.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-psi-real](claims/anomalies/h-psi-real.md) | L1 | 4% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-revelation-foreknowledge](claims/anomalies/h-revelation-foreknowledge.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-revelation-matches-comparison](claims/anomalies/h-revelation-matches-comparison.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-spirits-contact](claims/anomalies/h-spirits-contact.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-veridical-perception-without-senses](claims/anomalies/h-veridical-perception-without-senses.md) | L1 | 3% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-common-descent](claims/cosmos/h-common-descent.md) | L1 | 99.9% | ██████████ |  | 1 | 1 | 0 |
@@ -323,6 +325,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [c-null-control-size](claims/mind/c-null-control-size.md) | computed | L2 |
 | [c-optimum-trial-factor](claims/purpose/c-optimum-trial-factor.md) | computed | L2 |
 | [c-pulsar-masses-against-limits](claims/purpose/c-pulsar-masses-against-limits.md) | computed | L2 |
+| [c-revelation-excess-threshold](claims/anomalies/c-revelation-excess-threshold.md) | computed | L2 |
 | [c-stellar-inner-window](claims/cosmos/c-stellar-inner-window.md) | computed | L3 |
 | [c-stellar-linear-window](claims/cosmos/c-stellar-linear-window.md) | computed | L3 |
 | [c-stellar-window](claims/cosmos/c-stellar-window.md) | computed | L3 |
@@ -524,7 +527,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-pose-ground-options](tasks/t-pose-ground-options.md) Turn "why is there something" into a partition of options | pose | 1 | open |
 | [t-repair-proof-scope](tasks/t-repair-proof-scope.md) Repair the three gaps between proofs and linked claims | formalize | 1 | open |
 | [t-repair-source-scope](tasks/t-repair-source-scope.md) Correct the stopping rule in Aletheia and check a caveat about the CMB | map | 1 | open |
-| [t-revelation-dated-claims](tasks/t-revelation-dated-claims.md) Fix a rule for dated revelation claims before testing any | pose | 1 | open |
+| [t-revelation-rule-attack](tasks/t-revelation-rule-attack.md) Attack the rule for revelation claims before anyone applies it | red-team | 1 | open |
 | [t-survey-optimality](tasks/t-survey-optimality.md) Map what has been computed about what the universe is optimal for | map | 1 | open |
 | [t-test-the-validator](tasks/t-test-the-validator.md) Plant errors and see whether the framework catches them | infra | 1 | open |
 | [t-bind-premises-to-theorem](tasks/t-bind-premises-to-theorem.md) Tie each premise of an argument to a hypothesis of its Lean theorem | infra | 2 | open |
@@ -553,7 +556,7 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 36 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 38 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
 - **L1, 1 items** need: a failed check is unresolved: correct the record (and add yourself to revisions) or have another session recheck it (skill: `verify-sources`)
 - **L1, 3 items** need: a failed faithfulness or red-team check is unresolved (skill: `formalize-argument`)
@@ -561,7 +564,7 @@ Routine verification work is not written as tasks. It is computed from the ledge
 - **L2, 8 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 8 items** need: a red-team pass from another session (skill: `red-team`)
 - **L2, 92 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 32 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L2, 33 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 3 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
