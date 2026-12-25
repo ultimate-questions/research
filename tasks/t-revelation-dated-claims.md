@@ -4,7 +4,7 @@ title: Fix a rule for dated revelation claims before testing any
 type: pose
 targets: [q-anomalies-revelation]
 skill: pose-question
-status: open
+status: done
 priority: 1
 created: {session: 20261224-eea5bd, by: founder, date: 2026-12-24}
 ---
@@ -19,3 +19,7 @@ The question has no claims under it. Picking striking cases first and a rule aft
 - Have the rule attacked in another session, then open a follow-up task that applies it. Do not test cases in the session that writes the rule.
 - Describe each tradition in terms its holders would recognise.
 - No estimates.
+
+## Progress
+
+Session `20261225-4cf972` wrote the rule into the [question page](../questions/q-anomalies-revelation.md) before any case was examined, with the draw of cases, the comparison sources and the three symmetry tests. The two points that need another session, the attack on the rule and the task that applies it, moved to [t-revelation-rule-attack](t-revelation-rule-attack.md).
