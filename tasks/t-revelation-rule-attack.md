@@ -4,7 +4,9 @@ title: Attack the rule for revelation claims before anyone applies it
 type: red-team
 targets: [q-anomalies-revelation, h-revelation-foreknowledge, h-revelation-matches-comparison]
 skill: red-team
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2026-12-25
 priority: 1
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
 ---
