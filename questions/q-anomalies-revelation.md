@@ -6,31 +6,33 @@ type: empirical
 decidability: now
 status: posed
 priority: 1
-resolution: 'For: a statement in a text held to be revealed passes all five gates in the body under physical dating for two scorers working apart, and it either has a counted frequency that stays at or below one in a hundred after multiplying by the number of statements it was chosen from, or it belongs to an excess over the comparison texts that reaches the count in c-revelation-excess-threshold. Against, within the cases drawn: none passes, and the gate each failed at is reported. Otherwise undecided, with the dispute named. No outcome identifies where the information came from.'
+resolution: 'For: a statement in a text held to be revealed passes all five gates in the body under physical dating for two scorers working apart, and it either meets the bound for a single survivor or belongs to an excess over the comparison sources that reaches the exact test in c-revelation-excess-threshold. Against, case by case: a drawn case that ends as a miss or as explained by a named route. Cases that end undetermined stay open and decide nothing. No outcome identifies where the information came from.'
 ---
 
-This page holds a rule and no cases. The rule was written before any case was examined, so that no tradition's cases could shape it. Whoever applies it works from this page and adds nothing to the rule after scoring starts. A change to the rule after that point is a new rule and needs cases it has not yet seen.
+This page holds a rule and no cases. No case, list or passage was opened in this project before the rule was written. Its author is an AI system that knows the well known cases from its training, so the rule is not blind to them, and it was attacked by a second reader before use. Whoever applies it works from this page and adds nothing after scoring starts. A change after that point is a new rule and counts only for cases it has not yet seen.
 
 ## Terms
 
-**Revelation.** A text or saying that the community preserving it holds to carry knowledge from beyond its human speaker: from God, a god, an angel, a spirit or a state of inspiration. The community's own account decides what is included. The project takes no position on that account. A seer, oracle or psychic who claims a source beyond ordinary knowledge without such a community is scored the same way and reported in a stratum of its own.
+**Revelation.** A text or saying that the community preserving it holds to carry knowledge from beyond its human speaker: from God, a god, an angel, a spirit or a state of inspiration. The community's own account decides what is included. The project takes no position on that account. A seer, oracle or psychic who claims such a source without a community is scored the same way and reported in a stratum of its own.
 
-**Statement.** Three things together: a passage in a named edition and language, a reading of it and a target. The target is the later event or the later discovered fact of nature that the reading is said to match.
+**Statement.** Three things together: a passage in a named edition and language, a reading of it and a target. The target is the later event or the later established fact of nature that the reading is said to match. One passage is one statement in every count, however many traditions or readings cite it.
 
-**Two kinds of statement.** A *prediction* is about an event later than the text. A *statement about nature* gives a fact that was established only later, such as a fact of anatomy, astronomy or geology. The gates are the same. Their evidence differs and is given for each.
+**Two kinds.** A *prediction* is about an event later than the text. A *statement about nature* gives a fact that was established only later.
 
 **Author.** Whoever fixed the wording, whether or not the tradition holds that person to be its origin.
 
-**Ordinary route.** Any way the wording could match the target without knowledge from beyond the author: writing or editing after the event, reading the match in afterwards, knowledge or inference available at the time, people who knew the text bringing the event about, and picking the matches out of many statements.
+**Source.** One book as its tradition delimits it, or one collection of an author's dated sayings. The plan names each source before scoring.
 
-**Outcomes of scoring.** A statement that fails gate 1 is *unscorable*. One that passes gate 1 is *scorable* and ends as a *miss*, as *undetermined* at a named gate, as *explained* by a named ordinary route or as a *survivor*, which has passed all five gates.
+**Ordinary route.** One of six ways a match can arise without knowledge from beyond the author: the wording was fixed after the event, the match was read in afterwards, the content was known or generally expected at the time, people moved by the text brought the event about, the text is revered because of the match, or the match is a lucky one among many statements. The gates test the first five. Chance is handled by counting.
+
+**Outcomes of scoring.** A statement that fails gate 1 is *unscorable*. One that passes gate 1 is *scorable* and ends as a *miss*, as *undetermined* at a named gate, as *explained* by a named route or as a *survivor*, which has passed all five gates. Miss, explained and survivor are *definite* verdicts.
 
 ## The rival answers
 
-- **A.** Some text held to be revealed carries information that its author could not have had by any ordinary route.
-- **B.** Every match between such a text and a later event or discovery arises by an ordinary route.
+- **A.** At least one statement in a text held to be revealed matches its target and none of the six ordinary routes accounts for the match.
+- **B.** Every such match is accounted for by one of the six.
 
-Both can be true of different texts, and A can be true where the evidence for dating is lost, so the two are not a partition and the rule can miss a true case of A. The rule can show that a statement resists every ordinary route listed here. It cannot show which source the information had.
+B is the denial of A. The rule tests A through the routes it lists, so a survivor shows that a match resists those routes and nothing more. A true case of A whose dating evidence is lost ends undetermined, and the rule cannot see it.
 
 What would look different:
 
@@ -39,82 +41,94 @@ What would look different:
 | Survivors among a tradition's most cited statements | Some, and more than among the most celebrated predictions of sources that claim no revelation | None, or as many as in those sources |
 | When the matching reading first appears in writing | At least sometimes before the event or discovery | After it. Earlier readers took the passage in the sense of their own time's knowledge |
 | Accuracy of a long run of predictions across the date of the earliest witness | No break at that date | Detailed and right before it, vague or wrong after it |
-| Misses among the scorable statements of the same source | The tradition's own expectation decides. Many traditions expect none from a true prophet | About as many as in comparison sources of the same period |
+| Misses among the scorable statements of a source | The tradition's own expectation decides. Many traditions expect none from a true prophet | About as many as in comparison sources of the same period |
 | The matching method applied to a text nobody holds to be revealed | Few matches of the same quality | About as many |
 
-A case both answers fit: an early and clear prediction of something an informed person of the time might also have expected. Only a counted frequency separates the two there. Where none can be counted the case stays undetermined.
+The first row carries the decision. The others are reported with it and enter no decision rule.
 
 ## The five gates
 
-Gates are applied in this order. Scoring of a statement stops at the first gate it does not pass and records which. Each verdict cites its evidence by source and locator.
+Gates are applied in this order. Scoring stops at the first gate a statement does not pass and records which. Each verdict cites its evidence by source and locator and logs the search behind it. Where the surviving record of the time and place could not have shown the thing a gate asks about, the verdict is undetermined, whichever side that favours.
 
-**Gate 1, wording.** The passage must commit to something that could have turned out otherwise. The test: a reader who is given the passage in two translations, one made within the tradition and one made outside it, and who is not told the target, writes down what would count as the statement coming true and what would count as it failing. The statement passes if that reader's conditions cover the target and name at least one outcome that would have been a failure. A passage that no possible course of events would have contradicted is unscorable, whichever side cites it.
+**Gate 1, wording.** The passage must commit to something that could have turned out otherwise. A reader who is not told the target is given the passage in two translations and writes down what would count as the statement coming true, what would count as it failing and what kind of event or fact it is about, with any time limit. One translation is made within the tradition by someone who is not an advocate of the claim. The other is made outside it. At least one must be older than the event or discovery, or where none is, older than the first appearance of the claim. The statement passes if the reader's conditions cover the target and name at least one outcome that would have been a failure. The reader's description of the kind of event is kept: it fixes the reference class for counting later. A passage that no possible course of events would have contradicted is unscorable, whichever side cites it.
 
 **Gate 2, date.** The wording must be fixed before the event or discovery, by evidence that does not depend on whether the statement came true. Two tiers are scored and both are reported.
 
 - *Physical.* The earliest surviving manuscript, inscription or printing that holds the wording, or the earliest quotation of it in a work dated on other grounds.
 - *Composition.* The latest date of composition that published scholarship defends on grounds of language, script, historical reference or transmission.
 
-Two kinds of argument are set aside in both tiers, because each assumes the answer: "it describes the event, so it was written after it" and "it is revealed, so it is as old as the tradition says". If nothing else settles the date relative to the event, the verdict is undetermined. A statement that passes only on composition is reported as such and cannot count as a survivor under the resolution. Where a text grew in layers, the date is that of the layer holding the wording. A saying written down by others carries the date of the writing down unless independent evidence fixes the wording earlier.
+Two kinds of argument are set aside in both tiers, because each assumes the answer: "it describes the event, so it was written after it" and "it is revealed, so it is as old as the tradition says". If nothing else settles the date, the verdict is undetermined. A statement that passes only on composition is reported as such and cannot count as a survivor under the resolution. Where a text grew in layers, the date is that of the layer holding the wording. A saying written down by others carries the date of the writing down unless independent evidence fixes the wording earlier.
 
-**Gate 3, reading.** The reading that matches the target must be on record before the event or discovery: in the plain sense of the wording in its original language, or in a commentary written before that time. A reading that first appears after the target was known is a retrofit and does not pass. If several readings were on record beforehand and one of them matches, the statement passes and the number of readings is recorded as so many chances. The same holds for a miss: a reading under which a prediction failed counts only if it was the plain sense or was on record before the deadline. A later re-reading does not turn a miss into a hit or a hit into a miss. A condition written in the passage itself is respected, and the statement is scored only if the condition was met.
+**Gate 3, reading.** The reading that matches the target must be on record before the event or discovery: in a commentary, a translation or a dictionary entry older than it. What the wording plainly means is settled from such older works and not by the scorer, who knows the target. A reading that first appears after the target was known is a retrofit and does not pass. If several readings were on record beforehand and one matches, the statement passes and its frequency is multiplied by the number of readings. The same holds for a miss: a reading under which a prediction failed counts only if it was on record before the deadline. A later re-reading does not turn a miss into a hit or a hit into a miss. A condition written in the passage itself is respected, and the statement is scored only if the condition was met.
 
-**Gate 4, outcome.** The event must have happened as the reading says, or the fact of nature must be as the reading says, on evidence that does not come from the tradition's own account of the fulfilment. An event known only from that account is undetermined. A prediction with a time limit that passed without the event is a miss. A prediction with no time limit cannot be a miss, and so it is reported in a stratum of its own and its frequency is counted over the whole time elapsed.
+**Gate 4, outcome.** The event must have happened as the reading says, or the fact of nature must be as the reading says, on evidence that does not come from the tradition's own account of the fulfilment. An event known only from that account is undetermined. A prediction with a time limit that passed without the event is a miss. A prediction with no time limit cannot be a miss. It is reported in a stratum of its own, in both arms, and stays out of the excess count.
 
-**Gate 5, ordinary routes.** Each is checked and the first one documented is recorded.
+**Gate 5, ordinary routes.** Each is checked in this order and the first one documented is recorded.
 
-- *Known at the time.* For a statement about nature: the fact, or the belief the wording expresses, stands in an earlier or contemporary source that could have reached the author's setting, or it is open to unaided observation.
-- *Inferable at the time.* For a prediction: informed people of the time expected the event, on the record.
-- *Brought about.* The people who brought the event about knew the text and had the event in their power.
-- *In the author's hands.* The author or the author's community controlled the outcome.
+- *Known at the time.* For a statement about nature: the fact, or the belief the wording expresses, stands in a source older than the text from a language or region with documented contact with the author's setting, or it is open to unaided observation.
+- *Generally expected.* For a prediction: two or more sources of the time that do not depend on the text state the same expectation. A single such source is recorded and does not explain the match.
+- *Brought about.* The people who brought the event about were adherents of the text or cited it as a reason, and the event was in their power. Having read the text among much else is recorded and does not explain the match.
+- *Revered because of the match.* No community held the text to be revealed before the event. An author whose following formed after a hit, and because of it, is one of many who made such statements, and the others are not in view.
 
-A statement that passes all five is a survivor. Its **frequency** is then counted, never judged: the share of comparable statements that come true in a reference class fixed before the count, such as the share of cities of that region and period destroyed within the stated time, or the share of the matched comparison statements of the same type that came true. Where no class can be counted the survivor is reported with its frequency unknown.
+A statement that passes all five is a survivor.
+
+## Counting chance
+
+A survivor's **frequency** is counted and never judged. The reference class is the kind of event the gate 1 reader wrote down, before knowing the target, taken over the same region, period and time limit: for example named cities of that region destroyed within the stated time. The frequency is the upper end of a one-sided interval at the 0.05 level for the share of the class that came true. So a class with few members gives a high frequency even when none came true: with none of m members, the bound is close to 3 divided by m. Where no class can be counted the frequency is unknown.
+
+For a prediction, the number of **chances** is the number of scorable predictions in the source, estimated from the sample of the whole source. For a statement about nature it is the number of passages of the source that speak of nature, estimated the same way.
 
 ## Which cases are scored
 
-Cases are not chosen by the scorer. Four draws are made and logged before any scoring.
+Cases are not chosen by the scorer. The draws are made and logged before any scoring.
 
-- **The tradition's own best cases.** For each tradition, three works by adherents that list fulfilled statements are found by a search fixed in the plan and logged with its results. Statements are ranked by the number of the three lists that give them and then by their place in the first list. The first five are scored. A list given by an adherent who contributes to the project replaces the search for that tradition if it arrives before scoring.
+- **The tradition's own best cases.** For each tradition, three works by adherents that list fulfilled statements are found by a search fixed in the plan and logged with its results. A list from an adherent who contributes to the project is added as a further list if it arrives before scoring. Statements are ranked by the number of lists that give them, then by their average place in those lists, then by a draw with a seed published beforehand. The first five are scored.
 - **The critics' best cases.** The same draw from three works by critics that list failed predictions of that tradition, five per tradition, scored by the same gates. A miss needs a clear wording, a date and a reading on record as much as a hit does.
-- **The source as a whole.** For any source with a statement that passes gates 1 to 4, a sample of its chapters or dated sayings is drawn with a seed published beforehand. Every statement in the sample that passes gate 1 is scored. This gives the number of statements the cited ones were chosen from and the share that missed.
-- **Comparison sources.** The same draws, in the same numbers, from sources that claim no revelation: their most celebrated predictions that came true, their most cited failures and a sample of the whole. For statements about nature the comparison is a text nobody holds to be revealed, of an age and kind close to the scripture's, searched for matches with later science by someone instructed to find as many as the method allows. Comparison sources are named in the plan before any revealed text is scored.
+- **The source as a whole.** For any source with a prediction that passes gates 1 to 4, a sample of its chapters or dated sayings is drawn with a published seed. A reader who is not told which passages are cited applies gate 1 to every passage in the sample, and each scorable prediction is then scored, with the reader's own conditions as its target. This gives the number of chances and the share that missed.
+- **Comparison sources.** The same draws, in the same numbers, from sources that claim no revelation: their most celebrated predictions that came true, their most cited failures and a sample of the whole. Each comparison source is the nearest in period, region and kind that can be found for a source of the first arm. Predictions computed from a stated quantitative theory, such as eclipses, are left out, since their route is the theory. For statements about nature the comparison is a text of similar age that nobody holds to be revealed, searched for matches with later science by someone instructed to find as many as the method allows. One searcher finds fewer matches than centuries of readers, so this comparison can only be read one way: as many matches as in the scripture, or more, counts against A, and fewer decides nothing. Comparison sources are named in the plan before any revealed text is scored.
 
-**Traditions of the first round.** They were chosen for spread in period and in the kind of dating evidence, not for the quality of their claims. The descriptions are drafts from general knowledge and have no source yet. The applying session checks each against a source written within the tradition before using it.
+**Traditions of the first round.** They were chosen for spread in period and in the kind of dating evidence, not for the quality of their claims. Four of the six share one lineage. The plan adds at least two traditions from outside it, beyond the Hindu traditions, before scoring starts, and none is removed after it starts. The descriptions are drafts. A reviewer checked them against summaries only, because pages written within the traditions could not be opened. The applying session checks each against such a source before use.
 
 | Tradition | The texts, as their holders describe them (draft) |
 |---|---|
-| Judaism | The Hebrew Bible. The prophets spoke the word of God to Israel |
+| Judaism | The Hebrew Bible. The prophets spoke the word of God to Israel. Many holders do not rest the tradition on fulfilled prediction |
 | Christianity | The Old and New Testaments, inspired by God. Many prophecies are held to be fulfilled in Jesus and in later history |
-| Islam | The Qur'an, the speech of God revealed to the Prophet Muhammad through the angel Gabriel, and the sayings of the Prophet preserved in the hadith collections |
-| Hindu traditions | The Puranas, sacred narratives that include accounts of ages and dynasties to come |
-| The Church of Jesus Christ of Latter-day Saints | Revelations received by Joseph Smith and his successors, collected in the Doctrine and Covenants |
-| The Bahá'í Faith | The writings of Bahá'u'lláh, held to be a Manifestation of God, among them letters addressed to the rulers of his time |
+| Islam | The Qur'an, the speech of God revealed to the Prophet Muhammad through the angel Gabriel. The hadith collections preserve reports of the Prophet's sayings and acts. They are not the speech of God in the Qur'an's sense, and schools differ on which reports are sound |
+| Hindu traditions | The Puranas, sacred narratives that include accounts of ages and dynasties to come. They are counted as smriti, what is remembered, and are distinct from the Vedas, which are shruti, what was heard. Whether holders regard these accounts as revelation in this page's sense is to be settled from a source within the tradition before any is scored |
+| The Church of Jesus Christ of Latter-day Saints | Four standard works: the Bible, the Book of Mormon, the Doctrine and Covenants and the Pearl of Great Price. The Doctrine and Covenants collects revelations received by Joseph Smith and his successors |
+| The Bahá'í Faith | The writings of the Báb and of Bahá'u'lláh, both held to be Manifestations of God. The writings of 'Abdu'l-Bahá are authoritative interpretation |
 
-Judaism and Christianity share a body of text and read it differently, which tests gate 3 directly. The last two have texts printed or copied close to their authors' lifetimes, so gate 2 rests there on print and manuscript dates and the remaining gates can be tested cleanly. More traditions may be added before scoring starts. None is removed after it starts.
+Judaism and Christianity share a body of text and read it differently, which tests gate 3 directly. The last two have texts printed or copied close to their authors' lifetimes, so gate 2 rests there on print and manuscript dates.
 
-**Order of work.** A pilot comes first: one source with printed dates and its comparison source, scored by two sessions apart, to learn whether scorers agree gate by gate. The round goes on only if they agree on most verdicts or the disagreements are traced to wording in this rule, which is then repaired before any further case is opened.
+**Order of work.** A pilot comes first, on a source from the seers' stratum with printed dates and its comparison source, so that no tradition of the round is spent on it. Two sessions score it apart. The round goes on if they give the same verdict at the same gate for at least four statements in five. If they do not, the disagreements are traced to wording in this rule, the rule is repaired and a second pilot is run on another source.
 
 ## What counts
 
-- **A single survivor counts** when it passes under physical dating, two scorers working apart agree, and its counted frequency times the number of scorable statements in its source is at most one in a hundred. The cited statement was chosen from all of them, so all of them are chances.
-- **An excess counts** when survivors among the traditions' best cases outnumber survivors among the comparison sources' best cases by the margin of [the exact test](../claims/anomalies/c-revelation-excess-threshold.md): with 30 in each arm and none in the comparison arm, 7 or more.
-- **A survivor that meets neither** is reported as a named anomaly with what is missing.
-- **No survivor** bounds the claim for the cases drawn. It says nothing about statements that were not drawn.
-- A result counts for the project only after another contributor has scored the same statements from the sources, and the parent question asks that sceptics be among those who repeat it. An adherent of the tradition should be among them as well.
+- **A single survivor counts** when it passes under physical dating, two scorers working apart agree, and its frequency times its number of chances times its number of readings is at most one in a hundred. This is hard to reach by design: with a hundred chances it needs a reference class of about thirty thousand members of which none came true. One striking case is weak evidence in any field, and most single survivors will end in the next line but one.
+- **An excess counts** when survivors among the traditions' best cases outnumber survivors among the comparison sources' best cases by [the exact test](../claims/anomalies/c-revelation-excess-threshold.md) at 0.01, taken over the statements with a definite verdict in each arm. With 30 such statements in each arm and none surviving in the comparison arm, 7 or more are needed. The test has little power against a small true excess, and the claim page gives the figures.
+- **A survivor that meets neither** is reported as a named anomaly with what is missing. It is the lead for a study of that one case.
+- **A miss or an explained case** counts against the claim for that case only. Misses enter no further decision rule. They are reported and they set the number of chances.
+- **Undetermined cases** decide nothing. If most of a tradition's cases end there, the result for that tradition is that it cannot be tested with the surviving evidence.
+- A result counts for the project only after another contributor has scored the same statements from the sources. The parent question asks that sceptics be among those who repeat it. An adherent of the tradition should be among them as well.
 
-Whatever the outcome, the report gives one table per source: statements drawn, unscorable, undetermined at each gate, explained by each route, misses, survivors.
+The report gives one table per source: statements drawn, unscorable, undetermined at each gate, explained by each route, misses, survivors.
+
+## A route that needs no dating
+
+Gates 2 and 3 exist because old statements were not registered. A living claimant or community can remove both by registering a dated statement with this project before the event, through the `forecast` skill, with its resolution rule. Such statements are scored by gates 1, 4 and 5 alone and are the strongest test this question allows.
 
 ## The three symmetry tests, applied to this rule
 
-**Direction.** The rule must be able to say yes. A printed pamphlet with a catalogued date that names a city and a year for its destruction, followed by that destruction on outside evidence, passes all five gates, and a frequency can be counted from a catalogue of such events. For an ancient text a manuscript older than the event does the same. The rule must also be able to say no without a foregone conclusion: a failed prediction needs the same clear wording, date and reading as a fulfilled one, and a critic's vague miss is as unscorable as an apologist's vague hit.
+**Direction.** The rule must be able to say yes. A printed text with a catalogued date, held to be revealed by a community at that date, that names a city and a year for its destruction, followed by that destruction on outside evidence, passes all five gates. That shows a survivor is possible. It does not show that "for" is easy: a single survivor seldom counts alone, as said above, and the excess test needs many. The registered route is open to any claimant. In the other direction, a failed prediction needs the same clear wording, date and reading as a fulfilled one, and a critic's vague miss is as unscorable as an advocate's vague hit.
 
-**Tradition.** One set of gates serves every tradition, the seers and the sources that claim nothing. Each tradition's cases are chosen by its own adherents and its own critics. The rule does treat traditions unequally in one respect it cannot remove: older texts have later witnesses, so gate 2 is harder for them. That is a limit of the surviving evidence and is reported as undetermined, never as a miss. A scientist's or a pundit's prediction that is documented only after the event fails gate 2 in the same way.
+**Tradition.** One set of gates serves every tradition, the seers and the sources that claim nothing, and each tradition's cases are chosen by its own adherents and critics. Two inequalities remain. Older texts have later witnesses and thinner records, so gates 2 and 5 leave more of their cases undetermined. That is reported as undetermined and never as a miss, and the excess test runs on definite verdicts only. And scorers know which arm a text belongs to, since the texts are recognisable.
 
-**Field.** The gates are those of fields with no stake here. A forecasting tournament does not score a forecast that has no resolution criterion (gate 1) or that was entered after the outcome (gate 2). A priority dispute in science is settled by dated documents and not by what the author later says was meant (gates 2 and 3). A trial that reports only the endpoints that came out well is asked for all of them (the draw of the whole source).
+**Field.** Gates 1 and 2 are those of forecast scoring: no resolution criterion, no score, and no entry after the outcome. Gate 3 is that of a priority dispute in science, settled by dated documents and not by what the author later says was meant. Gate 5 is the question of prior art. The sample of the whole source is the demand that a trial report every endpoint. No field with no stake uses all five together, and that combination is this project's.
 
 ## What the rule cannot show
 
 - Where a survivor's information came from. An unknown ordinary route, a chance beyond the reference class and a source beyond the author all remain.
 - Anything about statements that cannot be checked: about God, the unseen or the end of the world. They are outside this question.
-- That a tradition whose cases are undetermined at gate 2 is mistaken.
-- Whether the scorers, who will mostly be AI systems that have read these texts and the disputes about them, were blind in gate 1. They were not. The pilot measures agreement between scorers and not freedom from shared bias.
+- That a tradition whose cases are undetermined is mistaken.
+- How many authors made such statements and were forgotten. The fourth route of gate 5 catches the plainest case and no more.
+- Whether the scorers, who will mostly be AI systems that have read these texts and the disputes about them, are unbiased. The pilot measures agreement between scorers and not freedom from a shared bias.
