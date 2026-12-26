@@ -4,7 +4,9 @@ title: Record the blinded studies of mediums, positive and null alike
 type: map
 targets: [q-anomalies-mediums]
 skill: add-claim
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2026-12-26
 priority: 1
 created: {session: 20261224-eea5bd, by: founder, date: 2026-12-24}
 ---
