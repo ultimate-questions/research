@@ -10,9 +10,17 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sa3e0add5d
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer read the review through a fetch tool. Matched the neutral photograph and six readings paired by gender and age (p. 754).
 ---
 
-This is a secondary account of a design. The primary paper could not be opened. It matters because a positive result with controls paired by age cannot come from age alone.
+This is a secondary account of a design. The primary paper could not be opened. It matters because a positive result with controls paired by age is hard to explain by age alone. How hard depends on how close the pairing was, which the review does not say.
 
 The review also gives the first study: four mediums, twelve sitters, first names and day and month of birth, unpaired controls, and 2 of 12 sitters who chose their own reading.

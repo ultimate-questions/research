@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s5ea7de814
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (33288468) and matched the groups of 90, 30 images, no excess over chance and the group difference.
 ---
 
 The author concludes that the evidence for anomalous information was insufficient and notes the difference between the groups. A difference between two groups with neither above chance can arise if one scores below chance. The numbers needed to tell are not in the abstract.

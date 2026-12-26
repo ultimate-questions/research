@@ -18,19 +18,22 @@ evidence:
   note: One medium and seven sitters, no target ranked first.
 - item: r-kelly-arcangel-mediums
   direction: for
-  note: The larger of two studies was highly significant. A review says mediums had a photograph and controls were paired by gender and age, so age alone does not explain it.
+  note: The larger of two studies was highly significant. A review says mediums had a photograph and controls were paired by gender and age, so age alone would not easily explain it.
 - item: r-beischel-schwartz-2007
   direction: for
   note: Intended readings were preferred. Pairs were made to differ, so age is an open route.
 - item: r-beischel-2015-mediums
   direction: for
-  note: Target chosen above chance by the same first author. The same routes are open.
+  note: Target chosen above chance by the same first author. Age is still an open route.
 - item: r-tressoldi-100-readings
   direction: for
   note: Identified 65 times in 100, matched for sex only and not registered.
 - item: r-tressoldi-38-readings
   direction: for
-  note: Same group and protocol as the 100 readings and possibly among them.
+  note: Same group and nearly the same protocol as the 100 readings and possibly among them.
+- item: r-kelly-arcangel-controls
+  direction: context
+  note: The secondary account of how the controls in that study were paired.
 - item: r-silva-review-mediums
   direction: for
   note: Reports a further positive study (Rock and colleagues 2014) that was not opened. The control matching is not described.
@@ -58,4 +61,4 @@ checks: []
 
 **Scope.** The proposition is about the outcome of a test that has not been run. It would be false if mediums do no better than chance under these conditions and also if they do better in one group only. It does not say where information comes from. It could be true without anyone surviving death and false although some rare case is real.
 
-The recorded studies bear on it only through how closely their conditions resemble these. None whose methods were checked matched the first name.
+The pilot with pets and the forced choice of images are left out because they have no deceased person. The recorded studies bear on it only through how closely their conditions resemble these. None whose methods were checked matched the first name.

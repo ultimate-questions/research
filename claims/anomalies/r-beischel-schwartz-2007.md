@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sf37eb1bc3
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (17234565) and matched eight mediums, eight students, p = 0.007, effect size 0.5 and p = 0.01.
 ---
 
 **Design.** The mediums had earlier reported accurate information in the laboratory. An experimenter who knew nothing about the sitters or the deceased stood in for them. Each deceased parent was paired with a deceased peer of the same gender, in the words of the abstract "to optimize potential identifiable differences between readings". Such a pairing makes the intended reading easier to pick out, by any route that tells an older person from a younger one.

@@ -21,6 +21,14 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer read the author's PDF. All figures match. The locator omits pp. 955-958, which hold the 28 mediums, the three blinding levels and the 0 to 6 scale.
+  - type: source-verified
+    result: pass
+    of: s5be7ed20a
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Second look by the fresh reviewer after the repair, in the author's PDF. Pp. 955-958, 959 and 960 cover 28 mediums, blinding, 65/100, 2.4 and 1.74 and the chance level.
 ---
 
 **Design.** The medium received the first name only. One assistant talked to the medium and removed generic statements. A second assistant dealt with the sitters. The two readings in a session were matched for sex and for nothing else.

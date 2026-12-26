@@ -13,7 +13,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: sf1c4aaba5
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer computed 0.1718926 with separate code before reading the script, for six groups of 5, five of 4 and 14 singles. Only a comment in the script changed afterwards.
 ---
 
 This is one illustration and not a bound. It assumes five or four readings for each of the 11 persons, since the preprint does not report the split, and 14 further readings about 14 different persons. A very uneven split raises the figure to about 0.35, the chance that one dominant person fails.

@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s6dddac6ac
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened Europe PMC PPR931053 and the Qeios version 2 PDF. Matched six mediums, 20 readings and 63.1 percent. The full text gives 12 of 19.
 ---
 
 A percentage of 63.1 does not correspond to a whole number out of 20. The fresh reviewer opened the full text, which gives 12 of 19 with one tie left out. It reports no test against one half. An exact one-sided test gives p = .18.

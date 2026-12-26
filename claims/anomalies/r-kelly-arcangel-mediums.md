@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s733d28ca6
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (21206241) and matched both results, z = -3.89, p < 0.0001, two-tailed.
 ---
 
 Both results belong together: the first null and the second positive come from one paper.

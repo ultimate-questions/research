@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sdd0cc29a8
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (25666383) and read the article through a fetch tool. Matched n = 58, P = .01, P = .001, d = 0.57. Recomputed 17/27, 21/31 and 38/58 one-tailed.
 ---
 
 **Counts from the article.** 17 of 27 in the first experiment (p = .12), 21 of 31 in the second (p = .04) and 38 of 58 together, tested one-tailed against one half. Some item measures reached significance in one section of the reading and not in the other.

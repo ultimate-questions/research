@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sc8bb77d2a
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer read PMC3834343 directly. Matched three of four mediums, p < 0.03, and sitters scoring two readings without knowing which was which.
 ---
 
 **Counts.** Six mediums took part. Ten of twelve readings were scored and two mediums were left out of the analysis, so the test of accuracy rests on eight target readings. Its unit is the single item in a reading. Items in one reading are not independent, which makes the p values hard to interpret. In Table 1 one medium shows a large difference between target and decoy (63.3 against 16.5 percent) and the others 14.2, 3.1 and 5.6 points. One of the three reached significance on one of two tests only.

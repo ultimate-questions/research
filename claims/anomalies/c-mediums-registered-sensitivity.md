@@ -13,7 +13,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: se93319649
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer computed 0.0331892 with separate code before reading the script. Only a comment in the script changed afterwards.
 ---
 
 The rate 0.65 is the one [the same group reported earlier](r-tressoldi-100-readings.md). It is a benchmark and carries its own error, which this figure ignores. Allowing for it makes the two results less discordant.

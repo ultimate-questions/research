@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s378ef759f
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (33166828) and matched 180 photographs, three categories, p = 0.004 and p = 0.005 for controls.
 ---
 
 **Why it matters here.** This is a study with a comparison group of people who are not mediums. The group without the claimed ability did better. The task is a guess from a photograph and not a reading for a sitter, so it tests a different skill.

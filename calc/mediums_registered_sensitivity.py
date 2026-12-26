@@ -1,7 +1,8 @@
 """How surprising is 34 of 64 if the true identification rate were 0.65?
 
-Inputs are counts printed in the records. The clustered case is a deliberate
-extreme: every reading about one deceased person succeeds or fails together.
+Inputs are counts printed in the records. In the clustered case every
+reading about one deceased person succeeds or fails together. It illustrates
+one split into groups and is not a bound.
 """
 import json
 from math import comb

@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: sa4628199a
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (15969829) and matched the sentence that the results did not support genuine mediumistic ability. No retraction seen.
 ---
 
 The abstract gives no counts. [A summary by the British Psychological Society](https://www.bps.org.uk/research-digest/testing-mediums) says that five mediums each read for five sitters, 25 readings in all, that medium and sitter sat in separate rooms and never met, and that each sitter rated the statements of all 25 readings without knowing which were meant for them. That summary is a secondary source and its counts are not part of the statement.

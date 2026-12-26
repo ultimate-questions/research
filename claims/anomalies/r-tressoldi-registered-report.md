@@ -10,7 +10,15 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: s62cec1d23
+    session: 20261226-4c1cec
+    by: founder
+    date: '2026-12-26'
+    fresh_context: true
+    note: Fresh reviewer opened Europe PMC PPR810216 and academia.edu/123369844 through a fetch tool. Matched 34 of 64, 53.1%, Bayes factor 4.1, means 1.48 and 1.09 and only the global score hypothesis confirmed.
 ---
 
 **Why it carries weight.** The authors call it, to their knowledge, the first registered report on this phenomenon. [The plan](https://f1000research.com/articles/10-351/v2) was public before the results: eight mediums, eight sitters, 64 readings, chance one half, three hypotheses. It was not approved before them. The journal page shows version 2 of the plan in May 2021, one review with reservations in June 2021 and the second review, an approval, in June 2024, after the results preprint of February 2024. It comes from a group that had reported positive results.
