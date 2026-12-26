@@ -25,13 +25,13 @@ This record and the extraction fields below follow the plan in `log/20261226-f9e
 
 | Field | Value as the source gives it |
 |---|---|
-| Setting | Two procedure rooms of the University of Virginia Health System electrophysiology clinic (p. 88). One site. |
+| Setting | Two procedure rooms of the University of Virginia Health System electrophysiology clinic (pp. 87-88). One site. |
 | Dates | Not reported in the paper. |
 | Target | A laptop laid flat on top of a cabinet or video monitor, screen to the ceiling, about 1.4 m above the patient and 0.9 m below the ceiling. A 40-second sequence of colour, the colour's name, the time and an animation, repeated for an hour (p. 89). |
 | How chosen | "The quasi-random algorithm for selecting the target animation and color was determined by the exact second at which the program was turned on" (p. 89). |
 | Who knew the target | "no one had access to that record or knew the identity of the selected and displayed visual targets until the conclusion of the study" (p. 89). |
 | Events | 25 patients, 52 induced arrests. Ventricular fibrillation lasted a mean of 9.22 seconds, range 3.80 to 25.00 (pp. 91-92). |
-| Interviews | All 25, by one author, a mean of 13.4 hours after the procedure, range 1 to 61 (pp. 90, 92). |
+| Interviews | All 25 (every row of Table I sums to 25, p. 93), by one author, a mean of 13.4 hours after the procedure, range 1 to 61 (pp. 90, 92). |
 | Reports of a view from outside the body | 0 of 25. No patient reached the threshold of the scale used. One scored 6 and one scored 1 (pp. 92-93). |
 | Events with a working target and an interview | The method places a target at every procedure. The paper reports no failure of the display and does not say that it checked for one. |
 | Identifications | No free description of the target. Told about the laptop and asked to guess, none would. Shown the options, 2 guessed the animation and both were wrong. 3 guessed the colour and 1 was right (p. 94). |
@@ -42,6 +42,6 @@ This record and the extraction fields below follow the plan in `log/20261226-f9e
 
 The authors expected between 5 and 10 experiences from published rates and give three explanations for finding none: patients were told they were not in danger, the arrests were brief, and midazolam causes amnesia (pp. 95-96).
 
-**What it bears on.** Every interviewed participant had a target in place and none reported perceiving anything. The design was concealed and randomised with a stated chance rate, so its forced guesses are a usable null control for guessing: of five guesses on two attributes, one matched. It gives no case of a reported view from above to test, so it does not separate the rivals on the disputed bridge. Its scope is arrests of seconds under sedation.
+**What it bears on.** By the method every interviewed participant had a target in place, though the paper does not report checking the display. Five described some recall of events while unconscious (p. 92). None described visual imagery or the target. The design was concealed and randomised with a stated chance rate, so its forced guesses are a usable null control for guessing: of five guesses on two attributes, one matched. It gives no case of a reported view from above to test, so it does not separate the rivals on the disputed bridge. Its scope is arrests of seconds under sedation.
 
 **Not checked.** [Augustine](https://digital.library.unt.edu/ark:/67531/metadc799110/) gives the study period as January 2004 to July 2006 (p. 233). That is a secondary statement and the paper itself gives no dates.

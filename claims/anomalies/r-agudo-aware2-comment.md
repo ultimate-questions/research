@@ -24,7 +24,7 @@ This record follows the plan in `log/20261226-f9e023.md`. It was found in the jo
 **Status.** A secondary source: [Agudo and colleagues](https://digital.library.unt.edu/ark:/67531/metadc2350254/m2/1/high_res_d/41-1_4._Art_Agudo_et_al._FINAL.pdf) describe the full text of `aware2`, which this project has read only as an abstract (`r-aware2-targets`). The authors are not the investigators. One of them is thanked for reviewing the manuscript of `escola2026`.
 
 **What it adds to the abstract, if accurate.**
-- The visual targets were ten images shown on tablets facing the ceiling, and the auditory stimuli were three fruit names played through headphones (pp. 10-11).
+- The visual targets were ten images shown on tablets facing the ceiling, and the auditory stimuli were three fruit names "delivered directly into patients' ears" (pp. 10-11), through a headphone (p. 13).
 - A participant who had not recalled a stimulus was shown the ten images or the three names and asked to choose (p. 11).
 - Six of the 28 interviewed reported a near-death experience in the commentary's terms (p. 13).
 - One of the 28 reported watching the resuscitation from outside the body and did not identify the image. One other identified the fruit by choosing among three (p. 13).
