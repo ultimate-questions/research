@@ -8,7 +8,15 @@ evidence:
     locator: Journal pages 46-47 (design and cards), 50 (holders bent down and cards viewed), 50-51 (Results), 51 (Follow-up). PDF from the UNT Digital Library, ark:/67531/metadc799168, opened 2026-12-26.
     quote: "She abandoned the study, but Joesten continued for another six months, during which time there were no reported resuscitations."
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: s50b01cc70
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the UNT scan vol9-no1-45.pdf (ark:/67531/metadc799168), journal pp. 45-54. Quote on p. 51 is verbatim; rooms, random numbers table, one resuscitation in month four, interview declined and no further resuscitations all match pp. 46-51. Fail on one phrase: the statement says holders ''near the ceiling'', the source says ''as far down from the ceiling as possible'' without being visible from below (p. 46). Also noted: ''twelve months'' is a sum the paper does not print, ''in the covered rooms'' is an inference, and Follow-up runs pp. 51-52. Crossref shows no update; no critique found.'
 ---
 
 This record and the extraction fields below follow the plan in `log/20261226-f9e023.md`, which was committed before the source was opened.

@@ -8,7 +8,15 @@ evidence:
     locator: Journal pages 89 (Visual Target), 90 (Debriefing Interview, Analysis of Data), 91 (Results, first paragraph), 92 (Procedure Details, Recollections), 92-94 (Near-Death Experiences, Target Descriptions). PDF from the UNT Digital Library, ark:/67531/metadc799002, opened 2026-12-26.
     quote: "None of the patients described any visual imagery during the procedure."
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: sed14da31b
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the UNT scan vol25-no2-85.pdf (ark:/67531/metadc799002), journal pp. 85-98. Matched 25 patients and 52 induced arrests (p. 91), 1 of 12 animations in 1 of 5 colours and ''no one had access to that record'' (p. 89), no score of 7 or more (p. 92), ''No participants reported a sense of leaving the physical body'' and the verbatim quote (p. 94), 2 animation guesses both wrong and 3 colour guesses 1 right (p. 94). Locator correct. Body: ''none reported perceiving anything'' is stronger than p. 92, where 5 described some recall. Crossref shows no update; no erratum found.'
 ---
 
 This record and the extraction fields below follow the plan in `log/20261226-f9e023.md`, which was committed before the source was opened.

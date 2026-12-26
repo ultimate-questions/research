@@ -8,7 +8,15 @@ evidence:
     locator: Journal pages 10-11 (design, bulleted list) and 13 (paragraph beginning "Of the 28 patients of the study"). PDF from the UNT Digital Library, ark:/67531/metadc2350254, opened 2026-12-26.
     quote: "In the paper (Parnia et al., 2023), the authors did not detail how this test was performed, so we cannot assess the role chance may have played in the result."
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s607230445
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the UNT PDF 41-1_4._Art_Agudo_et_al._FINAL.pdf (ark:/67531/metadc2350254), journal pp. 9-22. Matched ''only 28 were interviewed'' (p. 12), ''only one reported visual perception during CPR ... from a position outside his physical body, but he didn''t correctly identify the image displayed on the tablet'', the auditory identification by choice among three fruits and the verbatim quote (p. 13), and the design list (pp. 10-11). Body: the word headphone is on p. 13, not pp. 10-11. Crossref shows no update; no reply found.'
 ---
 
 This record follows the plan in `log/20261226-f9e023.md`. It was found in the journal's catalogue while chasing citations.

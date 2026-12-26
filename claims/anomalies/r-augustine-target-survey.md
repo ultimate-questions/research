@@ -8,7 +8,15 @@ evidence:
     locator: Journal pages 230-233, section "NDE Target Identification Experiments". PDF from the UNT Digital Library, ark:/67531/metadc799110, opened 2026-12-26.
     quote: "Thus far there have been five separate studies in which remote visual targets were placed in presumably NDE-conducive hospital environments."
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: sa67502a83
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the UNT scan vol25-no4-203.pdf (ark:/67531/metadc799110), journal pp. 203-236. Quote on p. 230 verbatim; the five study accounts match pp. 230-233. Fail on two clauses: Augustine does not report that ''none tested an out-of-body report against a target'' (his words are ''no positive results'', ''negative'', ''negative results'' and ''no out-of-body NDEs were available to test'', and for Swansea he describes eight reports with a negative result); and at Virginia he says ''no NDEs were reported'' while five patients recalled events, so ''no experience was reported'' is too broad. Published commentaries exist in JNDS 25(4) by Greyson and by Sharp, and letters in 26(1), seen on UNT article pages and not opened.'
 ---
 
 This record follows the plan in `log/20261226-f9e023.md`. It was reached by the web queries and used for one level of citation chasing.

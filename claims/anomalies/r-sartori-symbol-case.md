@@ -8,7 +8,15 @@ evidence:
     locator: Journal pages 70 (Method), 71 (Results and Case Report, first paragraph), 74 (interview exchange about the monitor), 83 (Conclusion). PDF vol25-no2-69.pdf from the UNT Digital Library, ark:/67531/metadc799351, opened 2026-12-26.
     quote: "However, that patient did not recall viewing the hidden symbol."
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s47c061988
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the UNT scan vol25-no2-69.pdf (ark:/67531/metadc799351), journal pp. 69-84. Matched the five-year study at Morriston Hospital and the hidden symbols on each monitor (p. 70), the verbatim quote (p. 71), the exchange ''Could you see what it was?'' and ''I didn''t look'' (p. 74) and ''Despite not identifying the hidden symbol'' (p. 83). The paper gives no whole-study counts. Body: Sartori 2006 is Network Review 90:23-25, not a book or thesis. Published critique: Rush 2013 with response and rejoinder, JNDS 32(1), confirmed on UNT article pages, PDFs not opened. Crossref shows no update.'
 ---
 
 This record and the extraction fields below follow the plan in `log/20261226-f9e023.md`, which was committed before the source was opened.

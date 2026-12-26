@@ -8,7 +8,15 @@ evidence:
     locator: Europe PMC MEDLINE abstract, PMID 11426476, Method (fifth sentence) and Results (first two sentences), opened 2026-12-26.
     quote: "hidden targets were used to test the transcendental theories on potential out of body claims"
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s55a555cbf
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the Europe PMC MEDLINE record for PMID 11426476 (abstract only; full text listed as subscription required). Matched ''All survivors of cardiac arrests during a 1 year period were interviewed within a week'', the verbatim hidden-targets sentence, ''11.1% of 63 survivors reported memories. The majority had NDE features.'' The abstract gives no target result. Note: ''prospective'' is in the Aim and ''1 year'' in the first Method sentence, which the locator''s pinpoint omits; ''perception'' is the record''s word, not the abstract''s. 7 of 63 is derived. No comment or correction list; Crossref shows no update.'
 ---
 
 This record follows the plan in `log/20261226-f9e023.md`, which was committed before the source was opened.

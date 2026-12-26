@@ -8,7 +8,15 @@ evidence:
     locator: Europe PMC full text XML of PMC13556340, opened 2026-12-26. Materials and methods, "Inclusion-exclusion criteria" (last two paragraphs), "Characteristics and conditions of experimental group A", "Characteristics and conditions of control groups B and C". Results, Table 3, rows "Sounds identification", and its footnote a. Supplemental Document S1, Figure A1.
     quote: "Following this extensive screening process, a final cohort of 142 patients was assembled: 47 in experimental group A, 49 in control group B, and 46 in control group C"
 created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: s2e151994d
+    session: 20261226-f9e023
+    by: sina
+    date: '2026-12-26'
+    fresh_context: true
+    note: 'Fresh-context subagent opened the Europe PMC full text XML of PMC13556340, the MEDLINE record for PMID 42719279 and Document S1 of the supplement, with Figure A1 read from a rendered page. Every number matches: 13 institutions, 2,418 arrests, 677 survivors, 142 in groups of 47, 49 and 46, 120 s, means 6.68, 6.00 and 4.94, F 15.198, p below 0.001; quote verbatim. Fail on the locator: ''anonymous'' is stated only in ''Double-blinded sampling controls'' (first paragraph), which the locator does not name. Also: the Methods say ''up to 5'' sounds where the statement says five. No retraction, correction or citing paper found on Europe PMC or Crossref; PubPeer not queried.'
 ---
 
 This record and the extraction fields below follow the plan in `log/20261226-f9e023.md`, which was committed before the source was opened. The fixed search found this paper (query 2). The agent did not know of it beforehand.
