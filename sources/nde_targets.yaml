@@ -1,0 +1,28 @@
+# Sources on prospective tests with a planted target for people in cardiac or
+# circulatory arrest. Added in session 20261226-f9e023 for t-compare-target-studies.
+# Journal of Near-Death Studies articles are open PDFs at the UNT Digital Library.
+# Its search page returned a bot check and was not used; the article pages and the
+# OAI-PMH list of the collection served normally.
+holdenjoesten1990:
+  cite: 'Holden JM, Joesten L (1990). Near-death veridicality research in the hospital setting: problems and promise. J Near-Death Stud 9(1):45-54.'
+  url: https://digital.library.unt.edu/ark:/67531/metadc799168/
+greyson2006:
+  cite: 'Greyson B, Holden JM, Mounsey JP (2006). Failure to elicit near-death experiences in induced cardiac arrest. J Near-Death Stud 25(2):85-98.'
+  url: https://digital.library.unt.edu/ark:/67531/metadc799002/m2/1/high_res_d/vol25-no2-85.pdf
+augustine2007:
+  cite: 'Augustine K (2007). Does paranormal perception occur in near-death experiences? J Near-Death Stud 25(4):203-236.'
+  url: https://digital.library.unt.edu/ark:/67531/metadc799110/
+  doi: 10.17514/JNDS-2007-25-4-p203-236
+  note: A review by a critic of survival interpretations. It quotes Lawrence 1997, Sartori 2004 and the full text of Parnia 2001, none of which this project has opened.
+agudo2023:
+  cite: 'Agudo A, Fulco EJ, Rivas T (2023). Comments on the results of the AWARE II study. J Near-Death Stud 41(1):9-22.'
+  url: https://digital.library.unt.edu/ark:/67531/metadc2350254/m2/1/high_res_d/41-1_4._Art_Agudo_et_al._FINAL.pdf
+  doi: 10.17514/JNDS-2023-41-1-p9-22
+  note: A commentary that describes the full text of aware2. A secondary account.
+escola2026:
+  cite: 'Escola-Gascon A, Drinkwater K, Denovan A, Dagnall N, Benito-Leon J (2026). Quantum evidence of nonlocal consciousness during clinical death. Innovation (Camb) 7(9):101355.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13556340/fullTextXML
+  doi: 10.1016/j.xinn.2026.101355
+  pmid: '42719279'
+  pmcid: PMC13556340
+  note: Open access. The supplement (Document S1, with the flow diagram) is in the archive at https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13556340/supplementaryFiles

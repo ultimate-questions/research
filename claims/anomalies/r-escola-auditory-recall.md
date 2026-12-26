@@ -1,0 +1,50 @@
+---
+id: r-escola-auditory-recall
+kind: record
+question: q-anomalies-nde
+statement: Escolà-Gascón and colleagues report that 142 cardiac arrest survivors who reported near-death experiences, out of 677 survivors of 2,418 arrests at 13 anonymous hospitals, took a ten-item recognition test for five sounds played from 120 seconds into the arrest, and that mean scores were 6.68 and 6.00 in two groups whose sounds were selected by an entangled quantum circuit and 4.94 in a group whose sounds were selected without entanglement (F = 15.198, p < 0.001).
+evidence:
+  - source: escola2026
+    locator: Europe PMC full text XML of PMC13556340, opened 2026-12-26. Materials and methods, "Inclusion-exclusion criteria" (last two paragraphs), "Characteristics and conditions of experimental group A", "Characteristics and conditions of control groups B and C". Results, Table 3, rows "Sounds identification", and its footnote a. Supplemental Document S1, Figure A1.
+    quote: "Following this extensive screening process, a final cohort of 142 patients was assembled: 47 in experimental group A, 49 in control group B, and 46 in control group C"
+created: {session: 20261226-f9e023, by: sina, date: 2026-12-26}
+checks: []             # never typed by hand: use 'uq.py check --write'
+---
+
+This record and the extraction fields below follow the plan in `log/20261226-f9e023.md`, which was committed before the source was opened. The fixed search found this paper (query 2). The agent did not know of it beforehand.
+
+**What the source reports.** [Escolà-Gascón and colleagues](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13556340/fullTextXML), The Innovation, first published 25 March 2026:
+
+| Field | Value as the source gives it |
+|---|---|
+| Setting | "13 hospitals and clinics in Spain and the United Kingdom—all of which chose to collaborate anonymously", "all of which were operated by Catholic religious orders". Figure A1 of the supplement shows 6 centres in the United Kingdom and 8 in Spain, which is 14. |
+| Dates | Not reported. |
+| Target | Five sounds, each for 20 seconds, played through a speaker connected to a laptop in the room, starting 120 seconds into the arrest. Group A: natural sounds such as waves, rain, wind, fire and birdsong. Groups B and C: melodies composed for the study. |
+| How chosen | For each of ten candidate sounds a qubit measurement decided whether it was played. Groups A and B used a circuit with entangled qubits (EM1) and group C a circuit without entanglement (CM1), run on an IBM quantum computer. |
+| Who knew the target | The authors state that patients and the authors were blind to group, and that a research assistant at each hospital managed the blinding. The paper does not say who gave the recognition test or whether that person knew which sounds had been played. The sounds were played aloud in the room. |
+| Events and survivors | 15,000 to 15,300 patients at high risk monitored, 2,418 arrests with resuscitation, 677 survivors. |
+| Entry criteria | Age 45 to 65, intensive care stay of at least 3 days, arrest lasting 120 to 360 seconds, survival with judgement intact, consent given while at risk. |
+| Who was tested | "If the patient survived the CA and reported having had some form of NDE", the patient completed the scale and the recognition test. Figure A1 labels the 142 as "142 reported NDEs". Results for the other 535 survivors are not reported. |
+| Assignment | "Random assignment was carried out on a 1:1:1 basis prior to the patient entering CA." The analysed groups are those who then had a long arrest, survived and reported an experience. |
+| Timing of the test | "following the patient's recovery". No interval is given. |
+| Scoring and chance | The patient heard ten sounds, five of which had been played, and said which they had perceived. One point per correct item, range 0 to 10. The paper gives 1.58 as the standard deviation expected by chance. |
+| Result | Group A 6.68 (SD 1.353, n 47). Group B 6.00 (SD 1.581, n 49). Group C 4.94 (SD 1.665, n 46). The authors conclude that groups A and B scored above chance and group C did not. |
+| Exclusions | If the patient was resuscitated within 120 seconds the procedure was cancelled. If the patient died or entered an irreversible coma the data were discarded. No counts are given for either. |
+| Ethics | "favorable evaluations from the institutional ethics committees of the universities affiliated with the authors and were further reviewed and approved by the two corresponding authors". No hospital committee or approval number is named. |
+| Registration | None stated. A search of the full text for a trial registry or a registration number found none. |
+| Data | "available from the first corresponding author upon reasonable request". |
+| Funding | Two NIH NINDS grants and Spanish ministry grants through one author. Sampling "supported by the international research consultancy CIE Consulting". |
+| Overlap | None stated. The paper presents itself as an independent test of the findings of Parnia and colleagues. |
+
+**How it differs from the visual target studies.** The target was a sound in the room. Staff present could hear it and the patient's ears were not blocked, so the design does not exclude ordinary hearing during resuscitation. The paper's claim does not rest on that. It rests on the contrast between group B and group C, which heard the same kind of melody and differed only in the circuit that chose which melodies to play. The authors write that "The sounds presented during CA resuscitation were conventional acoustic stimuli, devoid of any quantum encoding."
+
+**What follows from the paper's own numbers, by argument.** If the group C mean is at the chance value, then in that group hearing the sounds during the arrest, by any route, left no measurable recognition. Groups A and B together are 96 people.
+
+**Judgement of this session, to be tested by others.** The same standard applies here as to the null studies above.
+- The analysed sample is conditioned on events after assignment: a long arrest, survival and a reported experience. The paper gives no count of patients assigned to each group, so the comparison cannot be read as randomised without the missing flow.
+- No registration, no dates, anonymous sites and data on request make the report hard to audit. An ethics statement that names the authors as approvers is unusual.
+- The claimed effect depends on how the playlist was generated and not on what was played. No ordinary mechanism and no proposed physical mechanism connects the two. That is a reason to ask for the raw data and a replication. It is not a reason to discard the report.
+- A text count of centres (13) and the figure's count (14) disagree.
+- Europe PMC listed no comment, correction or citing paper on 2026-12-26. No independent replication was searched for beyond the plan's queries.
+
+**Exact documents needed.** The per-patient scores with the list of sounds played and the answers given; the allocation log with times; the protocol as approved by a named committee; the number assigned, treated, deceased and interviewed in each group.
