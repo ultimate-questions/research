@@ -1,0 +1,21 @@
+---
+id: c-mediums-registered-clustered
+kind: computed
+question: q-anomalies-mediums
+statement: If the 50 readings of the registered report that concern only 11 deceased persons succeeded or failed together for each person, a true identification rate of 0.65 would give 34 or fewer correct of 64 with probability about 0.17.
+calc:
+  script: calc/mediums_registered_sensitivity.py
+  key: p_at_most_34_clustered
+  value: 0.17189262920092696
+  rel_tol: 1.0e-6
+depends_on: [r-tressoldi-registered-report, r-tressoldi-100-readings]
+created:
+  session: 20261226-4c1cec
+  by: founder
+  date: 2026-12-26
+checks: []
+---
+
+This is an extreme case and not an estimate. It assumes five or four readings for each of the 11 persons, since the preprint does not report the split, and 14 further readings about 14 different persons.
+
+Together with [the independent case](c-mediums-registered-sensitivity.md) it brackets what the registered test can say. The test sits badly with the earlier rate if readings are independent and does not rule it out if they hang together strongly. The count of correct readings for each deceased person would settle which.

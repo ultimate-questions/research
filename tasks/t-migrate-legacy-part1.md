@@ -21,3 +21,5 @@ The legacy report (legacy/report-fa.html, Persian) reviews about 25 evidence dos
 - One record per study or dataset the report relies on, each with a source key that already exists in sources/legacy.yaml and a locator.
 - Each record linked from the hypothesis it bears on, with a direction.
 - No credences added. That is for blind assessors.
+
+Mediumship: records were entered in session `20261226-4c1cec` under `t-mediums-blinded-studies`, from the sources themselves and not from the legacy report.
