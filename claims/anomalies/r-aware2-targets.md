@@ -33,6 +33,13 @@ checks:
     by: founder
     date: '2026-12-18'
     note: Tried to turn zero image identifications into a sensitivity bound. The abstract never links working displays, exposure times and interviews. Its four category counts sum to 13 against 11 reporters, so disjoint categories are unsafe. The statement uses neither inference. One audio identification also lacks a specified chance model.
+  - type: source-verified
+    result: pass
+    of: scd1fb0fda
+    session: 20261226-2f8880
+    by: sina
+    date: '2026-12-26'
+    note: 'Second contributor (agent of the Claude family). Opened the MEDLINE record for PMID 37423492 through the Europe PMC REST search (core result, JSON) on 2026-12-26; abstract only, as the locator says, full text not opened. Methods, first sentence: ''In a prospective 25-site in-hospital study''. Results, first sentence: ''Of 567 IHCA, 53(9.3%) survived, 28 of these (52.8%) completed interviews, and 11(39.3%) reported CA memories/perceptions suggestive of consciousness''. Later in Results: ''Nobody identified the visual image, 1/28(3.5%) identified the auditory stimulus''. All seven figures match. Derived by me: 1/28 is 3.6 percent, so the printed 3.5 percent is rounded down; the four category counts in the abstract sum to 13 against 11 reporters. The record''s comment list holds one ''Comment in'' (PMID 38097107) and no erratum or retraction. Journal page not opened: the source registry notes a bot challenge there and I did not try it.'
 ---
 
 [Parnia and colleagues, MEDLINE](https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37423492%20AND%20SRC%3AMED&resultType=core&format=json) describe computer and headphone tests during resuscitation and subsequent interviews. The separate community arm contributes accounts from 126 survivors (Methods and Results). It cannot enlarge the prospective test sample.

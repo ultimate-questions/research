@@ -1438,6 +1438,32 @@ class Ledger:
         self._calc_cache["_axioms"] = result
         return result
 
+    def _inputs_first(self, order):
+        """Put each calculation after the calculations it depends on.
+
+        A calculation's level asks for the levels of its inputs, so an input that is itself a
+        calculation has to be levelled first. Without this the answer depended on the order of
+        the ids. Everything else keeps its place. A cycle is left in the given order.
+        """
+        out, done, open_ = [], set(), set()
+
+        def visit(cid):
+            if cid in done or cid in open_:
+                return
+            open_.add(cid)
+            c = self.claims[cid]
+            if c.get("kind") == "computed":
+                for d in c.get("depends_on") or []:
+                    if isinstance(d, str) and self.claims.get(d, {}).get("kind") == "computed":
+                        visit(d)
+            open_.discard(cid)
+            done.add(cid)
+            out.append(cid)
+
+        for cid in order:
+            visit(cid)
+        return out
+
     def _compute_levels(self):
         if self.run_calc:
             self.run_calcs(c["calc"]["script"] for c in self.claims.values()
@@ -1448,7 +1474,7 @@ class Ledger:
             self.levels[aid] = self._level_argument(a)
         order = sorted(self.claims, key=lambda k: {"record": 0, "computed": 1, "hypothesis": 2}
                        .get(self.claims[k]["kind"], 3))
-        for cid in order:
+        for cid in self._inputs_first(order):
             c = self.claims[cid]
             c["_id"] = cid
             fn = {"record": self._level_record, "computed": self._level_computed,
