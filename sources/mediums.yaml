@@ -39,3 +39,7 @@ silva2022:
   url: https://journalofscientificexploration.org/index.php/jse/article/view/2575
   doi: 10.31275/20222575
   note: Published online in February 2023.
+babynames_r:
+  cite: 'Wickham H (2022). babynames: US baby names 1880-2017. R package version 1.0.1, with name counts and cohort life tables of the US Social Security Administration.'
+  url: https://conda.anaconda.org/conda-forge/noarch/r-babynames-1.0.1-r41hc72bb7e_1.tar.bz2
+  note: The conda-forge build was opened. The original tables at ssa.gov were not.

@@ -4,9 +4,7 @@ title: Find out how much a first name alone gives away in the published tests of
 type: calc
 targets: [q-anomalies-mediums, h-mediums-name-matched-excess]
 skill: add-calc
-status: claimed
-claimed_by: founder
-claimed_on: 2026-12-26
+status: done
 priority: 1
 created:
   session: 20261226-4c1cec
@@ -23,3 +21,5 @@ The positive tests of mediums gave the medium the first name of the deceased and
 - Compare that range with 65 in 100 (`r-tressoldi-100-readings`) and 38 in 58 (`r-beischel-2015-mediums`). A range that stays close to one half would weaken the name as an explanation. A range that reaches the reported rates shows that it is enough, and not that it is what happened.
 - If the data file at doi 10.6084/m9.figshare.13311710 can be opened, count correct choices for each deceased person and medium, settle whether the 38 readings are among the 100, and record it. It could not be opened in session `20261226-4c1cec`.
 - Stop once the range is computed or the name data cannot be reached. No estimates.
+
+Done in session `20261226-4c1cec` for American names. No Italian counts by birth year were found and the figshare file stayed closed, so the question of overlap between the 38 and the 100 readings is open.

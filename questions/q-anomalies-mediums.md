@@ -36,6 +36,12 @@ Also recorded: [three of four mediums above chance](../claims/anomalies/r-delorm
 
 **What the table shows.** Results conflict. Most positive studies left age free to mark the right reading, but not all: the two studies reported to have paired controls by gender and age split, one positive and one null, and both gave the medium a photograph. So age alone probably does not account for all the positive results. What a name or photograph suggests beyond age remains untested. The Padua group reported 65 percent and then 53 percent when it tested hypotheses published beforehand. These are observations made after reading the results. The studies differ in mediums, language, form of reading and size, and the registered test had [less power if readings on one person hang together](../claims/anomalies/c-mediums-registered-clustered.md).
 
+## How much a first name gives away
+
+One half is not a safe chance level when the medium has the first name and the pair is not matched on age. In [a model with American names](../claims/anomalies/c-first-name-any-pair.md), a guess at the birth decade from the name alone would let a sitter who decides by age pick the right reading about 61 times in 100. When the two deceased [differ by 20 years or more](../claims/anomalies/c-first-name-ages-differ.md) it is about 71 in 100. For the American study with 38 of 58 the name is large enough in principle to cover the excess. For the Italian 65 of 100 it could cover part of it, if Italian names tell as much about age, which is not known.
+
+This shows what a clue is worth and not that anyone used it. It says nothing about the study that gave a photograph and paired controls by age.
+
 ## The test that would separate them
 
 Three arms, registered in advance, with the same sitters and the same scoring:
