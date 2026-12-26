@@ -18,7 +18,7 @@ evidence:
   note: One medium and seven sitters, no target ranked first.
 - item: r-kelly-arcangel-mediums
   direction: for
-  note: The larger of two studies was highly significant. A review says mediums had a photograph and controls were paired by gender and age, so age alone would not easily explain it.
+  note: The larger of two studies was highly significant. Mediums had a photograph, and controls shared only sex and the side of 30 on which they seemed to fall, so age is still an open route.
 - item: r-beischel-schwartz-2007
   direction: for
   note: Intended readings were preferred. Pairs were made to differ, so age is an open route.
@@ -33,7 +33,10 @@ evidence:
   note: Same group and nearly the same protocol as the 100 readings and possibly among them.
 - item: r-kelly-arcangel-controls
   direction: context
-  note: The secondary account of how the controls in that study were paired.
+  note: How the controls in that study were grouped. The grouping falls far short of the age band meant here.
+- item: r-kelly-arcangel-proxies
+  direction: context
+  note: Results held when the proxy did not know which person was being read, which speaks against a leak through the proxy. The transcript editor could know.
 - item: r-silva-review-mediums
   direction: for
   note: Reports a further positive study (Rock and colleagues 2014) that was not opened. The control matching is not described.

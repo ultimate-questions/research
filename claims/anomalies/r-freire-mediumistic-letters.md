@@ -21,7 +21,7 @@ checks:
     note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (32917531) and matched 18 sessions, eight mediums, ninety-four sitters, five controls paired by gender and age, no difference.
 ---
 
-**Why the design matters.** The control letters were paired by gender and age. So age alone could not mark the target. The second study of Kelly and Arcangel is [reported to have paired controls the same way](r-kelly-arcangel-controls.md) and was positive. At ninety-four this is the largest number of sitters reported in the studies recorded here.
+**Why the design matters.** The control letters were paired by gender and age. So age alone would be a weaker mark there, depending on how close the pairing was. The second study of Kelly and Arcangel, which was positive, [matched gender but on age kept only people who looked over and under 30 apart](r-kelly-arcangel-controls.md). How close it was in this study is not known, because the full text was not opened. At ninety-four this is the largest number of sitters reported in the studies recorded here.
 
 A review with one author in common says that the proxy sitter supplied the first names of sitter and deceased and a photograph.
 
