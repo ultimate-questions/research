@@ -4,7 +4,9 @@ title: Find out how much a first name alone gives away in the published tests of
 type: calc
 targets: [q-anomalies-mediums, h-mediums-name-matched-excess]
 skill: add-calc
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2026-12-26
 priority: 1
 created:
   session: 20261226-4c1cec
