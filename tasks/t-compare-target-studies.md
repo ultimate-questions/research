@@ -4,7 +4,9 @@ title: Separate recall from blinded target evidence in resuscitation studies
 type: verify
 targets: [q-anomalies-nde, h-veridical-perception-without-senses, r-aware1-awareness]
 skill: compare-explanations
-status: open
+status: claimed
+claimed_by: sina
+claimed_on: 2026-12-26
 priority: 1
 created: {session: 20261223-c4e105, by: founder, date: 2026-12-17}
 ---
