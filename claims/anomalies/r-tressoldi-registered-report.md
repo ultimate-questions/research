@@ -13,7 +13,7 @@ created:
 checks: []
 ---
 
-**Why it carries weight.** The authors call it, to their knowledge, the first registered report on this phenomenon. [The plan](https://f1000research.com/articles/10-351/v2) was reviewed and published before the results: eight mediums, eight sitters, 64 readings, chance one half, three hypotheses. It comes from a group that had reported positive results.
+**Why it carries weight.** The authors call it, to their knowledge, the first registered report on this phenomenon. [The plan](https://f1000research.com/articles/10-351/v2) was public before the results: eight mediums, eight sitters, 64 readings, chance one half, three hypotheses. It was not approved before them. The journal page shows version 2 of the plan in May 2021, one review with reservations in June 2021 and the second review, an approval, in June 2024, after the results preprint of February 2024. It comes from a group that had reported positive results.
 
 **Deviations.** Five more mediums and sixteen more sitters were recruited because some became unavailable. An analysis of the share of correct information was added at the second stage and favoured intended readings. It was not among the three registered tests. Fifty of the 64 readings concerned only 11 deceased persons, which the authors offer as a possible reason for the lower accuracy.
 

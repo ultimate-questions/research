@@ -13,6 +13,6 @@ created:
 checks: []
 ---
 
-**Counts.** Six mediums took part. Ten of twelve readings were scored, so the test of accuracy rests on very few targets. Its unit is the single item in a reading. Items in one reading are not independent, which makes the p values hard to interpret. In Table 1 one medium shows a large difference between target and decoy (63.3 against 16.5 percent) and the others 14.2, 3.1 and 5.6 points. One of the three reached significance on one of two tests only.
+**Counts.** Six mediums took part. Ten of twelve readings were scored and two mediums were left out of the analysis, so the test of accuracy rests on eight target readings. Its unit is the single item in a reading. Items in one reading are not independent, which makes the p values hard to interpret. In Table 1 one medium shows a large difference between target and decoy (63.3 against 16.5 percent) and the others 14.2, 3.1 and 5.6 points. One of the three reached significance on one of two tests only.
 
 **Grading.** The mediums came from the Windbridge pool and two authors belong to that institute. The 2015 article says that twelve of its readings were part of an EEG study, so this sample may overlap with [that one](r-beischel-2015-mediums.md). Accuracy was not the main aim of the paper.

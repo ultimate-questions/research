@@ -15,4 +15,6 @@ checks: []
 
 **Why it matters here.** This is a study with a comparison group of people who are not mediums. The group without the claimed ability did better. The task is a guess from a photograph and not a reading for a sitter, so it tests a different skill.
 
+The categories were heart attack, death by firearm and car accident. The photographs were taken years before death.
+
 **Routes left open.** A photograph can carry real information about the cause of death, for example age, weight, sex and period. An effect in controls fits that. The abstract does not say how the photographs were balanced across the categories. Registration in advance is unchecked.

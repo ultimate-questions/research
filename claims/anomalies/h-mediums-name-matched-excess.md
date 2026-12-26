@@ -6,7 +6,7 @@ statement: In preregistered tests by two independent groups, sitters who cannot 
 evidence:
 - item: r-freire-mediumistic-letters
   direction: against
-  note: The recorded study with controls paired by gender and age found no difference. The control letters were not matched on first name.
+  note: Controls were paired by gender and age and no difference was found. The control letters were not matched on first name.
 - item: r-tressoldi-registered-report
   direction: against
   note: The registered identification test did not exceed chance. One of the other two registered tests did, which counts the other way.
@@ -18,10 +18,10 @@ evidence:
   note: One medium and seven sitters, no target ranked first.
 - item: r-kelly-arcangel-mediums
   direction: for
-  note: The larger of two studies was highly significant. The matching of controls was not checked and mediums may have seen photographs.
+  note: The larger of two studies was highly significant. A review says mediums had a photograph and controls were paired by gender and age, so age alone does not explain it.
 - item: r-beischel-schwartz-2007
   direction: for
-  note: Intended readings were preferred. Pairs were made to differ, so the first name and age are open routes.
+  note: Intended readings were preferred. Pairs were made to differ, so age is an open route.
 - item: r-beischel-2015-mediums
   direction: for
   note: Target chosen above chance by the same first author. The same routes are open.
@@ -31,6 +31,9 @@ evidence:
 - item: r-tressoldi-38-readings
   direction: for
   note: Same group and protocol as the 100 readings and possibly among them.
+- item: r-silva-review-mediums
+  direction: for
+  note: Reports a further positive study (Rock and colleagues 2014) that was not opened. The control matching is not described.
 - item: r-delorme-2013-mediums-accuracy
   direction: context
   note: Very few targets, with readings that may belong to another record here.
@@ -55,4 +58,4 @@ checks: []
 
 **Scope.** The proposition is about the outcome of a test that has not been run. It would be false if mediums do no better than chance under these conditions and also if they do better in one group only. It does not say where information comes from. It could be true without anyone surviving death and false although some rare case is real.
 
-The recorded studies bear on it only through how closely their conditions resemble these. None of them matched the first name.
+The recorded studies bear on it only through how closely their conditions resemble these. None whose methods were checked matched the first name.

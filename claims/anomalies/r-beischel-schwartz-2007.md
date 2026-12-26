@@ -17,4 +17,4 @@ checks: []
 
 **Grading.** Small sample. Registration in advance is unchecked. The authors say their design cannot tell survival from another paranormal source.
 
-**Criticism.** Battista, Gauvrit and LeBel (2015, in *The Myth of an Afterlife*, pp. 615-630) argue that the statistics were misapplied and that choices open to the researchers were not accounted for. Only [the catalogue abstract](https://dc2.philarchive.org/rec/BATMIT) of that chapter was opened. A comment and reply in *Explore* 3(4):355 were not opened.
+**Criticism.** Battista, Gauvrit and LeBel (2015, in *The Myth of an Afterlife*, pp. 615-630) argue that the statistics were misapplied and that choices open to the researchers were not accounted for. Only [the catalogue abstract](https://dc2.philarchive.org/rec/BATMIT) of that chapter was opened. Sarraf and colleagues (2021) answer that criticism and defend the test used. A comment and reply in *Explore* 3(4):355 were not opened.

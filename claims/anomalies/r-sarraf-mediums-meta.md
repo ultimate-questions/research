@@ -15,4 +15,6 @@ checks: []
 
 This is a summary of studies, several of them recorded here. It must not be counted as evidence beside them. One author also ran the Padua studies. The registered report and the Brazilian study with age-matched controls are not covered by the search period as published papers.
 
-**Grading.** Tests for publication bias do not detect flexible scoring or a route shared by many designs, such as the first name. A second meta-analysis of forced-choice designs from 2000 to 2020 exists (Rock and colleagues, 2021). It could not be opened. LeBel and colleagues (2022), as quoted in a later article, call the results of the two meta-analyses mixed. That quotation is second hand.
+**Grading.** Tests for publication bias do not detect flexible scoring or a route shared by many designs, such as the first name. A second meta-analysis of forced-choice designs from 2000 to 2020 exists (Rock and colleagues, 2021). It could not be opened. Sarraf and colleagues say of a different and recent meta-analysis that it failed to find evidence for the effect, with stricter inclusion criteria, eight effect sizes and little statistical power. That is an account by authors of the competing analysis.
+
+**On the first name.** The full text, opened at the author's site, says it would be better not to give mediums the first name, since it could give them "a mundane basis from which to infer information about deceased persons". It also says there are reasons to think this is not a serious leak.

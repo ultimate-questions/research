@@ -13,6 +13,6 @@ created:
 checks: []
 ---
 
-A percentage of 63.1 does not correspond to a whole number out of 20. Twelve of 19 is 63.2 percent, so a reading may have been left out. The abstract gives no test against chance. Twelve of 19 is within what guessing often gives.
+A percentage of 63.1 does not correspond to a whole number out of 20. The fresh reviewer opened the full text, which gives 12 of 19 with one tie left out. It reports no test against one half. An exact one-sided test gives p = .18.
 
 The study shares its authors and protocol with the other Padua work. It meets the inclusion rule written before the search, which speaks of a target and not of a human.

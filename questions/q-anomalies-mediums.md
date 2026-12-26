@@ -24,15 +24,17 @@ Blinding of the medium, the staff and the sitter closes leaks and cues. It does 
 |---|---|---|---|
 | [O'Keeffe and Wiseman 2005](../claims/anomalies/r-okeeffe-wiseman-mediums.md) | Readings for the other sitters | Not checked | Did not support the ability |
 | [Beischel and Schwartz 2007](../claims/anomalies/r-beischel-schwartz-2007.md) | Same gender, a parent paired with a peer | Not checked in full text | Above chance |
-| [Jensen and colleagues 2009](../claims/anomalies/r-jensen-cardena-medium.md) | Readings for the other sitters | Full name of the living sitter | Not above chance |
-| [Kelly and Arcangel 2011](../claims/anomalies/r-kelly-arcangel-mediums.md) | Several readings for others | A photograph, on a secondary account | First study null, second above chance |
-| [Beischel and colleagues 2015](../claims/anomalies/r-beischel-2015-mediums.md) | Same gender, chosen to differ in age and four other ways | First name | Above chance |
-| [Freire and colleagues 2022](../claims/anomalies/r-freire-mediumistic-letters.md) | Five letters paired by gender and age | Not checked in full text | No difference |
-| [Tressoldi and colleagues, 38 readings](../claims/anomalies/r-tressoldi-38-readings.md) | Same gender | Name | Above chance |
+| [Jensen and colleagues 2009](../claims/anomalies/r-jensen-cardena-medium.md) | Readings for the other sitters | Name of the living sitter | Not above chance |
+| [Kelly and Arcangel 2011](../claims/anomalies/r-kelly-arcangel-mediums.md) | Second study: five readings paired by gender and age, [on a review's account](../claims/anomalies/r-kelly-arcangel-controls.md) | Second study: a photograph | First study null, second above chance |
+| [Beischel and colleagues 2015](../claims/anomalies/r-beischel-2015-mediums.md) | Same gender, chosen to differ in age and four other ways, alike in ethnicity or religion where the name showed it | First name | Above chance |
+| [Freire and colleagues 2022](../claims/anomalies/r-freire-mediumistic-letters.md) | Five letters paired by gender and age | First names and a photograph, on a review's account | No difference |
+| [Tressoldi and colleagues, 38 readings](../claims/anomalies/r-tressoldi-38-readings.md) | Same gender | Name | 65.8 percent, no test in the abstract |
 | [Tressoldi and colleagues, 100 readings](../claims/anomalies/r-tressoldi-100-readings.md) | Same gender only | First name | Above chance |
 | [Tressoldi and colleagues, registered report](../claims/anomalies/r-tressoldi-registered-report.md) | Same gender | First name | Not above chance on choice, above on global score |
 
-Two patterns stand out, and both are observations made after reading the results. All the positive studies whose pairing could be checked let age differ between the readings, or made it differ. Some of the null ones did too. The one study known to have paired controls by age found nothing. The same group that reported 65 percent found 53 percent once the test was registered. Neither pattern proves an explanation: the studies differ in mediums, language, form of reading and size, and the registered test had [limited power if readings on one person hang together](../claims/anomalies/c-mediums-registered-clustered.md).
+Also recorded: [three of four mediums above chance](../claims/anomalies/r-delorme-2013-mediums-accuracy.md) on eight readings in an EEG study, [a pilot with pets](../claims/anomalies/r-tressoldi-pets.md) and [a review](../claims/anomalies/r-silva-review-mediums.md) that reports a further positive study from 2014.
+
+**What the table shows.** Results conflict. Most positive studies left age free to mark the right reading, but not all: the two studies reported to have paired controls by gender and age split, one positive and one null, and both gave the medium a photograph. So age alone does not account for the positive results. What a name or photograph suggests beyond age remains untested. The Padua group reported 65 percent and then 53 percent when it tested hypotheses published beforehand. These are observations made after reading the results. The studies differ in mediums, language, form of reading and size, and the registered test had [less power if readings on one person hang together](../claims/anomalies/c-mediums-registered-clustered.md).
 
 ## The test that would separate them
 
@@ -42,4 +44,4 @@ Three arms, registered in advance, with the same sitters and the same scoring:
 2. Readings by people who claim no such ability and get the same first name, told to guess as well as they can.
 3. For each deceased person a control of the same first name, sex and age band.
 
-If the excess comes from the name, arm 2 shows it too and it vanishes against the controls in arm 3. If it comes from no known route, arm 1 alone keeps it in arm 3. If there was never an excess, no arm shows one. No recorded study of readings has arm 2 or matches the first name. None of this could tell contact with the dead from another unknown source. A coded message whose key died with its author would get closer.
+If the excess comes from the name, arm 2 shows it too and it vanishes against the controls in arm 3. If it comes from no known route, arm 1 alone keeps it in arm 3. If there was never an excess, no arm shows one. No study whose methods were checked has arm 2 or matches the first name. The full texts of five studies were not opened. None of this could tell contact with the dead from another unknown source. A coded message whose key died with its author would get closer.

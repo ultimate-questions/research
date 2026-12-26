@@ -17,4 +17,4 @@ The abstract gives no counts. [A summary by the British Psychological Society](h
 
 **Grading.** Blinding of sitters: yes, on the secondary account. Registration in advance, funding and exact statistics: unchecked. Five sitters is a small test, so a modest effect could be missed. A result that does not support an ability is not a measurement that excludes one.
 
-**Criticism.** Rock and Storm (2015, *Journal of Scientific Exploration* 29(4)), who propose a protocol of their own, attribute the result to methodological flaws. Their reasons were not opened in detail.
+**Criticism.** Rock and Storm (2015, *Journal of Scientific Exploration* 29(4)), who propose a protocol of their own, attribute the result to methodological flaws and refer for them to Beischel (2007, *J Parapsychol* 71:37-68), which was not opened. [A later review](r-silva-review-mediums.md) gives the overall test as p = 0.63.

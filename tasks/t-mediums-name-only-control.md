@@ -12,7 +12,7 @@ created:
   date: 2026-12-26
 ---
 
-The positive tests of mediums gave the medium the first name of the deceased and used a control that could differ in age. The authors of two of them say that names carry too little information to matter and report no test. This task puts a number on it.
+The positive tests of mediums gave the medium the first name of the deceased and used a control that could differ in age. The authors of two of them say that names carry too little information to matter and report no test. One positive study is reported to have paired controls by gender and age and used a photograph, so the name cannot explain every positive result. This task puts a number on it.
 
 ## Definition of done
 

@@ -13,6 +13,8 @@ created:
 checks: []
 ---
 
-**Why the design matters.** The control letters were paired by gender and age. In the other studies here with a decoy, age was free to differ or was made to differ. This is also the largest number of sitters among the primary studies recorded here.
+**Why the design matters.** The control letters were paired by gender and age. So age alone could not mark the target. The second study of Kelly and Arcangel is [reported to have paired controls the same way](r-kelly-arcangel-controls.md) and was positive. At ninety-four this is the largest number of sitters reported in the studies recorded here.
+
+A review with one author in common says that the proxy sitter supplied the first names of sitter and deceased and a photograph.
 
 **Grading.** Blinding: proxy sitters and sitters. Registration in advance is unchecked. The authors conclude that the mediums did not show evidence of anomalous information under these conditions and suggest that strict control may cost natural conditions. The team includes researchers who have reported positive case studies in the same field, so an expectation of failure is not an obvious explanation of the null.

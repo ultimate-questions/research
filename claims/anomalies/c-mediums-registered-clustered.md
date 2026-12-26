@@ -2,7 +2,7 @@
 id: c-mediums-registered-clustered
 kind: computed
 question: q-anomalies-mediums
-statement: If the 50 readings of the registered report that concern only 11 deceased persons succeeded or failed together for each person, a true identification rate of 0.65 would give 34 or fewer correct of 64 with probability about 0.17.
+statement: If the 50 readings of the registered report that concern only 11 deceased persons succeeded or failed together for each person, with groups as equal in size as possible, a true identification rate of 0.65 would give 34 or fewer correct of 64 with probability about 0.17.
 calc:
   script: calc/mediums_registered_sensitivity.py
   key: p_at_most_34_clustered
@@ -16,6 +16,6 @@ created:
 checks: []
 ---
 
-This is an extreme case and not an estimate. It assumes five or four readings for each of the 11 persons, since the preprint does not report the split, and 14 further readings about 14 different persons.
+This is one illustration and not a bound. It assumes five or four readings for each of the 11 persons, since the preprint does not report the split, and 14 further readings about 14 different persons. A very uneven split raises the figure to about 0.35, the chance that one dominant person fails.
 
-Together with [the independent case](c-mediums-registered-sensitivity.md) it brackets what the registered test can say. The test sits badly with the earlier rate if readings are independent and does not rule it out if they hang together strongly. The count of correct readings for each deceased person would settle which.
+Together with [the independent case](c-mediums-registered-sensitivity.md) it shows how far the answer depends on the split. The test sits badly with the earlier rate if readings are independent and does not rule it out if they hang together strongly. The count of correct readings for each deceased person would settle which.

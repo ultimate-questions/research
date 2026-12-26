@@ -13,6 +13,6 @@ created:
 checks: []
 ---
 
-65.8 percent of 38 is 25 readings. Control readings came from the other deceased person of the same gender read in the same session.
+65.8 percent of 38 is 25 readings. The abstract gives no test. An exact one-sided test gives p = .036, the figure [a review](r-silva-review-mediums.md) also reports. Control readings came from the other deceased person of the same gender read in the same session.
 
-**Grading.** Three levels of blinding. Registration in advance is unchecked for this study. The same group and protocol produced [the 100 readings](r-tressoldi-100-readings.md) and [the registered report](r-tressoldi-registered-report.md). The later paper calls these 38 preliminary results obtained with the same protocol and does not say plainly whether they are among the 100. Until the data file is opened the two must not be added together.
+**Grading.** Three levels of blinding. Registration in advance is unchecked for this study. The same group and nearly the same protocol, with one answer category later dropped, produced [the 100 readings](r-tressoldi-100-readings.md) and [the registered report](r-tressoldi-registered-report.md). The later paper calls these 38 preliminary results obtained with the same protocol and does not say plainly whether they are among the 100. Until the data file is opened the two must not be added together.
