@@ -7,8 +7,8 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 167 | 1 | 38 | 117 | 11 | 0 |
-| Computed | 47 | 1 | 0 | 37 | 9 | 0 |
+| Records | 167 | 1 | 38 | 116 | 9 | 3 |
+| Computed | 47 | 1 | 0 | 35 | 4 | 7 |
 | Hypotheses | 85 | 39 | 46 | 0 | 0 | 0 |
 | Arguments | 14 | 0 | 3 | 8 | 3 | 0 |
 
@@ -16,7 +16,7 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 - Sources: 454
 - Forecasts: 8 open, 0 resolved
 - Tasks: 41 open, 0 claimed
-- Sessions logged: 26, contributors: 2
+- Sessions logged: 28, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -306,8 +306,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [c-death-match-flag](claims/death/c-death-match-flag.md) | computed | L2 |
 | [c-death-other-person](claims/death/c-death-other-person.md) | computed | L2 |
 | [c-death-retest-floor](claims/death/c-death-retest-floor.md) | computed | L2 |
-| [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L3 |
-| [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L3 |
+| [c-dhca-guess-overlap](claims/anomalies/c-dhca-guess-overlap.md) | computed | L4 |
+| [c-dhca-overlap](claims/anomalies/c-dhca-overlap.md) | computed | L4 |
 | [c-double-neutron-star-asymmetry](claims/purpose/c-double-neutron-star-asymmetry.md) | computed | L2 |
 | [c-earth-mass-fraction](claims/cosmos/c-earth-mass-fraction.md) | computed | L2 |
 | [c-ellis-curvature-decay](claims/cosmos/c-ellis-curvature-decay.md) | computed | L3 |
@@ -335,11 +335,11 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [c-stellar-linear-window](claims/cosmos/c-stellar-linear-window.md) | computed | L3 |
 | [c-stellar-window](claims/cosmos/c-stellar-window.md) | computed | L3 |
 | [c-strange-quark-matter-mass-limit](claims/purpose/c-strange-quark-matter-mass-limit.md) | computed | L2 |
-| [c-target-benchmark](claims/anomalies/c-target-benchmark.md) | computed | L3 |
-| [c-target-cutoff-evidence](claims/anomalies/c-target-cutoff-evidence.md) | computed | L2 |
-| [c-target-design](claims/anomalies/c-target-design.md) | computed | L3 |
-| [c-target-joint-design](claims/anomalies/c-target-joint-design.md) | computed | L3 |
-| [c-target-stable-design](claims/anomalies/c-target-stable-design.md) | computed | L2 |
+| [c-target-benchmark](claims/anomalies/c-target-benchmark.md) | computed | L4 |
+| [c-target-cutoff-evidence](claims/anomalies/c-target-cutoff-evidence.md) | computed | L4 |
+| [c-target-design](claims/anomalies/c-target-design.md) | computed | L4 |
+| [c-target-joint-design](claims/anomalies/c-target-joint-design.md) | computed | L4 |
+| [c-target-stable-design](claims/anomalies/c-target-stable-design.md) | computed | L4 |
 | [r-adams-not-optimized](claims/purpose/r-adams-not-optimized.md) | record | L1 |
 | [r-adams-planet-constraints](claims/cosmos/r-adams-planet-constraints.md) | record | L3 |
 | [r-adams-stellar-window](claims/cosmos/r-adams-stellar-window.md) | record | L3 |
@@ -349,8 +349,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-altenberg-compromise](claims/purpose/r-altenberg-compromise.md) | record | L2 |
 | [r-armstrong-reward-unidentifiable](claims/purpose/r-armstrong-reward-unidentifiable.md) | record | L2 |
 | [r-autonomous-math-2026](claims/access/r-autonomous-math-2026.md) | record | L1 |
-| [r-aware1-awareness](claims/anomalies/r-aware1-awareness.md) | record | L2 |
-| [r-aware2-targets](claims/anomalies/r-aware2-targets.md) | record | L3 |
+| [r-aware1-awareness](claims/anomalies/r-aware1-awareness.md) | record | L4 |
+| [r-aware2-targets](claims/anomalies/r-aware2-targets.md) | record | L4 |
 | [r-barnes-multiverse-likelihood](claims/cosmos/r-barnes-multiverse-likelihood.md) | record | L2 |
 | [r-barnes-tuned-likelihood](claims/cosmos/r-barnes-tuned-likelihood.md) | record | L2 |
 | [r-beischel-2015-mediums](claims/anomalies/r-beischel-2015-mediums.md) | record | L2 |
@@ -381,7 +381,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L2 |
 | [r-delorme-2013-mediums-accuracy](claims/anomalies/r-delorme-2013-mediums-accuracy.md) | record | L2 |
 | [r-delorme-cause-of-death](claims/anomalies/r-delorme-cause-of-death.md) | record | L2 |
-| [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L3 |
+| [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L4 |
 | [r-dogen-forgetting](claims/access/r-dogen-forgetting.md) | record | L1 |
 | [r-dufner-concern](claims/mind/r-dufner-concern.md) | record | L1 |
 | [r-eckankar-compilation](claims/access/r-eckankar-compilation.md) | record | L1 |
@@ -583,10 +583,10 @@ Routine verification work is not written as tasks. It is computed from the ledge
 - **L1, 3 items** need: a failed faithfulness or red-team check is unresolved (skill: `formalize-argument`)
 - **L1, 37 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 8 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
-- **L2, 8 items** need: a red-team pass from another session (skill: `red-team`)
+- **L2, 7 items** need: a red-team pass from another session (skill: `red-team`)
 - **L2, 109 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
-- **L2, 37 items** need: an independent recomputation from another session (skill: `add-calc`)
+- **L2, 35 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 3 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
-- **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
-- **L3, 11 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
+- **L3, 4 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
+- **L3, 9 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
 
