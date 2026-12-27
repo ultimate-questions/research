@@ -90,7 +90,7 @@ const color = (id) => palette[layout.indexOf(branches[id]?.root) % palette.lengt
 const stats = [
   ['questions', 'Questions', ids.length],
   ['layers', 'Claims & arguments', data.items.length],
-  ['checked', 'Checked (L2+)', data.items.filter((i) => i.level >= 2).length],
+  ['checked', '<button class="explain" aria-controls="method" aria-expanded="false">Checked (L2+) ⓘ</button>', data.items.filter((i) => i.level >= 2).length],
   ['book', 'Sources', data.sources],
   ['clock', 'Sessions', data.sessions.length],
 ];
@@ -108,6 +108,19 @@ $('#stats').innerHTML = stats
       '</div></div>',
   )
   .join('');
+
+const method = $('#method');
+function showMethod(open) {
+  method.hidden = !open;
+  document.querySelectorAll('.explain').forEach((button) => button.setAttribute('aria-expanded', open));
+}
+document.querySelectorAll('.explain').forEach((button) => {
+  button.onclick = () => {
+    showMethod(method.hidden);
+    if (!method.hidden) $('.intro').scrollIntoView({ block: 'start' });
+  };
+});
+const levelNames = [...$('.levels').querySelectorAll('dt')].map((dt) => dt.textContent);
 
 function questionButton(id, focus = false) {
   const q = questions[id],
@@ -244,6 +257,7 @@ function inspect(id) {
     ' of ' +
     b.items.length +
     ' claims and arguments checked at L2 or higher, including subquestions.</p>' +
+    '<details><summary>What do L0–L4 mean?</summary>' + $('.levels').outerHTML + '</details>' +
     (q.resolution
       ? '<details><summary>What would resolve this?</summary><p>' +
         escapeText(q.resolution) +
@@ -261,7 +275,7 @@ function inspect(id) {
       'Claims and arguments',
       b.items.map(
         (i) =>
-          '<p><small>L' + i.level + ' · ' + i.kind + '</small><br>' + link(i.path, i.title) + '</p>',
+          '<p><small>' + levelNames[i.level] + ' · ' + i.kind + '</small><br>' + link(i.path, i.title) + '</p>',
       ),
     );
   trail.push(id);
@@ -291,7 +305,7 @@ function expand(active) {
   $('#expand').innerHTML = icon(active ? 'shrink' : 'expand');
   $('#expand').setAttribute('aria-label', active ? 'Collapse map' : 'Expand map');
   document
-    .querySelectorAll('header,.heading,#stats,#latest,.section,#focus,footer')
+    .querySelectorAll('header,.heading,.intro,#method,#stats,#latest,.section,#focus,footer')
     .forEach((el) => (el.inert = active));
 }
 expand(false);
@@ -486,7 +500,7 @@ resize.observe($('#space'));
 // Refresh an idle, hosted overview only. Local downloads stay on their original revision.
 if (location.protocol === 'https:' || location.protocol === 'http:') {
   const idle = () =>
-    !document.hidden && !$('#overview').hidden && !dialog.open && !map.classList.contains('large');
+    !document.hidden && !$('#overview').hidden && method.hidden && !dialog.open && !map.classList.contains('large');
   async function checkRevision() {
     if (!idle()) return;
     try {
