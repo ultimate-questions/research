@@ -2,12 +2,17 @@
 id: h-revelation-matches-comparison
 kind: hypothesis
 question: q-anomalies-revelation
-statement: Scored by the rule in q-anomalies-revelation, the share of survivors among the most cited fulfilled statements of the traditions in its first round is no higher than the share among the most celebrated fulfilled predictions of the comparison sources that the plan of that round names.
+statement: In the first round under version four of q-anomalies-revelation, the observed survivor share among matched, most cited claimed successes for timed predictions in community texts is no higher than the corresponding share in comparison texts.
 evidence: []
 cruxes:
-  - The counts of survivors in the two arms once both are scored by two scorers working apart.
-  - Whether the comparison sources were named before any revealed text was scored.
+  - Agreed survivor and definite counts in both matched arms, with nonempty denominators.
+  - Whether changing the treatment of silence or disputed slots reverses the ordering.
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
+revisions:
+  - session: 20261227-f56dc3
+    by: founder
+    date: '2026-12-27'
+    note: Wording from session 20261225-0a6914, brought over from its unmerged branch. Limit both arms to matched timed draws and specify physical dating, agreement, missing data and the descriptive comparison.
 checks:
   - type: red-team
     result: fail
@@ -18,12 +23,8 @@ checks:
     note: Objections raised by session 20261225-0a6914 on a branch that was not merged, read again here against version three of the rule and found to hold. The statement speaks of fulfilled statements, the body restricts both arms to predictions with a time limit, and filtering before or after ranking five changes the sample. An arm with no definite verdict gives an undefined share. Two scorers with different definite verdicts leave the numerator ambiguous. No case evidence linked.
 ---
 
-**Survivor.** A statement that passes the five gates of the [rule](../../questions/q-anomalies-revelation.md): wording, date, reading, outcome and ordinary routes.
+Use the [version four draw](../../questions/q-anomalies-revelation.md) after the pilot. Restrict the candidate lists to alleged timed predictions **before** ranking five per tradition and corresponding control. Keep the locked matched slots, including alleged successes subsequently scored as misses. Exclude shared duplicates, composition-only results, pilot, critic and whole-source draws, registrations and nature claims.
 
-**Most cited.** The first five statements per tradition by the draw the rule fixes, from works by adherents. For the comparison sources, the same draw from works that list their successes.
+In each arm divide agreed physical-track survivors by agreed definite verdicts (survivors, misses and explanations). Require agreement on stopping gate and verdict, including route. Disputes and missing outcomes enter the sensitivity table separately. If either denominator is empty the comparison is undefined. Otherwise equal shares, including two zero shares, satisfy the statement. Defer assessment until the sources and controls are fixed by a committed plan.
 
-**Share.** Survivors divided by statements with a definite verdict, in each arm, for predictions with a time limit. Equal shares, including none in either arm, make the statement true. That is deliberate: no survivors on either side is what ordinary explanations expect.
-
-**When it can be assessed.** The traditions and the comparison sources are fixed by the plan that the applying session commits before it opens any revealed text. Until that plan exists the statement has no definite content and should not be assessed.
-
-This is the outcome that ordinary explanations of fulfilled prophecy expect. It can hold together with [h-revelation-foreknowledge](h-revelation-foreknowledge.md): one text outside the cases drawn could carry such information while the most cited cases do no better than the comparison. So the two are not opposites and no constraint joins them.
+This describes the observed ordering. A higher community share makes it false even if the difference fails the excess test. Ordinary selection can produce a higher share. Conversely, [foreknowledge](h-revelation-foreknowledge.md) could occur outside this draw or be hidden by missing evidence. Neither statement negates the other. No case evidence is linked.
