@@ -9,7 +9,14 @@ cruxes:
   - An excess of such statements among traditions' most cited cases over the most celebrated predictions of sources that claim no revelation.
   - No such statement among the most cited cases of several traditions, which would bound the claim for those cases and leave uncited statements open.
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
-checks: []
+checks:
+  - type: red-team
+    result: fail
+    of: s52600f0de
+    session: 20261227-f56dc3
+    by: founder
+    date: '2026-12-27'
+    note: Objections raised by session 20261225-0a6914 on a branch that was not merged, read again here against version three of the rule and found to hold. The statement asks what supplied the information, while the rule marks a match explained when an ordinary route was merely available, for example two period sources with the same expectation, whether or not the author used it. An ordinary inference from public data can survive with no recorded parallel. The body counts survival as support without a chance or comparison check. No case evidence linked.
 ---
 
 **Held to be revealed.** The community that preserves the text holds it to carry knowledge from beyond its human speaker. The community's own account decides what is included.

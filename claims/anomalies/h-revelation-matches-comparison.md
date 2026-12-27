@@ -8,7 +8,14 @@ cruxes:
   - The counts of survivors in the two arms once both are scored by two scorers working apart.
   - Whether the comparison sources were named before any revealed text was scored.
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
-checks: []
+checks:
+  - type: red-team
+    result: fail
+    of: s4035f3bed
+    session: 20261227-f56dc3
+    by: founder
+    date: '2026-12-27'
+    note: Objections raised by session 20261225-0a6914 on a branch that was not merged, read again here against version three of the rule and found to hold. The statement speaks of fulfilled statements, the body restricts both arms to predictions with a time limit, and filtering before or after ranking five changes the sample. An arm with no definite verdict gives an undefined share. Two scorers with different definite verdicts leave the numerator ambiguous. No case evidence linked.
 ---
 
 **Survivor.** A statement that passes the five gates of the [rule](../../questions/q-anomalies-revelation.md): wording, date, reading, outcome and ordinary routes.

@@ -6,7 +6,14 @@ statement: With 30 scored statements in each of two arms and no statement passin
 calc: {script: calc/revelation_thresholds.py, key: n30_c0_p01, value: 7, rel_tol: 1.0e-06}
 depends_on: []
 created: {session: 20261225-4cf972, by: founder, date: 2026-12-25}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: sd530ecb29
+    session: 20261227-f56dc3
+    by: founder
+    date: '2026-12-27'
+    note: Placed the survivors one at a time without replacement by a recursion in exact fractions, with no binomial formula. Got 5 and 7 with no control survivor, 7 and 9 with one, 6 for arms of 10 to 19 and 7 for arms of 20 to 300, 13 for 30 against 10 and 4 for 10 against 30. All match. This session had already read the script, so the recomputation was not blind. Session 20261225-0a6914 reported a pass by another method before reading it, on a branch that was not merged. Checks the arithmetic only.
 ---
 
 Run `python3 calc/revelation_thresholds.py`. The counts use exact fractions. No input comes from a source.
