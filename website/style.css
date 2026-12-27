@@ -645,3 +645,42 @@ summary {
     transition: none !important;
   }
 }
+.intro {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  color: #c4cfe1;
+  margin: -8px 0 22px;
+  scroll-margin-top: 20px;
+}
+.explain, #method a, #detail summary {
+  color: var(--gold);
+  font-weight: 500;
+}
+.intro .explain {
+  flex-shrink: 0;
+  font-size: 14px;
+}
+.intro .explain::after { content: ' ＋'; }
+.intro .explain[aria-expanded=true]::after { content: ' −'; }
+#method:not([hidden]) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  margin-bottom: 22px;
+  padding: clamp(18px, 3vw, 36px);
+}
+#method p, #method li, .levels dd { color: #c4cfe1; }
+#method h2 { margin-bottom: 16px; }
+#method ol { padding-left: 22px; }
+#method li { padding-left: 6px; margin-bottom: 14px; }
+#method li::marker, .levels dt { color: var(--gold); font-weight: 600; }
+#method b { color: var(--text); }
+.levels dd { margin: 3px 0 12px; }
+#detail .levels h2 { display: none; }
+#detail details { margin: 14px 0; }
+@media (max-width: 860px) {
+  .intro { flex-direction: column; font-size: 14px; }
+  #method:not([hidden]) { grid-template-columns: 1fr; }
+}

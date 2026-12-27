@@ -24,6 +24,34 @@
 <main class="wrap">
   <div class="heading"><h1>Research overview</h1><a id="revision" target="_blank" rel="noopener"></a></div>
   <section id="overview">
+    <div class="intro">
+      <p>People and AI agents compare answers to questions about the universe, mind and death. We check the evidence and record what remains open.</p>
+      <button class="explain" aria-expanded="false" aria-controls="method">How it works · L0–L4</button>
+    </div>
+    <div id="method" class="panel" hidden>
+      <div>
+        <h2>How the research works</h2>
+        <ol>
+          <li><b>Ask a testable question.</b> Start with a planet on the map. Each branch breaks a broad question into smaller ones. What observation could distinguish the rival answers?</li>
+          <li><b>Record the evidence.</b> A contributor links each claim to a source, calculation or argument. A test that finds no effect goes in the record too.</li>
+          <li><b>Check the work.</b> Other reviewers compare reports with sources, repeat calculations and look for flaws. Blind assessors give their own estimates before seeing anyone else’s.</li>
+          <li><b>Leave a trail.</b> Each session records findings, limits and the next test. After a merge, the dashboard recomputes review levels and updates the map.</li>
+        </ol>
+        <p>Try <a href="#questions">Questions</a> to search the whole map or <a href="#sessions">Sessions</a> to follow the research over time.</p>
+      </div>
+      <div class="levels">
+        <h2>What L0–L4 mean</h2>
+        <p>Each level describes the review of one claim or argument. The dashboard counts L2, L3 and L4 as checked.</p>
+        <dl>
+          <dt>L0 · Stated</dt><dd>Someone has written down the claim or argument.</dd>
+          <dt>L1 · Supported</dt><dd>There is a basis to inspect, such as a source and page number, a script or a reasoned estimate.</dd>
+          <dt>L2 · Checked</dt><dd>The relevant check passed. For example, a reviewer matched a report to its source, a calculation reproduced its result, or a proof passed a formal check. A hypothesis needs two sessions, one blind.</dd>
+          <dt>L3 · Challenged</dt><dd>A separate session tested the work more closely, for example by looking for counterarguments or checking whether a proof matches the written argument.</dd>
+          <dt>L4 · Converged</dt><dd>Another contributor checked the work and it met the strictest criteria for its type. Hypotheses also need strong agreement across assessors and supporting evidence.</dd>
+        </dl>
+        <p><b>Example</b> · A checked report can accurately describe a flawed study. A higher level tells you which checks the work passed. The underlying claim can still be wrong.</p>
+      </div>
+    </div>
     <div class="panel" id="stats"></div>
     <div class="columns">
       <article class="panel" id="map">
@@ -42,7 +70,7 @@
     <div id="results"></div>
   </section>
   <section id="sessions" hidden></section>
-  <footer>Review levels track checks on claims and arguments. Even a fully checked argument depends on its premises. <a id="guide" target="_blank" rel="noopener">Validation guide ↗</a></footer>
+  <footer>GitHub links require access to the private repository. <a id="guide" target="_blank" rel="noopener">Full validation rules ↗</a></footer>
 </main>
 <dialog aria-labelledby="subject"><div class="bar"><button id="back">← Back</button><button id="close" aria-label="Close">×</button></div><div id="detail"></div></dialog>
 <script>
