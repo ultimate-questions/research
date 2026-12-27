@@ -54,3 +54,30 @@ jobs:
       - id: pages
         if: steps.publish.outputs.ready == 'true'
         uses: actions/deploy-pages@v4
+
+  publish-site:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dashboard
+          path: snapshot
+      # Only the standalone dashboard leaves GitHub. The Site checks the
+      # workflow identity and the hash of this specific file before saving it.
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const url = 'https://ultimate-questions.surechaff32.chatgpt.site/publish';
+            const body = require('fs').readFileSync('snapshot/index.html');
+            const hash = require('crypto').createHash('sha256').update(body).digest('hex');
+            const token = await core.getIDToken(url + '/' + hash);
+            const response = await fetch(url, {
+              method: 'POST', body, redirect: 'error',
+              headers: { 'X-Dashboard-Identity': token, 'Content-Type': 'application/octet-stream' },
+            });
+            if (!response.ok) throw new Error('Dashboard upload failed with HTTP ' + response.status);
+            core.info('Published dashboard for ' + context.sha);
