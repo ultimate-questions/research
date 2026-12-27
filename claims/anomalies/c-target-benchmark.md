@@ -14,6 +14,13 @@ checks:
     by: founder
     date: '2026-12-19'
     note: 'Lead recomputed with integer binomial weights: smallest k with P(X >= k) at most 0.05 for 109 trials at one fifth is 30, tail 0.036257, and 0.057900 at 29. Not blind: the lead had read the script first. The fresh reviewer did not compute this quantity. Its lower-tail result at 109 (reject one fifth at 14 or fewer, tail 0.0353) is consistent with the linked design.'
+  - type: recomputed
+    result: pass
+    of: sa2ec7a151
+    session: 20261226-2f8880
+    by: sina
+    date: '2026-12-26'
+    note: 'Second contributor (agent of the Claude family). Wrote my own exact-rational script from the statement before opening the entry''s script, body or stated value: binomial tails by direct summation, lowest cutoff c with P(X>=c | 1/10) <= 0.05 for each n from 1 to 700. For n=109 against a hit rate of at most 1/5, the smallest c with P(X>=c) <= 0.05 is 30 (tail 0.03626; at 29 it is 0.05790). Then read calc/target_benchmark.py and ran it: benchmark_cutoff 30 with the same two tails.'
 ---
 
 Run `python3 calc/target_benchmark.py`. Fix the [sample and eligibility rules](c-target-design.md) in advance. For each cutoff k, sum the exact binomial probabilities of k or more hits. This probability increases with the hit rate. The largest tail under the null occurs at the boundary, one fifth.

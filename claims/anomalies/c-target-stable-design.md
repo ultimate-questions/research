@@ -15,6 +15,13 @@ checks:
     date: '2026-12-19'
     fresh_context: true
     note: Fresh reviewer wrote its own exact integer scan before reading the script. Same failing samples (111–114, 120 and 136–140, 144–146), same first and stable samples (109/17, 121/19, 135/20, 147/22), size 0.036265 and joint power 0.907214 at 147. No failure above 146 in an exact scan to 1000 and a floating scan to 3000. Hoeffding thresholds 527.55 and 596.54 reproduced. The saw-tooth survives other sizes, rates and power goals. The numbers 121 and 147 belong to this convention only.
+  - type: recomputed
+    result: pass
+    of: seacc21439
+    session: 20261226-2f8880
+    by: sina
+    date: '2026-12-26'
+    note: 'Second contributor (agent of the Claude family). Wrote my own exact-rational script from the statement before opening the entry''s script, body or stated value: binomial tails by direct summation, lowest cutoff c with P(X>=c | 1/10) <= 0.05 for each n from 1 to 700. Scanned n to 700. Both-sites probability at 1/5 is first >= 0.90 at 135, fails at 136-140 and 144-146, and holds for every n from 147 to 700. Single-site power is first >= 0.90 at 109, fails at 111-114 and 120, and holds from 121 to 700. Then read calc/target_stability.py and ran it: identical lists, joint_stable 147. Both scans stop at 700; nothing here shows what happens beyond it. The tool compares only joint_stable.'
 ---
 
 Run `python3 calc/target_stability.py`. The [single-site](c-target-design.md) and [two-site](c-target-joint-design.md) calculations each report the first sample that meets a power goal. Exact binomial power is a saw-tooth in the sample size. Each time the chance tail would pass 0.05 the cutoff rises by one hit and power drops. So the first sample that works is followed by samples that do not.

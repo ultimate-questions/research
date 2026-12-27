@@ -21,6 +21,13 @@ checks:
     by: founder
     date: '2026-12-19'
     note: 'Attacked with the fresh derivation in docs/replications/20261218-617bfc/three/report.md. The statement stands as worded. As a plan it is knife-edged: with the cutoff re-derived, joint power is below 0.90 at 136 to 140 and 144 to 146, and the first sample that is safe for every larger one is 147 with 22 hits (c-target-stable-design). At the cutoff of 20 hits the count is 1.37 times as probable at one fifth as at chance (c-target-cutoff-evidence). A target leak on one ninth of trials with no effect gives the same hit rate as the alternative.'
+  - type: recomputed
+    result: pass
+    of: s5ba87e245
+    session: 20261226-2f8880
+    by: sina
+    date: '2026-12-26'
+    note: 'Second contributor (agent of the Claude family). Wrote my own exact-rational script from the statement before opening the entry''s script, body or stated value: binomial tails by direct summation, lowest cutoff c with P(X>=c | 1/10) <= 0.05 for each n from 1 to 700. Smallest n with (power at 1/5) squared >= 0.90 is 135, cutoff 20, joint probability 0.90446. Then read calc/target_benchmark.py and ran it: joint_per_site 135, joint_cutoff 20, joint_power 0.90446, per-site size 0.04836. The squaring assumes the two sites are independent and share the hit rate, as the statement says.'
 ---
 
 Run `python3 calc/target_benchmark.py`. Keep the [original protocol](c-target-design.md) and require the power target for **both successes together**. For each candidate sample size from one upward, choose the lowest hit count with a chance tail at most 0.05. A higher cutoff cannot increase power. Square the tail at one fifth for two independent sites. Search every sample size because discreteness can make power decrease at the next size.

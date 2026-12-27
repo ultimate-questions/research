@@ -281,6 +281,30 @@ class ComputedLevels(Base):
         self.assertTrue(any("calc gives" in e for e in led.errors))
         self.assertEqual(led.levels["c-x"][0], 1)
 
+    def test_level_does_not_depend_on_the_order_of_ids(self):
+        # c-a sorts before its input c-x. Both are recomputed by another contributor, so both
+        # qualify for the top level whichever is levelled first.
+        self.computed(42)
+        self.m.item("claims/test", {
+            "id": "c-a", "kind": "computed", "question": "q-test", "statement": "x is 42 again.",
+            "calc": {"script": "calc/x.py", "key": "x", "value": 42}, "depends_on": ["c-x"],
+            "created": self.m.created(), "checks": []})
+        self.m.add_check("claims/test", "c-x", "recomputed", "pass", S3)
+        self.m.add_check("claims/test", "c-a", "recomputed", "pass", S3)
+        self.assertEqual(self.level("c-x"), 4)
+        self.assertEqual(self.level("c-a"), 4)
+
+    def test_calculations_that_depend_on_each_other_do_not_hang(self):
+        self.computed(42)
+        self.m.update("claims/test", "c-x", depends_on=["c-a"])
+        self.m.item("claims/test", {
+            "id": "c-a", "kind": "computed", "question": "q-test", "statement": "x is 42 again.",
+            "calc": {"script": "calc/x.py", "key": "x", "value": 42}, "depends_on": ["c-x"],
+            "created": self.m.created(), "checks": []})
+        led = self.m.ledger()
+        self.assertIn("c-a", led.levels)
+        self.assertIn("c-x", led.levels)
+
     def test_changing_the_script_voids_recomputation(self):
         self.computed(42)
         self.m.add_check("claims/test", "c-x", "recomputed", "pass", S3)
