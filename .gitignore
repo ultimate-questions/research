@@ -5,3 +5,4 @@ formal/.lake/
 formal/.uq_*.lean
 .DS_Store
 .claude/settings.local.json
+_site/
