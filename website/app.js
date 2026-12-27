@@ -482,3 +482,26 @@ function draw() {
 }
 const resize = new ResizeObserver(draw);
 resize.observe($('#space'));
+
+// Refresh an idle, hosted overview only. Local downloads stay on their original revision.
+if (location.protocol === 'https:' || location.protocol === 'http:') {
+  const idle = () =>
+    !document.hidden && !$('#overview').hidden && !dialog.open && !map.classList.contains('large');
+  async function checkRevision() {
+    if (!idle()) return;
+    try {
+      const response = await fetch('revision.txt', { cache: 'no-store' });
+      if (!response.ok) return;
+      const sha = (await response.text()).trim();
+      if (!/^[a-f0-9]{40}$/.test(sha) || sha === data.sha || !idle()) return;
+      const url = new URL(location.href);
+      if (url.searchParams.get('rev') === sha) return;
+      url.searchParams.set('rev', sha);
+      location.replace(url);
+    } catch {
+      // Keep the last good snapshot during network interruptions.
+    }
+  }
+  setInterval(checkRevision, 120000);
+  document.addEventListener('visibilitychange', checkRevision);
+}

@@ -10,13 +10,13 @@ One way in is [mystical experience across traditions](questions/q-access-mystici
 
 ## Research dashboard
 
-Open the latest successful [Research dashboard run](../../actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
+Open the latest successful [Research dashboard run](https://github.com/ardalan/ultimate-questions/actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
 
 Select a planet to explore its branch. Item counts include all descendant questions. Checked counts include claims and arguments at L2 or higher, with levels computed by the same tool as the ledger. The latest findings are excerpts from **Found** in sessions with a work marker or new items under one question. **Sessions** includes the other logs too. Read the full log for qualifications and context. The dashboard omits assessment values.
 
 To build locally with the [tool requirements](tools/requirements.txt) installed, run `python3 tools/dashboard.py` and open `_site/index.html`. Use a clean checkout for links that match the snapshot. The first build runs the calculations and can take several minutes. The sources are in [website/](website/).
 
-For automatic hosting on pushes to `main`, the owner can select GitHub Actions in Settings → Pages, confirm who can view the site and set the repository variable `PUBLISH_DASHBOARD` to `true`. Run the workflow on `main` or wait for the next push. A Pages site can be public even for a private repository. The HTML contains research text, so keep publication disabled unless the intended audience has access.
+For automatic hosting on pushes to `main`, the owner can select GitHub Actions in Settings → Pages, confirm who can view the site and set the repository variable `PUBLISH_DASHBOARD` to `true`. Run the workflow on `main` or wait for the next push. The hosted overview checks for a new deployment every two minutes while visible and waits while a question or the expanded map is open. A Pages site can be public even for a private repository. The HTML contains research text, so keep publication disabled unless the intended audience has access.
 
 ## The idea
 

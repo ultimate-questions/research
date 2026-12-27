@@ -89,6 +89,7 @@ def main():
     output = ROOT / "_site" / "index.html"
     output.parent.mkdir(exist_ok=True)
     output.write_text(render(data), encoding="utf-8")
+    output.with_name("revision.txt").write_text(data["sha"] + "\n", encoding="utf-8")
     print(output)
 
 
