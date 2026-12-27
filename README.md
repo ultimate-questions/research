@@ -20,7 +20,9 @@ Select a planet to explore its branch. Item counts include all descendant questi
 
 To build locally with the [tool requirements](tools/requirements.txt) installed, run `python3 tools/dashboard.py` and open `_site/index.html`. Use a clean checkout for links that match the snapshot. The first build runs the calculations and can take several minutes. The sources are in [website/](website/).
 
-For an optional second deployment on pushes to `main`, the owner can select GitHub Actions in Settings → Pages, confirm who can view the site and set the repository variable `PUBLISH_DASHBOARD` to `true`. Run the workflow on `main` or wait for the next push. The hosted overview checks for a new deployment every two minutes while visible and waits while a question or the expanded map is open. A Pages site can be public even for a private repository. The HTML contains research text, so keep publication disabled unless the intended audience has access.
+[GitHub Pages](https://ardalan.github.io/ultimate-questions/) serves the same public dashboard. Keep **Settings → Pages → Source** set to **GitHub Actions**. Publishing the main branch root directly can expose private files. The dashboard workflow stages only the generated index and revision marker. It runs on pushes to `main` and can also be run manually on `main`. Set the repository variable `PUBLISH_DASHBOARD` to `false` to pause future Pages deployments. To remove an existing deployment, unpublish it in Pages settings. The separate ChatGPT Sites deployment is unaffected.
+
+The hosted overview checks for updates every two minutes while visible and waits while a question or the expanded map is open.
 
 ## The idea
 

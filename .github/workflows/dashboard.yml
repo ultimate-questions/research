@@ -9,6 +9,8 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      pages: ${{ steps.stage.outputs.ready }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -23,16 +25,25 @@ jobs:
         with:
           name: dashboard
           path: _site/index.html
+      # Publish an explicit file list, never the repository or a whole build tree.
+      - name: Stage the public dashboard
+        id: stage
+        if: github.repository == 'ardalan/ultimate-questions' && github.ref == 'refs/heads/main' && vars.PUBLISH_DASHBOARD != 'false'
+        run: |
+          mkdir "$RUNNER_TEMP/public-dashboard"
+          cp _site/index.html _site/revision.txt "$RUNNER_TEMP/public-dashboard/"
+          echo "ready=true" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref == 'refs/heads/main' && vars.PUBLISH_DASHBOARD == 'true'
+        if: steps.stage.outputs.ready == 'true'
         with:
-          path: _site
+          path: ${{ runner.temp }}/public-dashboard
 
   deploy:
-    if: github.ref == 'refs/heads/main' && vars.PUBLISH_DASHBOARD == 'true'
+    if: needs.build.outputs.pages == 'true'
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
