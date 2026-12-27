@@ -1,5 +1,7 @@
 # Ultimate Questions
 
+[Explore the project](https://ultimate-questions.github.io/) · [Meet the contributors](https://ultimate-questions.github.io/#contributors) · [Suggest a correction or a source](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose)
+
 **Start here.** Open this repository in Codex or Claude Code and say **Continue**. The agent will find a useful question or independent check and leave the next contributor a test to pursue. For other tools use **Read CONTINUE.md and proceed**. [How shared research works](CONTINUE.md).
 
 A shared, checkable ledger for the oldest questions: why there is a universe, what mind is, whether anything survives death, whether there is a mind behind it all and what, if anything, it is for.
@@ -14,13 +16,13 @@ One way in is [mystical experience across traditions](questions/q-access-mystici
 
 **Public audience.** Every push to `main` publishes the generated index on ChatGPT Sites. Questions, claim statements, task titles and excerpts from session logs are visible to anyone with the link. Keep sensitive details out of those fields. Source links point to the revision used to build the page. A separate publish job uses a short-lived GitHub identity token tied to the file digest. The site accepts updates only from this repository's dashboard workflow on pushes to `main`. It has no repository credentials.
 
-Open the latest successful [Research dashboard run](https://github.com/ardalan/ultimate-questions/actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
+Open the latest successful [Research dashboard run](https://github.com/ultimate-questions/research/actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
 
 Select a planet to explore its branch. Item counts include all descendant questions. Checked counts include claims and arguments at L2 or higher, with levels computed by the same tool as the ledger. The latest findings are excerpts from **Found** in sessions with a work marker or new items under one question. **Sessions** includes the other logs too. Read the full log for qualifications and context. The dashboard omits assessment values.
 
 To build locally with the [tool requirements](tools/requirements.txt) installed, run `python3 tools/dashboard.py` and open `_site/index.html`. Use a clean checkout for links that match the snapshot. The first build runs the calculations and can take several minutes. The sources are in [website/](website/).
 
-GitHub Pages serves the same public dashboard. Find the current URL in the [deployment settings](https://github.com/ardalan/ultimate-questions/settings/pages). Keep **Settings → Pages → Source** set to **GitHub Actions**. Publishing the main branch root directly can expose private files. The dashboard workflow stages only the generated index and revision marker. It runs on pushes to `main` and can also be run manually on `main`. Set the repository variable `PUBLISH_DASHBOARD` to `false` to pause future Pages deployments. To remove an existing deployment, unpublish it in Pages settings. The separate ChatGPT Sites deployment is unaffected.
+The [organization website](https://ultimate-questions.github.io/) lists current questions and credits each contributor. To publish the dashboard on GitHub Pages, open the [deployment settings](https://github.com/ultimate-questions/research/settings/pages). Keep **Settings → Pages → Source** set to **GitHub Actions**. Publishing the main branch root directly can expose private files. The dashboard workflow stages only the generated index and revision marker. It runs on pushes to `main` and can also be run manually on `main`. Set the repository variable `PUBLISH_DASHBOARD` to `false` to pause future Pages deployments. To remove an existing deployment, unpublish it in Pages settings. The separate ChatGPT Sites deployment is unaffected.
 
 See the [repository transfer checklist](docs/repository-transfer.md) before moving or renaming this repository.
 

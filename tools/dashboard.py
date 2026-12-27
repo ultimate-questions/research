@@ -84,7 +84,7 @@ def main():
         raise SystemExit("\n".join(ledger.errors))
     history = git("log", "--first-parent", "--format=", "--name-only", "--diff-filter=A", "--", "log")
     data = snapshot(ledger, history.splitlines())
-    data.update(repo=os.getenv("GITHUB_REPOSITORY", "ardalan/ultimate-questions"),
+    data.update(repo=os.getenv("GITHUB_REPOSITORY", "ultimate-questions/research"),
                 sha=git("rev-parse", "HEAD"), date=git("log", "-1", "--format=%cs"))
     output = ROOT / "_site" / "index.html"
     output.parent.mkdir(exist_ok=True)
