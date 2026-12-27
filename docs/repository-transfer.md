@@ -4,11 +4,11 @@ The intended destination is `ultimate-questions/research`. A transfer and a visi
 
 ## Before the transfer
 
-- Record the current main commit, branch tips, tags, open pull requests and collaborator roles. Save a private mirror. Coordinate with contributors who have work in progress. Repeat the release review for any later changes.
+- Record the current main commit, branch tips, tags, open pull requests and collaborator roles. Save a private backup of all refs and verify it. Coordinate with contributors who have work in progress. Repeat the release review for any later changes.
 - Review the full history for personal data, including Git author and committer addresses. Check old branches, pull requests, comments, workflow logs, downloadable artifacts and rights to third-party material. Confirm contributors understand what will become public. A mailmap changes display names and leaves the original commit data accessible.
-- Resolve the owner's licensing decision in [the existing task](../tasks/t-choose-license.md). Document exceptions for third-party content. Public visibility by itself grants no general licence to reuse the work.
+- Leave [the licensing decision](../tasks/t-choose-license.md) open until the owner reviews third-party material. Check that included excerpts and files may be redistributed before publishing them. Public visibility by itself grants no general licence to reuse the work.
 - Review organization base permissions, Actions policy, branch rules and the connector's access. Restrict write access to designated contributors. Check that the validation workflow can run safely on external contributions. Require review for changes to automation, validation and research rules.
-- Prepare the dashboard receiver to accept the destination workflow identity. Keep the numeric repository ID, signed digest, exact workflow path, push event and main branch checks. Update the community site's public data URL with a fallback before removing the old Pages source.
+- Confirm the dashboard receiver accepts the destination workflow identity. Keep the numeric repository ID, signed digest, exact workflow path, push event and main branch checks. Verify that the community site loads the signed export and can fall back to the project page. Have the owner review the dashboard workflow change before merging it by pull request.
 
 ## Transfer and publication
 
