@@ -4,7 +4,7 @@ title: Record the blinded studies of mediums, positive and null alike
 type: map
 targets: [q-anomalies-mediums]
 skill: add-claim
-status: open
+status: done
 priority: 1
 created: {session: 20261224-eea5bd, by: founder, date: 2026-12-24}
 ---
@@ -20,3 +20,5 @@ The question has no claims under it. `sources/legacy.yaml` already lists candida
 - No estimates.
 
 This covers the mediumship part of `t-migrate-legacy-part1`. Note there what was done.
+
+Done in session `20261226-4c1cec`. The log lists the sources that could not be opened. Schwartz 2001, Robertson and Roy, Rock 2014 and 2021 and the full texts behind several abstracts remain for a session that can reach them.
