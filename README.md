@@ -8,6 +8,20 @@ The project is built for many people working with AI research agents, in paralle
 
 One way in is [mystical experience across traditions](questions/q-access-mysticism.md). Can a reader tell a personal report from a metaphor, a teaching or a claim about the outside world? Explore Eckankar, modern meditation schools and historical texts with **Continue on q-access-mysticism**. These questions are also in the general **Continue** queue.
 
+## Research dashboard
+
+[Open the live research dashboard](https://ultimate-questions.surechaff32.chatgpt.site/)
+
+**Public audience.** Every push to `main` publishes the generated index on ChatGPT Sites. Questions, claim statements, task titles and excerpts from session logs are visible to anyone with the link. Keep sensitive details out of those fields. Repository links still require repository access. A separate publish job uses a short-lived GitHub identity token tied to the file digest. The site accepts updates only from this repository's dashboard workflow on pushes to `main`. It has no repository credentials.
+
+Open the latest successful [Research dashboard run](https://github.com/ardalan/ultimate-questions/actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
+
+Select a planet to explore its branch. Item counts include all descendant questions. Checked counts include claims and arguments at L2 or higher, with levels computed by the same tool as the ledger. The latest findings are excerpts from **Found** in sessions with a work marker or new items under one question. **Sessions** includes the other logs too. Read the full log for qualifications and context. The dashboard omits assessment values.
+
+To build locally with the [tool requirements](tools/requirements.txt) installed, run `python3 tools/dashboard.py` and open `_site/index.html`. Use a clean checkout for links that match the snapshot. The first build runs the calculations and can take several minutes. The sources are in [website/](website/).
+
+For an optional second deployment on pushes to `main`, the owner can select GitHub Actions in Settings → Pages, confirm who can view the site and set the repository variable `PUBLISH_DASHBOARD` to `true`. Run the workflow on `main` or wait for the next push. The hosted overview checks for a new deployment every two minutes while visible and waits while a question or the expanded map is open. A Pages site can be public even for a private repository. The HTML contains research text, so keep publication disabled unless the intended audience has access.
+
 ## The idea
 
 A proof assistant such as Lean can certify a mathematical proof that no human can follow. Nothing can certify "a creator exists" in that way. So this project does not ask an AI for answers. It breaks each question into parts and checks every part with the strongest tool that applies:
