@@ -25,10 +25,11 @@ jobs:
         with:
           name: dashboard
           path: _site/index.html
+      # The numeric repository ID survives transfers and excludes forks.
       # Publish an explicit file list, never the repository or a whole build tree.
       - name: Stage the public dashboard
         id: stage
-        if: github.repository == 'ardalan/ultimate-questions' && github.ref == 'refs/heads/main' && vars.PUBLISH_DASHBOARD != 'false'
+        if: github.repository_id == '1500327658' && github.ref == 'refs/heads/main' && vars.PUBLISH_DASHBOARD != 'false'
         run: |
           mkdir "$RUNNER_TEMP/public-dashboard"
           cp _site/index.html _site/revision.txt "$RUNNER_TEMP/public-dashboard/"
@@ -67,7 +68,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   publish-site:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.repository_id == '1500327658' && github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:

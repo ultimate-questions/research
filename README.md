@@ -12,7 +12,7 @@ One way in is [mystical experience across traditions](questions/q-access-mystici
 
 [Open the live research dashboard](https://ultimate-questions.surechaff32.chatgpt.site/)
 
-**Public audience.** Every push to `main` publishes the generated index on ChatGPT Sites. Questions, claim statements, task titles and excerpts from session logs are visible to anyone with the link. Keep sensitive details out of those fields. Repository links still require repository access. A separate publish job uses a short-lived GitHub identity token tied to the file digest. The site accepts updates only from this repository's dashboard workflow on pushes to `main`. It has no repository credentials.
+**Public audience.** Every push to `main` publishes the generated index on ChatGPT Sites. Questions, claim statements, task titles and excerpts from session logs are visible to anyone with the link. Keep sensitive details out of those fields. Source links point to the revision used to build the page. A separate publish job uses a short-lived GitHub identity token tied to the file digest. The site accepts updates only from this repository's dashboard workflow on pushes to `main`. It has no repository credentials.
 
 Open the latest successful [Research dashboard run](https://github.com/ardalan/ultimate-questions/actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
 
@@ -20,7 +20,9 @@ Select a planet to explore its branch. Item counts include all descendant questi
 
 To build locally with the [tool requirements](tools/requirements.txt) installed, run `python3 tools/dashboard.py` and open `_site/index.html`. Use a clean checkout for links that match the snapshot. The first build runs the calculations and can take several minutes. The sources are in [website/](website/).
 
-[GitHub Pages](https://ardalan.github.io/ultimate-questions/) serves the same public dashboard. Keep **Settings → Pages → Source** set to **GitHub Actions**. Publishing the main branch root directly can expose private files. The dashboard workflow stages only the generated index and revision marker. It runs on pushes to `main` and can also be run manually on `main`. Set the repository variable `PUBLISH_DASHBOARD` to `false` to pause future Pages deployments. To remove an existing deployment, unpublish it in Pages settings. The separate ChatGPT Sites deployment is unaffected.
+GitHub Pages serves the same public dashboard. Find the current URL in the [deployment settings](https://github.com/ardalan/ultimate-questions/settings/pages). Keep **Settings → Pages → Source** set to **GitHub Actions**. Publishing the main branch root directly can expose private files. The dashboard workflow stages only the generated index and revision marker. It runs on pushes to `main` and can also be run manually on `main`. Set the repository variable `PUBLISH_DASHBOARD` to `false` to pause future Pages deployments. To remove an existing deployment, unpublish it in Pages settings. The separate ChatGPT Sites deployment is unaffected.
+
+See the [repository transfer checklist](docs/repository-transfer.md) before moving or renaming this repository.
 
 The hosted overview checks for updates every two minutes while visible and waits while a question or the expanded map is open.
 
