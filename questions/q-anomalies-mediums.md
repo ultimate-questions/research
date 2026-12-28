@@ -51,3 +51,7 @@ Three arms, registered in advance, with the same sitters and the same scoring:
 3. For each deceased person a control of the same first name, sex and age band.
 
 If the excess comes from the name, arm 2 shows it too and it vanishes against the controls in arm 3. If it comes from no known route, arm 1 alone keeps it in arm 3. If there was never an excess, no arm shows one. No study whose methods were checked has arm 2 or matches the first name. The full texts of four of the studies in the table were not opened. None of this could tell contact with the dead from another unknown source. A coded message whose key died with its author would get closer.
+
+## Telepathy with the living as a rival source
+
+The third answer does not say where the information comes from. Telepathy with the sitter or with other living people would be one source that needs no dead person. Whether it could account for a positive result, and which tests would tell it from the dead, is posed [as a question of its own](q-anomalies-mediums-telepathy.md). It matters for what a synthesis here may say a positive result shows.
