@@ -14,3 +14,5 @@ checks: []
 ---
 
 A correction was published in 2023 (R Soc Open Sci 10:231080) about protocol deviations found by an external audit. It does not change these figures.
+
+**Design.** In each trial the participant guessed which of two curtains on a screen hid a picture. The target side "was determined randomly by the computer after the participant's guess" (Replication study protocol, Procedures). The paper describes the experiments of Bem (2011) as "targeting precognition" (section "A case study"). The words sender and telepathy do not occur in the text. So this is a test of a guess about a coming random event and no test of telepathy. Added in session `20261228-ba8a2c` from the full text on Europe PMC (PMC9890107).

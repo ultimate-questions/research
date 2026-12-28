@@ -54,4 +54,4 @@ If the excess comes from the name, arm 2 shows it too and it vanishes against th
 
 ## Telepathy with the living as a rival source
 
-The third answer does not say where the information comes from. Telepathy with the sitter or with other living people would be one source that needs no dead person. Whether it could account for a positive result, and which tests would tell it from the dead, is posed [as a question of its own](q-anomalies-mediums-telepathy.md). It matters for what a synthesis here may say a positive result shows.
+The third answer does not say where the information comes from. Telepathy with the sitter or with other living people would be one source that needs no dead person. Whether it can be told apart from the dead as a source, and by which tests, is posed [as a question of its own](q-anomalies-mediums-telepathy.md). It matters for what a synthesis here may say a positive result shows. That question comes second. The first-order work here, such as [opening the full texts](../tasks/t-mediums-open-full-texts.md), comes before it.

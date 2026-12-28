@@ -23,6 +23,6 @@ checks:
 
 **Design.** The mediums had earlier reported accurate information in the laboratory. An experimenter who knew nothing about the sitters or the deceased stood in for them. Each deceased parent was paired with a deceased peer of the same gender, in the words of the abstract "to optimize potential identifiable differences between readings". Such a pairing makes the intended reading easier to pick out, by any route that tells an older person from a younger one.
 
-**Grading.** Small sample. Registration in advance is unchecked. The authors say their design cannot tell survival from another paranormal source.
+**Grading.** Small sample. Registration in advance is unchecked. The authors conclude that the design eliminates conventional mechanisms and telepathy and that the results cannot distinguish survival from super-psi. Their words are in [a record of that claim](r-beischel-schwartz-telepathy-claim.md).
 
 **Criticism.** Battista, Gauvrit and LeBel (2015, in *The Myth of an Afterlife*, pp. 615-630) argue that the statistics were misapplied and that choices open to the researchers were not accounted for. Only [the catalogue abstract](https://dc2.philarchive.org/rec/BATMIT) of that chapter was opened. Sarraf and colleagues (2021) answer that criticism and defend the test used. A comment and reply in *Explore* 3(4):355 were not opened.
