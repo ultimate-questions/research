@@ -7,10 +7,10 @@ given: h-mediums-name-matched-excess
 evidence:
 - item: r-beischel-schwartz-telepathy-claim
   direction: context
-  note: The authors of one positive study write that their design eliminates telepathy and cannot distinguish survival from super-psi. The abstract gives no reason and the study had no living targets.
+  note: The authors of one positive study write that their design effectively eliminates telepathy and that the results cannot distinguish among paranormal hypotheses such as survival and super-psi. The abstract gives no reason why telepathy is eliminated and the study had no living targets.
 - item: r-tressoldi-interaction-claim
   direction: context
-  note: The authors of another conclude that the deceased are the source in some cases. The ground is how mediums describe getting the information, which is no test with living targets.
+  note: The authors of another conclude that their study supports the hypothesis that the deceased are the source in some cases. The abstracts point to how mediums describe getting the information, which is no test with living targets.
 - item: r-kelly-arcangel-proxies
   direction: context
   note: A proxy who knew which person was being read did no better than one who did not. That bears on a route through the person in contact with the medium and not on living targets.

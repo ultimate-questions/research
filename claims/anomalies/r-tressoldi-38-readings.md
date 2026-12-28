@@ -25,4 +25,4 @@ checks:
 
 **Grading.** Three levels of blinding. Registration in advance is unchecked for this study. The same group and nearly the same protocol, with one answer category later dropped, produced [the 100 readings](r-tressoldi-100-readings.md) and [the registered report](r-tressoldi-registered-report.md). The later paper calls these 38 preliminary results obtained with the same protocol and does not say plainly whether they are among the 100. Until the data file is opened the two must not be added together.
 
-**Source of the information.** The abstract also concludes that in some cases the deceased are the source. See [the record of that claim](r-tressoldi-interaction-claim.md).
+**Source of the information.** The abstract also concludes that the study supports the hypothesis that in some cases the deceased are the source. See [the record of that claim](r-tressoldi-interaction-claim.md). It says that the protocol had "no direct interaction with the sitters themselves" and that the medium got the name from the interviewer, "the latter having no further knowledge about the deceased".
