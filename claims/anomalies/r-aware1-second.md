@@ -7,7 +7,15 @@ evidence:
   - source: aware1
     locator: "Resuscitation 85 (2014), full journal PDF at ECMS, pp. 1801–1802, Results and Fig. 1 (stage 2 and category 5)."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: saeed60b44
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked the full ECMS PDF pp. 1801–1802, Fig. 1 and MEDLINE 25301715. Matched 101 stage 2 participants and both category 5 events without shelves. Interview arithmetic differs within the paper. Clarified the pilot instructions. Critical correspondence including Engmann, no correction or retraction located.
 ---
 
 ## Primary study · exploratory open recheck
@@ -18,7 +26,7 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | --- | --- | --- |
 | 1. Setting and sites | Prospective cardiac arrest study at 15 hospitals recruited from 25 in the US, UK and Austria. Eligibility included in-hospital arrests and out-of-hospital arrests with CPR continuing on emergency department arrival. Fig. 1 labels all 2,060 arrests in-hospital. | p. 1800 Methods, p. 1802 Fig. 1 |
 | 2. Enrolment dates | July 2008–December 2012 for the first enrolled group. Five hospitals piloted the methods in January 2007–June 2008 before enrolment. | p. 1800 Methods |
-| 3. Target and placement | Each hospital installed 50–100 shelves in likely resuscitation areas including emergency departments and acute wards. Each had one picture visible only from above and a triangle underneath to check for viewing from below. Staff tried spoken city or colour names only in the pilot. | pp. 1800–1801 Methods |
+| 3. Target and placement | Each hospital installed 50–100 shelves in likely resuscitation areas including emergency departments and acute wards. Each had one picture visible only from above and a triangle underneath to check for viewing from below. In the pilot, staff were asked to administer spoken city or colour names. Actual administration is not reported. The pilot delivery log is needed. | pp. 1800–1801 Methods |
 | 4. Choice and randomisation | Not reported how images were selected or whether assignment was random. The images varied and included national and religious symbols, people, animals and headlines. The AWARE image selection protocol and shelf assignment list are needed. | p. 1800 Methods |
 | 5. Who knew | Not reported who knew each upper image or whether interviewers were blinded. The AWARE shelf installation records and interviewer blinding protocol are needed. | pp. 1800–1801 Methods |
 | 6. Events and survivors | 2,060 cardiac arrest events and 330 survivors to hospital discharge. | p. 1801 Results, p. 1802 Fig. 1 |
@@ -34,4 +42,4 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 
 ## What remains unchecked
 
-These two reports offer no shelf test. The proportion of arrests in equipped wards cannot supply the number of interviewed patients with a working target. The conflicting interview totals need the original participant flow sheet. The Vienna team also describes participation in AWARE (r-sterz-vienna-second). Do not sum the cohorts without matching rosters.
+These two reports offer no shelf test. The proportion of arrests in equipped wards cannot supply the number of interviewed patients with a working target. The conflicting interview totals need the original participant flow sheet. The Vienna team also describes participation in AWARE (r-sterz-vienna-second, §§2.1–2.2 of the Vienna report). Do not sum the cohorts without matching rosters.

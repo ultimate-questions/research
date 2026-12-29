@@ -7,7 +7,15 @@ evidence:
   - source: greysonicd2006_b
     locator: "Journal of Near-Death Studies 25 (2006), full journal PDF at New Dualism, p. 91 Results and p. 94 Target Descriptions."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: se99f87f95
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked the New Dualism journal PDF, pp. 91, 94. The 23 double and 2 triple procedures give 52 arrests in 25 patients. Both symbol guesses were wrong and one of three colour guesses correct. No correction or retraction found. See Augustine pp. 233–234 on the missing external-view test.
 ---
 
 ## Primary study
@@ -30,7 +38,7 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | 12. Scoring and chance design | The full match required both image and color from 12 animations and 5 colors. The objectives describe a completed comparison. The analysis plan called for three blinded judges to rank images and colors independently against any descriptions before unmasking. The results give only prompted guesses. | p. 88, Objectives, p. 89, Visual Target, p. 90, Analysis of Data, p. 94, Target Descriptions |
 | 13. Exclusions | Not reported for screening criteria or excluded patients. The ICD recruitment protocol and screening log with reasons for exclusion are needed. All participants were questioned regardless of NDE report. | p. 88, Objectives and Methods, pp. 90–91, Debriefing Interview and Results |
 | 14. Funding and registration | Bial Foundation grant 35/02. Not reported for registration. The registry entry or registration status record for the University of Virginia ICD study is needed. | p. 85, author note, pp. 88–90, Methods |
-| 15. Publication overlap | Not reported. A participant list linking the ICD cohort to other publications is needed. Greyson cites Parnia as prior work and lists pages 1149–1156, whereas the assigned Parnia copy prints 149–156. | p. 86, introduction, p. 91, Results, p. 98, References, parnia.pdf p. 149, journal heading |
+| 15. Publication overlap | Not reported. A participant list linking the ICD cohort to other publications is needed. Greyson cites Parnia as prior work and lists pages 1149–1156, whereas the 2001 journal copy prints 149–156. | p. 86, introduction, p. 91, Results, p. 98, References, r-parnia-2001-second, ECMS PDF p. 149, journal heading |
 
 ## What remains unchecked
 

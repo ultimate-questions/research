@@ -7,7 +7,15 @@ evidence:
   - source: holdenjoesten1990_b
     locator: "UNT Digital Library metadc799168, journal PDF, pp. 50–51, Results spanning the page break."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s395e3f4cd
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked UNT PDF pp. 50–51, month-four resuscitation, declined interview and no additional candidate by month six. No correction or retraction located. Ring and Lawrence discuss recruitment difficulties. Separated card design from unspecified questionnaire options in the body.
 ---
 
 ## Primary study
@@ -25,11 +33,11 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | 9. Events with working target | Not reported. The month-four account does not document the room or condition of its card. The hospital arrest record linked to the room’s card installation and replacement log is needed. | pp. 50–51 Practical Problems, Results and Follow-up |
 | 10. Linked interviews | Not reported for a verified working-target subgroup. The only reported candidate declined. The interview log linked to arrest locations and card checks is needed. | pp. 50–51 Results and Follow-up |
 | 11. Identifications | Not reported. The candidate declined before testing. A completed card response sheet matched to the retrieved card would be needed to establish identification. | p. 48 Research Question and Design and pp. 50–51 Results |
-| 12. Scoring and chance design | Planned free narrative, oral recall or guess, then one choice each from six colours, six symbols and six digits (1, 2, 3, 4, 5, 7), each marked as memory or guess. The planned test required significantly greater accuracy against retrieved cards in the naturalistic OBE group than in other NDE and non-NDE groups with blinding maintained. Not reported whether scoring required all three features to match. The card scoring key is needed. | pp. 46–48 Research Question and Design |
+| 12. Scoring and chance design | Planned free narrative, oral recall or guess, then one choice each for colour, symbol and digit, marked as memory or guess. The card design used six possibilities per feature. The questionnaire options are not enumerated. The planned test required significantly greater accuracy against retrieved cards in the naturalistic OBE group than in other NDE and non-NDE groups with blinding maintained. Not reported whether scoring required all three features to match. The card scoring key is needed. | pp. 46–48 Research Question and Design |
 | 13. Exclusions | Eligibility required resuscitation in a marked room, sufficient health, physician approval and consent. The sole candidate declined. A delivery-room NDE fell outside the study area. | pp. 46–47, 49–51 |
 | 14. Funding and registration | Northern Illinois University Graduate School partly funded the study through a Dissertation Completion Award to Holden. Hospital approval is described. Not reported for registration. The study registry entry is needed. | p. 45 author note and p. 49 Finding the Hospital |
 | 15. Publication overlap | Not reported for participant overlap. Holden 1988 is cited for the rationale and Holden 1989 for visual perception. The hospital study’s participant list matched to the other publications’ study records is needed to establish reuse. | pp. 45–46, 52–54 |
 
 ## What remains unchecked
 
-No completed response was available to score. Referral completeness, card integrity and the planned blinding could not be established from the case log. A lack of interviews gives no estimate of identification performance.
+No completed response was available to score. Referral completeness, card integrity and the planned blinding could not be established from the published report. A lack of interviews gives no estimate of identification performance.

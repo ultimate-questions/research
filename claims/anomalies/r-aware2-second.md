@@ -9,7 +9,15 @@ evidence:
   - source: aware1
     locator: "AWARE I, ECMS journal PDF, p. 1801 Results and p. 1802 Fig. 1, for the cross-publication comparison in field 15 only."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s97ecaae56
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked the full journal PDF at frederikuldall.dk, p. 7 Fig. 2 and Part two, and the publisher abstract. Matched 365 of 567 with equipment, 28 interviews, lack of explicit recall, no image identification and one fruit match. Qualified interview timing. Martial et al. challenge guessing controls. No formal correction or retraction found.
 ---
 
 ## Primary study · exploratory open recheck
@@ -24,7 +32,7 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | 4. Choice and randomisation | The tablet randomly selected one of 10 stored images. The specified audio sequence was apple, pear, banana. Not reported how the fruits were chosen or whether that choice was random. The AWARE II stimulus selection protocol is needed. | p. 3 Establishing tests, p. 7 Explicit recall and implicit learning |
 | 5. Who knew | Not reported who knew the image or fruit cues before interview. The stated blinding concerned statisticians and patient histories. The AWARE II stimulus access records and interviewer blinding protocol are needed. | p. 3 Establishing tests, p. 6 Statistical analysis |
 | 6. Events and survivors | 567 in-hospital arrests, 213 with sustained return of spontaneous circulation and 53 survivors to discharge. The Results cite Fig. 1 for patient flow, but Fig. 1 shows EEG and Fig. 2 shows enrolment and outcomes. | p. 4 Fig. 1, p. 6 Results, p. 7 Fig. 2 |
-| 7. Interviews and timing | 28 of 53 survivors completed in-hospital interviews. The authors give a window of 2–4 weeks after arrest depending on recovery. Stages 1–2 elicited memories or perceptions in 11. Stage 3 included chart verification of a shock. Not reported how many completed stage 3. The AWARE II interview log by stage is needed. | p. 2 Qualitative analysis, p. 6 Results, p. 7 Fig. 2 |
+| 7. Interviews and timing | 28 of 53 survivors completed in-hospital interviews. The authors give a window of approximately 2–4 weeks after arrest depending on recovery. Stages 1–2 elicited memories or perceptions in 11. Stage 3 included chart verification of a shock. Not reported how many completed stage 3. The AWARE II interview log by stage is needed. | p. 2 Qualitative analysis, p. 6 Results, p. 7 Fig. 2 |
 | 8. External view or visual awareness | 1 of 28 reported seeing doctors during the event. This person was among 2 with explicit event recall. Table 2A includes a report of seeing events from beside the bed. Not reported how many described an outside view or whether the two descriptions came from the same person. The coded prospective interview transcripts are needed. | p. 5 Table 2A, p. 6 Prospective study results, p. 9 Discussion |
 | 9. Events with working target | Not reported how many events had a working image or audio cue during CPR. The authors report combined tablet and headphones for 365 of 567. The AWARE II app display and playback logs matched to CPR times are needed. | p. 3 Establishing tests, p. 7 Explicit recall and implicit learning |
 | 10. Linked interviews | Not reported how many of the 28 interviewees were among the 365 with equipment or had a working target during CPR. The AWARE II interview roster linked to device deployment and timed stimulus logs is needed. | p. 6 Results, p. 7 Explicit recall and implicit learning and Fig. 2 |

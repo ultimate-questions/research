@@ -7,7 +7,15 @@ evidence:
   - source: augustine2007_b
     locator: "UNT Digital Library metadc799110, journal PDF, pp. 230–233, especially p. 232 (Southampton) and p. 233 (fifth study, Virginia)."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s55807b701
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked UNT standalone article copy and complete issue pp. 230, 232 and 233. Five studies, 63 Southampton survivors interviewed and 25 Virginia patients match. Greyson disputed the classification of experiences, not these totals. No formal correction or retraction found. Field 7 now specifies people.
 ---
 
 ## Secondary review · five accounts, no additional cohort
@@ -62,7 +70,7 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | 4. Choice and randomisation | Not reported. Need the Southampton protocol for selecting and assigning figures. | p. 232 |
 | 5. Who knew | Not reported. Need the Southampton study’s blinding protocol. | p. 232 |
 | 6. Events and survivors | The review counts 63 interviewed cardiac arrest survivors. Overall arrest and survival counts — Not reported. Need the Southampton screening log. | p. 232 |
-| 7. Interviews and timing | 63 survivor interviews during the study year. Time from arrest to interview — Not reported. Need the Southampton interview register. | p. 232 |
+| 7. Interviews and timing | 63 cardiac arrest survivors were interviewed during the study year. Time from arrest to interview — Not reported. Need the Southampton interview register. | p. 232 |
 | 8. External view or visual awareness | 7 had recall. Of 4 meeting Greyson’s near-death criteria, 2 lost bodily awareness and none had a full out-of-body experience. Visual awareness of the arrest across all 63 — Not reported. Need the Southampton interviews. | p. 232 |
 | 9. Events with working target | Not reported. Need the Southampton arrest locations linked to the board placement log. | pp. 231–232 |
 | 10. Linked interviews | Not reported. Need the Southampton interview roster matched to arrests with a board in place. | p. 232 |

@@ -7,7 +7,15 @@ evidence:
   - source: bial3502_b
     locator: "BIAL 35/02 results PDF, single page, Results final paragraph and Published work."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: sc6cc788b4
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader matched the one-page BIAL 35/02 PDF, Results and Published work, to 52 arrests with no NDE or external view. The article is the same project. No separate correction or retraction found.
 ---
 
 ## Project summary · duplicate of the Virginia cohort

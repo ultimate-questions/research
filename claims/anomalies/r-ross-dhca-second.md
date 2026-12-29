@@ -7,7 +7,15 @@ evidence:
   - source: ross2025
     locator: "Europe PMC PMC12117760.1, Abstract Results and Results, feasibility of incorporating a tablet (Par23) and interviews (Par24)."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: sc5af439d3
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked PMC12117760.1, publisher PDF, abstract, Par23–24 and supplement S1. Confirmed 29 setups, 35 interviews, no explicit recall and three guesses, with discordant percentages and denominators elsewhere. Common-fruit baseline disputed. No formal correction or retraction found.
 ---
 
 ## Primary study · exploratory open recheck
@@ -34,4 +42,4 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 
 ## What remains unchecked
 
-The main text describes preferred-image selection, while [Supplementary Fig. S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12117760.1/13019_2025_3484_MOESM1_ESM.pdf) asks for a guess about the image present, with separate UK and US panels (pp. 1–3, item 11.3). The administered form and individual responses would resolve which instruction was used. Fruit guesses require playback and a baseline for common answers. There is no documented match between the successful setups and those guesses here.
+The main text describes preferred-image selection, while [Supplementary Fig. S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC12117760.1/13019_2025_3484_MOESM1_ESM.pdf) asks for a guess about the image present, with separate UK and US panels (pp. 1–3, item 11.3). The administered form and individual responses would resolve which instruction was used. Interpreting fruit guesses as implicit learning requires verified playback and a baseline for common answers. Par27 reports EEG information for one correct guesser but gives no playback confirmation. There is no documented match between the successful setups and those guesses here.

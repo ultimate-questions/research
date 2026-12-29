@@ -7,7 +7,15 @@ evidence:
   - source: parnia2001
     locator: "Resuscitation 48 (2001), ECMS full journal PDF, pp. 151–152, §§2–3 and §3.2 after Tables 1–2 are cited."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s60043471f
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked ECMS journal PDF pp. 151–152 and MEDLINE 11426476. The 56 without recall and 7 with recall give 63 interviews. No claimed external view and hence no opportunity. No correction or retraction found. French discusses this limitation. Clarified the conditional prediction and limited missing data to this report in the body.
 ---
 
 ## Primary study
@@ -27,11 +35,11 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | 9. Events with working target | Not reported. The arrest log with times and bed locations matched to dated ward records of board placement and visibility is needed. | pp. 150–151, §§2–3 |
 | 10. Linked interviews | Not reported. The survivor interview roster linked to arrest locations and board availability at the time of each arrest is needed. | pp. 150–151, §§2–3 |
 | 11. Identifications | Not reported as a target identification count. The authors say no one claimed an out-of-body experience, leaving no opportunity to test identification. The pilot interview records and target response log are needed. | p. 151, §2, p. 152, §3.2 |
-| 12. Scoring and chance design | The authors expected anyone reporting a view from near the ceiling during resuscitation to identify the figures. Not reported for the scoring rule or choice set. The board identification protocol and scoring key are needed. The NDE criterion was 7 or more in Methods. Discussion describes scores above 7 and Table 1 lists 10, 10, 10 and 13. | p. 151, §2, p. 152, §3.2 and Table 1, p. 154, §4 |
+| 12. Scoring and chance design | The authors expected identification if a reported view from near the ceiling during resuscitation was accurate. Not reported for the scoring rule or choice set. The board identification protocol and scoring key are needed. The NDE criterion was 7 or more in Methods. Discussion describes scores above 7 and Table 1 lists 10, 10, 10 and 13. | p. 151, §2, p. 152, §3.2 and Table 1, p. 154, §4 |
 | 13. Exclusions | Eligibility required survival on a study unit, age over 18, a full 10 out of 10 mental test score, medical and nursing staff agreement and informed patient consent. Not reported how many were excluded. The pilot screening and consent log is needed. | pp. 150–151, §§2–3 |
 | 14. Funding and registration | The authors report departmental funding. Not reported which department funded the study or whether it was registered. The Southampton pilot funding record and registry entry or registration status record are needed. | p. 151, §2, p. 155, Acknowledgements |
 | 15. Publication overlap | Not reported. The authors discuss a retrospective collection separately from this prospective pilot. A participant list linking the Southampton pilot to other publications is needed. | p. 150, Introduction and §2, p. 151, §3, pp. 155–156, References |
 
 ## What remains unchecked
 
-The procedure depended on a report of an external viewpoint. The pilot cannot supply 63 failed target attempts. No independently verified opportunities, cue isolation or outcome scoring were available for a sensitivity analysis.
+The procedure depended on a report of an external viewpoint. The pilot cannot supply 63 failed target attempts. No independently verified opportunities, cue isolation or outcome scoring were available from the published report for a sensitivity analysis.

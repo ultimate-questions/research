@@ -7,7 +7,15 @@ evidence:
   - source: agudo2023_b
     locator: "UNT Digital Library metadc2350254, journal PDF, pp. 12–13, study sample and discussion of visual and auditory perceptions on p. 13."
 created: {session: 20261228-c7665a, by: sina, date: 2026-12-28}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s246096da8
+    session: 20261228-c7665a
+    by: sina
+    date: '2026-12-28'
+    fresh_context: true
+    note: Fresh reader checked UNT PDF pp. 12–13, confirming the 28 interviewees, the one CPR visual report without correct image identification and the other patient’s prompted audio response. No direct correction or retraction found. EEG criticism concerns the underlying paper.
 ---
 
 ## Secondary commentary · AWARE II
@@ -24,7 +32,7 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 | 8. External view or visual awareness | 1 of 28 described seeing his resuscitation from outside his body during CPR. The authors also report 6 near-death experiences and 2 cases of CPR-induced consciousness. | p. 13 |
 | 9. Events with working target | Not reported. Devices started on team arrival. Need the AWARE II tablet display log linked to arrests. | pp. 11, 13 |
 | 10. Linked interviews | Not reported. Need the AWARE II interview roster linked to the tablet display log. | pp. 12–13 |
-| 11. Identifications | No correct visual identification reported. The patient reporting a view did not identify the displayed image. Another patient chose the audio stimulus only when prompted. None of the 6 with near-death experiences explicitly recalled either stimulus. | pp. 9, 13 |
+| 11. Identifications | No correct visual identification reported. The patient reporting a view did not correctly identify the displayed image. Another patient chose the audio stimulus only when prompted. None of the 6 with near-death experiences explicitly recalled either stimulus. | pp. 9, 13 |
 | 12. Scoring and chance design | Open recall, then a choice among 10 images or 3 fruit names if recall failed. The authors describe all 3 names as played yet one selection as correct. Scoring rule — Not reported. Need the AWARE II test script and key. | pp. 11, 13 |
 | 13. Exclusions | Data exclude the period before team arrival. The authors count 411 earlier returns of circulation as survivals outside the 53. Reasons for missed interviews — Not reported. Need the AWARE II screening log. | pp. 11–12 |
 | 14. Funding and registration | Not reported. Need the AWARE II funding statement and trial registration record. | pp. 10–13, 21 |
