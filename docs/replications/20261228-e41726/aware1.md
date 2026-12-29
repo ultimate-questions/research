@@ -1,0 +1,25 @@
+# AWARE I — Concealed shelf images during cardiac arrest
+
+[Overview](README.md) · [A record](https://github.com/ultimate-questions/research/blob/75d096e738c8ab27354cd18aad9450c2ec51cf9a/claims/anomalies/r-aware1-awareness.md) · [A log](https://github.com/ultimate-questions/research/blob/75d096e738c8ab27354cd18aad9450c2ec51cf9a/log/20261226-f9e023.md) · [B record](https://github.com/ultimate-questions/research/blob/763fc9231bc79d577cc2dacca039f43ea2e4a42a/claims/anomalies/r-aware1-second.md) · [Source PDF](https://ecms.es/wp-content/uploads/2024/09/PARNIA_2014-AWARE-AWAreness_during_REsuscitation-a_prospective_study.pdf)
+
+For the primary AWARE study by Parnia et al. (*Resuscitation* 85, 2014, pp. 1799–1805), A reused a MEDLINE abstract record (A log, The chain of counts) and B examined the full paper.
+
+| Field | A | B | Resolution and source |
+| --- | --- | --- | --- |
+| 1. Setting and sites | Cardiac arrest, sites omitted | 15 of 25 hospitals across US, UK and Austria | Eligibility included out-of-hospital arrests with resuscitation continuing on arrival. Fig. 1 labels all events in-hospital (pp. 1800, 1802). |
+| 2. Enrolment | Omitted | July 2008–December 2012 | First cohort dates exclude the five-hospital pilot of January 2007–June 2008 (p. 1800 Methods). |
+| 3. Target and placement | Hidden targets in unverified note | 50–100 shelves per hospital, upper picture, underside triangle | Emergency departments and acute wards had pictures visible only from above. Triangles checked viewing from below. Pilot staff were asked to say three cities or colours. Delivery is unreported. The main study dropped audio (pp. 1800–1801 Methods). |
+| 4. Selection and randomisation | Omitted | Selection not reported | Images included symbols, people, animals and headlines. Selection and randomisation are not reported. The image assignment protocol is needed (p. 1800 Methods). |
+| 5. Who knew | Omitted | Not reported | Image access and interviewer masking are unreported. Installation records and interviewer instructions would clarify both (pp. 1800–1801 Methods). |
+| 6. Events and survivors | 2,060 events, survivor total omitted | 2,060 events, 330 survivors | Survival was measured at discharge (p. 1799 Abstract, p. 1801 Results, Fig. 1). |
+| 7. Interviews and timing | 140 then 101, timing omitted | 140 then 101, conflicting totals | The 52 inpatient interviews 3 days–4 weeks after arrest and 90 telephone interviews 3–12 months after discharge total 142, also in Table 1 note a. Fig. 1 lists two at stage 3, but one was too ill for follow-up (pp. 1800–1802). |
+| 8. External view or visual awareness | 9% near-death experiences, 2% saw and heard events | 2/101, one overhead follow-up account | Nine met near-death criteria. Both category 5 accounts describe looking down, a viewpoint A did not extract. A category 4 example mentions looking up at compressions despite classification without arrest recall. Separation (13) and sensing unseen events (7) were distinct questions (pp. 1799, 1801–1803, Tables 1–2). |
+| 9. Events with working target | Omitted | Count not reported, 22% in equipped wards | Ward coverage cannot establish room availability. Results give over 78% without shelves and Discussion gives 78% (pp. 1802, 1804). |
+| 10. Those interviewed | Not reported for outside views in log | Total not reported, neither case equipped | Both category 5 arrests occurred in non-acute areas without shelves, confirming the location detail A left unverified (p. 1802 Results). |
+| 11. Identifications | One corroborated account, target result absent from abstract | No image identification described | One chart corroborated personnel and defibrillator use. Neither case permitted image testing. Outcomes among exposed interviewees are unreported (pp. 1802–1803, Table 2). |
+| 12. Scoring and chance | Omitted | Open questions, scoring not reported | Greyson scores classify experiences. Image criteria and chance rate are unreported. The target interview script and scoring key are needed (pp. 1800–1801 Methods). |
+| 13. Exclusions | Omitted | Over 18, fit and consenting | Fig. 1 calls all 330 eligible. Results include ineligibility among 188 lost alongside deaths, withheld clearance and nonresponse. Two refused and 39 did not finish stage 2, chiefly from fatigue (pp. 1800–1802). |
+| 14. Funding and registration | Omitted | Three funders, registration not reported | Resuscitation Council (UK), Nour Foundation and Bial Foundation funded the study. Confirming registration requires the sponsor registry record (p. 1804 Financial support and Ethical approval). |
+| 15. Publication overlap | Omitted | Not reported, possible Vienna overlap | Vienna affiliation cannot establish shared participants (pp. 1799–1800). Match both enrolment rosters before pooling. |
+
+Neither overhead report among the 101 stage 2 interviews involved a shelf, so neither counts as a hit or miss (pp. 1802–1803). The overall denominator and outcome require the AWARE arrest-room register linked to dated shelf checks, stage completion logs and individual image responses.

@@ -1,0 +1,25 @@
+# AWARE II — Tablet images and headphone cues during resuscitation
+
+[Overview](README.md) · [A record](https://github.com/ultimate-questions/research/blob/75d096e738c8ab27354cd18aad9450c2ec51cf9a/claims/anomalies/r-aware2-targets.md) · [A log](https://github.com/ultimate-questions/research/blob/75d096e738c8ab27354cd18aad9450c2ec51cf9a/log/20261226-f9e023.md) · [B record](https://github.com/ultimate-questions/research/blob/763fc9231bc79d577cc2dacca039f43ea2e4a42a/claims/anomalies/r-aware2-second.md) · [Source PDF](https://frederikuldall.dk/wp-content/uploads/2023/12/PIIS0300957223002162.pdf)
+
+For the primary AWARE II study by Parnia et al. (*Resuscitation* 191, 2023, 109903), A reused a MEDLINE abstract record and separately cited Agudo (A log, The chain of counts), while B examined the full paper.
+
+| Field | A | B | Resolution and source |
+| --- | --- | --- | --- |
+| 1. Setting and sites | 25 sites, in-hospital arrests | 25 hospitals, 21 listed | Consecutive weekday recruitment during working hours. The 21 rows cover all 567 patients in the US, UK and Bulgaria (pp. 1–3, 10, Table 1). |
+| 2. Enrolment | Omitted | Three phases | Feasibility 04/2013–05/2015, five-site pilot 05/2015–05/2017, 25 sites 05/2017–03/2020. Dates for the 567 are unreported separately. The enrolment log is needed (pp. 2–3, 6). |
+| 3. Target and placement | Computer and headphones, concealment unchecked | Tablet above head, headphones over ears | Staff brought devices during resuscitation. The protocol specified display one minute after activation and audio after five, every minute for five minutes. Screen orientation is unreported here. Supplementary methods and Figs. S2A–B are needed (pp. 3, 10). |
+| 4. Selection and randomisation | Omitted | Random image from ten | Audio specified apple, pear, banana. Fruit selection and randomisation are unreported. The stimulus protocol is needed (pp. 3, 7). |
+| 5. Who knew | Scorer masking unchecked | Not reported | Statisticians were blinded to patient histories. Target knowledge requires access records and interviewer instructions (pp. 3, 6). |
+| 6. Events and survivors | 567 arrests, 53 survived | 567 arrests, 53 discharged alive | Fig. 2 shows 213 with sustained circulation. Results cite Fig. 1, which shows brain activity (pp. 4, 6–7). |
+| 7. Interviews and timing | 28 interviewed, 11 with memories or perceptions | 28 in hospital around 2–4 weeks after arrest | Categories overlap among the 11. Chart review verified a shock. Stage 3 completions are unreported and require the interview log (pp. 2, 6–7, Fig. 2). |
+| 8. External view or visual awareness | Omitted in record, log cites Agudo for one overhead view | 1/28 saw doctors | Table 2A describes standing beside the bed without linking this account to seeing doctors. The ceiling view is retrospective (Table 2B). Counting distinct reporters requires coded transcripts (pp. 5–6). |
+| 9. Events with working target | Count not reported | 365/567 had both devices | Actual display and playback counts during resuscitation are unreported (pp. 3, 7). |
+| 10. Those interviewed | Linkage not reported | Linkage not reported | Fig. 2 does not link the 28 to deployment or functioning devices (p. 7). |
+| 11. Identifications | 0 visual, 1/28 auditory | No explicit stimulus recall, no reported image match, 1 fruit match | The abstract reports auditory identification. Results place it in the guessing task. Individual playback is unreported (pp. 1, 7). |
+| 12. Scoring and chance | Chance unreported, log cites Agudo for choice among three names | Choose one of ten images, name any three fruits | Open fruit naming contradicts a three-option reading. Order requirements and chance rates are unreported. The scoring key is needed. Results list choices despite Discussion saying implicit learning testing was precluded (pp. 3, 7, 9). |
+| 13. Exclusions | Excludes 126 community accounts | Age ≥18, in-hospital arrest ≥5 minutes | Community accounts lacked prospective targets. Abbreviated Mental Test Score ≤6 barred interviews. Fig. 2 lists 4 refusals, 7 disabilities, 3 other and 11 unspecified (pp. 2, 5–7). |
+| 14. Funding and registration | NIHR indexed, registration unchecked | Three funders, registration not reported | John Templeton Foundation, Resuscitation Council (UK) and New York University Grossman School of Medicine funded research. UK National Institutes for Health Research (NIHR) supported staffing. NYUIRB-s17-00142 records ethics approval. Registration needs sponsor records (pp. 2, 10). |
+| 15. Publication overlap | Omitted | Monitoring data reused | Count reanalyses once. Check the Reagan feasibility roster for overlap (pp. 3, 9 note 3, 11 ref. 24). The introduction gives 55/143 without recall (p. 2), conflicting with 55/140 reporting awareness or memories ([AWARE I](aware1.md), pp. 1801–1802). |
+
+Among 28 interviewees, none identified the image and one named all three fruits (p. 7). Exposed denominators require timestamped AWARE II display and playback logs linked to resuscitation intervals and individual responses.

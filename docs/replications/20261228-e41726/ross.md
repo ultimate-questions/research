@@ -1,0 +1,27 @@
+# Images and spoken words during deep hypothermic circulatory arrest
+
+[Overview](README.md) · [A record](https://github.com/ultimate-questions/research/blob/75d096e738c8ab27354cd18aad9450c2ec51cf9a/claims/anomalies/r-dhca-interviews.md) · [A log](https://github.com/ultimate-questions/research/blob/75d096e738c8ab27354cd18aad9450c2ec51cf9a/log/20261226-f9e023.md) · [B record](https://github.com/ultimate-questions/research/blob/763fc9231bc79d577cc2dacca039f43ea2e4a42a/claims/anomalies/r-ross-dhca-second.md) · [Source XML](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12117760/fullTextXML) · [Supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC12117760.1/13019_2025_3484_MOESM1_ESM.pdf)
+
+For the primary report by Ross et al. (2025, *Journal of Cardiothoracic Surgery* 20, 242, main paper and Figure S1), A’s log documents an earlier full-text reading and reuse of an existing record without fresh extraction (A log, lines 18, 59, 70, 106).
+
+| Field | A | B | Resolution and source |
+| --- | --- | --- | --- |
+| 1. Setting and sites | Ten hospitals, six enrolling | Six enrolling, UK and US | The abstract describes ten hospitals. Royal Papworth (25) and five US sites (11) enrolled elective aortic repair or pulmonary endarterectomy patients (Methods Par11–12, Table 1). |
+| 2. Enrolment dates | Omitted | July 2020 to January 2022 | Methods Par12 gives these recruitment dates. |
+| 3. Target and placement | Tablet and headphones | Tablet on patient preoperatively | The app started at arrest. Headphones permitted ordinary hearing. Screen orientation and concealment are not reported (Methods Par13, Par16). |
+| 4. Selection | Random image, fixed fruits | One of ten, scheduled audio | The app randomized the image and scheduled apple, pear and banana every five minutes from minute five until completion or 40 minutes (Methods Par13). |
+| 5. Who knew | Interviewer masking unchecked | Target knowledge not reported | Only the neurophysiologist was explicitly blinded to outcomes. Target access requires the masking protocol (Methods Par13, Par17, Par19). |
+| 6. Events and survivors | 36 patients | 56 screened, 36 enrolled | One operation involved multiple arrests. Episode and discharge survivor totals require operative and discharge logs (Methods Par11, Results Par22, Table 2 note a). |
+| 7. Interviews | 35/36, timing omitted | 35/36, median six days after surgery | Inpatients qualified after sufficient recovery, including an Abbreviated Mental Test score above eight (Methods Par19, Results Par24). |
+| 8. External or visual awareness | Count omitted | Not reported | Three recalled the wider procedure. One mentioned rooms changing. Neither viewpoint nor timing during arrest is established (Table 3, Results Par25, Discussion Par33). |
+| 9. Working targets | 29/36 successful uses | 29/36 setups, verification unreported | A’s log places the cohort total under a viewer subgroup heading (lines 61, 70). Abstract Results prints 81% and Results Par23 incorrectly prints 86%. Table 2 separates three missing uploads from one display failure. |
+| 10. Linked interviews | Omitted | Not reported | Individual device records existed, but Results Par23–24 provide only separate totals (Methods Par18). |
+| 11. Identifications | No explicit recall, 3/35 correct guesses | No explicit recall, 3/35 named all fruits | Nobody explicitly recalled the image or words. Results Par24 counts three correct fruit guesses among 35 interviewed. Abstract Results uses all 36 enrolled. Image matches and individual playback confirmation are not reported (Par24, Par27). |
+| 12. Scoring and chance | Recognition, preference, free naming | Preference versus guessing | Methods Par19 separates recall, recognition and preference. Figure S1, pages 1–3, item 11.3 asks for a guess with yes/no boxes per image. No chance rate is reported. The ten images cannot calibrate free fruit guesses (Discussion Par33). |
+| 13. Exclusions | Omitted | Neurocognitive deficits | Eligibility required consent, age 18 or older and no underlying neurocognitive deficits. Screening and follow-up logs would explain individual losses (Methods Par12, Results Par22–24). |
+| 14. Funding and registration | Registration unchecked | Registration not reported | Both name NYU Grossman School of Medicine and the John Templeton Foundation. Ethics approval gives no trial identifier (Funding, Declarations Par37). |
+| 15. Publication overlap | Separate surgical sample | Participant reuse not reported | AWARE-II supplied methods and software. Overlap requires participant linkage across publications. The supplement covers this cohort (Introduction Par10, Methods Par11–13, Figure S1). |
+
+Only one patient missed the interview, so 28 or 29 of the 29 with successful tablet use were interviewed. None explicitly recalled the image (Results Par23–24). The number interviewed with a working concealed display remains unknown. Verification requires the positioning protocol, timestamped display and playback logs matched to arrest intervals, and completed interview forms linked by study identifier with the scoring key.
+
+Par numbers identify paragraphs in the linked XML. The ledger already bounds [setup among interviewees](../../../claims/anomalies/c-dhca-overlap.md) and [setup among the three fruit guessers](../../../claims/anomalies/c-dhca-guess-overlap.md). Both bounds concern equipment use. Neither verifies cue delivery.
