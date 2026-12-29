@@ -24,7 +24,7 @@ A script is code that runs on every contributor's machine and in CI. Reviewers r
 
 ## Probabilistic models
 
-For arguments such as fine-tuning, write the model so that every prior and likelihood is a named input, enter each of those as a hypothesis so it can be assessed and attacked and report a sensitivity table across the range assessors give. The output is conditional: "given these likelihoods, the posterior is X". The ledger must never present it as more than that.
+For arguments such as fine-tuning, write the model so that every prior and likelihood is a named input, enter each of those as a hypothesis so it can be assessed and attacked and report a sensitivity table across the range assessors give. The output is conditional: "given these likelihoods, the posterior is X". The ledger must never present it as more than that. Name those hypotheses in the statement and the body. `depends_on` takes records and calculations only and the tool rejects a hypothesis there.
 
 ## Recompute someone else's
 

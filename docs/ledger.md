@@ -84,6 +84,8 @@ The script is a `.py` file under `calc/` that uses only the standard library and
 
 Each result is kept in `.uq_cache/`, which git ignores, and reused while the script's bytes and the Python version stay the same. `uq.py validate --fresh` reruns everything and CI always does. Because of this a script must not read other files.
 
+`depends_on` lists the records and calculations that supply the inputs. A hypothesis there is an error: a level reached by agreement must not certify a number. A chain of `depends_on` that leads back to the item is an error too, and so is an item that names itself.
+
 A calculation review covers the statement, script path and contents, output key, expected value, tolerance and list of input IDs. Changing any of these requires a revision and a new review. The stamp tracks the IDs only. Check each underlying source and rerun affected calculations whenever its data change.
 
 ### Hypothesis

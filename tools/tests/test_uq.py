@@ -305,6 +305,65 @@ class ComputedLevels(Base):
         self.assertIn("c-a", led.levels)
         self.assertIn("c-x", led.levels)
 
+    def pair(self, first, second):
+        """A fresh ledger in which two calculations with the same review depend on each other."""
+        m = Mini()
+        self.addCleanup(m.close)
+        (m.root / "calc" / "x.py").write_text('import json\nprint(json.dumps({"x": 42.0}))\n')
+        for iid, dep in ((first, second), (second, first)):
+            m.item("claims/test", {
+                "id": iid, "kind": "computed", "question": "q-test", "statement": "x is 42.",
+                "calc": {"script": "calc/x.py", "key": "x", "value": 42}, "depends_on": [dep],
+                "created": m.created(), "checks": []})
+        for iid in (first, second):
+            m.add_check("claims/test", iid, "recomputed", "pass", S3)
+        return m.ledger()
+
+    def test_a_cycle_of_inputs_is_an_error_and_its_members_get_the_same_level(self):
+        # The second pair differs from the first only in an id that sorts on the other side of
+        # c-a. Neither the error nor the level may depend on that.
+        for first, second in (("c-a", "c-x"), ("c-a", "c-0")):
+            led = self.pair(first, second)
+            for start, other in ((first, second), (second, first)):
+                want = "depends_on forms a cycle: %s -> %s -> %s" % (start, other, start)
+                self.assertEqual(sum(want in e for e in led.errors), 1, led.errors)
+            self.assertEqual(led.levels[first][0], 3)
+            self.assertEqual(led.levels[second][0], 3)
+            self.assertIn("cycle", led.levels[first][1])
+
+    def test_a_calculation_cannot_be_its_own_input(self):
+        self.computed(42)
+        self.m.update("claims/test", "c-x", depends_on=["c-x"])
+        led = self.m.ledger()
+        self.assertTrue(any("depends_on forms a cycle: c-x -> c-x" in e for e in led.errors),
+                        led.errors)
+
+    def test_a_hypothesis_cannot_be_an_input(self):
+        self.m.hyp("h-one")
+        self.computed(42)
+        self.m.update("claims/test", "c-x", depends_on=["h-one"])
+        self.m.add_check("claims/test", "c-x", "recomputed", "pass", S3)
+        led = self.m.ledger()
+        self.assertTrue(any("depends_on names the hypothesis 'h-one'" in e for e in led.errors),
+                        led.errors)
+        self.assertEqual(led.levels["c-x"][0], 3)
+
+    def test_components_come_inputs_first_and_keep_a_cycle_together(self):
+        edges = {"a": ["b", "c"], "b": ["d"], "c": ["d"], "d": [], "e": ["f"], "f": ["e", "a"]}
+        comps = uq.strong_components(["a", "b", "c", "d", "e", "f"], edges)
+        self.assertEqual(comps[:4], [["d"], ["b"], ["c"], ["a"]])
+        self.assertEqual(sorted(comps[4]), ["e", "f"])
+        self.assertEqual(len(comps), 5)
+
+    def test_a_long_chain_of_inputs_does_not_exhaust_the_stack(self):
+        n = 5000
+        edges = {"n%d" % i: ["n%d" % (i + 1)] for i in range(n - 1)}
+        edges["n%d" % (n - 1)] = []
+        comps = uq.strong_components(list(edges), edges)
+        self.assertEqual(len(comps), n)
+        self.assertEqual(comps[0], ["n%d" % (n - 1)])
+        self.assertEqual(comps[-1], ["n0"])
+
     def test_changing_the_script_voids_recomputation(self):
         self.computed(42)
         self.m.add_check("claims/test", "c-x", "recomputed", "pass", S3)

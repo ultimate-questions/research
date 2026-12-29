@@ -22,6 +22,7 @@ carries the stamp of the content it was made against, so editing an item
 after it was checked makes those checks stop counting. See docs/validation.md.
 """
 import argparse
+import collections
 import concurrent.futures
 import datetime
 import hashlib
@@ -234,6 +235,51 @@ def fmt_p(p):
     return "%.0f%%" % pct
 
 
+def strong_components(nodes, edges):
+    """Strongly connected components of a graph, each after every component it points to.
+
+    nodes is an iterable of nodes and edges maps a node to the nodes it points to. Roots are
+    taken in the order given and edges in the order listed, so for a graph without cycles the
+    result is the depth-first order with inputs first. A component with more than one node,
+    or a node that points to itself, is a cycle. Written without recursion: a long chain of
+    dependencies must not exhaust the call stack.
+    """
+    index, low, on_stack, stack, out = {}, {}, set(), [], []
+    for root in nodes:
+        if root in index:
+            continue
+        index[root] = low[root] = len(index)
+        stack.append(root)
+        on_stack.add(root)
+        work = [(root, iter(edges.get(root, ())))]
+        while work:
+            v, successors = work[-1]
+            for w in successors:
+                if w not in index:
+                    index[w] = low[w] = len(index)
+                    stack.append(w)
+                    on_stack.add(w)
+                    work.append((w, iter(edges.get(w, ()))))
+                    break
+                if w in on_stack:
+                    low[v] = min(low[v], index[w])
+            else:
+                work.pop()
+                if work:
+                    parent = work[-1][0]
+                    low[parent] = min(low[parent], low[v])
+                if low[v] == index[v]:
+                    comp = []
+                    while True:
+                        w = stack.pop()
+                        on_stack.discard(w)
+                        comp.append(w)
+                        if w == v:
+                            break
+                    out.append(comp)
+    return out
+
+
 class Ledger:
     """Loads the ledger, validates it and computes levels and coherence."""
 
@@ -258,6 +304,7 @@ class Ledger:
         self.violations = []                # coherence violations, with numbers
         self._calc_cache = {}
         self._stamps = {}
+        self._dep_cycles = None
         self._load()
         self._check()
         self._compute_levels()
@@ -721,7 +768,13 @@ class Ledger:
                 self.err(where, "missing 'question'")
             self._check_created(c, where)
             for dep in c.get("depends_on") or []:
-                self._ref(dep, where, "depends_on", self.claims)
+                if self._ref(dep, where, "depends_on", self.claims) \
+                        and self.claims[dep].get("kind") == "hypothesis":
+                    self.err(where, "depends_on names the hypothesis %r: an input must be a record "
+                                    "or a calculation" % dep)
+            if cid in self._dependency_cycles():
+                self.err(where, "depends_on forms a cycle: %s"
+                         % " -> ".join(self._dependency_cycles()[cid]))
 
             if kind == "record":
                 for i, e in enumerate(c["evidence"]):
@@ -1274,8 +1327,13 @@ class Ledger:
             return 1, "a failed recomputation or red-team check is unresolved", "add-calc"
         if rc < 2:
             return 2, "an independent recomputation from another session", "add-calc"
-        deps_ok = all(self.levels.get(d, (0,))[0] >= 2 for d in c.get("depends_on") or []
-                      if isinstance(d, str))
+        if c.get("_id") in self._dependency_cycles():
+            return 3, "inputs that do not depend on this calculation: depends_on forms a cycle", \
+                "add-calc"
+        # An input is a record or a calculation. A hypothesis is a judgment and verifies no value.
+        deps_ok = all(self.claims.get(d, {}).get("kind") in ("record", "computed")
+                      and self.levels.get(d, (0,))[0] >= 2
+                      for d in c.get("depends_on") or [] if isinstance(d, str))
         if rc < 3 or not deps_ok:
             return 3, "a recomputation by a different contributor and all inputs at L2 or higher", \
                 "add-calc"
@@ -1438,30 +1496,59 @@ class Ledger:
         self._calc_cache["_axioms"] = result
         return result
 
+    def _dependency_graph(self):
+        """Which claims each claim names in depends_on: {id: [id, ...]}, existing claims only."""
+        graph = {}
+        for cid, c in self.claims.items():
+            deps = c.get("depends_on")
+            graph[cid] = [d for d in deps if isinstance(d, str) and d in self.claims] \
+                if isinstance(deps, list) else []
+        return graph
+
+    def _dependency_cycles(self):
+        """Claims that depend on themselves through depends_on: {id: [id, ..., id]}.
+
+        The value is a shortest cycle that starts and ends at the claim, so every member of a
+        cycle is reported in the same way whatever its id.
+        """
+        if self._dep_cycles is None:
+            graph = self._dependency_graph()
+            found = {}
+            for comp in strong_components(sorted(graph), graph):
+                members = set(comp)
+                if len(comp) == 1 and comp[0] not in graph[comp[0]]:
+                    continue
+                for start in comp:
+                    # Breadth first from start back to start, inside the component.
+                    came, queue = {}, collections.deque([start])
+                    while queue:
+                        v = queue.popleft()
+                        for w in graph[v]:
+                            if w == start:
+                                path = [v]
+                                while path[-1] != start:
+                                    path.append(came[path[-1]])
+                                found[start] = path[::-1] + [start]
+                                queue.clear()
+                                break
+                            if w in members and w not in came:
+                                came[w] = v
+                                queue.append(w)
+            self._dep_cycles = found
+        return self._dep_cycles
+
     def _inputs_first(self, order):
-        """Put each calculation after the calculations it depends on.
+        """Put each claim after the claims it names in depends_on.
 
         A calculation's level asks for the levels of its inputs, so an input that is itself a
         calculation has to be levelled first. Without this the answer depended on the order of
-        the ids. Everything else keeps its place. A cycle is left in the given order.
+        the ids. Everything else keeps its place. The members of a cycle stay together, in the
+        given order: validation rejects a cycle and no member's level rests on another's.
         """
-        out, done, open_ = [], set(), set()
-
-        def visit(cid):
-            if cid in done or cid in open_:
-                return
-            open_.add(cid)
-            c = self.claims[cid]
-            if c.get("kind") == "computed":
-                for d in c.get("depends_on") or []:
-                    if isinstance(d, str) and self.claims.get(d, {}).get("kind") == "computed":
-                        visit(d)
-            open_.discard(cid)
-            done.add(cid)
-            out.append(cid)
-
-        for cid in order:
-            visit(cid)
+        place = {cid: i for i, cid in enumerate(order)}
+        out = []
+        for comp in strong_components(order, self._dependency_graph()):
+            out.extend(sorted(comp, key=place.__getitem__))
         return out
 
     def _compute_levels(self):
