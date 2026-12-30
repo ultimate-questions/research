@@ -38,3 +38,10 @@ palmer1975:
 palmer1978:
   cite: Palmer J (1978). Perceptual experiments on out-of-body experiences. Research in Parapsychology, 135-138.
   note: Not opened. Citation copied from the reference list of weiler2026review, where this title is the same as that of osis1974. One of the two titles may be wrong.
+greyson2014seizures:
+  cite: 'Greyson B, Fountain NB, Derr LL, Broshek DK (2014). Out-of-body experiences associated with seizures. Front Hum Neurosci 8:65.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3923147/fullTextXML
+  doi: 10.3389/fnhum.2014.00065
+  pmid: '24592228'
+  pmcid: PMC3923147
+  note: Open access. Full text opened as XML from the Europe PMC REST service on 2026-12-30. Cited so far only in the body of r-blanke-stimulation-obe, for one passage of its Discussion.

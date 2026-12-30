@@ -23,3 +23,5 @@ The legacy report (legacy/report-fa.html, Persian) reviews about 25 evidence dos
 - No credences added. That is for blind assessors.
 
 Mediumship: records were entered in session `20261226-4c1cec` under `t-mediums-blinded-studies`, from the sources themselves and not from the legacy report.
+
+Out-of-body target tests with volunteers: records were entered in session `20261230-7804db` under `q-anomalies-obe-volunteers`, from the sources themselves and not from the legacy report. The source keys `weiler2026` and `tart1998` in sources/legacy.yaml belong to this group. `tart1998` has not been opened.
