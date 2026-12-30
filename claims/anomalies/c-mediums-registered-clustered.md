@@ -22,6 +22,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer computed 0.1718926 with separate code before reading the script, for six groups of 5, five of 4 and 14 singles. Only a comment in the script changed afterwards.
+  - type: recomputed
+    result: pass
+    of: sf1c4aaba5
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    note: 'Recomputed before reading the script: six groups of 5, five of 4 and 14 single readings, each group all right with probability 0.65 or all wrong, gives P(total <= 34) = 0.1718926. Then read the script: same construction. One group of 40 with ten and fourteen singles gave 0.35, as the body says. The input of 50 readings on 11 deceased persons comes from the body of r-tressoldi-registered-report and is not in that record''s statement.'
 ---
 
 This is one illustration and not a bound. It assumes five or four readings for each of the 11 persons, since the preprint does not report the split, and 14 further readings about 14 different persons. A very uneven split raises the figure to about 0.35, the chance that one dominant person fails.

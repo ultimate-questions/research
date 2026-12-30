@@ -19,6 +19,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (17234565) and matched eight mediums, eight students, p = 0.007, effect size 0.5 and p = 0.01.
+  - type: source-verified
+    result: pass
+    of: sf37eb1bc3
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    note: 'MEDLINE record for PMID 17234565 opened through the Europe PMC API (search?query=EXT_ID:17234565, resultType=core), by me and separately by a checker with a fresh context. Explore (NY) 2007;3(1):23-27. Abstract: ''This triple-blind study'', ''Eight University of Arizona students served as sitters'', ''Eight mediums who had previously demonstrated an ability to report accurate information in a laboratory setting'', ''Each blinded sitter then scored a pair of itemized transcripts (one was the reading intended for him/her; the other, the paired control reading) and chose the reading more applicable'', ''significantly higher ratings for intended versus control readings (p = 0.007, effect size = 0.5) and significant reading-choice results (p = 0.01)''. The abstract gives no direction or count for the reading choice. The direction in the statement follows from its conclusion sentence. A later paper with the same first author among its authors (Delorme and colleagues 2013, PMC3834343, Discussion) gives it as 81 percent, which would be 13 of 16 with exact one-sided p = 0.011: that is a secondary account. Full text not opened (the publisher is not reachable here). MEDLINE links one comment, Moyer C, Explore 3(4):355 with reply 355-356, PMID 17681251, which has no abstract and could not be opened. No erratum or retraction is linked (searched).'
 ---
 
 **Design.** The mediums had earlier reported accurate information in the laboratory. An experimenter who knew nothing about the sitters or the deceased stood in for them. Each deceased parent was paired with a deceased peer of the same gender, in the words of the abstract "to optimize potential identifiable differences between readings". Such a pairing makes the intended reading easier to pick out, by any route that tells an older person from a younger one.

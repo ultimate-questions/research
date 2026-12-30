@@ -22,6 +22,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer computed 0.0331892 with separate code before reading the script. Only a comment in the script changed afterwards.
+  - type: recomputed
+    result: pass
+    of: se93319649
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    note: 'Recomputed before reading the script, with my own code and with exact fractions: P(X <= 34 | n = 64, p = 0.65) = 0.0331892. Then read calc/mediums_registered_sensitivity.py: same binomial sum, inputs 34, 64 and 0.65 as in the two input records. The body''s 0.354 for 34 or more by guessing also reproduced, and z = 0.375 with a continuity correction, which is the z = .38 the preprint prints.'
 ---
 
 The rate 0.65 is the one [the same group reported earlier](r-tressoldi-100-readings.md). It is a benchmark and carries its own error, which this figure ignores. Allowing for it makes the two results less discordant.

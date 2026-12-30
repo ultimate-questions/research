@@ -19,6 +19,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (32660815) and the full text at the author's site. Matched 14 papers, 18 experiments, .18 (.12 to .25) and two bias tests. The body text of the paper prints .11 as the lower limit. The locator wording was then changed as the reviewer proposed.
+  - type: source-verified
+    result: pass
+    of: s847626315
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    note: 'MEDLINE record for PMID 32660815 opened through the Europe PMC API, by me and separately by a checker with a fresh context. Explore (NY) 2021;17(5):396-402, online 2020-07-03. Abstract: ''from 2001 to December 2019, investigating the accuracy of apparently anomalously received information provided by mediums about deceased individuals'', ''14 papers passed our selection criteria, for a total of 18 experiments'', ''yielded a value of .18 (95% C.I. = .12 - .25) above the chance level. Furthermore, these estimates passed the control of two publication bias tests''. Full text not opened, so the body''s quotation on first names and its account of the paper''s reference 28 are not confirmed by this check. One body sentence is wrong on what could be opened: reference 28 is the chapter by Rock and colleagues on the forced-choice design (Europe PMC reference list), and another paper''s reference list (Wahbeh and colleagues 2021, PMC9364752) gives its authors as Rock, Thorsteinsson, Tressoldi and others. Tressoldi is therefore an author of both meta-analyses, and the two are not competing teams. No erratum, retraction or comment is linked on Europe PMC (searched); 11 citing records, none a critique by title.'
 ---
 
 This is a summary of studies, several of them recorded here. It must not be counted as evidence beside them. One author also ran the Padua studies. The registered report and the Brazilian study with age-matched controls are not covered by the search period as published papers.

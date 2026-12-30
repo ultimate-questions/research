@@ -22,6 +22,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer computed 0.7060 with separate code from the package data before opening the script, then matched it to about 2e-5 and reproduced the embedded tables from a fresh unpack. Only the docstring changed afterwards.
+  - type: recomputed
+    result: pass
+    of: sba2b51c6e
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    note: 'Same independent code as for c-first-name-any-pair, before reading the script. Raw name counts as weights: 0.700 (women 0.733, men 0.666). With the script''s weighting by share of listed names times half of births: 0.705967 (women 0.756080, men 0.655855) against the stated 0.705979. Both are above the 0.65 threshold fixed in advance. A gap of 10 years gives 0.649, as the body says. The gap of 20 years is the ledger''s own choice and no source states one.'
 ---
 
 The model is that of [the companion entry](c-first-name-any-pair.md). The mean of 0.756 for women and 0.656 for men.

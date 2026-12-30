@@ -19,6 +19,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer opened the MEDLINE abstract on Europe PMC (25666383) and read the article through a fetch tool. Matched n = 58, P = .01, P = .001, d = 0.57. Recomputed 17/27, 21/31 and 38/58 one-tailed.
+  - type: source-verified
+    result: pass
+    of: sdd0cc29a8
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    note: 'MEDLINE record for PMID 25666383 opened through the Europe PMC API, by me and separately by a checker with a fresh context. Explore (NY) 2015;11(2):136-142. Abstract: ''performed over the phone under blinded conditions in which mediums, raters, and experimenters were all blinded'', ''A total of 20 Windbridge Certified Research Mediums WCRMs participated in 86 readings'', ''comparisons regarding global scores (n = 58, P = .001, d = 0.57), and (5) forced-choice reading selections between blinded target and decoy readings (n = 58, P = .01) successfully replicate and extend previous findings''. The statement stays inside the abstract. Directions are not stated literally there and follow from ''successfully replicate''. The second half of the locator, the article at windbridge.org pp. 140-141, serves the body and was not opened: that host and the publisher are not reachable here. So the body''s counts 17 of 27, 21 of 31 and 38 of 58, the 96 readings performed, the pairing rules and the passage on names on p. 138 are not confirmed by this check. Arithmetic on those counts: exact one-sided p = 0.124, 0.035 and 0.012, which agree with the abstract''s P = .01 for n = 58 only if the test is one-tailed. No erratum, retraction or comment is linked on Europe PMC (searched).'
 ---
 
 **Counts from the article.** 17 of 27 in the first experiment (p = .12), 21 of 31 in the second (p = .04) and 38 of 58 together, tested one-tailed against one half. Some item measures reached significance in one section of the reading and not in the other.
