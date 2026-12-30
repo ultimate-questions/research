@@ -24,6 +24,15 @@ Three of the four are marked decidable now, and two of those have no claims ente
 
 A synthesis follows the `synthesize` skill and needs a red-team pass from another session.
 
+## Where each question stands
+
+The public dashboard shows these lines, so write them for someone new to the subject. Say what is recorded and what is missing. Give no verdict and no estimate. End each with the items it rests on, all of them checked, and update it when they change.
+
+- `q-anomalies-mediums`: Blinded studies conflict. In some, people picked the reading meant for them more often than chance. In others they did not. Many mediums were given a first name or a photograph, and a calculation shows that a name alone gives away enough about age to explain some of the excess. (`r-beischel-2015-mediums`, `r-tressoldi-100-readings`, `r-tressoldi-registered-report`, `r-freire-mediumistic-letters`, `r-kelly-arcangel-mediums`, `c-first-name-any-pair`)
+- `q-anomalies-revelation`: No case has been scored yet. The rule for judging claims was written first, so that it cannot be fitted to a favourite example. (`q-anomalies-revelation`)
+- `q-anomalies-nde`: Two hospital studies recorded here tested patients on hidden pictures or sounds. In one, none of 28 people interviewed identified the picture. In the other, none of 35 recalled the pictures, and 3 guessed them correctly. A convincing test needs far more people. (`r-aware2-targets`, `r-dhca-interviews`, `c-target-design`)
+- `q-mind-physicalism`: In one study, 60 of 241 patients who showed no visible response to commands had brain activity that seemed to follow them. How many of those results are chance is not settled. This bears on who is conscious, and does not decide whether physics explains consciousness. (`r-bodien-command-following`, `c-covert-chance-budget`)
+
 ## Staying on the question
 
 - State under Goal which possible answer to the focus question the work could change. If none, choose something else.
@@ -37,6 +46,8 @@ A synthesis follows the `synthesize` skill and needs a red-team pass from anothe
 - Ask the sites behind `bodien2024` for null recordings and the number of tests per patient.
 - Bring in contributors who disagree with each other, among them a sceptic, a believer and a statistician. See `t-diversify-assessors`.
 
+To offer any of this, [open an issue](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose) and say what you can bring.
+
 ## Changing the focus
 
-Edit the `Focus:` lines and the table together, by pull request. Keep the list to four or fewer. Revisit it when a question reaches the state in the last column or after about ten merged sessions.
+Edit the `Focus:` lines, the table and the summaries together, by pull request. Keep the list to four or fewer. Revisit it when a question reaches the state in the last column or after about ten merged sessions.

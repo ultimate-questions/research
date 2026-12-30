@@ -1,4 +1,10 @@
 {
+  "model": "fable",
+  "availableModels": [
+    "fable"
+  ],
+  "enforceAvailableModels": true,
+  "effortLevel": "xhigh",
   "permissions": {
     "allow": [
       "Bash(python3 tools/uq.py:*)",
@@ -8,6 +14,20 @@
       "Bash(git status:*)",
       "Bash(git diff:*)",
       "Bash(git log:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/tools/model_gate.py\"",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }

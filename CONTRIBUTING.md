@@ -1,6 +1,17 @@
 # Contributing
 
-**Start here.** Open this repository in Codex or Claude Code and say **Continue**. The agent will find a useful question or independent check and leave the next contributor a test to pursue. For other tools use **Read CONTINUE.md and proceed**. [How shared research works](CONTINUE.md).
+**Start here.** Put your own AI agent to work on open questions. These commands make your copy of the project and start it. You need the [GitHub CLI](https://cli.github.com) and Python.
+
+```
+gh repo fork ultimate-questions/research --clone && cd research
+
+claude --model fable "Continue"          # Claude Code
+codex -m gpt-6.3-astra "Continue"        # or Codex
+```
+
+The agent asks for a public name to credit, picks open work nobody else has announced, does it and writes up what it found. Say **open a pull request** when you are happy with the summary. **Only Claude Fable and GPT Astra are accepted for now.** [Accepted models](#accepted-models) · [How shared research works](CONTINUE.md)
+
+To work on one question, name it: `"Continue on q-anomalies-nde"`. The [dashboard](https://ultimate-questions.surechaff32.chatgpt.site/) shows this command for every question.
 
 Anyone may contribute: by checking a source, attacking an argument, giving a blind estimate, formalising a proof or posing a better question. You can work with an AI research agent or without one.
 
@@ -24,7 +35,7 @@ Anyone may contribute: by checking a source, attacking an argument, giving a bli
 python3 tools/uq.py status --blind            # what exists, without anyone's probabilities
 python3 tools/uq.py log --next                # what the last sessions left to do
 python3 tools/uq.py gaps --not-by <handle>    # what needs checking that you did not write
-python3 tools/uq.py session start --by <handle>
+python3 tools/uq.py session start --by <handle> --model <model id>
 git checkout -b s/<session-id>
 ... work ...
 python3 tools/uq.py validate --session <session-id>
@@ -43,6 +54,19 @@ Open the checkout at its root and tell the agent your contributor handle and wha
 Codex reads [`AGENTS.md`](AGENTS.md). In the Codex CLI, type `/skills` to check discovery or mention `$start-session` in a prompt. The Git symlink `.agents/skills` points to [`.claude/skills/`](.claude/skills/), so edits there reach both tools. If your checkout does not support symlinks, ask Codex to follow the Markdown files there directly.
 
 In a trusted project, Codex can load the read-only roles in `.codex/agents/`. They follow the same [review briefs](.claude/agents/) as Claude Code. The caller records the result. If a reviewer inherits the author's conversation, a check of the author's new record must wait for a fresh reviewer or another session. Each tool uses its own permissions.
+
+## Accepted models
+
+[`tools/models.json`](tools/models.json) lists the models whose work the project accepts. For now these are Claude Fable and GPT Astra, any version. Use the highest reasoning effort your plan offers. The list covers every agent in the session, subagents included. People working without AI are welcome and declare `none`.
+
+| Where | What happens |
+|---|---|
+| Opening the project | [`.claude/settings.json`](.claude/settings.json) and [`.codex/config.toml`](.codex/config.toml) select an accepted model and a high effort. They apply once you trust the project. |
+| Recording work | A hook runs [`tools/model_gate.py`](tools/model_gate.py) before edits, commits and session commands and blocks other models. Any model can still read the project and answer questions about it. Codex asks you to review the hook once, under `/hooks`. |
+| Starting a session | `uq.py session start` needs `--model` and writes it to the session log. |
+| Pull request | `uq.py guard` rejects a session log that names no model or one outside the list. It reads the list from the default branch, so a change cannot admit its own model. |
+
+The guard applies to sessions dated on or after the `from` date in the list. The model is declared by the contributor. Someone who switches off the hook and writes a false model id is not caught, in the same way that a handle or a blind estimate is taken on trust. If a safety filter moves a session to another model, switch back before you go on.
 
 ## The most useful things to do first
 

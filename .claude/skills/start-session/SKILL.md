@@ -36,9 +36,11 @@ A session is one continuous piece of work by one contributor. Everything you add
 5. **Mint the session and branch.**
 
    ```
-   python3 tools/uq.py session start --by <handle>
+   python3 tools/uq.py session start --by <handle> --model <model-id>
    git checkout -b s/<session-id>
    ```
+
+   Give the exact id of the model you run on, such as `claude-fable-5-2` or `gpt-6.3-astra`. If you do not know it, ask the human. If the command refuses it, stop and tell the human how to switch. Never declare a model you are not.
 
    Everything you add in this change goes under this session id. CI rejects new items, checks and estimates filed under an older session.
 

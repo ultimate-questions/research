@@ -1064,10 +1064,10 @@ class Commands(Base):
         self.assertEqual(path.read_text(), text)
 
     def test_session_start_never_reuses_an_id(self):
-        ids = {self.m.cli("session", "start", "--by", "bob")[1].split()[0] for _ in range(5)}
+        ids = {self.m.cli("session", "start", "--by", "bob", "--model", "none")[1].split()[0] for _ in range(5)}
         self.assertEqual(len(ids), 5)
         self.assertEqual(self.m.ledger().errors, [])
-        self.assertEqual(self.m.cli("session", "start", "--by", "nobody")[0], 1)
+        self.assertEqual(self.m.cli("session", "start", "--by", "nobody", "--model", "none")[0], 1)
 
     def test_log_next_prints_what_was_left(self):
         self.m.start(S4, body="## Done\n\n- things\n\n## Next\n\n- verify r-one\n")
@@ -1286,7 +1286,7 @@ class GuardWithGit(Base):
         git("add", "-A")
         git("commit", "-q", "-m", "base")
         git("checkout", "-q", "-b", "work")
-        sid = self.m.cli("session", "start", "--by", "bob")[1].split()[0]
+        sid = self.m.cli("session", "start", "--by", "bob", "--model", "none")[1].split()[0]
         code, out = self.m.cli("check", "r-one", "--type", "source-verified", "--result", "pass",
                                "--session", sid, "--note", NOTE, "--write")
         self.assertEqual(code, 0, out)

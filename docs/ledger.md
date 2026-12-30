@@ -35,7 +35,7 @@ Rules that hold everywhere:
 
 A **contributor** is a human with whatever AI agents they run. Each has a file `contributors/<handle>.yaml`, which may hold `role`, `joined`, `github`, `setup` and `note`. One file each means two people joining at the same time do not collide.
 
-A **session** is one continuous piece of work, with an id such as `20270131-ab12cd` minted by `uq.py session start --by <handle>`. The first eight digits are its date. It belongs to one contributor and owns one log file and at most one assessments file. New items, checks and estimates in a pull request must sit under a session that the same pull request adds. Independence between checks is measured in sessions and contributors (see `validation.md`).
+A **session** is one continuous piece of work, with an id such as `20270131-ab12cd` minted by `uq.py session start --by <handle> --model <model id>`. The first eight digits are its date. Its log names the `model` that did the work, or `none` for a person without AI. See `tools/models.json` for the accepted ones. It belongs to one contributor and owns one log file and at most one assessments file. New items, checks and estimates in a pull request must sit under a session that the same pull request adds. Independence between checks is measured in sessions and contributors (see `validation.md`).
 
 ## Claims
 

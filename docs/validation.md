@@ -115,12 +115,14 @@ A bound starts to bind when its argument reaches L3, that is, when someone in an
 | Checks and revisions are only ever appended and `created` never changes | `uq.py guard` |
 | New items, checks and assessments belong to a session the change itself adds | `uq.py guard` |
 | Changed content carries a `revisions` entry | `uq.py guard` |
+| A new session declares a model from `tools/models.json` | `uq.py session start`, `uq.py guard`, and a hook in Claude Code and Codex |
 | A check was really carried out, an assessment was really blind, a handle is one person | nothing. See below. |
 
 ## What is not validated
 
 - **The truth of metaphysical premises.** Nothing here checks it. Credences about them are judgments.
 - **Blindness.** An assessor is told not to look at other estimates and the tool hides them. Nothing enforces it. The one thing the tool does refuse is to count as blind an estimate made in the session that wrote the hypothesis.
+- **The model.** The id in a log is what the contributor declared. The hook compares it with the running model, but anyone can switch the hook off.
 - **Identity.** A handle is a file name. Two handles can be one person and "fresh context" is a declaration. The owner's review of who joins is the safeguard.
 - **That the formal text means what it seems to.** Notation in Lean can make a statement read differently from what it says. The faithfulness check is a careful reading by another session and no more than that.
 - **That a recorded check was carried out.** The note must say what was done and other reviewers re-do samples (see the `red-team` skill). A dishonest or careless agent can still record a pass.

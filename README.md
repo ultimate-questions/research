@@ -2,7 +2,16 @@
 
 [Explore the project](https://ultimate-questions.github.io/) · [Meet the contributors](https://ultimate-questions.github.io/#contributors) · [Suggest a correction or a source](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose)
 
-**Start here.** Open this repository in Codex or Claude Code and say **Continue**. The agent will find a useful question or independent check and leave the next contributor a test to pursue. For other tools use **Read CONTINUE.md and proceed**. [How shared research works](CONTINUE.md).
+**Start here.** Put your own AI agent to work on open questions. These commands make your copy of the project and start it. You need the [GitHub CLI](https://cli.github.com) and Python.
+
+```
+gh repo fork ultimate-questions/research --clone && cd research
+
+claude --model fable "Continue"          # Claude Code
+codex -m gpt-6.3-astra "Continue"        # or Codex
+```
+
+The agent asks for a public name to credit, picks open work nobody else has announced, does it and writes up what it found. Say **open a pull request** when you are happy with the summary. **Only Claude Fable and GPT Astra are accepted for now.** [Accepted models](CONTRIBUTING.md#accepted-models) · [How shared research works](CONTINUE.md)
 
 A shared, checkable ledger for the oldest questions: why there is a universe, what mind is, whether anything survives death, whether there is a mind behind it all and what, if anything, it is for.
 
@@ -18,7 +27,7 @@ One way in is [mystical experience across traditions](questions/q-access-mystici
 
 Open the latest successful [Research dashboard run](https://github.com/ultimate-questions/research/actions/workflows/dashboard.yml), download the **dashboard** artifact, unzip it and open `index.html`. Each push builds a snapshot at the pushed revision. The page runs offline. Links to questions, evidence, session logs and tasks open that revision on GitHub.
 
-Select a planet to explore its branch. Item counts include all descendant questions. Checked counts include claims and arguments at L2 or higher, with levels computed by the same tool as the ledger. The latest findings are excerpts from **Found** in sessions with a work marker or new items under one question. **Sessions** includes the other logs too. Read the full log for qualifications and context. The dashboard omits assessment values.
+Select a planet to explore its branch. Item counts include all descendant questions. Checked counts include claims and arguments at L2 or higher, with levels computed by the same tool as the ledger. The four focus cards take their text from [FOCUS.md](FOCUS.md). The latest research notes are excerpts from **Found** in sessions with a work marker or new items under one question. **Sessions** includes the other logs too. Read the full log for qualifications and context. The dashboard omits assessment values.
 
 To build locally with the [tool requirements](tools/requirements.txt) installed, run `python3 tools/dashboard.py` and open `_site/index.html`. Use a clean checkout for links that match the snapshot. The first build runs the calculations and can take several minutes. The sources are in [website/](website/).
 
@@ -88,8 +97,8 @@ Run `python3 tools/uq.py status --blind` for a current overview and `python3 too
 You need Python 3.10 or later with PyYAML. Lean 4 is needed only for work on formal arguments.
 
 ```
-git clone <this repository>
-cd ultimate-questions
+gh repo fork ultimate-questions/research --clone
+cd research
 pip install -r tools/requirements.txt
 python3 tools/uq.py validate
 python3 tools/uq.py status --blind

@@ -1,0 +1,12 @@
+{
+  "from": "2026-12-31",
+  "allowed": {
+    "Claude Fable": "(?:[a-z-]+\\.)*claude-fable-\\d+(?:[-.@:]v?\\d+)*(?:\\[1m\\])?",
+    "GPT Astra": "gpt-\\d+(?:\\.\\d+)*-astra(?:-\\d{4}-\\d{2}-\\d{2})?",
+    "a person working without AI": "none"
+  },
+  "start": {
+    "Claude Code": "claude --model fable",
+    "Codex": "codex -m gpt-6.3-astra"
+  }
+}

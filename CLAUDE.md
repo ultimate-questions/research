@@ -13,6 +13,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 
 ## Hard rules
 
+- **Only accepted models add to the ledger.** They are listed in `tools/models.json`. Declare the exact id you run on with `session start --model`, never a different one. If yours is not listed, say so and stop before changing anything. Do not switch off or work around the check. Subagents need an accepted model too.
 - **The ledger is English.** Speak with the human in their language. Translate their intent into ledger items.
 - **Never state a validation level by hand.** Levels are computed. Report them from `uq.py status --blind` or `uq.py gaps`.
 - **Never check your own work as if you were independent.** Content you wrote or revised this session can be checked only by a subagent with a fresh context, recorded with `--fresh-context`. That counts up to L2. Never record a check you did not carry out.
@@ -51,6 +52,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 | How to weigh evidence | `docs/evidence.md` |
 | How credences and coherence work | `docs/credences.md` |
 | What each level means and what enforces it | `docs/validation.md` |
+| Which models may contribute | `tools/models.json`, `CONTRIBUTING.md` |
 | Parallel work, branches, review | `docs/workflow.md` |
 | Known ways this goes wrong | `docs/failure-modes.md` |
 
@@ -60,7 +62,7 @@ You are working in a research ledger on the hardest questions there are. Many pe
 python3 tools/uq.py status --blind
 python3 tools/uq.py log --next [-n N]
 python3 tools/uq.py gaps [--skill S] [--question Q] [--not-by HANDLE]
-python3 tools/uq.py session start --by HANDLE
+python3 tools/uq.py session start --by HANDLE --model MODEL_ID
 python3 tools/next_work.py --active
 python3 tools/next_work.py --session S --announce [--item ID | --note "..."]
 python3 tools/uq.py new KIND ID [--question Q] [--parent Q] [--session S]

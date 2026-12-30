@@ -4,6 +4,8 @@ When asked to continue the research without a specific assignment, follow [CONTI
 
 Read [`CLAUDE.md`](CLAUDE.md) in full. It contains the standing rules for every agent. Read [`CHARTER.md`](CHARTER.md) and [`docs/validation.md`](docs/validation.md) before changing anything.
 
+Only the models in [`tools/models.json`](tools/models.json) may add to the ledger. If you run on another one, say so and stop before changing anything. [`.codex/config.toml`](.codex/config.toml) selects an accepted model.
+
 ## Running a session
 
 1. Begin with `$start-session`. Use the human's existing contributor handle across tools. Run commands from the repository root.
