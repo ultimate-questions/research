@@ -35,9 +35,17 @@ checks:
     by: founder
     date: '2026-12-30'
     note: 'Attack by a red-team subagent with a fresh context and by me, in a session that did not write the record. The statement is faithful to the abstract of version 2 (PPR931053, reopened) and fails on two narrow points. First, the evidence entry says the full text was not opened, while the body takes 12 of 19 with one tie left out from the full text on an earlier reviewer''s report; that count has no locator, and this session could not reach the full text to confirm it. Second, the statement puts 20 readings beside 63.1 percent without saying that the abstract gives no denominator, chance level or test, which the companion statement on the 38 readings does give; 63.1 is not a whole count out of 20, and 12 of 19 would be p = .18 one-sided. Also unmentioned: Europe PMC lists nine open reviews of version 2 on Qeios, none of which could be opened. Repair: say in the statement that the abstract states no denominator, chance level or test, and make the locator say where 12 of 19 comes from or mark it unconfirmed.'
+  - type: source-verified
+    result: pass
+    of: s7e16ec19c
+    session: 20261230-5c0cf3
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: 'Check of the revised record by a subagent with a fresh context, which was not told what to expect. It opened the Europe PMC record PPR931053 (Qeios, doi 10.32388/gvrn0g.2, version 2, first published 2024-10-25, authors Tressoldi, Liberale and Sinesio) and its lists of evaluations. Abstract: ''the first to use a triple-blind protocol to test the mediumship for pets'', ''the six expert mediums included in the 20 readings'', ''a 63.1 percentage of correct identification'', ''This pilot study''. It read the whole abstract and found no denominator, chance level or test for the 63.1. ''Deceased pets'' is an inference from ''survival of animal identity after their body death''. The abstract does not say whether the 20 readings include the control readings. The first sentence of the locator covers the statement; the rest of it says where a count in the body comes from, and the full text behind that count was not reachable. Nine reviews of version 2 and two of version 1 are listed and were not opened. No journal version and no correction on Europe PMC.'
 ---
 
-A percentage of 63.1 does not correspond to a whole number out of 20. A reviewer in session `20261226-4c1cec` opened the Qeios full text and reported 12 of 19 with one tie left out and no test against one half. Session `20261230-5c0cf3` could not reach the full text, so that count has not had a second look. 12 of 19 is 63.16 percent, so the printed 63.1 would be cut short and not rounded. An exact one-sided test of 12 in 19 gives p = .18. With the tie counted as a miss, 12 of 20 gives p = .25.
+A percentage of 63.1 does not correspond to a whole number out of 20. A reviewer in session `20261226-4c1cec` opened the Qeios full text and reported 12 of 19 with one tie left out and no test against one half. Session `20261230-5c0cf3` could not reach the full text, so that count has not had a second look. 12 of 19 is 63.16 percent, so the printed 63.1 would be cut short and not rounded. The abstract alone does not single out that count: 24 of 38 gives the same share. An exact one-sided test of 12 in 19 against one half gives p = .18. The abstract does not state the chance level, and one half is taken from the protocol it calls identical to the one used for humans. With the tie counted as a miss, 12 of 20 gives p = .25.
 
 **Reviews.** Europe PMC lists nine open reviews of version 2 and two of version 1 on Qeios. None could be opened here, so what they say is not recorded. No journal version was found on Europe PMC on 2026-12-30.
 
