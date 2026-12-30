@@ -1,0 +1,40 @@
+# Target tests with people who report out-of-body experiences outside a medical emergency.
+# Entered in session 20261230-7804db. Being listed is not being verified.
+# Two related keys already exist in legacy.yaml: weiler2026 (the 2026 target study) and tart1998.
+# The entries from tart1968 down were not opened by anyone in this project.
+weiler2026review:
+  cite: 'Weiler M, Pehlivanova M, Cozzolino PJ (2026). From laboratory targets to experiential authenticity: reframing the study of veridicality in OBEs. Front Psychol 17:1720998.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13269066/fullTextXML
+  doi: 10.3389/fpsyg.2026.1720998
+  pmid: '42312063'
+  pmcid: PMC13269066
+  note: Open access. Full text opened as XML from the Europe PMC REST service, version PMC13269066.1, on 2026-12-30. The journal labels the article a Perspective. It is a secondary account of the experiments it describes.
+pederzoli2020:
+  cite: Pederzoli L, Prati E, Ballati A, Tressoldi P (2020). Remote Viewing with and without controlled Out-Of-Body Consciousness. PsyArXiv preprint.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3APPR328387%20AND%20SRC%3APPR&resultType=core&format=json
+  doi: 10.31234/osf.io/758bd
+  note: Preprint. Abstract only, opened as Europe PMC preprint record PPR328387 on 2026-12-30. The DOI resolves to a preprint host this session could not reach.
+ehrsson2007:
+  cite: Ehrsson HH (2007). The experimental induction of out-of-body experiences. Science 317(5841):1048.
+  url: https://pubmed.ncbi.nlm.nih.gov/17717177/
+  doi: 10.1126/science.1142175
+  pmid: '17717177'
+  note: Abstract only, opened as the MEDLINE record through Europe PMC on 2026-12-30.
+tart1968:
+  cite: Tart C (1968). A psychophysiological study of out-of-the-body experiences in a selected subject. J Am Soc Psych Res 62:3-27.
+  note: Not opened. Citation copied from the reference list of weiler2026review.
+osis1974:
+  cite: Osis K (1974). Perceptual experiments on out-of-body experiences. Research in Parapsychology, 53-55.
+  note: Not opened. Citation copied from the reference list of weiler2026review.
+osis1980:
+  cite: Osis K, McCormick D (1980). Kinetic effects at the ostensible location of an out-of-body projection during perceptual testing. J Am Soc Psych Res 74:319-330.
+  note: Not opened. Citation copied from the reference list of weiler2026review.
+palmer1974:
+  cite: 'Palmer J, Vassar C (1974). ESP and out-of-the-body experiences: An exploratory study. J Am Soc Psych Res 68:257-280.'
+  note: Not opened. Citation copied from the reference list of weiler2026review.
+palmer1975:
+  cite: Palmer J, Lieberman R (1975). The influence of psychological set on ESP and out-of-body experiences. J Am Soc Psych Res 69:193-213.
+  note: Not opened. Citation copied from the reference list of weiler2026review, which has a second 1975 entry by the same authors, titled ESP and out-of-body experiences, a further study, with the same volume and pages. One of the two page ranges is probably wrong.
+palmer1978:
+  cite: Palmer J (1978). Perceptual experiments on out-of-body experiences. Research in Parapsychology, 135-138.
+  note: Not opened. Citation copied from the reference list of weiler2026review, where this title is the same as that of osis1974. One of the two titles may be wrong.
