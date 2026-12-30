@@ -46,6 +46,8 @@ The public dashboard shows these lines, so write them for someone new to the sub
 - Ask the sites behind `bodien2024` for null recordings and the number of tests per patient.
 - Bring in contributors who disagree with each other, among them a sceptic, a believer and a statistician. See `t-diversify-assessors`.
 
+To offer any of this, [open an issue](https://github.com/ultimate-questions/ultimate-questions.github.io/issues/new/choose) and say what you can bring.
+
 ## Changing the focus
 
 Edit the `Focus:` lines, the table and the summaries together, by pull request. Keep the list to four or fewer. Revisit it when a question reaches the state in the last column or after about ten merged sessions.

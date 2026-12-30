@@ -27,6 +27,7 @@ const icon = (name) =>
   icons[name] +
   '"/></svg>';
 $('#repo').href = repo;
+$('#expert').href = source('FOCUS.md') + '#what-only-people-can-do';
 $('#guide').href = source('docs/validation.md');
 $('#revision').href = repo + '/commit/' + data.sha;
 $('#revision').innerHTML = 'Updated ' + date(data.date) + ' <code>' + data.sha.slice(0, 7) + '</code>';
@@ -117,7 +118,7 @@ function showMethod(open) {
 document.querySelectorAll('.explain').forEach((button) => {
   button.onclick = () => {
     showMethod(method.hidden);
-    if (!method.hidden) $('.intro').scrollIntoView({ block: 'start' });
+    if (!method.hidden) method.scrollIntoView({ block: 'start' });
   };
 });
 const levelNames = [...$('.levels').querySelectorAll('dt')].map((dt) => dt.textContent);
@@ -137,9 +138,9 @@ function showAgent(name) {
     'gh repo fork ' + data.repo + ' --clone && cd ' + data.repo.split('/')[1] + ' && ' + startCommand('Continue'),
   );
   $('#models').innerHTML =
-    'Only <b>Claude Fable</b> and <b>GPT Astra</b> are accepted for now, at the highest effort your plan offers. ' +
-    'You need the <a href="https://cli.github.com" target="_blank" rel="noopener">GitHub CLI</a> and Python. ' +
-    link('CONTRIBUTING.md', 'Setup and other ways to help');
+    'a session on Claude Fable or GPT Astra, at the highest effort your plan offers. No other models for now. You need the ' +
+    '<a href="https://cli.github.com" target="_blank" rel="noopener">GitHub CLI</a> and Python. ' +
+    link('CONTRIBUTING.md', 'Setup guide');
 }
 showAgent(agent);
 document.addEventListener('click', async (e) => {
@@ -347,7 +348,7 @@ function expand(active) {
   $('#expand').innerHTML = icon(active ? 'shrink' : 'expand');
   $('#expand').setAttribute('aria-label', active ? 'Collapse map' : 'Expand map');
   document
-    .querySelectorAll('header,.heading,.intro,#method,#stats,#latest,.section,#focus,footer')
+    .querySelectorAll('header,.heading,.intro,#join,#method,#stats,#latest,.section,#focus,footer')
     .forEach((el) => (el.inert = active));
 }
 expand(false);
