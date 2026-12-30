@@ -136,7 +136,7 @@ SUBKEYS = {
     "assessment-entry": {"claim", "forecast", "of", "p", "lo", "hi", "blind", "rationale",
                          "supersedes"},
     "constraint": {"type", "name", "members", "given", "a", "b", "joint", "cond", "tol", "rel_tol"},
-    "log": {"session", "by", "date"},
+    "log": {"session", "by", "date", "model"},
     "source": {"cite", "url", "doi", "pmid", "pmcid", "note"},
     "contributor": {"role", "joined", "note", "github", "setup"},
 }
@@ -234,6 +234,23 @@ def fmt_p(p):
     return "%.0f%%" % pct
 
 
+def model_problem(policy, log):
+    """Why a session log breaks the accepted model list in tools/models.json, or None.
+    The model is declared by the contributor. Nothing here can verify it."""
+    if not policy:
+        return None
+    date, model = as_date(log.get("date")), log.get("model")
+    if date is None or date < datetime.date.fromisoformat(policy["from"]):
+        return None
+    names = ", ".join(policy["allowed"])
+    if not isinstance(model, str) or not model.strip():
+        return ("declares no model. Add 'model:' with the id of the model that did the work. "
+                "Accepted: %s" % names)
+    if any(re.fullmatch(pattern, model) for pattern in policy["allowed"].values()):
+        return None
+    return "model %r is not accepted. Accepted: %s" % (model, names)
+
+
 class Ledger:
     """Loads the ledger, validates it and computes levels and coherence."""
 
@@ -251,6 +268,8 @@ class Ledger:
         self.questions, self.claims, self.arguments = {}, {}, {}
         self.forecasts, self.tasks, self.logs = {}, {}, {}
         self.sources, self.contributors = {}, {}
+        policy = self.root / "tools" / "models.json"
+        self.model_policy = json.loads(policy.read_text(encoding="utf-8")) if policy.is_file() else None
         self.assessment_files = []          # dicts: session, by, date, entries, _path
         self.constraints = []               # dicts with _path
         self.paths = {}                     # id -> relative path
@@ -619,6 +638,12 @@ class Ledger:
                 self.err(where, "'by' %r has no file in contributors/" % (meta.get("by"),))
                 if not isinstance(meta.get("by"), str):
                     meta["by"] = None
+            if "model" in meta and not (isinstance(meta["model"], str) and meta["model"].strip()):
+                self.err(where, "'model' must be the id of the model that did the work, or none")
+            if stem in self.strict_sessions:
+                why = model_problem(self.model_policy, meta)
+                if why:
+                    self.err(where, why)
             d = as_date(meta.get("date"))
             if d is None:
                 self.err(where, "'date' must be an ISO date")
@@ -2331,6 +2356,10 @@ def guard_compare(base, head, changed, base_date, today):
                             "sessions cannot be backdated" % s)
         elif d > today + datetime.timedelta(days=1):
             problems.append("log/%s.md is dated in the future" % s)
+        # The base's list applies, so a change cannot admit its own model.
+        why = model_problem(base.model_policy, head.logs[s])
+        if why:
+            problems.append("log/%s.md: %s" % (s, why))
 
     def added(old, new, label, iid):
         """Entries appended to a list. Reports anything that is not a pure append."""
@@ -2489,6 +2518,7 @@ LOG_TEMPLATE = """---
 session: {sid}
 by: {by}
 date: {date}
+model: {model}
 ---
 
 ## Goal
@@ -2520,6 +2550,11 @@ def cmd_session(args):
         print("no contributors/%s.yaml. Add that file first (it may hold role, joined, note)." % args.by)
         return 1
     today = datetime.date.today()
+    why = model_problem(led.model_policy, {"date": today, "model": args.model})
+    if why:
+        print(why)
+        print("Switch model and start again. See CONTRIBUTING.md.")
+        return 1
     logdir = root / "log"
     logdir.mkdir(exist_ok=True)
     for _ in range(20):
@@ -2527,7 +2562,8 @@ def cmd_session(args):
         path = logdir / (sid + ".md")
         try:
             with open(path, "x", encoding="utf-8") as fh:      # never overwrites a log
-                fh.write(LOG_TEMPLATE.format(sid=sid, by=args.by, date=today.isoformat()))
+                fh.write(LOG_TEMPLATE.format(sid=sid, by=args.by, date=today.isoformat(),
+                                             model=json.dumps(args.model)))
         except FileExistsError:
             continue
         print(sid)
@@ -2781,6 +2817,8 @@ def main(argv=None):
     p = sub.add_parser("session", help="session bookkeeping")
     p.add_argument("action", choices=["start"])
     p.add_argument("--by", required=True, help="your handle: the name of your file in contributors/")
+    p.add_argument("--model", required=True,
+                   help="exact id of the model doing the work, or none for a person without AI")
     p.set_defaults(fn=cmd_session)
 
     p = sub.add_parser("new", help="scaffold a new item")

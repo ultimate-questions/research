@@ -29,6 +29,17 @@ class DashboardTests(unittest.TestCase):
         self.assertEqual(data['items'][0]['level'], 3)
         self.assertEqual([task['questions'] for task in data['tasks']], [['q-x']])
 
+    def test_focus_summaries_come_from_the_focus_file(self):
+        ledger = uq.Ledger(run_calc=False)
+        shown = dashboard.standing(ledger)
+        text = (ledger.root / 'FOCUS.md').read_text(encoding='utf-8')
+        self.assertEqual(len(shown), 4)
+        for key, item in shown.items():
+            self.assertTrue(item['soFar'] and item['goal'], key)
+            self.assertNotIn('`', item['soFar'])
+            cited = text.split('- `%s`: ' % key)[1].split('\n')[0].split('`')[1::2]
+            self.assertTrue(cited and all(c in ledger.paths for c in cited), key)
+
     def test_html_in_research_stays_data(self):
         html = dashboard.render({'title': '</script><script>alert(1)</script>'})
         self.assertEqual(html.count('</script>'), 1)

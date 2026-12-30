@@ -122,6 +122,44 @@ document.querySelectorAll('.explain').forEach((button) => {
 });
 const levelNames = [...$('.levels').querySelectorAll('dt')].map((dt) => dt.textContent);
 
+// Contributors start from a fork, so their agent can push without access to this repository.
+const agents = Object.keys(data.start);
+let agent = agents[0];
+const startCommand = (prompt) => data.start[agent] + ' "' + prompt + '"';
+const commandBox = (text) =>
+  '<code>' + escapeText(text) + '</code><button class="copy" data-copy="' + escapeText(text).replaceAll('"', '&quot;') + '">Copy</button>';
+function showAgent(name) {
+  agent = name;
+  $('.tools').innerHTML = agents
+    .map((a) => '<button data-agent="' + a + '" aria-pressed="' + (a === agent) + '">' + escapeText(a) + '</button>')
+    .join('');
+  $('#command').innerHTML = commandBox(
+    'gh repo fork ' + data.repo + ' --clone && cd ' + data.repo.split('/')[1] + ' && ' + startCommand('Continue'),
+  );
+  $('#models').innerHTML =
+    'Only <b>Claude Fable</b> and <b>GPT Astra</b> are accepted for now, at the highest effort your plan offers. ' +
+    'You need the <a href="https://cli.github.com" target="_blank" rel="noopener">GitHub CLI</a> and Python. ' +
+    link('CONTRIBUTING.md', 'Setup and other ways to help');
+}
+showAgent(agent);
+document.addEventListener('click', async (e) => {
+  const pick = e.target.closest('[data-agent]');
+  if (pick) {
+    showAgent(pick.dataset.agent);
+    $('.tools [aria-pressed="true"]').focus();
+  }
+  const copy = e.target.closest('[data-copy]');
+  if (!copy) return;
+  try {
+    await navigator.clipboard.writeText(copy.dataset.copy);
+    copy.textContent = 'Copied';
+  } catch {
+    getSelection().selectAllChildren(copy.previousElementSibling);
+    copy.textContent = 'Selected';
+  }
+  setTimeout(() => (copy.textContent = 'Copy'), 1800);
+});
+
 function questionButton(id, focus = false) {
   const q = questions[id],
     b = branches[id],
@@ -139,22 +177,22 @@ function questionButton(id, focus = false) {
     '</small>' +
     '<strong>' +
     escapeText(q.title) +
-    '</strong><span>' +
+    '</strong>' +
+    (focus ? standing(id) : '') +
+    '<span>' +
     b.checked +
     ' of ' +
     n +
-    ' checked · ' +
+    ' claims checked · ' +
     b.tasks.length +
-    ' pending tasks</span>' +
-    (focus
-      ? '<progress max="' +
-        (n || 1) +
-        '" value="' +
-        b.checked +
-        '" aria-label="Items checked"></progress>'
-      : '') +
+    ' open task' + (b.tasks.length === 1 ? '' : 's') + '</span>' +
     '</button>'
   );
+}
+function standing(id) {
+  const { soFar, goal } = data.standing[id];
+  const row = (label, text) => (text ? '<em><b>' + label + '</b>' + escapeText(text) + '</em>' : '');
+  return row('So far', soFar) + row('Goal for now', goal && goal + '.');
 }
 $('#focus').innerHTML = data.focus
   .filter((id) => questions[id])
@@ -219,7 +257,7 @@ $('#feed').innerHTML = (findings.length ? findings : data.sessions)
 $('#sessions').innerHTML = data.sessions.map((s) => sessionCard(s, false)).join('');
 function route() {
   const [page, key] = location.hash.slice(1).split('/');
-  const title = { overview: 'Research overview', questions: 'Questions', sessions: 'Sessions' };
+  const title = { overview: 'What can we know about the universe, mind and death?', questions: 'Questions', sessions: 'Sessions' };
   const view = Object.hasOwn(title, page) ? page : 'overview';
   $('h1').textContent = title[view];
   document.querySelectorAll('section').forEach((s) => (s.hidden = s.id !== view));
@@ -227,6 +265,7 @@ function route() {
     .querySelectorAll('nav a')
     .forEach((a) => a.setAttribute('aria-current', a.hash === '#' + view ? 'page' : 'false'));
   document.querySelectorAll('.selected').forEach((el) => el.classList.remove('selected'));
+  if (page === 'join') return $('#join').scrollIntoView({ block: 'start' });
   const target = view === 'sessions' && document.getElementById('s-' + key);
   if (target) {
     target.classList.add('selected');
@@ -252,6 +291,9 @@ function inspect(id) {
     escapeText(q.title) +
     '</h2>' +
     link(q.path, 'Question file') +
+    '<h3>Work on this with ' + escapeText(agent) + '</h3><p>Run this in your copy of the project. ' +
+    '<a href="#join">First time? Get a copy</a></p>' +
+    '<div class="command">' + commandBox(startCommand('Continue on ' + id)) + '</div>' +
     '<p>' +
     b.checked +
     ' of ' +

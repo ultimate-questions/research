@@ -1,0 +1,4 @@
+# Loaded when you trust this project. The accepted models are listed in tools/models.json.
+# If your plan does not offer this effort level, choose the highest one it does.
+model = "gpt-6.3-astra"
+model_reasoning_effort = "xhigh"

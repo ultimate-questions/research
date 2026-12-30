@@ -25,6 +25,16 @@ def excerpt(body, heading):
     return " ".join(text.replace("**", "").replace("`", "").split())
 
 
+def standing(ledger):
+    """Plain summaries and goals the owner wrote in FOCUS.md, by question id."""
+    path = ledger.root / "FOCUS.md"
+    text = path.read_text(encoding="utf-8") if path.exists() else ""
+    goals = dict(re.findall(r"^\| `(q-[a-z0-9-]+)` \|[^|\n]*\| ([^|\n]+?) \|$", text, re.M))
+    so_far = dict(re.findall(r"^- `(q-[a-z0-9-]+)`: (.+?)(?: \(`[^)\n]*\))?$", text, re.M))
+    return {key: {"soFar": so_far.get(key, ""), "goal": goals.get(key, "")}
+            for key in next_work.focus(ledger)}
+
+
 def snapshot(ledger, history):
     questions = {
         key: {**{field: q.get(field) for field in ("title", "parent", "status", "resolution")},
@@ -46,7 +56,7 @@ def snapshot(ledger, history):
         targets = [target if target in questions else
                    (ledger.claims.get(target) or ledger.arguments.get(target) or {}).get("question")
                    for target in task["targets"]]
-        tasks.append(dict(title=task["title"], status=task["status"], path=ledger.paths[key],
+        tasks.append(dict(id=key, title=task["title"], status=task["status"], path=ledger.paths[key],
                           questions=list(filter(None, targets))))
 
     sessions = []
@@ -61,9 +71,9 @@ def snapshot(ledger, history):
             topic = next(iter(topics[key]))
         sessions.append(dict(id=key, date=str(log["date"]), by=log["by"], question=topic,
                              found=excerpt(body, "Found"),
-                             next=excerpt(body, "Next")))
+                             next=excerpt(body, "Next"), model=log.get("model")))
     return dict(questions=questions, items=items, sources=len(ledger.sources), tasks=tasks,
-                sessions=sessions, focus=next_work.focus(ledger))
+                sessions=sessions, focus=next_work.focus(ledger), standing=standing(ledger))
 
 
 def render(data):
@@ -84,6 +94,7 @@ def main():
         raise SystemExit("\n".join(ledger.errors))
     history = git("log", "--first-parent", "--format=", "--name-only", "--diff-filter=A", "--", "log")
     data = snapshot(ledger, history.splitlines())
+    data["start"] = ledger.model_policy["start"]
     data.update(repo=os.getenv("GITHUB_REPOSITORY", "ultimate-questions/research"),
                 sha=git("rev-parse", "HEAD"), date=git("log", "-1", "--format=%cs"))
     output = ROOT / "_site" / "index.html"
