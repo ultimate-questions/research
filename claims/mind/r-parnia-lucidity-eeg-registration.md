@@ -8,7 +8,15 @@ evidence:
     locator: ClinicalTrials.gov public API, version 2, the study record as JSON, opened 2026-12-31, when derivedSection gave versionHolder 2026-12-29. In protocolSection, identificationModule for the number and the title, sponsorCollaboratorsModule for the sponsor, contactsLocationsModule (overallOfficials) for the principal investigator, statusModule for studyFirstSubmitDate and overallStatus, designModule for studyType and designInfo, descriptionModule (briefSummary) for the diaries and the video EEG monitoring, and outcomesModule for the nine primaryOutcomes and the two secondaryOutcomes with their timeFrame. The field hasResults, at the top level, is false.
     quote: Phase II - Average number of changes in EEG rhythm during PL
 created: {session: 20261231-438ee6, by: founder, date: 2026-12-31}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: sec183185b
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    fresh_context: true
+    note: 'Fact-checker subagent with a fresh context, given the checker brief and the record id and no word on what to expect. Opened https://clinicaltrials.gov/api/v2/studies/NCT05234866 on 2026-12-31 (HTTP 200, the study record as JSON, versionHolder 2026-12-29, the same bytes with a named client and with curl''s default client). Matched field by field: nctId; briefTitle and officialTitle; leadSponsor ''NYU Langone Health''; overallOfficials[0] ''Sam Parnia, MD, PhD'' with role PRINCIPAL_INVESTIGATOR; studyFirstSubmitDate 2022-01-31; overallStatus RECRUITING; studyType OBSERVATIONAL with observationalModel COHORT and timePerspective PROSPECTIVE; hasResults false, with no resultsSection; nine primaryOutcomes, each with timeFrame ''up to Day 7'', of which four mention the video EEG device or monitoring and none measures EEG activity; two secondaryOutcomes, each with timeFrame ''Baseline, up to Day 7''. The quote is the whole of secondaryOutcomes[1].measure, compared as a string. The locator is correct and complete. One remark on the statement, which the checker did not count as a contradiction: ''assesses symptom diaries and real-time video EEG monitoring'' shortens the summary''s ''assess the safety and feasibility of using'' them. The change history at /api/int/studies/NCT05234866/history answered 403 and was not opened. What happened next: no later version than the one posted 2026-07-10, no results posted, no publication linked in the register, and nothing for the number in PubMed or in the full text of Europe PMC. The checker also listed seven points in the body, which is not part of the verdict.'
 ---
 
 This is a registration. It says what the sponsor declared that it plans to do. It reports no observation. Everything below is from the register's record as its public API returned it on 2026-12-31, except where another document is named.
