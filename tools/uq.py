@@ -290,7 +290,9 @@ class Ledger:
         self.warnings.append("%s: %s" % (where, msg))
 
     def rel(self, path):
-        return str(pathlib.Path(path).relative_to(self.root))
+        # Forward slashes on every platform: the folder rule and the guard compare these
+        # with git paths, and Windows would otherwise report every claim as misplaced.
+        return pathlib.Path(path).relative_to(self.root).as_posix()
 
     def kind_of(self, iid):
         if iid in self.claims:
@@ -376,8 +378,11 @@ class Ledger:
             elif kind == "computed":
                 calc = c.get("calc") if isinstance(c.get("calc"), dict) else {}
                 script = self.root / str(calc.get("script", ""))
+                # A checkout with CRLF line endings (git autocrlf on Windows) must give the
+                # stamp that an LF checkout gives, or every check of a calculation looks stale.
                 data["calc"] = [calc.get("script"), calc.get("key"), calc.get("value"),
-                                hashlib.sha256(script.read_bytes()).hexdigest() if script.is_file() else None]
+                                hashlib.sha256(script.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+                                if script.is_file() else None]
                 data["inputs"] = [c.get("depends_on"), calc.get("rel_tol")]
             else:
                 data["given"] = c.get("given")
