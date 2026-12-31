@@ -8,7 +8,15 @@ evidence:
     locator: Open-access article PMC11032560, version 1, text file from the PMC open-data mirror, opened 2026-12-31. Section 2.1 for February 2021 and for “up to two of the most memorable LEs witnessed”. Section 3.1, first paragraph, for the 151 bereaved caregivers and the 279 episodes. Section 3.1, the paragraph that follows Table 1, for 17.9%, 34.1% and 48.0%, which also follow from the rows under “Proximity to death” in the column “Total sample” of Table 2. Section 3.2, the paragraph that begins “Twelve percent of LEs were categorized as Type 4”, and Section 4, the paragraph on Type 4, for the 12%. Section 4, the paragraph that begins “Our study has several limitations”, first and third items.
     quote: The majority of PLWD lived > 6 months after the LE (48.0%).
 created: {session: 20261231-438ee6, by: founder, date: 2026-12-31}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: se0d242461
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    fresh_context: true
+    note: 'Fact-checker subagent with a fresh context, given the checker brief and the record id and no word on what to expect. Opened the text file PMC11032560 version 1 at the url of the source key on 2026-12-31 (HTTP 200, 38,636 bytes) and, as a cross-check, the Europe PMC full-text XML of the same article. Every number, name and date in the statement matched: Section 2.1, ''Participants were recruited in February 2021'' and ''up to two of the most memorable LEs witnessed''; Section 3.1, first paragraph, ''151 bereaved caregivers (episode N = 279; 15% reported one episode, 85% reported two episodes)''; the paragraph after Table 1 for 17.9%, 34.1% and 48.0%, with the rows of Table 2 recomputed (5.6 + 4.0 + 8.3 = 17.9, and the five sum to 100.0); Section 3.2 and Section 4 for the 12%; Section 4 for both limitations. The quote is exact. Fail because the locator covers only part of the statement. It names no place for ''A latent class analysis gave four types''. The right places are Section 2.3, first paragraph (''Using a latent class analysis (LCA)''), and Section 3.2, first paragraph (''The four-class model shows the lowest AIC and A-BIC''), or the first sentence of Section 4 (''We found four typologies based on five dimensions of LEs''). One remark the verdict does not rest on: the source dates the recruitment to February 2021 and gives no date for the answers, so ''a February 2021 survey'' is looser than the source. What happened next: no retraction, correction or comment in Crossref, PubMed or Europe PMC, and no critique among the citing works listed by Europe PMC and OpenAlex. The checker also listed eight points in the body, which is not part of the verdict.'
 ---
 
 Everything here is from the full text, except where marked as worked out here. The text file has no figures and no supplementary table. This is the numbered analysis of the same mailing-list survey whose written answers are recorded in [the 2025 paper](r-griffin-lucid-episodes-survey.md).
