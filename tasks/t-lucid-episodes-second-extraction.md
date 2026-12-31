@@ -4,10 +4,8 @@ title: Extract the lucid-episode studies a second time and open the ones left un
 type: verify
 targets: [q-mind-physicalism-lucidity, h-lucid-episodes-real-return, h-lucid-episode-without-brain-change, r-gilmore-lucid-episodes-observed, r-tollock-lucidity-caregiver-logs, r-griffin-lucid-episodes-survey, r-bangerter-lucid-episodes-lewy, r-batthyany-lucidity-near-death, r-nahm-terminal-lucidity-review, r-mashour-paradoxical-lucidity, r-schiller-brain-inhibits-memory]
 skill: verify-sources
-status: claimed
+status: open
 priority: 1
-claimed_by: founder
-claimed_on: 2026-12-31
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
 ---
 

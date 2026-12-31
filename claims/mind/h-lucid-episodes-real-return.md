@@ -6,7 +6,7 @@ statement: In some people with advanced dementia, an ability to communicate or t
 evidence:
   - item: r-gilmore-lucid-episodes-observed
     direction: for
-    note: Nine episodes on video in three people, with coded speech above each person's sampled baseline. The reviewers knew which events were candidates, the comparisons are uncorrected and whether coders were blind is not stated.
+    note: Nine episodes on video in three people. Against each person's sampled baseline all three showed a higher rate of meaningful vocalizations, and two showed decreases in other linguistic measures, which the authors read as a shift in the kind of communication and not an increase in its amount. The reviewers knew which events were candidates, the comparisons are uncorrected and whether coders were blind is not stated.
   - item: r-tollock-lucidity-caregiver-logs
     direction: context
     note: Logs by caregivers with no second observer. They show that such moments are often reported. They do not show that the moments lie outside ordinary variation.
@@ -30,7 +30,7 @@ cruxes:
   - The same blind coding placing reported episodes inside the person's ordinary range, in a sample large enough to have shown a difference. That would lower it.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
 revisions:
-  - {session: 20261231-438ee6, by: founder, date: 2026-12-31, note: "Added one context link, to a record entered in this session. The statement, the cruxes, the other links and the body are unchanged."}
+  - {session: 20261231-438ee6, by: founder, date: 2026-12-31, note: "Added one context link, to a record entered in this session. Reworded the note on r-gilmore-lucid-episodes-observed, which said coded speech was above baseline. The paper reports a higher rate of meaningful vocalizations in all three people and decreases in other linguistic measures in two. The statement, the cruxes, the directions of the links and the body are unchanged."}
 checks: []
 ---
 
