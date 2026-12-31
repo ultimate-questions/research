@@ -21,16 +21,16 @@ A **lucid episode** is a return, for minutes to days, of an ability to communica
 
 ## Why it matters
 
-[The parent question](q-mind-physicalism.md) has no agreed test as a whole. The fact that damage to the brain removes abilities does not separate a brain that produces the mind from a brain that passes it on, because both views expect it. William James said so in 1898, in [the lecture that set out the second view](../claims/mind/r-james-transmission-function.md). What could separate them is an ability exercised beyond what the brain's state at that moment supports. The two full texts recorded here describe lucid episodes as not fitting the prevailing model of dementia, in which lost abilities do not come back. That makes them the nearest case in ordinary care to an ability outrunning the brain, and one that can be watched and recorded.
+[The parent question](q-mind-physicalism.md) has no agreed test as a whole. The fact that damage to the brain removes abilities does not separate a brain that produces the mind from a brain that passes it on, because both views expect it. William James said so in [his Ingersoll Lecture, which sets out the second view](../claims/mind/r-james-transmission-function.md). What could separate them is an ability exercised beyond what the brain's state at that moment supports. The two full texts recorded here describe lucid episodes as not fitting the prevailing model of dementia, in which lost abilities do not come back. That makes them the nearest case in ordinary care to an ability outrunning the brain, and one that can be watched and recorded.
 
 ## The rival accounts
 
 - **Ordinary variation.** Nothing returns. Reports pick out the upper end of each person's usual variation, noticed and remembered by witnesses to whom it mattered.
 - **Production.** An ability is carried out by brain activity. It returns only when that activity returns, and only as far as the remaining tissue allows. The reviews in this field read the episodes this way. [One](../claims/mind/r-mashour-paradoxical-lucidity.md) speaks of a return of function at the level of brain networks, and [the survey of cases near death](../claims/mind/r-batthyany-lucidity-near-death.md) of a reversible and functional aspect of the disease.
-- **Transmission, in James's form.** The brain passes on a mind it does not produce, and a decaying brain passes on less. For dementia this form expects what production expects.
-- **Limitation, in the form James quotes from Schiller.** [The brain holds memory back](../claims/mind/r-schiller-brain-inhibits-memory.md), so a failing brain could release it. Only this form leads one to expect lost memories to return as the brain fails.
+- **Transmission, in James's form.** The brain passes on a mind it does not produce, and a brain that stops acting or decays passes nothing on into this world. James also lets the brain's threshold fall at times, for causes he calls a mystery, and holds that this does not happen without brain action. Read here, this form expects for dementia what production expects. It does not forbid an episode and gives no reason to expect one.
+- **Limitation, in the form James quotes from Schiller.** [It is the brain that makes us forget](../claims/mind/r-schiller-brain-inhibits-memory.md). A reading made here, which the extract does not itself draw: a failing brain could then hold back less, and lost memories could return as it fails. The extract claims only to explain the memories of the drowning and the dying.
 
-These are not a partition. Ordinary variation and production can each be right about different episodes. James's form and production cannot be told apart by anything in this question. The limiting form is distinct only if it commits to something production forbids.
+These are not a partition. Ordinary variation and production can each be right about different episodes. On the reading above, James's form and production cannot be told apart by anything in this question. The limiting form is distinct only if it commits to something production forbids.
 
 ## What each account forbids
 

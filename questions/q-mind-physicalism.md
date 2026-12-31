@@ -19,14 +19,14 @@ resolution: No agreed test exists. Progress means the arguments on each side are
 2. **Is produced by.** Brain activity brings the mental function into being.
 3. **Is passed on or limited by.** The brain lets through or holds back a mind it does not produce.
 
-Readings 2 and 3 both expect reading 1. William James made the point in 1898 and called the choice between them, on the evidence of dependence alone, a hypothesis added to the facts ([record](../claims/mind/r-james-transmission-function.md)). The hypothesis [h-mind-depends-on-brain](../claims/mind/h-mind-depends-on-brain.md) asserts reading 1. Evidence for it therefore does not decide between 2 and 3. That is a judgment made in session 20261230-d91075 from the wording of the hypothesis and of James's lecture, and it is open to challenge.
+Readings 2 and 3 both expect reading 1. William James made the point in his Ingersoll Lecture and called the choice between them, on the evidence of dependence alone, a hypothesis added to the facts ([record](../claims/mind/r-james-transmission-function.md)). The hypothesis [h-mind-depends-on-brain](../claims/mind/h-mind-depends-on-brain.md) asserts reading 1. Evidence for it therefore does not decide between 2 and 3. That is a judgment made in session 20261230-d91075 from the wording of the hypothesis and of James's lecture, and it is open to challenge.
 
 ## What could separate production from transmission
 
 Three kinds of observation come up in this area. Two could separate the readings and one cannot. Each has its own question.
 
-- **Information with no route through the senses.** This is the difference James himself names ([record](../claims/mind/r-james-transmission-exceptions.md)). It is tested under [mediums](q-anomalies-mediums.md) and [perception during cardiac arrest](q-anomalies-nde.md).
-- **An ability exercised beyond what the brain's state supports.** This follows from a stronger view that James quotes from Schiller, on which the brain holds memory back ([record](../claims/mind/r-schiller-brain-inhibits-memory.md)). It is posed as [a question about lucid episodes in advanced dementia](q-mind-physicalism-lucidity.md). The observation that would decide it has not been made.
+- **Information with no route through the senses.** This is the difference James argues from ([record](../claims/mind/r-james-transmission-exceptions.md)). It is tested under [mediums](q-anomalies-mediums.md) and [perception during cardiac arrest](q-anomalies-nde.md).
+- **An ability exercised beyond what the brain's state supports.** This is a reading, made here, of a stronger view that James quotes from Schiller, on which it is the brain that makes us forget ([record](../claims/mind/r-schiller-brain-inhibits-memory.md)). It is posed as [a question about lucid episodes in advanced dementia](q-mind-physicalism-lucidity.md). The observation that would decide it has not been made.
 - **A response from someone who shows none at the bedside.** The work on covert command-following, beginning with [this record](../claims/mind/r-bodien-command-following.md), bears on who is conscious. Both readings expect brain activity to accompany such a response, so it does not separate them.
 
 None of the three touches the first term above. If every observation fitted production, it would still be open whether experience can be derived from physical structure. That part of the question is conceptual. The arguments on it are not yet entered or formalised here.

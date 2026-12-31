@@ -17,7 +17,7 @@ evidence:
   note: Surgical arrest provides a distinct setting for testing the timing of recall and residual sensory pathways.
 - item: r-james-transmission-function
   direction: context
-  note: The best-known statement of the transmission view grants this dependence in full for this life. Evidence for the statement therefore does not count against that view.
+  note: James's statement of the transmission view grants this dependence in full for this life. Evidence for the statement therefore does not count against that view.
 - item: r-gilmore-lucid-episodes-observed
   direction: context
   note: Lost abilities were seen to return for a time in severe dementia. No measure of the brain was taken, so the episodes neither support nor oppose the statement.

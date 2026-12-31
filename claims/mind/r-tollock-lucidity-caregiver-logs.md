@@ -2,12 +2,14 @@
 id: r-tollock-lucidity-caregiver-logs
 kind: record
 question: q-mind-physicalism-lucidity
-statement: A conference abstract from New York University Langone Health reports that 1,405 of 1,768 patients met its criteria of moderate or severe dementia and a life expectancy under 12 months, that 151 of them were enrolled, and that primary caregivers kept a log of instances of perceived mental clarity. It reports lucidity for 93 of the 151 (61.6%), with 267 distinct events. It gives 4.1% for terminal lucidity and names music, anniversaries, emotional distress and medication changes as potential triggers.
+statement: A conference abstract from New York University Langone Health reports that 1,405 of 1,768 patients met its criteria of moderate or severe dementia and a life expectancy under 12 months, that 151 were enrolled, and that primary caregivers logged instances of perceived mental clarity. It reports lucidity for 93 of 151 (61.6%), with 267 distinct events that it calls consistent with reality. It gives 4.1% for what it labels terminal lucidity, glossed as memories consistent with near-death experiences, and names music, anniversaries, emotional distress and medication changes as potential triggers.
 evidence:
   - source: tollock2025
-    locator: Abstract, the whole of it, in the text file for PMC12761273 version 1 from the PMC open-data mirror, opened 2026-12-30. Methods paragraph for 1,768, 1,405, 151 and the log. Results paragraph for 93, 61.6%, 267, 4.1% and the triggers.
+    locator: Abstract, the whole of it, in the text file for PMC12761273 version 1 from the PMC open-data mirror, opened 2026-12-30. Author block for the affiliation, and the article information (Session 7330, Poster, in the programme abstracts of the GSA 2025 meeting) for the kind of item. Methods paragraph for 1,768, 1,405, 151 and the log. Results paragraph for 93, 61.6%, 267, 4.1% and the triggers.
     quote: Of 151, 93 (61.6%) reported lucidity, with 267 distinct events that were consistent with reality
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
+revisions:
+  - {session: 20261230-d91075, by: founder, date: 2026-12-30, note: "After a passed source check, on the fact-checker's two remarks: the statement now keeps the abstract's words that the 267 events were consistent with reality and gives its gloss of terminal lucidity, which is not a time before death. The locator names the author block and the article information. No count changed. The body gained the arithmetic on the shares and a clearer line on timing."}
 checks:
   - type: source-verified
     result: pass
@@ -25,9 +27,9 @@ This is a poster abstract from the 2025 meeting of the Gerontological Society of
 
 **How an episode was confirmed.** By the caregiver's log alone, as far as the abstract says. It describes no second observer, no recording and no comparison with the person's ordinary days.
 
-**What was logged.** The abstract lists five kinds of event “consistent with reality”: appropriate orientation to events (67.8%), return of old memories (34.8%), return of functional abilities (27.7%), nonverbal communication (25.1%) and terminal lucidity (4.1%), which it glosses as “memories consistent with near-death experiences”. The five figures add up to more than 100, so the kinds overlap. The abstract does not say whether they are shares of the 267 events or of the 93 people. A further 9.7% “reported hallucinations/delusions”.
+**What was logged.** The abstract lists five kinds of event “consistent with reality”: appropriate orientation to events (67.8%), return of old memories (34.8%), return of functional abilities (27.7%), nonverbal communication (25.1%) and terminal lucidity (4.1%), which it glosses as “memories consistent with near-death experiences”. The five figures add up to more than 100, so the kinds overlap. The abstract does not say whether they are shares of the 267 events or of the 93 people. Arithmetic done here and by the fact-checker: each of the five figures, and the 9.7% below, is a whole count out of 267 (181, 93, 74, 67, 11 and 26), and the five are not whole counts out of 93 or of 151. They are therefore most likely shares of the 267 events. A further 9.7% “reported hallucinations/delusions”.
 
-**Time to death.** Not given, beyond the 4.1% above. The gloss does not define terminal lucidity by a time before death.
+**Time to death.** Not given. The 4.1% carries no timing, because the gloss does not define terminal lucidity by a time before death. The only fact about timing is the entry criterion of a life expectancy under 12 months.
 
 **Triggers.** The abstract names medication changes, “including immunomodulating agents and antihistamines”, among potential triggers. It gives no counts and no comparison with days without an episode.
 
