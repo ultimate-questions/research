@@ -19,6 +19,14 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: 'Fact-checker subagent with a fresh context, given only the checker brief and the record id. Opened the open-access text PMC12742846 version 1 from the PMC open-data mirror on 2026-12-30 and read it end to end, plus the MEDLINE record for PMID 41275393. Every figure in the statement matched: February 2021, 3,577 invited, 538 responded, 58 not eligible, 480 eligible, 294 (61.1%) as printed, 259 caregivers, 479 episodes. The quote is exact and both statements attributed to the authors are in the first item of Limitations. Fail because the locator covers only part of the statement: ''advocacy group'' is supported in Methods, Sample, which the locator does not name. The checker also notes that 294 of 480 is 61.25 percent, so the printed 61.1% does not follow from the paper''s own counts. Body problems reported: the paper does say it was not pre-registered (Data availability); Table 1 lists respondents rated as minor difficulty, fully aware or missing although Methods says the analysis was limited to moderate difficulty or worse; the body omits a quoted episode about three years before death; two paraphrases are stronger than the source. No retraction, correction or critique found in MEDLINE, Crossref or a web search.'
+  - type: source-verified
+    result: pass
+    of: s42a471227
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: 'Second fact-checker subagent in a fresh context, after the repair. It opened the published article on the PMC open-data mirror (PMC12742846 version 1), its Figure 1 and the MEDLINE record, and matched every part of the statement at the sections the locator names: the advocacy group in Methods, Sample; February 2021 and 3,577 in Survey procedures; 538, 480, 294, 259 and 479 in Results; both statements of the authors in the Limitations. It recomputed 294 of 480 and confirmed that the printed share does not follow, which the statement now says. The quote is exact. The supplement was not opened.'
 ---
 
 Everything here is from the full text. The paper is a qualitative study of what caregivers wrote and said. Its counts describe who answered.

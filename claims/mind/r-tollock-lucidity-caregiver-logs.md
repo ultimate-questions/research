@@ -19,6 +19,14 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Fact-checker subagent in a fresh context opened the PMC open-data text for PMC12761273 version 1 and the abstract the publisher deposited at Crossref, which are identical. Every count, share and trigger in the statement matched, and the shares were recomputed from the counts. The quote is exact. The checker noted that the statement drops the words 'consistent with reality' after the 267 events and gives the label 'terminal lucidity' without the abstract's gloss, and that the affiliation comes from the author block, which the locator does not name. The publisher page was not opened.
+  - type: source-verified
+    result: pass
+    of: sdb4f17131
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Second fact-checker subagent in a fresh context, after the statement and locator were revised. It opened the abstract on the PMC open-data mirror (PMC12761273 version 1) and the identical abstract deposited at Crossref, and matched the kind of item, the affiliation, 1,768, 1,405, 151, the log, 93, 61.6%, 267, the gloss of terminal lucidity with 4.1%, and the triggers. It recomputed the shares. The quote is exact. The publisher page was not opened.
 ---
 
 This is a poster abstract from the 2025 meeting of the Gerontological Society of America. No full report was found. Everything below is from the abstract.

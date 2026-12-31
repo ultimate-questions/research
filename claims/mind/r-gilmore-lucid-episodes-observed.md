@@ -19,6 +19,14 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: 'Fact-checker subagent with a fresh context, given only the checker brief and the record id. Opened the author manuscript text PMC12871080 version 1 from the PMC open-data mirror on 2026-12-30 and read it end to end, plus the MEDLINE record for PMID 40748700. Every figure in the statement matched: 20 enrolled, 1,433 hours, 539 observations, 16 potential episodes in six participants, nine validated in three, and the nine rows of Table 2 (one at 9-10 days, eight between 52 days and 20 months). The quote is exact. No measure of brain activity was found anywhere in the text. Fail because the locator covers only part of the statement: ''one hospice dementia unit'' and ''severe dementia'' are supported in Methods, Participants (''a 12-bed dementia care hospice unit'', ''a score of >=37 (severe) on the Dementia Severity Rating Scale''), which the locator does not name. Body problems reported: the 539 is not in the case review section; the paper''s ten is a count of days with an episode and is consistent with nine episodes, so the unexplained difference is 539 observations against 556 days; two sentences about the informants and about blinding state more than the paper does. No retraction, correction or critique found in MEDLINE, Crossref or a web search. Supplementary tables not opened.'
+  - type: source-verified
+    result: pass
+    of: sf61c5f626
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: 'Second fact-checker subagent in a fresh context, after the repair. It opened the author manuscript on the PMC open-data mirror (PMC12871080 version 1) and the MEDLINE record, and matched every part of the statement at the sections the locator names: the unit and the grading in Methods, Participants; 20, 1,433 and 539 in Results; 16, six, nine and three in the case reviews; the nine rows of Table 2; the sentence on physiologic markers in the Discussion. The quote is exact. It noted that the word prospective stands only in the title, abstract, background and discussion, which the locator does not name, and judged the design covered in substance. The supplement and the publisher''s version were not opened.'
 ---
 
 Everything here is from the author manuscript. The supplementary tables were not in the text file and were not opened.
