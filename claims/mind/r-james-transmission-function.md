@@ -19,6 +19,14 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Fact-checker subagent in a fresh context opened the archive.org machine-read text named by the source key and four page images of the same copy. Every page in the locator is right and the quote is exact. Three things fail. The statement dates the lecture to 1898, and the title page says only 'Ingersoll Lecturer for 1897-1898', with 1898 as the copyright year. The statement says the barrier 'sinks lowest' when the brain is in full activity, and the source says it 'sinks so low' that a flood pours over, with no superlative. The locator calls the copy the 1898 printing, and the copy has a Preface to Second Edition and an undated title page, so it is a later printing.
+  - type: source-verified
+    result: fail
+    of: s1861e0589
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Second fact-checker subagent in a fresh context, after the repair. It read the whole machine-read text and viewed the page images of the title page and pages 13 to 22. The locator is correct and complete and the quote is exact. One clause fails. The statement has James write that function can mean nothing more than bare concomitant variation, and drops his condition on page 20, 'if we are talking of science positively understood'. Without it the statement claims more than he says. Everything else in the statement is supported where the locator says.
 ---
 
 This is a primary text, read in a machine-made transcription of a scan. The transcription has errors, such as a misread letter in one occurrence of “transmissive”, “h^avy sleep” on page 17 and “oi” for “of” on page 13. None of them leaves the wording of a passage used here in doubt.

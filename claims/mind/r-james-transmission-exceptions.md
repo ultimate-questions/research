@@ -19,6 +19,14 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: 'Fact-checker subagent in a fresh context opened the archive.org machine-read text named by the source key and the page image of page 26. Every assertion in the statement is supported at pages 24 to 27 and the quote is exact. It fails on the locator only: the locator calls the copy the 1898 printing, and the copy has a Preface to Second Edition and an undated title page, so it is a later printing. The checker also noted that the statement drops ''often'' from ''it is often hard to see'', gives the two points in the reverse of the source''s order and omits the condition ''if any of these things are facts''.'
+  - type: source-verified
+    result: pass
+    of: s646d647fc
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Second fact-checker subagent in a fresh context, after the repair. It read the whole machine-read text and viewed the page images of pages 24 to 27. Every assertion in the statement is supported there, the opening and closing words of the locator are exact, the description of the copy is right and the quote is exact. It noted that 'His examples are' could be read as examples of the whole class, where James gives the medium and the apparition as examples of cases in which the sense organs are hard to bring in, and judged the sentence supported as written.
 ---
 
 The source and its limits are described in [the companion record](r-james-transmission-function.md).
