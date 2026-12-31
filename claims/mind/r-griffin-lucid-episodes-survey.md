@@ -8,7 +8,15 @@ evidence:
     locator: Open-access article PMC12742846, version 1, text file from the PMC open-data mirror, opened 2026-12-30. Methods, “Survey procedures” (February 2021, 3,577 invitations). Results, first paragraph (538, 58 not eligible, 480, 294, 259, 479). Limitations, first item.
     quote: Of the 480 eligible caregivers, 294 (61.1%) reported witnessing an LE.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: sa67c2402f
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: 'Fact-checker subagent with a fresh context, given only the checker brief and the record id. Opened the open-access text PMC12742846 version 1 from the PMC open-data mirror on 2026-12-30 and read it end to end, plus the MEDLINE record for PMID 41275393. Every figure in the statement matched: February 2021, 3,577 invited, 538 responded, 58 not eligible, 480 eligible, 294 (61.1%) as printed, 259 caregivers, 479 episodes. The quote is exact and both statements attributed to the authors are in the first item of Limitations. Fail because the locator covers only part of the statement: ''advocacy group'' is supported in Methods, Sample, which the locator does not name. The checker also notes that 294 of 480 is 61.25 percent, so the printed 61.1% does not follow from the paper''s own counts. Body problems reported: the paper does say it was not pre-registered (Data availability); Table 1 lists respondents rated as minor difficulty, fully aware or missing although Methods says the analysis was limited to moderate difficulty or worse; the body omits a quoted episode about three years before death; two paraphrases are stronger than the source. No retraction, correction or critique found in MEDLINE, Crossref or a web search.'
 ---
 
 Everything here is from the full text. The paper is a qualitative study of what caregivers wrote and said. Its counts describe who answered.
