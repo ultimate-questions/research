@@ -28,6 +28,14 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Second fact-checker subagent in a fresh context, after the repair. It read the whole machine-read text and viewed the page images of the title page and pages 13 to 22. The locator is correct and complete and the quote is exact. One clause fails. The statement has James write that function can mean nothing more than bare concomitant variation, and drops his condition on page 20, 'if we are talking of science positively understood'. Without it the statement claims more than he says. Everything else in the statement is supported where the locator says.
+  - type: source-verified
+    result: pass
+    of: s0e7bbf86c
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-31'
+    fresh_context: true
+    note: 'Third fact-checker subagent in a fresh context, after the second repair. It read the lecture in the machine-read text and viewed the page images of the title page, the copyright page and pages 10 to 22. It took the statement clause by clause: the thesis on page 15, the barrier on page 17, the brain that stops acting or decays on pages 17 to 18, the sentence on concomitant variation on page 20 with James''s condition kept, and the two theories on a par on page 22. All are supported, the locator is correct and complete and the quote is exact. It noted that the statement drops ''altogether'' and ''entirely'' from the sentence on pages 17 to 18 and judged that this does not make it claim more.'
 ---
 
 This is a primary text, read in a machine-made transcription of a scan. The transcription has errors, such as a misread letter in one occurrence of “transmissive”, “h^avy sleep” on page 17 and “oi” for “of” on page 13. None of them leaves the wording of a passage used here in doubt. A fact-checker who looked at the page images reports that these three are broken type in the printed page, which the machine then misread.

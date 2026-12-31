@@ -11,6 +11,7 @@ created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
 revisions:
   - {session: 20261230-d91075, by: founder, date: 2026-12-30, note: "After a failed source check: the statement no longer dates the lecture to 1898 and keeps the source's words the dying generally and more complex in its relations. The locator describes the copy as a later printing and names page 29 for Schiller's initials. The body now marks as this session's reading what it had put as Schiller's or James's view."}
   - {session: 20261230-d91075, by: founder, date: 2026-12-30, note: "After the second source check passed with a remark: the sentence on evidence in favour of materialism now stands where the source has it, before the passage on memory, so that it cannot be read as being about the memories of the dying. No other word of substance changed. The body was corrected in six places."}
+  - {session: 20261230-d91075, by: founder, date: 2026-12-31, note: "Body only, after the third source check passed. The list of what the extract says is a selection and the body now says so. Statement, locator and quote are unchanged."}
 checks:
   - type: source-verified
     result: fail
@@ -28,11 +29,19 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Second fact-checker subagent in a fresh context, after the repair. It read the whole machine-read text and viewed the page images of pages 29 and 66 to 69. Every assertion in the statement is supported in note 9 and on page 29, the locator is correct and complete and the quote is exact. It noted that the sentence about evidence in favour of materialism stands in the source before the passage on memory and concerns the general account, so that placed last it can be read as being about the memories of the dying, and said a stricter reader could fail it for that. It also opened the 1891 edition of Schiller's book, which the record does not cite.
+  - type: source-verified
+    result: pass
+    of: s755298d82
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-31'
+    fresh_context: true
+    note: 'Third fact-checker subagent in a fresh context, after the order of the statement was changed. It read note 9 in the machine-read text and viewed the page images of pages 29 and 66 to 69. It took the statement clause by clause: the heading of the note and the reference to the 1891 book, the initials on page 29, matter limiting consciousness on page 67, the sentence on evidence in favour of materialism on page 68 before the passage on memory, forgetting and the memories of the dying on pages 68 to 69, and James''s comment in the last sentence. All are supported, the locator is correct and complete and the quote is exact. It noted that ''this conception'' could be read as the point about memory alone.'
 ---
 
 This is a quotation inside another book. The author of this record did not open Schiller's own book. Two fact-checkers who checked this record opened the 1891 edition and report that the extract agrees with it in substance. Recording the book itself is a step in [the task](../../tasks/t-lucid-episodes-second-extraction.md). James marks omissions with dots, so the quoted text is an extract chosen by James. The transcription used has reading errors in this note, one of them in the clause about nothing being wholly forgotten, so only clean phrases are quoted below.
 
-**What the quoted text says, in order.** Three passages are left out of the list: a sentence on “strange glimpses of a lucidity that divines the realities of a transcendent world”, one that calls materialism a “hysteron proteron”, and a clause on facts that materialism rejected as supernatural.
+**What the quoted text says, in order.** The list is a selection. Among the passages left out are a sentence on “strange glimpses of a lucidity that divines the realities of a transcendent world”, one that calls materialism a “hysteron proteron”, a clause on facts that materialism rejected as supernatural, and the words about drinking “the bitter cup of Lethe” during life.
 
 - Matter is “machinery for regulating, limiting, and restraining the consciousness which it encases”.
 - This explanation “will fit the facts alleged in favor of Materialism equally well”, and its possibility is one that “no evidence in favor of Materialism can possibly affect”.
