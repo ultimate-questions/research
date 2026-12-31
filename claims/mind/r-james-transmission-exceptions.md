@@ -8,7 +8,15 @@ evidence:
     locator: Machine-read text of the 1898 printing at archive.org, opened 2026-12-30. Book pages 24 to 27, from “The transmission-theory also puts itself in touch with a whole class of experiences” to “still remain a mystery on any terms”.
     quote: On the production-theory one does not see from what sensations such odd bits of knowledge are produced.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: s29b5ccadd
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: 'Fact-checker subagent in a fresh context opened the archive.org machine-read text named by the source key and the page image of page 26. Every assertion in the statement is supported at pages 24 to 27 and the quote is exact. It fails on the locator only: the locator calls the copy the 1898 printing, and the copy has a Preface to Second Edition and an undated title page, so it is a later printing. The checker also noted that the statement drops ''often'' from ''it is often hard to see'', gives the two points in the reverse of the source''s order and omits the condition ''if any of these things are facts''.'
 ---
 
 The source and its limits are described in [the companion record](r-james-transmission-function.md).

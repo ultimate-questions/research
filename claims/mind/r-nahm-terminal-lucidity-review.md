@@ -8,7 +8,15 @@ evidence:
     locator: MEDLINE abstract, PMID 21764150, opened through the Europe PMC REST search (core result, JSON) on 2026-12-30. First sentence for the definition and the 250 years. Fourth sentence for the suggestion about neurologic processes.
     quote: Several of these accounts suggest that during terminal lucidity, memory and cognitive abilities may function by neurologic processes different from those of the normal brain.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: saf32551f6
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Fact-checker subagent in a fresh context opened the MEDLINE record for PMID 21764150 through Europe PMC and through NCBI. The definition, the 250 years and the sentence about neurologic processes matched the first and fourth sentences, the four authors matched and the quote is exact. No erratum or retraction is linked. The publisher page and the full text were not opened.
 ---
 
 Everything here is from the abstract. Europe PMC lists no open full text.

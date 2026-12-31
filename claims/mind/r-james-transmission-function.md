@@ -8,7 +8,15 @@ evidence:
     locator: Machine-read text of the 1898 printing at archive.org, opened 2026-12-30. Book pages 12 to 15 for the three kinds of function and the thesis. Pages 17 to 18, the passage from “According to the state in which the brain finds itself” to “continue still”, for the barrier and the decaying brain. Page 20 for concomitant variation. Page 22 for the two theories being on a par.
     quote: For polemic purposes, the two theories are thus exactly on a par.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: sdc65fde34
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Fact-checker subagent in a fresh context opened the archive.org machine-read text named by the source key and four page images of the same copy. Every page in the locator is right and the quote is exact. Three things fail. The statement dates the lecture to 1898, and the title page says only 'Ingersoll Lecturer for 1897-1898', with 1898 as the copyright year. The statement says the barrier 'sinks lowest' when the brain is in full activity, and the source says it 'sinks so low' that a flood pours over, with no superlative. The locator calls the copy the 1898 printing, and the copy has a Preface to Second Edition and an undated title page, so it is a later printing.
 ---
 
 This is a primary text, read in a machine-made transcription of a scan. The transcription has errors, such as a misread letter in one occurrence of “transmissive”. The passages used here read cleanly.

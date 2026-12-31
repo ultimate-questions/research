@@ -8,7 +8,15 @@ evidence:
     locator: Machine-read text of the 1898 printing at archive.org, opened 2026-12-30. Notes, “NOTE 9, page 29”, book pages 66 to 69, which quotes Schiller's Riddles of the Sphinx, London, Swan Sonnenschein, 1891, page 293 and following. James's own comment is the last sentence of the note.
     quote: Matter is not that which produces Consciousness, but that which limits it
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: s30369d7b4
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Fact-checker subagent in a fresh context opened the archive.org machine-read text named by the source key and the page image of page 66. The extracts, the pages and the quote are right. Three things fail. The statement speaks of 'his 1898 lecture', and the title page says only 'Ingersoll Lecturer for 1897-1898', with 1898 as the copyright year. The initials F. C. S. are not in note 9 and stand on page 29, which the locator does not name. The locator calls the copy the 1898 printing, and the copy has a Preface to Second Edition and an undated title page. The checker also opened the 1891 edition of Schiller's book, which the record does not cite, and reports that the extract agrees with it.
 ---
 
 This is a quotation inside another book. Schiller's own book was not opened. James marks omissions with dots, so the quoted text is an extract chosen by James. The transcription used has reading errors in this note, one of them in the clause about nothing being wholly forgotten, so only clean phrases are quoted below.

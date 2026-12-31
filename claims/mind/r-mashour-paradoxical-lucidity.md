@@ -8,7 +8,15 @@ evidence:
     locator: MEDLINE abstract, PMID 31229433, opened through the Europe PMC REST search (core result, JSON) on 2026-12-30. First and third sentences.
     quote: We conclude that paradoxical lucidity, if systematically confirmed, challenges current assumptions and highlights the possibility of network-level return of cognitive function in cases of severe dementias
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: sd10dea205
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Fact-checker subagent in a fresh context opened the MEDLINE record for PMID 31229433 through Europe PMC and through NCBI, and the abstract the publisher deposited at Crossref. The first and third sentences matched the statement and the quote is an exact part of the third. No erratum or retraction is linked. The checker found one error in the body, about which of two later papers takes a working definition from Eldadah and colleagues, which does not touch the statement. The publisher page and the full text were not opened.
 ---
 
 Everything here is from the abstract. Europe PMC lists no open full text.

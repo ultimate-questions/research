@@ -8,7 +8,15 @@ evidence:
     locator: MEDLINE abstract, PMID 42387273, opened through the Europe PMC REST search (core result, JSON) on 2026-12-30. The sentence beginning “We analyzed survey data” for 212, 191 and 653. The first three sentences under “Major Findings” for 67%, 81% and the comparisons.
     quote: Most AD caregivers (67%) and LBD caregivers (81%) witnessed a lucid episode within the past month.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s8a3be0d8d
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Fact-checker subagent in a fresh context opened the MEDLINE record for PMID 42387273 through Europe PMC and through NCBI, and the abstract the publisher deposited at Crossref. 212, 191, 653, 67% and 81% and the comparisons matched, and the quote is exact. The count of 21 Lewy body caregivers follows by subtraction. No erratum or retraction is linked. The publisher page was not opened.
 ---
 
 Everything here is from the abstract. Europe PMC lists no open full text.

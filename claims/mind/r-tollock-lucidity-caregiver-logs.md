@@ -8,7 +8,15 @@ evidence:
     locator: Abstract, the whole of it, in the text file for PMC12761273 version 1 from the PMC open-data mirror, opened 2026-12-30. Methods paragraph for 1,768, 1,405, 151 and the log. Results paragraph for 93, 61.6%, 267, 4.1% and the triggers.
     quote: Of 151, 93 (61.6%) reported lucidity, with 267 distinct events that were consistent with reality
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: s172f87e84
+    session: 20261230-d91075
+    by: founder
+    date: '2026-12-30'
+    fresh_context: true
+    note: Fact-checker subagent in a fresh context opened the PMC open-data text for PMC12761273 version 1 and the abstract the publisher deposited at Crossref, which are identical. Every count, share and trigger in the statement matched, and the shares were recomputed from the counts. The quote is exact. The checker noted that the statement drops the words 'consistent with reality' after the 267 events and gives the label 'terminal lucidity' without the abstract's gloss, and that the affiliation comes from the author block, which the locator does not name. The publisher page was not opened.
 ---
 
 This is a poster abstract from the 2025 meeting of the Gerontological Society of America. No full report was found. Everything below is from the abstract.
