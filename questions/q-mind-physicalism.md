@@ -33,6 +33,6 @@ None of the three touches the first term above. If every observation fitted prod
 
 ## What is recorded and what is missing
 
-- On dependence in reading 1: the studies of covert response and of awareness in cardiac arrest linked from [the hypothesis](../claims/mind/h-mind-depends-on-brain.md). The ordinary clinical evidence, from injury, stimulation, drugs and disease, is still to be entered, as FOCUS.md asks. James grants that evidence, so on the reading above it will bear on reading 1 and not on the choice between 2 and 3.
+- On dependence in reading 1: the studies of covert response and of awareness in cardiac arrest linked from [the hypothesis](../claims/mind/h-mind-depends-on-brain.md). The ordinary clinical evidence, from injury, stimulation, drugs and disease, is still to be entered, as FOCUS.md asks. James's view keeps that dependence, so on the reading above it will bear on reading 1 and not on the choice between 2 and 3.
 - On the stronger limiting view: seven records on lucid episodes, none with a measure of brain activity.
 - On the conceptual part: one survey of philosophers' opinions, linked as context to [the hypothesis that physicalism is incomplete](../claims/mind/h-physicalism-incomplete.md). No argument.
