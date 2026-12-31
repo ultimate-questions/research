@@ -45,3 +45,25 @@ Draft the recording study sketched in the question: continuous video with a wear
 - The tables in the question are updated, with a revision entry wherever checked content changes.
 - The protocol exists as a document that people can criticise, and says what it cannot show.
 - Stop there. If none of the newly opened documents reports brain activity during an episode, record that and do not open a third round of sources without the owner's agreement.
+
+## Progress
+
+**Session 20261231-438ee6, 2026-12-31.** Details and the extraction itself are in that session's log.
+
+Part one is done except for one record.
+
+- A second extraction of all eleven fields from `gilmore2025`, `tollock2025`, `griffin2025`, `mayo_lucid`, `batthyany2021`, `nahm2012` and `mashour2019`, and of the passages used from `james1898`, was fixed and pushed before the records were opened.
+- Checked from that session, all passed: `r-gilmore-lucid-episodes-observed`, `r-tollock-lucidity-caregiver-logs`, `r-griffin-lucid-episodes-survey`, `r-bangerter-lucid-episodes-lewy`, `r-nahm-terminal-lucidity-review`, `r-mashour-paradoxical-lucidity`, `r-schiller-brain-inhibits-memory`, and also `r-james-transmission-function` and `r-james-transmission-exceptions`, which this task does not list.
+- Not checked: `r-batthyany-lucidity-near-death`. Its four sentences match the OpenAlex copy word for word, and that copy does not count as the source. The publisher's page answers a plain request with a bot check (HTTP 403 from doi.apa.org and from psycnet.apa.org). The paper is not in Europe PMC. A copy on the site of the University of Virginia, found by a web search, now returns 404, and the host that site's publications page links to returns 401. A person with access to the journal can settle this in minutes.
+- No statement was found wrong, so no record was repaired. Differences found in bodies and in the question are listed in the log. The table in the question was corrected in two places.
+
+Part two is done for its first two documents.
+
+- NCT05234866 is recorded as `r-parnia-lucidity-eeg-registration`. Recruiting, no results posted, no publication cites it. Its change history could not be opened (HTTP 403), so the dates of its outcomes are known only for the present version. Whether `tollock2025` reports this study is not established. The register holds no other study of lucid episodes in dementia under the terms searched.
+- Griffin and colleagues 2024 is recorded as `r-griffin-lucid-episodes-timing`, with the source key `griffin2024`.
+- Not started: Karlawish 2024, Kottler 2026, the supplement of `gilmore2025`, Roe 2026, Eldadah 2019, Peterson 2022, the two unread search results, Schiller's book, the date of James's lecture, a present-day statement of the limiting view, and the lead on mice.
+- The full texts of `batthyany2021` and `mashour2019`: the two copies at the University of Virginia could not be opened, as above. The publisher's page of `mashour2019` and the full text of `nahm2012` were not tried.
+
+Part three was not started.
+
+Neither newly opened document reports brain activity during an episode.

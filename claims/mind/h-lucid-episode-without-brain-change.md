@@ -20,11 +20,16 @@ evidence:
   - item: r-james-transmission-function
     direction: context
     note: James's own form does not predict the statement. On it a brain that stops acting or decays passes nothing on into this world.
+  - item: r-parnia-lucidity-eeg-registration
+    direction: context
+    note: A registration from 2022 that plans video EEG monitoring of people in their last days. Its EEG outcomes are secondary and not defined, and at the end of 2026 it was recruiting with no result posted or published. It shows that the observation has been planned and reports none.
 cruxes:
   - A recording during a confirmed episode that shows restored coherent speech while the measure reads no better than in the person's worse periods, repeated in a second person at a second site. That would raise it.
   - A series of recorded episodes in which the measure improves every time. That would lower it, by an amount that depends on how many episodes were recorded.
   - No recording during an episode has been found. Until one exists, nothing in the ledger bears for or against this statement.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
+revisions:
+  - {session: 20261231-438ee6, by: founder, date: 2026-12-31, note: "Added one context link, to a record entered in this session. The statement, the cruxes, the other links and the body are unchanged."}
 checks: []
 ---
 

@@ -22,10 +22,15 @@ evidence:
   - item: r-mashour-paradoxical-lucidity
     direction: context
     note: A review that calls the evidence up to 2019 anecdotal and speaks of the phenomenon as awaiting systematic confirmation.
+  - item: r-griffin-lucid-episodes-timing
+    direction: context
+    note: Recalled reports from bereaved volunteers, each choosing their most memorable episodes, with no check on any episode. More than a quarter of the episodes were in people rated at moderate difficulty or better, and the authors say some may not be lucid episodes.
 cruxes:
   - Episodes found by a rule fixed in advance and coded by people who do not know which segments are episodes, falling outside the same person's range on the same measures. That would raise it.
   - The same blind coding placing reported episodes inside the person's ordinary range, in a sample large enough to have shown a difference. That would lower it.
 created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
+revisions:
+  - {session: 20261231-438ee6, by: founder, date: 2026-12-31, note: "Added one context link, to a record entered in this session. The statement, the cruxes, the other links and the body are unchanged."}
 checks: []
 ---
 
