@@ -1,0 +1,30 @@
+---
+id: r-gilmore-lucid-episodes-observed
+kind: record
+question: q-mind-physicalism-lucidity
+statement: In a prospective study in one hospice dementia unit, Gilmore-Bykovskyi and colleagues enrolled 20 people with severe dementia and collected 1,433 hours of audio and video over 539 observations. Sixteen potential lucid episodes in six participants went to case review and nine were validated, in three participants. Their table of validated episodes gives proximity to death as 9–10 days for one episode and between 52 days and 20 months for the other eight. No measure of brain activity is described, and the authors name physiologic markers as an opportunity for future research.
+evidence:
+  - source: gilmore2025
+    locator: Author manuscript PMC12871080, version 1, text file from the PMC open-data mirror, opened 2026-12-30. Results, “Participants and Audiovisual Data Collected” (20 enrolled, 1,433 hours, 539 observations) and “Case Reviews and Validated LEs” (16 potential, six participants, nine validated, three participants). Table 2, column “Proximity to death”, nine rows. Methods, “Audiovisual Data Collection”. Discussion, last sentence of the paragraph that begins “This study highlights important methodological questions”.
+    quote: Of the 16 potential LEs, nine (56%) were validated across three (15%) of the 20 participants
+created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
+checks: []             # never typed by hand: use 'uq.py check --write'
+---
+
+Everything here is from the author manuscript. The supplementary tables were not in the text file and were not opened.
+
+**Design.** One 12-bed hospice unit for dementia care. Entry needed a recorded dementia diagnosis, a score of 37 or more on the Dementia Severity Rating Scale, which the paper labels severe, and consent from a legal representative. The paper gives an enrollment rate of 84%. Enrollment ran from December 2021 to April 2024. One of the 20 died before recording began. For the other 19 the number of observations ran from 2 to 127. Research staff were present, between 8 a.m. and 6 p.m., on dates the paper calls irregular. Recording “typically continued until participants neared end of life”.
+
+**How an episode was found and confirmed.** Two routes: someone present reported it, or research staff found it when screening all the video for “a noticeable, significant deviation from a participant’s normal range”. Each candidate then went to a case review with family or friend caregivers, unit clinicians or both. Every validated episode was validated unanimously by its informants. The informants knew the person and watched the event or the video of it. The paper does not say that anyone judged an episode without knowing it was a candidate.
+
+**What was measured.** Speech and gesture were coded from the recordings. Each person's baseline was a random 20% of their codable data from each observation day. Episodes were compared with that baseline, variable by variable. The paper states that it did not correct for multiple comparisons and that its p values “should be considered nominal”. Between 34 and 47 variables were kept per person. All three people showed a higher rate of meaningful vocalizations during episodes. The paper does not say whether the coders knew which segments were episodes.
+
+**The nine episodes, from Table 2.** Participant A, Alzheimer's disease with vascular dementia: three episodes of 5 to 30.5 minutes, 20, 19 and 18 months before death. Participant B, Alzheimer's disease: one of a day at 52 days and one of two days at 9–10 days, the second after a two-week decline that clinicians read as nearing the end of life. Participant C, Alzheimer's disease: four of 1 to 61 minutes, between 4 and 2 months before death. What returned was speech in full sentences, the names of family members, answers about personal history and, in one case, a social security number. One episode involved the name given to a stuffed animal. The paper does not say when that name was given, so it cannot be told whether this was old or recent learning.
+
+**Counted here, not by the authors.** One of the nine validated episodes fell within ten days of death. Eight fell between 52 days and 20 months before it. The paper does not give how many observation days fell in each person's last days, so these counts cannot be turned into a rate near death and a rate far from it.
+
+**A difference inside the paper.** The abstract and the case review section give 539 observations and nine validated episodes. The section on sample size gives “a combined total of 556 days, 10 of which included an LE”, and from that a mean of 55.6 days between episodes, with a 95% interval of 35.3 to 115.9. The paper does not reconcile the two counts.
+
+**Brain or body measures.** None is described. The Discussion says that “physiological or biological differences” between lucid episodes and terminal lucidity lack evidence.
+
+**Grading.** Not registered in advance, by the authors' own statement. One site, 19 people recorded, three with a validated episode. The people who validated the episodes were not blind. Funded by the US National Institute on Aging. Among the limits the authors list are selection through one unit, irregular observation times and a limited range of racial, ethnic and socioeconomic backgrounds. Table 1 gives 19 of the 20 as White. No replication is recorded here. A later paper with overlapping authors, on latent class analysis of observational data (Kottler and colleagues 2026, PMC13225770), was not opened.

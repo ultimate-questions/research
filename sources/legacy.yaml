@@ -65,7 +65,9 @@ barrett2021:
   url: https://onlinelibrary.wiley.com/doi/10.1111/cogs.12992
 batthyany2021:
   cite: 'Batthyány A, Greyson B (2021). Spontaneous remission of dementia before death: results from a study on paradoxical lucidity. Psychol Conscious 8:1-8.'
-  url: https://www.researchgate.net/publication/343929977_Spontaneous_remission_of_dementia_before_death_Results_from_a_study_on_paradoxical_lucidity
+  url: https://api.openalex.org/works/https://doi.org/10.1037/cns0000259
+  doi: 10.1037/cns0000259
+  note: Abstract only, as held by OpenAlex (the PsycInfo abstract). The full text is closed. The ResearchGate page listed here before session 20261230-d91075 was never opened by a session.
 beane2014:
   cite: Beane SR, Davoudi Z, Savage MJ (2014). Constraints on the universe as a numerical simulation. Eur Phys J A 50:148.
   url: https://arxiv.org/abs/1210.1847
@@ -302,8 +304,12 @@ ghazali_soul:
   cite: 'Al-Ghazali on the nature of the soul: material or immaterial? (journal article, Ankara University record).'
   url: https://avesis.ankara.edu.tr/yayin/a5f08572-6cac-49de-bc6f-0de55afc07f7/al-ghazali-on-the-nature-of-the-soul-material-or-immaterial
 gilmore2025:
-  cite: Gilmore-Bykovskyi A, et al. (2025). A prospective observational study of lucid episodes in advanced dementia. Gerontologist 65(9):gnaf178.
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12871080/
+  cite: Gilmore-Bykovskyi A, Kottler H, Cochran A, et al. (2025). A prospective observational study of lucid episodes in advanced dementia. Gerontologist 65(9):gnaf178.
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC12871080.1/PMC12871080.1.txt
+  doi: 10.1093/geront/gnaf178
+  pmid: '40748700'
+  pmcid: PMC12871080
+  note: Author manuscript. The supplementary tables were not in the text file.
 glavin2025:
   cite: Glavin DP, Dworkin JP, et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. Nat Astron. Summary by NASA.
   url: https://www.nasa.gov/news-release/nasas-asteroid-bennu-sample-reveals-mix-of-lifes-ingredients/
@@ -427,8 +433,9 @@ jalal2014:
   cite: Jalal B, Simons-Rudolph J, Jalal B, Hinton DE (2014). Explanations of sleep paralysis among Egyptian college students and the general population in Egypt and Denmark. Transcult Psychiatry 51:158-175.
   url: https://www.researchgate.net/publication/257300882_Explanations_of_sleep_paralysis_among_Egyptian_college_students_and_the_general_population_in_Egypt_and_Denmark
 james1898:
-  cite: 'James W (1898). Human Immortality: Two Supposed Objections to the Doctrine (Ingersoll Lecture).'
-  url: https://www.consciousnessatlas.com/anomalous/james-filter
+  cite: 'James W (1898). Human Immortality: Two Supposed Objections to the Doctrine (Ingersoll Lecture). Houghton Mifflin, Boston and New York.'
+  url: https://archive.org/download/humanimmortality00jameuoft/humanimmortality00jameuoft_djvu.txt
+  note: Machine-read text of a scan of the 1898 printing (University of Toronto copy). Page numbers are the book's own, taken from the running heads. The text has reading errors, so quotes were copied only where the words are clean. The page on consciousnessatlas.com listed here before session 20261230-d91075 was never opened by a session.
 jonas1987:
   cite: 'Jonas H (1987). The concept of God after Auschwitz: a Jewish voice. J Relig 67:1-13.'
   url: https://doi.org/10.1086/487483
@@ -600,8 +607,11 @@ mauduit2021:
   cite: Mauduit M, Anselmi A, Tomasi J, et al. (2021). Does hypothermic circulatory arrest for aortic surgery trigger near-death experience? Incidence of near-death experiences after aortic surgeries performed under hypothermic circulatory arrest. Aorta 9:76-82.
   url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526149/
 mayo_lucid:
-  cite: Caregiver reports of lucid episodes in Alzheimer's dementia and Lewy body dementias (Mayo Clinic analysis; PubMed record 42387273).
-  url: https://pubmed.ncbi.nlm.nih.gov/42387273/
+  cite: Bangerter LR, Kim K, Liu Y, Lapid MI, Radford JG, Griffin JM (2026). Caregiver reports of lucid episodes in Alzheimer's dementia and Lewy body dementias. J Geriatr Psychiatry Neurol. Online ahead of print.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42387273%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1177/08919887261464594
+  pmid: '42387273'
+  note: Abstract only. No open full text.
 mcgrath2015:
   cite: 'McGrath JJ, Saha S, Al-Hamzawi A, et al. (2015). Psychotic experiences in the general population: a cross-national analysis based on 31,261 respondents from 18 countries. JAMA Psychiatry 72:697-705.'
   url: https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2298236
@@ -950,7 +960,10 @@ timmermann2018:
   url: https://pubmed.ncbi.nlm.nih.gov/30174629/
 tollock2025:
   cite: Tollock M, Leontovich N, Gonzalez A, Parnia S (2025). A multi-site prospective study of paradoxical lucidity in moderate to severe dementia (abstract). Innov Aging 9(Suppl 2).
-  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12761273/
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC12761273.1/PMC12761273.1.txt
+  doi: 10.1093/geroni/igaf122.2914
+  pmcid: PMC12761273
+  note: A poster abstract from the 2025 meeting of the Gerontological Society of America. No full report was found.
 tremblay2019:
   cite: Tremblay N (2019). Independent re-analysis of alleged mind-matter interaction in double-slit experimental data. PLOS ONE 14:e0211511 (corrected 2021).
   url: https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0211511

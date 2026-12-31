@@ -1,0 +1,28 @@
+---
+id: r-griffin-lucid-episodes-survey
+kind: record
+question: q-mind-physicalism-lucidity
+statement: Griffin and colleagues report an online survey sent in February 2021 to 3,577 members of the A-LIST of the advocacy group UsAgainstAlzheimer's. Of 538 who responded, 480 were eligible as current or former caregivers and 294 of these (61.1%) reported witnessing a lucid episode. In the survey 259 caregivers gave details of 479 episodes. The authors state that they assumed that caregivers who reported an episode had witnessed one, and that some reported episodes may be more consistent with routine cognitive fluctuations.
+evidence:
+  - source: griffin2025
+    locator: Open-access article PMC12742846, version 1, text file from the PMC open-data mirror, opened 2026-12-30. Methods, “Survey procedures” (February 2021, 3,577 invitations). Results, first paragraph (538, 58 not eligible, 480, 294, 259, 479). Limitations, first item.
+    quote: Of the 480 eligible caregivers, 294 (61.1%) reported witnessing an LE.
+created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
+checks: []             # never typed by hand: use 'uq.py check --write'
+---
+
+Everything here is from the full text. The paper is a qualitative study of what caregivers wrote and said. Its counts describe who answered.
+
+**Entry.** The invitation went to a mailing list of people who had signed up with an Alzheimer's advocacy group. It described a lucid episode before asking whether the reader had seen one. About 15 in a hundred of those invited responded (538 of 3,577, counted here). The analysis kept only reports where the person's usual state before the episode was rated at moderate difficulty or worse on a seven-point scale filled in by the caregiver.
+
+**How an episode was confirmed.** It was not. The Limitations section says the researchers “cast a wide net” and “assumed that caregivers who report LEs, indeed, witnessed an LE”. The Discussion adds that a witness's wish to connect with the person “may lead them to identify subtle shifts in cognition as an LE even if those shifts are within a pattern of routine fluctuations”. The Limitations section also says some reports may fit the routine fluctuations of particular dementias, and names Lewy body dementia.
+
+**Definition given to respondents.** From the US National Institute on Aging's working definition, as quoted in the paper: “A lucid experience is unexpected, spontaneous, meaningful, and relevant communication with your relative, friend, or neighbor when they had lost the ability to speak or have personal interactions”.
+
+**Time to death.** No counts in this paper. It quotes caregivers who describe episodes on the day of death and a week before it, and it says episodes should be studied across the stages of dementia, “not just at the end of life”. The numbered answers from the same survey were analysed in an earlier paper (Griffin and colleagues 2024), which was not opened. Whether it gives counts by time before death is not known here.
+
+**Other findings.** Some reports showed signs of delirium before or after an episode. Some episodes included recognition of people and awareness of the person's own impairment, and some did not.
+
+**Brain or body measures.** None. The paper names video recording as a way to reduce witness error.
+
+**Grading.** A survey of volunteers recalling events, with no check on any event and no comparison group. The paper does not mention registration in advance. Funded by the US National Institute on Aging. One author of this paper is also an author of [the survey that collected cases near death](r-batthyany-lucidity-near-death.md), and another led [the video study](r-gilmore-lucid-episodes-observed.md).

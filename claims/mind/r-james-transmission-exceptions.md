@@ -1,0 +1,24 @@
+---
+id: r-james-transmission-exceptions
+kind: record
+question: q-mind-physicalism
+statement: James writes that the transmission theory is in touch with a class of experiences that are with difficulty explained by the production theory, among them a medium's knowledge of a sitter's private affairs and an apparition of someone dying far away, where it is hard to see where the sense organs can come in. He adds that if all human thought is a function of the brain, such things cannot be supposed to occur without preliminary brain action, and that the causes of these lowerings of the brain's threshold remain a mystery on any terms.
+evidence:
+  - source: james1898
+    locator: Machine-read text of the 1898 printing at archive.org, opened 2026-12-30. Book pages 24 to 27, from “The transmission-theory also puts itself in touch with a whole class of experiences” to “still remain a mystery on any terms”.
+    quote: On the production-theory one does not see from what sensations such odd bits of knowledge are produced.
+created: {session: 20261230-d91075, by: founder, date: 2026-12-30}
+checks: []             # never typed by hand: use 'uq.py check --write'
+---
+
+The source and its limits are described in [the companion record](r-james-transmission-function.md).
+
+**The list he gives.** “religious conversions, providential leadings in answer to prayer, instantaneous healings, premonitions, apparitions at time of death, clairvoyant visions or impressions, and the whole range of mediumistic capacities”. He writes that “to my own mind some of them are facts”. He offers no case and no test in the lecture. A note refers the reader to the articles of Frederic Myers in the Proceedings of the Society for Psychical Research.
+
+**Where he places the difference.** On the production view, as he describes it, all brain action begins with the sense organs, so knowledge with no route through the senses has no source. On the transmission view such knowledge exists “ready-made in the transcendental world” and needs only “an abnormal lowering of the brain-threshold to let them through”. The difference he names is therefore information that reaches a person by no sensory route. He does not name the return of a person's own lost memories or speech.
+
+**He keeps the brain in the account.** He does not say these events happen apart from the brain. He says that if thought is a function of the brain they cannot occur “without preliminary brain-action”, and that what lowers the threshold is unexplained on either view.
+
+**Why it is recorded.** It fixes, in the author's own terms, which kind of observation would favour his view over the production view. That kind is what the project tests under the questions on [mediums](../../questions/q-anomalies-mediums.md) and on [perception during cardiac arrest](../../questions/q-anomalies-nde.md).
+
+**Weighing.** A statement of what a theory would explain if certain reports were true. It is not evidence that they are true. James's description of the production view, that all brain action starts from the senses, is his own and a holder of that view need not accept it.
