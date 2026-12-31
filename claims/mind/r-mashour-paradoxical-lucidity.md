@@ -19,6 +19,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Fact-checker subagent in a fresh context opened the MEDLINE record for PMID 31229433 through Europe PMC and through NCBI, and the abstract the publisher deposited at Crossref. The first and third sentences matched the statement and the quote is an exact part of the third. No erratum or retraction is linked. The checker found one error in the body, about which of two later papers takes a working definition from Eldadah and colleagues, which does not touch the statement. The publisher page and the full text were not opened.
+  - type: source-verified
+    result: pass
+    of: sd10dea205
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: Check from another session than the author's. This session fixed its own extraction from the source key and pushed it (commit f729988) before it opened this record. Opened the Europe PMC copy of the MEDLINE record for PMID 31229433 at the url of the source key on 2026-12-31 (core result, JSON). Matched the first sentence and the third. The quote is an exact part of the third. The ten authors the body counts are in the record. The record lists one comment, PMID 31422799, in the same issue, and no correction or retraction. Crossref lists no update. The full text was not opened. The record gives a cc by-nc-nd licence and marks the article as not open access, with only a subscription link. A copy on the site of the University of Virginia, found by web search, returned 404, and 401 at the host that site's publications page now links to. The publisher's page was not tried. Nothing in my extraction differs from the statement or the body.
 ---
 
 Everything here is from the abstract. Europe PMC lists no open full text. The same index record carries a Creative Commons licence, so the publisher's full text may be open. It was not tried.

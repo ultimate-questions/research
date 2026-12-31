@@ -28,6 +28,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Second fact-checker subagent in a fresh context, after the statement and locator were revised. It opened the abstract on the PMC open-data mirror (PMC12761273 version 1) and the identical abstract deposited at Crossref, and matched the kind of item, the affiliation, 1,768, 1,405, 151, the log, 93, 61.6%, 267, the gloss of terminal lucidity with 4.1%, and the triggers. It recomputed the shares. The quote is exact. The publisher page was not opened.
+  - type: source-verified
+    result: pass
+    of: sdb4f17131
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s. This session fixed its own extraction from the source key and pushed it (commit f729988) before it opened this record. Opened the abstract text PMC12761273 version 1 at the url of the source key on 2026-12-31. Matched: the affiliation of all four authors and ''Session 7330 (Poster)'' with the issue title of the GSA 2025 meeting in the article information; 1,768, ''1,405 (79.5%)'', the two criteria, 151 enrolled and the caregiver log in Methods; ''93 (61.6%)'', 267 events ''consistent with reality'', 4.1% with its gloss, and the four triggers in Results. The quote is exact. Recomputed: 1,405 of 1,768 is 79.5%, 93 of 151 is 61.6%, and 151 + 823 + 239 + 192 is 1,405. Also recomputed the body''s reading of the shares: each of the five is a whole count of 267 (181, 93, 74, 67, 11) and 9.7% fits 26 of 267 and 9 of 93. Correct. Europe PMC lists the item as an Abstract with no comment or correction and Crossref lists no update. The publisher''s page was not opened. Nothing in my extraction differs from the statement or the body.'
 ---
 
 This is a poster abstract from the 2025 meeting of the Gerontological Society of America. No full report was found. Everything below is from the abstract.

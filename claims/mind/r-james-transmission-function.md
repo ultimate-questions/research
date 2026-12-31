@@ -36,6 +36,13 @@ checks:
     date: '2026-12-31'
     fresh_context: true
     note: 'Third fact-checker subagent in a fresh context, after the second repair. It read the lecture in the machine-read text and viewed the page images of the title page, the copyright page and pages 10 to 22. It took the statement clause by clause: the thesis on page 15, the barrier on page 17, the brain that stops acting or decays on pages 17 to 18, the sentence on concomitant variation on page 20 with James''s condition kept, and the two theories on a par on page 22. All are supported, the locator is correct and complete and the quote is exact. It noted that the statement drops ''altogether'' and ''entirely'' from the sentence on pages 17 to 18 and judged that this does not make it claim more.'
+  - type: source-verified
+    result: pass
+    of: s0e7bbf86c
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s, made while checking r-schiller-brain-inhibits-memory from the same source. This session read the lecture and fixed its notes on it (commit f729988) before it opened this record. Opened the machine-read text of the archive.org item humanimmortality00jameuoft at the url of the source key on 2026-12-31. Page images were not viewed. Pages are from the running heads. Matched clause by clause: page 15, ''we are not required to think of productive function only; we are entitled also to consider permissive or transmissive function''; page 17, ''It sinks so low, when the brain is in full activity, that a comparative flood of spiritual energy pours over''; pages 17 to 18, ''when finally a brain stops acting altogether, or decays, that special stream of consciousness which it subserved will vanish entirely from this natural world''; page 20, ''if we are talking of science positively understood, function can mean nothing more than bare concomitant variation''; page 22, the quote, exact. The three kinds of function are on pages 13 to 15, and the sentence that brings in the physiologist starts on page 12. Body details also found: ''last spring'', ''professional psychologist'', ''note 5 on page 58'' and the two quotations from the preface. Later critiques: not searched.'
 ---
 
 This is a primary text, read in a machine-made transcription of a scan. The transcription has errors, such as a misread letter in one occurrence of “transmissive”, “h^avy sleep” on page 17 and “oi” for “of” on page 13. None of them leaves the wording of a passage used here in doubt. A fact-checker who looked at the page images reports that these three are broken type in the printed page, which the machine then misread.

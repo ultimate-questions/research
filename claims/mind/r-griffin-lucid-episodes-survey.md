@@ -28,6 +28,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: 'Second fact-checker subagent in a fresh context, after the repair. It opened the published article on the PMC open-data mirror (PMC12742846 version 1), its Figure 1 and the MEDLINE record, and matched every part of the statement at the sections the locator names: the advocacy group in Methods, Sample; February 2021 and 3,577 in Survey procedures; 538, 480, 294, 259 and 479 in Results; both statements of the authors in the Limitations. It recomputed 294 of 480 and confirmed that the printed share does not follow, which the statement now says. The quote is exact. The supplement was not opened.'
+  - type: source-verified
+    result: pass
+    of: s42a471227
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s. This session fixed its own extraction from the source key and pushed it (commit f729988) before it opened this record. Opened the article text PMC12742846 version 1 at the url of the source key on 2026-12-31 and read it end to end. Matched: UsAgainstAlzheimer''s as ''an advocacy group'' that administers the A-LIST in Methods, Sample; ''In February 2021'' and ''N = 3,577'' in Survey procedures; 538 responded, 58 not eligible, 480, 294 ''(61.1%)'', 259 and ''total 479 episodes'' in the first paragraph of Results; both statements of the authors in the first item of Limitations. The quote is exact. Recomputed 294 of 480 as 61.25%, so the printed share does not follow from the counts, as the statement says. The Europe PMC record for PMID 41275393 lists no comment or correction and Crossref lists no update. The supplement was not opened. Differences from my extraction, in the body only: the body gives no diagnoses, and Table 1 has them for the 208 who wrote answers (Alzheimer''s 129, Lewy body 13, Parkinson''s 24, frontotemporal 17, vascular 22, none or unknown 3). The body also does not say that Table 1 prints ''2 (8)'' of 208 and ''5 (25)'' of 24, which do not recompute.'
 ---
 
 Everything here is from the full text. The paper is a qualitative study of what caregivers wrote and said. Its counts describe who answered.

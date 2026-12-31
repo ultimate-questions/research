@@ -19,6 +19,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Fact-checker subagent in a fresh context opened the MEDLINE record for PMID 21764150 through Europe PMC and through NCBI. The definition, the 250 years and the sentence about neurologic processes matched the first and fourth sentences, the four authors matched and the quote is exact. No erratum or retraction is linked. The publisher page and the full text were not opened.
+  - type: source-verified
+    result: pass
+    of: saf32551f6
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s. This session fixed its own extraction from the source key and pushed it (commit f729988) before it opened this record. Opened the Europe PMC copy of the MEDLINE record for PMID 21764150 at the url of the source key on 2026-12-31 (core result, JSON). Matched the first sentence (the definition, the patients, ''over the past 250 years'') and the fourth sentence, which is the quote and is exact. The four authors match. The record lists no comment or correction and only a subscription link, and Crossref lists no update. The full text was not opened. Nothing in my extraction differs: the abstract gives no number of cases, no rule for including a case and no measure of the brain.'
 ---
 
 Everything here is from the abstract. Europe PMC lists no open full text.

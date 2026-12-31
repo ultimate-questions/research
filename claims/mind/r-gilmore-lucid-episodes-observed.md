@@ -28,6 +28,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: 'Second fact-checker subagent in a fresh context, after the repair. It opened the author manuscript on the PMC open-data mirror (PMC12871080 version 1) and the MEDLINE record, and matched every part of the statement at the sections the locator names: the unit and the grading in Methods, Participants; 20, 1,433 and 539 in Results; 16, six, nine and three in the case reviews; the nine rows of Table 2; the sentence on physiologic markers in the Discussion. The quote is exact. It noted that the word prospective stands only in the title, abstract, background and discussion, which the locator does not name, and judged the design covered in substance. The supplement and the publisher''s version were not opened.'
+  - type: source-verified
+    result: pass
+    of: sf61c5f626
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s. This session fixed its own extraction from the source key and pushed it (commit f729988) before it opened this record. Opened the author manuscript text PMC12871080 version 1 at the url of the source key on 2026-12-31 and read it end to end. Matched: ''a 12-bed dementia care hospice unit'' and ''a score of >=37 (severe)'' in Methods, Participants; ''Twenty participants living with advanced dementia were enrolled'' and ''1,433 hours of audiovisual data over 539 observations'' in Results; 16 potential episodes in six participants and nine validated in three, where the quote stands and is exact; the nine rows of Table 2 (20, 19 and 18 months, 52 days, 9-10 days, 4, 3, 3 and 2 months); the sentence on physiologic markers at the place the locator names. No measure of the brain or body is anywhere in the text. The word prospective is in the title, which the citation carries, and not in the sections the locator names. Those sections describe enrolment followed by observation, so I count the design as covered. The Europe PMC record for PMID 40748700 lists no comment or correction and Crossref lists no update, both opened 2026-12-31. Not opened: the supplementary tables and the publisher''s version. Nothing in my extraction differs from the statement or the body.'
 ---
 
 Everything here is from the author manuscript, except the pointer to a later paper in the last line, which comes from a search result. The supplementary tables were not in the text file and were not opened.

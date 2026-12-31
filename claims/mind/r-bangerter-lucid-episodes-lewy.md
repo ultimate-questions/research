@@ -19,6 +19,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Fact-checker subagent in a fresh context opened the MEDLINE record for PMID 42387273 through Europe PMC and through NCBI, and the abstract the publisher deposited at Crossref. 212, 191, 653, 67% and 81% and the comparisons matched, and the quote is exact. The count of 21 Lewy body caregivers follows by subtraction. No erratum or retraction is linked. The publisher page was not opened.
+  - type: source-verified
+    result: pass
+    of: s8a3be0d8d
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s. This session fixed its own extraction from the source key and pushed it (commit f729988) before it opened this record. Opened the Europe PMC copy of the MEDLINE record for PMID 42387273 at the url of the source key on 2026-12-31 (core result, JSON). Matched in the sentence beginning ''We analyzed survey data'': 212 current caregivers, ''n = 191'' for Alzheimer''s dementia, 653 episodes witnessed in the past month. Matched in the first three sentences under Major Findings: 67%, 81%, greater changes in awareness and communication, longer episodes. The quote is exact. The count of Lewy body caregivers is not printed. 212 less 191 is 21, derived, as the body says. The record lists grant R33 AG069767, no comment or correction and only a subscription link. Crossref lists no update and no volume or pages yet. The full text was not opened. Nothing in my extraction differs from the statement or the body.'
 ---
 
 Everything here is from the abstract. Europe PMC lists no open full text.

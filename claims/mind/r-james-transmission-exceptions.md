@@ -28,6 +28,13 @@ checks:
     date: '2026-12-30'
     fresh_context: true
     note: Second fact-checker subagent in a fresh context, after the repair. It read the whole machine-read text and viewed the page images of pages 24 to 27. Every assertion in the statement is supported there, the opening and closing words of the locator are exact, the description of the copy is right and the quote is exact. It noted that 'His examples are' could be read as examples of the whole class, where James gives the medium and the apparition as examples of cases in which the sense organs are hard to bring in, and judged the sentence supported as written.
+  - type: source-verified
+    result: pass
+    of: s646d647fc
+    session: 20261231-438ee6
+    by: founder
+    date: '2026-12-31'
+    note: 'Check from another session than the author''s, made while checking r-schiller-brain-inhibits-memory from the same source. This session read the lecture before it opened this record. Opened the machine-read text of the archive.org item humanimmortality00jameuoft at the url of the source key on 2026-12-31. Page images were not viewed. Pages are from the running heads. Matched: page 24, ''puts itself in touch with a whole class of experiences that are with difficulty explained by the production-theory''; page 25, ''if any of these things are facts, - and to my own mind some of them are facts, - we may not suppose that they can occur without preliminary brain-action''; page 26, ''it is often hard to see where the sense-organs can come in'', the medium who shows ''knowledge of his sitter''s private affairs'' and the ''apparition of some one who is now dying hundreds of miles away'', and the quote, exact; page 27, ''the causes of these odd lowerings of the brain''s threshold still remain a mystery on any terms''. The first and last words of the locator are those of the passage. Later critiques: not searched.'
 ---
 
 The source and its limits are described in [the companion record](r-james-transmission-function.md).
