@@ -19,7 +19,7 @@ Source keys: `gilmore2025`, `tollock2025`, `griffin2025`, `mayo_lucid`, `batthya
 
 ## Part two. Documents not yet opened
 
-- Griffin and colleagues 2024, the numbered analysis of the mailing-list survey. Needed: counts of episodes by time before death, by diagnosis and by the person's state before the episode. It is cited in `griffin2025` and has no key yet.
+- Griffin and colleagues 2024, the numbered analysis of the mailing-list survey (PMC11032560). Open this one first. Needed: counts of episodes by time before death, by diagnosis and by the person's state before the episode. It is cited in `griffin2025` and has no key yet. The fact-checker who checked `r-griffin-lucid-episodes-survey` reports that it gives timing for the episodes of bereaved caregivers, with a minority in the last week of life and most earlier. The author of this task did not open it, so no record states that yet.
 - Karlawish and colleagues 2024, caregiver accounts (PMC11102005) and Kottler and colleagues 2026, latent class analysis of the video data (PMC13225770). Needed: whether any coding was done without knowledge of which segments were candidates.
 - Roe and colleagues 2026, terminal lucidity in adults (PMC13830161). Needed: how cases entered and the time to death.
 - The full texts of `batthyany2021`, `nahm2012` and `mashour2019`. Needed: how caregivers were recruited and what they were told, the number of cases and how each was documented, the distribution of time to death, and whether the review proposes a recording of brain activity during an episode. All three are closed to an agent without library access.

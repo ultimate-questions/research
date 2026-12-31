@@ -48,7 +48,7 @@ The second row is the only one where production and the limiting form point oppo
 
 | Study | Design and entry | People | With an episode | How confirmed | Time from episode to death | Brain measure | Copy opened |
 |---|---|---|---|---|---|---|---|
-| [Gilmore-Bykovskyi and colleagues 2025](../claims/mind/r-gilmore-lucid-episodes-observed.md) | Video and audio in one hospice unit, severe dementia | 20 enrolled, 19 recorded | 3, with nine validated episodes | Case review by family and clinicians who knew the person | 9–10 days for one episode, 52 days to 20 months for eight | None | Full text |
+| [Gilmore-Bykovskyi and colleagues 2025](../claims/mind/r-gilmore-lucid-episodes-observed.md) | Video and audio in one hospice unit, severe dementia | 20 enrolled, 19 recorded | 3, with nine validated episodes | Case review by family or friend caregivers and unit clinicians, with no blinding described | 9–10 days for one episode, 52 days to 20 months for eight | None | Full text |
 | [Tollock and colleagues 2025](../claims/mind/r-tollock-lucidity-caregiver-logs.md) | Caregiver logs, three services, moderate or severe dementia with life expectancy under 12 months | 151 of 1,405 eligible | 93 | Caregiver's log | Not given | None mentioned | Poster abstract |
 | [Griffin and colleagues 2025](../claims/mind/r-griffin-lucid-episodes-survey.md) | Online survey of an advocacy mailing list, recalled events | 480 eligible caregivers | 294 reported one | Not confirmed, by the authors' statement | No counts | None | Full text |
 | [Bangerter and colleagues 2026](../claims/mind/r-bangerter-lucid-episodes-lewy.md) | Survey of current caregivers, past month | 212 caregivers | 67% for Alzheimer's, 81% for Lewy body | Not stated | Not given | None mentioned | Abstract |
