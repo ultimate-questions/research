@@ -6,16 +6,16 @@ statement: In preregistered tests by two independent groups, sitters who cannot 
 evidence:
 - item: r-freire-mediumistic-letters
   direction: against
-  note: Controls were paired by gender and age and no difference was found. The control letters were not matched on first name.
+  note: Controls were paired by gender and age and no difference was found. The abstract reports no matching on first name and does not say how close the age pairing was. The full text was not opened.
 - item: r-tressoldi-registered-report
   direction: against
   note: The registered identification test did not exceed chance. One of the other two registered tests did, which counts the other way.
 - item: r-okeeffe-wiseman-mediums
   direction: against
-  note: Small test that did not support the ability.
+  note: Did not support the ability. Its size is known here from a secondary summary only, and what the mediums were given was not checked, so its distance from these conditions is unknown.
 - item: r-jensen-cardena-medium
   direction: against
-  note: One medium and seven sitters, no target ranked first.
+  note: One medium and seven sitters, no target ranked first. The medium was given the sitter's name and not the name of a deceased person.
 - item: r-kelly-arcangel-mediums
   direction: for
   note: The larger of two studies was highly significant. Mediums had a photograph, and controls shared only sex and the side of 30 on which they seemed to fall, so age is still an open route.
@@ -24,13 +24,13 @@ evidence:
   note: Intended readings were preferred. Pairs were made to differ, so age is an open route.
 - item: r-beischel-2015-mediums
   direction: for
-  note: Target chosen above chance by the same first author. Age is still an open route.
+  note: Target chosen above chance by the same first author, on a one-tailed test pooled over two experiments of which the first alone was not significant. Age is still an open route.
 - item: r-tressoldi-100-readings
   direction: for
   note: Identified 65 times in 100, matched for sex only and not registered.
 - item: r-tressoldi-38-readings
   direction: for
-  note: Same group and nearly the same protocol as the 100 readings and possibly among them.
+  note: Same group and nearly the same protocol as the 100 readings and possibly among them. Not to be counted beside the 100 until the overlap is settled. The abstract gives no test.
 - item: r-kelly-arcangel-controls
   direction: context
   note: How the controls in that study were grouped. The grouping falls far short of the age band meant here.
@@ -51,7 +51,7 @@ evidence:
   note: Pools several of the studies above and is no separate evidence.
 - item: r-delorme-cause-of-death
   direction: context
-  note: Another task. The comparison group without the claimed ability did better.
+  note: Another task. The authors report that the comparison group without the claimed ability was primarily responsible for the above-chance result. The abstract gives no test of the difference between groups.
 cruxes:
 - A registered test with controls of the same first name and age band, run by two groups that do not share staff, mediums or sitters.
 - The same readings produced by people who are not mediums and know only the first name. If they do as well, the earlier excess needs no unusual source.
@@ -60,6 +60,8 @@ created:
   session: 20261226-4c1cec
   by: founder
   date: 2026-12-26
+revisions:
+- {session: 20261230-5c0cf3, by: founder, date: 2026-12-30, note: "Six evidence notes reworded after a red-team of the linked records. No link was added, removed or changed in direction, and the statement is unchanged."}
 checks: []
 ---
 
