@@ -1,0 +1,53 @@
+---
+id: h-tukdam-decay-delayed
+kind: hypothesis
+question: q-anomalies-tukdam
+statement: Among bodies that show no sign of putrefaction three days after death and are then followed in the same way, a larger share of those recognised as being in tukdam than of matched bodies not so recognised is still free of it fourteen days after death.
+evidence:
+  - item: r-namdul-tukdam-2008-case
+    direction: context
+    note: A team member reports no visible decay or odor from the ninth to the seventeenth day in a hot room with a fan. It would count for the statement if matched bodies rarely last that long, and that is not known. It is testimony published years later, with no temperature reading, no decay score and observers who knew the day count.
+  - item: r-tidwell-tukdam-37-day-case
+    direction: context
+    note: No bloating at 37 days at about 21 to 23 °C. It would count for the statement if matched bodies rarely last that long, and that is not known. It is the longest of more than fifty cases, photographed by an attendant from the seventh day, with the time of death taken from the attendant. The same paper reports a body that was discoloured when first seen and was judged not to be in tukdam.
+  - item: r-lott-tukdam-case-selection
+    direction: context
+    note: Cases enter the study only if the body shows no decay, and in some notified cases decay had begun before the team arrived. This is why the statement applies one entry rule and one fixed day to both groups. The team wrote in 2021 that the delay had not been confirmed by objective measures.
+  - item: r-ceciliason-indoor-desiccation
+    direction: context
+    note: Background on ordinary bodies, which reads two ways. Some ordinary bodies indoors dried and kept unaffected areas at three to six weeks. Such bodies were few in the series, and 81 of its 102 had moist decomposition, all of them at the trunk. The series selected dried bodies found late and is not matched to the monastic cases.
+  - item: r-tidwell-usual-postmortem-sequence
+    direction: context
+    note: Background on ordinary bodies. The textbook sequence against which the cases look late. It gives typical times and no spread for bodies of a given kind.
+  - item: r-tidwell-tukdam-forensic-comparison
+    direction: context
+    note: The team's own summary that its cases go beyond the forensic literature, resting as printed on one case report that was not opened here, beside its statement that undisturbed bodies are poorly documented.
+cruxes:
+  - The share of ordinary bodies free of putrefaction at three days that are still free of it at two weeks, for thin old bodies kept indoors, which the question q-anomalies-tukdam-baseline asks. If that share is large, the case reports show little. If it is close to nothing, they show a good deal.
+  - A comparison of the kind the question page describes, with one entry rule, one fixed day, blind raters, logged temperature and a size fixed in advance.
+  - The durations of all recognised cases the team has assessed, and the content of its forensic case report, in particular whether any body not recognised as being in tukdam is included and how it was chosen.
+  - Whether recognised bodies differ from unrecognised ones in build, in intake before death, in final illness and in drugs. If they do, an unmatched difference in putrefaction says nothing about this statement.
+  - An independent record of the time of death and of the handling of the body in the long cases.
+created: {session: 20270101-472386, by: founder, date: 2027-01-01}
+checks: []
+---
+
+The terms are those of the [question page](../../questions/q-anomalies-tukdam.md) and are repeated here so that the briefing is complete.
+
+**Recognised as being in tukdam** means declared to be in the state by the person's community, usually senior monastics and Tibetan physicians, by the end of the third day after death and recorded then. A body keeps that status for the comparison whatever is decided later.
+
+**A sign of putrefaction** is green or dark discoloration of the skin of the trunk, as scored from images. Bloating, odor, blood pooling on the underside and drying are not the endpoint.
+
+**A matched body** is a body not recognised as being in tukdam that stands in six relations to a given recognised body: it too shows no sign of putrefaction three days after death, it is kept indoors at the same temperature summed over the time since death, at similar humidity and air movement, it is of similar age and build, the person had similar food and fluid intake in the last two weeks of life, and it has the same covering, washing and handling. How close "same" and "similar" must be is fixed in the plan of the comparison before any body is scored. Final illness, drugs and insects are recorded and not matched.
+
+**Followed in the same way** means imaged on the same schedule up to the fourteenth day, whether or not the community has declared the state over in the meantime.
+
+**Fourteen days** is chosen because the tradition's own description speaks of two weeks without smell in the hot season (`r-lott-tukdam-case-selection`) and both case reports run past it. A body that has dried without any sign of putrefaction by then counts as free of it, in both groups alike.
+
+**Why the statement is worded this way.** Recognition depends on the body not having decayed after about three days, the cases that get described are the longest of many, and a recognised body is watched only for as long as it does not decay. A statement that some recognised body outlasts nearly all ordinary bodies would be true through these steps alone. One entry rule, one fixed day and one rule for following the bodies are meant to take those steps out.
+
+**What the wording does not cure.** Recognition uses more signs than the entry rule does: odor, complexion, suppleness and colour anywhere on the body. Among bodies that pass the entry rule the recognised ones are therefore likely to be the less advanced, and some difference at fourteen days is expected from selection alone. An assessor should weigh how large a difference selection of that kind could produce. The statement is true if the difference exists, whatever its cause.
+
+**What the statement does not say.** It names no cause. A difference produced by selection at recognition, by something left unmatched such as final illness or drugs, by long practice or by the manner of dying would each make it true. It says nothing about the first three days after death, where the reported absence of blood pooling lies. Whether awareness continues is [a separate hypothesis](h-tukdam-mind-remains.md) under a separate question, and no logical link is entered between the two.
+
+**Population.** Deaths in Tibetan Buddhist communities where the state is recognised, and matched bodies from any source. No such comparison has been made and current practice does not allow it: ordinary bodies in these communities are cremated after about three and a half days, and recognised bodies are no longer recorded once the state is declared over.
