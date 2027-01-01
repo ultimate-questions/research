@@ -8,7 +8,15 @@ evidence:
     locator: 'Copy of the published article supplied by the owner (Forensic Science International: Reports 9, 100370, 12 pages). Section 2.1, p. 4, for the room of case 1. Section 2.2, pp. 6-7, for the drugs and the room of case 2. Section 2.1, last paragraph, p. 5, for the cotton. Table 1, p. 3, and Section 3, p. 9, paragraph beginning ''As with all research studies'', for what could not be measured. Section 3, first paragraph, p. 7, for the formulae. Whole text read for the absence of a computed value.'
     quote: However, neither have provided accurate assessments of the PMI in the two cases presented.
 created: {session: 20270101-0dc54f, by: founder, date: 2027-01-01}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: fail
+    of: sd8a2ea424
+    session: 20270101-0dc54f
+    by: founder
+    date: '2027-01-01'
+    fresh_context: true
+    note: 'Fresh-context reviewer. Read the published article from the PDF the owner supplied. Matched p. 4 ''average indoor air temperature throughout the study was 21 °C'', p. 6 ''22.3±1.8 °C'' and ''ceftriaxone and meropenem (until clinical death)'', p. 5 ''in the two cases presented here, cotton wool was placed in both orifices'', Table 1 p. 3 and p. 9 for what could not be measured, and the quote, exact, p. 7. No computed value is printed anywhere. Locator pages right. The fail is scope: the statement and its locator attach humidity of 21% to 80% to the room of case 1. The text says ''Humidity ranged greatly in fluctuations from 21% to 80% daily'' without saying where it was measured, the only humidity series in Fig. 1 is labelled outdoor, and the Discussion, p. 8, gives ''the indoor humidity range for both of our cases was on average between 40% and 75%''. Body: Fig. 1 labels the room temperature of case 1 as an infrared thermometer reading, where the body gives a digital sensor one metre from the body, and the authors'' question reads ''may be related in part''.'
 ---
 
 From [the forensic case report](https://doi.org/10.1016/j.fsir.2024.100370) of the Tukdam Study team, read in full from a copy the owner supplied. This record collects what the report says about the conditions that ordinary explanations would point to.

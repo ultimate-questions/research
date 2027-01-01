@@ -32,7 +32,7 @@ Session `20270101-0dc54f` added a distinction to `q-anomalies-obe-volunteers`, b
 
 ## Documents that would sharpen the hypothesis
 
-- The journal version of the eye-signal pilot was read later in the same session, after the owner supplied it (`r-weiler-obe-eye-signal-sessions`). It adds a weak point to try: by the one signalling participant's account the signal can be given only just before the experience, and her own times for her signals were off by many minutes.
+- The journal version of the eye-signal pilot was read later in the same session, after the owner supplied it (`r-weiler-obe-eye-signal-sessions`). It adds a weak point to try: the paper does not settle whether a signal can be given from inside the experience or only at its threshold, and two of the one signalling participant's five time estimates were far from the recorded times.
 - The full text of `campilloferrer2026` or its preprint at doi 10.31234/osf.io/pz7x4_v1. Needed: how many of the 36 experiences were out-of-body experiences, how many were signalled and in which state each fell.
 - The full text of `weiler2026` was read later in the same session (`r-weiler-obe-targets-full-text`). It describes no eye signal. EEG was recorded and is to be reported separately.
 - The supplementary table of `herrero2025` with the participants' reports.
