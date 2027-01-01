@@ -65,3 +65,10 @@ campilloferrer2026:
   doi: 10.1016/j.concog.2026.104002
   pmid: '41678848'
   note: Abstract only, read as the MEDLINE record through Europe PMC on 2027-01-01. Not open access. The reference list of herrero2025 gives a preprint of it at doi 10.31234/osf.io/pz7x4_v1, not opened.
+weiler2025features:
+  cite: 'Weiler M, Moreira-Almeida A, Monti MM (2025). Distinguishing out-of-body experiences from lucid dreaming: a phenomenological analysis. Front Psychol 16:1600707.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12477129/fullTextXML
+  doi: 10.3389/fpsyg.2025.1600707
+  pmid: '41030339'
+  pmcid: PMC12477129
+  note: Open full text read as XML from the Europe PMC REST service on 2027-01-01. The supplementary first-person reports were not opened. MEDLINE links a preprint (PPR857458) and lists no comment or correction. Session 20261230-7804db named this paper as a lead without opening it.
