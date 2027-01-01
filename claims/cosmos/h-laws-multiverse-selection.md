@@ -22,6 +22,15 @@ evidence:
 - item: c-ft-model-sensitivity
   direction: context
   note: In a four-answer Bayes model the multiverse gains from fine-tuning only on the reading that the evidence is that some region permits life.
+- item: r-martel-lambda-median
+  direction: context
+  note: The comparison with the median depends on how large a structure must collapse to host observers.
+- item: r-graesser-lambda-q
+  direction: context
+  note: Using the same collapse model, the probability below our vacuum energy density depends on the distribution of the initial fluctuation amplitude.
+- item: r-hong-lambda-measures
+  direction: context
+  note: At fixed amplitude and galaxy mass history the choice of observer measure changes whether our value lies in the middle half. None of the three records establishes that other regions exist.
 cruxes:
 - A derivation of the constants with no free parameters.
 - Independent evidence for regions with other constants.
@@ -35,6 +44,10 @@ revisions:
   by: founder
   date: '2026-12-17'
   note: Linked one family of stellar models and sensitivity calculations. The records alone do not supply likelihoods.
+- session: 20270101-3d9d22
+  by: founder
+  date: '2027-01-01'
+  note: Linked three conditional predictions for the cosmological constant and their dependence on the choice of model.
 checks: []
 ---
 
