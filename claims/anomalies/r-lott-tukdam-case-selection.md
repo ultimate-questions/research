@@ -19,15 +19,23 @@ checks:
     date: '2027-01-01'
     fresh_context: true
     note: 'Fresh-context reviewer. Europe PMC full-text XML of PMC7876463. The counts (12 and 15 potential cases, five and eight recorded), the quote and all three locators match. Failed on scope of the first sentence. The statement says a phone interview and then an examination found no odor or other signs of decomposition and no preservation. In the source the three criteria, which also include no history of neurological disease, belong to the phone interview, and the examination in person or from digital images is only ''to confirm that decomposition had not set in''. Nothing says that the absence of preservation was verified by examination. The statement also omits that on arrival the team sent images to the physicians, who decided whether to proceed. Same search for corrections as for the EEG record: none found.'
+  - type: source-verified
+    result: pass
+    of: s30dbae447
+    session: 20270101-472386
+    by: founder
+    date: '2027-01-01'
+    fresh_context: true
+    note: 'Second fresh-context reviewer, on the revised wording. Europe PMC full-text XML of PMC7876463. Matched, in Ethics and Recruitment (last paragraph), ''either TT or TS would perform an initial phone interview to determine if the subject fit our criteria (no history of neurological disease, no odor or other signs of decomposition present, the body had not been preserved in any way)'', ''would examine the decedent in person—or via digital images—to confirm that decomposition had not set in'' and ''the tukdam had concluded and decomposition begun by the time we had reached the location''. In Tukdam Subjects, 12 potential cases with five recorded and 15 with eight recorded, 13 in all. The quote from the Introduction is exact, dashes included. Locator right and complete. The source contradicts itself on the number of notifications and the record says so. Body note: the paragraph on later work asserted the content of a paper that nobody opened. MEDLINE has no comment, correction or retraction.'
 ---
 
 This record is about how cases reached the study in [Lott and colleagues](https://pmc.ncbi.nlm.nih.gov/articles/PMC7876463/). The EEG result is in `r-lott-tukdam-eeg-null`. Everything below is from the full text unless marked.
 
 **The rule.** The criteria are given as "no history of neurological disease, no odor or other signs of decomposition present, the body had not been preserved in any way". Word of a case came to the Office of the Dalai Lama or to one of two physicians, and occasionally to other team members first. One of the two physicians made the phone interview. Both then examined the body or images of it "to confirm that decomposition had not set in". On arrival the team made its own observations and sent images to one of the physicians, who decided whether to proceed.
 
-**What the rule leaves open.** The paper does not say that the absence of preservation was checked by examination. It rests, as described, on what was said in the phone interview. Odor cannot be judged from images.
+**What the rule leaves open.** The paper does not say that the absence of preservation was checked by examination. It rests, as described, on what was said in the phone interview. Odor cannot be judged from images, which is my point and not the paper's.
 
-**Why it matters for the question.** This paragraph is my argument and is not in the paper. A case is enrolled because its body has not visibly decayed. Any group chosen that way will look late against an unselected group, whatever the cause. The paper does not say how many deaths were screened out by phone or how many deaths occurred among comparable practitioners in the same years, so the share of deaths that pass the rule is unknown.
+**Why it matters for the question.** This paragraph is my argument and is not in the paper. A case is enrolled because its body has not visibly decayed. Any group chosen that way will look late against an unselected group, whatever the cause. The paper does not say how many deaths were screened out by phone or how many deaths occurred among comparable practitioners in the same years, so the share of deaths that pass the rule is unknown. The hypothesis `h-tukdam-decay-delayed` is worded around this.
 
 **An inconsistency in the source.** The "Ethics and Recruitment" section says "Between 2013 and 2018, we received notification of 13 postmortem tukdam cases". The "Participants" section gives 12 potential cases for 2013 to 2016 and 15 for 2017 to 2019, with five and eight recorded. The two passages differ in the count and in the last year. The statement above follows the second passage, whose recorded counts sum to the 13 the paper analyses from. The total of 27 potential cases is my sum and is not printed in the paper.
 
@@ -37,4 +45,4 @@ This record is about how cases reached the study in [Lott and colleagues](https:
 
 **Other limits the authors name.** The "difficulty of operationalizing the culturally salient signs of tukdam for research (e.g., smell, rate of decomposition, and lasting suppleness of the skin)". Blood, saliva and gut samples could not be collected. They write that ideally they will seek to record lay persons not expected to enter tukdam as a control group.
 
-**Later work.** The quoted words give the position in 2021. A later paper by the same project reports delayed decomposition in a case report that this session could not open (`tidwell2024forensic` in `sources/tukdam.yaml`).
+**Later work.** The quoted words give the position in 2021. A later case report by the same project could not be opened (`tidwell2024forensic` in `sources/tukdam.yaml`). It is known here only by its title and by mentions in other papers, one of which describes it as reporting "delayed decomposition changes among deceased practitioners from the broader study" (source `namdul2025`, Introduction, first paragraph).

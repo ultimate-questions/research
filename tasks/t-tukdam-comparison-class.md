@@ -13,7 +13,7 @@ The reports under `q-anomalies-tukdam` can be weighed only against two things th
 
 ## Part one: the ordinary spread
 
-The question is narrow. Among bodies free of putrefaction three days after death and kept indoors, what share is still free of bloating and of discoloration of the trunk at one, two and five weeks, by build and by intake before death? What share dries without ever putrefying visibly? How often is blood pooling on the underside faint or unseen, and why? How well do forensic raters agree when they score such changes from photographs?
+The question is narrow. Among ordinary bodies free of putrefaction three days after death and kept indoors, what share is still free of discoloration of the trunk, and of bloating, at one, two and five weeks, by build and by intake before death? What share dries without ever putrefying visibly? How often is blood pooling on the underside faint or unseen, and why? How well do forensic raters agree when they score such changes from photographs?
 
 Leads, none of them recorded yet. Identifiers were taken from Europe PMC search results and from reference lists on 2027-01-01.
 

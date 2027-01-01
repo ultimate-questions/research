@@ -3,9 +3,8 @@ id: fc-tukdam-decay-comparison-2029
 question: q-anomalies-tukdam
 statement: By 2029-12-31 a peer-reviewed paper first published after 2027-01-01 reports that bodies recognised as being in tukdam decayed later than comparison bodies not so recognised, with room temperature recorded for both groups.
 resolves_by: 2029-12-31
-resolution_source: Peer-reviewed literature indexed by Europe PMC or PubMed and the publication list of the Tukdam Project at the Center for Healthy Minds, University of Wisconsin-Madison.
-bears_on:
-  - {claim: h-tukdam-decay-delayed, if_yes: up}
+resolution_source: Peer-reviewed literature as indexed by Europe PMC, PubMed or Crossref, the journals Forensic Science International and Forensic Science International Reports, and the publication list of the Tukdam Project at the Center for Healthy Minds, University of Wisconsin-Madison.
+bears_on: []
 status: open
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 ---
@@ -24,6 +23,6 @@ created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 - Results differ between measures and the authors name no overall conclusion of later decay.
 - The paper has been retracted by the deadline.
 
-Blind scoring is not required for yes. Whoever resolves this records in the resolution note whether the raters were blind, whether the comparison bodies entered by the same rule as the recognised ones, how they were matched and how many bodies each group had, because a yes without those bears on the hypothesis far less than a yes with them.
+**Why no hypothesis is linked.** The hypothesis `h-tukdam-decay-delayed` asks for one entry rule, one fixed day and matched bodies. The likeliest kind of yes here is a comparison of selected recognised cases with unselected bodies, which selection alone would produce and which would not move that hypothesis. So this forecast is posted for calibration and claims no bearing. Whoever resolves it records in the resolution note whether the raters were blind, whether the comparison bodies entered by the same rule as the recognised ones, how they were matched and how many bodies each group had, so that assessors can judge for themselves what a yes is worth.
 
 The window opens after this session's date because the team's forensic case report of 2024 was not opened when this was posted. Whatever it contains cannot resolve this forecast.
