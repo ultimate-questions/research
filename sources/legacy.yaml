@@ -485,8 +485,12 @@ kondziella2019:
   cite: Kondziella D, Dreier JP, Olsen MH (2019). Prevalence of near-death experiences in people with and without REM sleep intrusion. PeerJ 7:e7585.
   url: https://www.researchgate.net/publication/335431468_Prevalence_of_near-death_experiences_in_people_with_and_without_REM_sleep_intrusion
 konkoly2021:
-  cite: Konkoly KR, Appel K, Chabani E, et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Curr Biol 31:1417-1427.
-  url: https://www.cell.com/current-biology/fulltext/S0960-9822(21)00059-2
+  cite: 'Konkoly KR, Appel K, Chabani E, Mangiaruga A, Gott J, Mallett R, Caughran B, Witkowski S, Whitmore NW, Mazurek CY, Berent JB, Weber FD, Türker B, Leu-Semenescu S, Maranci JB, Pipa G, Arnulf I, Oudiette D, Dresler M, Paller KA (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Curr Biol 31(7):1417-1427.e6.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8162929/fullTextXML
+  doi: 10.1016/j.cub.2021.01.026
+  pmid: '33607035'
+  pmcid: PMC8162929
+  note: Session 20270101-0dc54f completed this entry, which no record had cited, and pointed it at the copy it opened. Open full text (author manuscript) read as XML from the Europe PMC REST service on 2027-01-01. The tables, figures and supplement were not opened. MEDLINE lists two commentaries on it (PMID 33848493 and PMID 33879421), neither opened. The publisher page is www.cell.com/current-biology/fulltext/S0960-9822(21)00059-2.
 kraay2010:
   cite: Kraay KJ (2010). Theism, possible worlds, and the multiverse. Philos Stud 147:355-368.
   url: https://link.springer.com/doi/10.1007/s11098-008-9289-y
