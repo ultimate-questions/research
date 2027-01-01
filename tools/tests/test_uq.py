@@ -2,8 +2,10 @@
 import contextlib
 import datetime
 import io
+import os
 import pathlib
 import shutil
+import stat
 import subprocess
 import sys
 import tempfile
@@ -44,7 +46,11 @@ class Mini:
                                 "priority": 1, "resolution": "An observation."})
 
     def close(self):
-        shutil.rmtree(self.root)
+        def writable_then_retry(func, path, _exc):
+            # git marks its object files read-only, which stops the removal on Windows
+            os.chmod(path, stat.S_IWRITE)
+            func(path)
+        shutil.rmtree(self.root, onexc=writable_then_retry)
 
     def start(self, sid, body="log"):
         (self.root / "log" / (sid + ".md")).write_text(
@@ -274,6 +280,26 @@ class ComputedLevels(Base):
         self.assertEqual(self.level("c-x"), 1)
         self.m.add_check("claims/test", "c-x", "red-team", "pass", S4)
         self.assertEqual(self.level("c-x"), 2)
+
+    def test_stamp_ignores_the_line_endings_of_the_checkout(self):
+        # git on Windows may check scripts out with CRLF. A check recorded there must still
+        # count on a machine that has the same script with LF.
+        self.computed(42)
+        script = self.m.root / "calc" / "x.py"
+        script.write_bytes(b'import json\nprint(json.dumps({"x": 42.0}))\n')
+        lf = self.m.ledger(run_calc=False).stamp("c-x")
+        script.write_bytes(b'import json\r\nprint(json.dumps({"x": 42.0}))\r\n')
+        self.assertEqual(self.m.ledger(run_calc=False).stamp("c-x"), lf)
+        script.write_bytes(b'import json\nprint(json.dumps({"x": 43.0}))\n')
+        self.assertNotEqual(self.m.ledger(run_calc=False).stamp("c-x"), lf)
+
+    def test_paths_in_messages_use_forward_slashes(self):
+        # The folder rule compares the path with "claims/<root>/". With the separators of
+        # Windows every claim was reported as misplaced.
+        self.computed(42)
+        led = self.m.ledger(run_calc=False)
+        self.assertEqual(led.rel(self.m.root / "claims" / "test" / "c-x.md"), "claims/test/c-x.md")
+        self.assertFalse([e for e in led.errors if "belongs under" in e])
 
     def test_mismatch_is_an_error(self):
         self.computed(41)

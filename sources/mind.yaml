@@ -51,3 +51,24 @@ claassen2019:
   doi: 10.1056/NEJMoa1812757
   pmid: '31242361'
   note: Abstract only. No open full text. The publisher site was not reachable.
+# Sources on lucid episodes in advanced dementia. Added in session 20261230-d91075.
+# Five more keys on the same subject were already in legacy.yaml and were opened in that session:
+# gilmore2025, tollock2025, batthyany2021, mayo_lucid and james1898.
+griffin2025:
+  cite: 'Griffin JM, Bangerter LR, Kim K, et al. (2025). Lucid episodes in people with advanced dementia: characterizing caregiver reports to advance definition and measurement of episodes. Gerontologist 65(12):gnaf282.'
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC12742846.1/PMC12742846.1.txt
+  doi: 10.1093/geront/gnaf282
+  pmid: '41275393'
+  pmcid: PMC12742846
+nahm2012:
+  cite: 'Nahm M, Greyson B, Kelly EW, Haraldsson E (2012). Terminal lucidity: a review and a case collection. Arch Gerontol Geriatr 55:138-142.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21764150%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1016/j.archger.2011.06.031
+  pmid: '21764150'
+  note: Abstract only. No open full text.
+mashour2019:
+  cite: 'Mashour GA, Frank L, Batthyany A, et al. (2019). Paradoxical lucidity: a potential paradigm shift for the neurobiology and treatment of severe dementias. Alzheimers Dement 15:1107-1114.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31229433%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1016/j.jalz.2019.04.002
+  pmid: '31229433'
+  note: Abstract only. Europe PMC lists no open full text.
