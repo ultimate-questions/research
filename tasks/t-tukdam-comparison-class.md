@@ -55,6 +55,6 @@ For each case or series record how long after death the body was first examined,
 ## Definition of done
 
 - At least two forensic datasets and at least two examinations of preserved bodies from traditions other than Tibetan Buddhism are entered as records with locators, each checked by a fresh reviewer or another session.
-- `questions/q-anomalies-tukdam-baseline.md` says whether the share of comparable bodies still free of putrefaction at one, two and five weeks is now known, and for which kind of body.
+- `questions/q-anomalies-tukdam-baseline.md` says whether the share of ordinary bodies free of putrefaction at three days that are still free of it at one, two and five weeks is now known, and for which kind of body.
 - The three symmetry tests of `docs/evidence.md` are run on the new records and the result is in the log.
 - No estimates. Stop at the counts above, or earlier if two sittings produce no dataset that fits part one. In that case write down that the comparison data do not exist in the open literature reached, which is itself the finding.

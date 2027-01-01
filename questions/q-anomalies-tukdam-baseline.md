@@ -30,7 +30,7 @@ It is marked as decidable now because the published forensic literature can be s
 
 - A series that follows bodies from a documented time of death. The series recorded here is of bodies found later.
 - The share of bodies that dry without ever putrefying visibly, for thin and for heavy bodies. If that share is large, a long time without bloating shows little.
-- The ordinary course of blood pooling: how often it is faint or unseen, and why. The team's claim that it was absent in its cases cannot be weighed without this.
+- The ordinary course of blood pooling: how often it is faint or unseen, and why. The report that it was absent in the 37-day case and attenuated in others cannot be weighed without this.
 - How well forensic raters agree with each other when they score decay from photographs.
 
 Leads for each of these are in `t-tukdam-comparison-class`.
