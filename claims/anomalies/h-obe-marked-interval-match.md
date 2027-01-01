@@ -6,7 +6,7 @@ statement: At each of two laboratories that share no staff, practised volunteers
 evidence:
   - item: r-herrero-obe-rem-eye-signal
     direction: context
-    note: One episode later reported as an out-of-body experience, signalled at its onset in sleep that one rater scored as REM. It shows that such a signal is possible for one person. The same signal served four kinds of episode, and no target was used.
+    note: One episode later reported as an out-of-body experience, signalled at its onset in sleep that its authors state was REM. It shows that such a signal is possible for one person. The same signal served four kinds of episode, and no target was used.
   - item: r-weiler-obe-eye-signal-pilot
     direction: context
     note: A pilot with three people, two of whom induced the experience. Its abstract says the authors' findings suggest eye movements could mark the onset. The abstract mentions no target and only the abstract was read.

@@ -19,6 +19,14 @@ checks:
     date: '2027-01-01'
     fresh_context: true
     note: 'Fresh-context reviewer, before any revision. Europe PMC preprint record PPR865258, abstract only, seven sentences. Matched sentence 1 ''three individuals who claimed the ability to induce Out-of-Body Experiences (OBEs) at will'', sentence 4 ''we observed how room layout and environmental conditions influenced the participants’ ability to induce OBEs'', sentence 5 ''two participants successfully induced OBEs during the experiment'' and sentence 6, the quote, exact. Two wording notes judged not to change the meaning: the record has ''state that'' where the abstract has ''our findings suggest that'', and the words voluntary and electro-oculography come from sentence 3, which the locator names for the design and not for the eye movements. Body notes: the abstract is silent on targets, so ''no target was used'' is supported only as ''the abstract mentions none'', and the sentence on what the authors favour has no source. Europe PMC links no published version and lists no correction. Two reference lists give a journal version, J Conscious Stud 32:135-149 (2025), not opened.'
+  - type: source-verified
+    result: pass
+    of: s53e35bb03
+    session: 20270101-0dc54f
+    by: founder
+    date: '2027-01-01'
+    fresh_context: true
+    note: 'Second fresh-context reviewer, on the revised wording. Europe PMC preprint record PPR865258, abstract only, seven sentences, first published 2024-06-10. Matched sentence 1 ''three individuals who claimed the ability to induce Out-of-Body Experiences (OBEs) at will'', sentence 5 ''two participants successfully induced OBEs during the experiment'', sentence 4 ''we observed how room layout and environmental conditions influenced the participants’ ability to induce OBEs'', sentence 3 ''voluntary horizontal eye movements, monitored through electro-oculography (EOG), as an indicator of OBE onset'' and sentence 6, the quote, exact. Locator right and complete. One note: ''voluntary'' is in the sentence on the aim and not in the sentence on the finding, and the locator names both. The body was read against the two other papers it names and the MEDLINE abstract of the target study (PMID 42617381), and nothing wrong was found. Europe PMC lists no correction, no citing record and no link to a published version. The publisher hosts and Crossref were refused by the network.'
 ---
 
 [The preprint](https://doi.org/10.31234/osf.io/wzhmq) shares its first author, and by name a second author, with the 2026 target study recorded as `r-weiler-obe-targets`. Only the abstract was read. The preprint host could not be reached, and a journal version that two reference lists give (J Conscious Stud 32:135-149, 2025) was not opened.
