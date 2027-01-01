@@ -21,7 +21,7 @@ evidence:
     note: Background on ordinary bodies. The textbook sequence against which the cases look late. It gives typical times and no spread for bodies of a given kind.
   - item: r-tidwell-forensic-report-timelines
     direction: context
-    note: The team's forensic report on its two chosen cases, read in full. Green discoloration of the trunk is recorded on day 12 in one and on day 8, the first day of observation, in the other. By the endpoint of this statement neither body was free of putrefaction at fourteen days. What the report calls delayed is the later course, with odor only at the end in both bodies and bloating and purge fluid only at the end in the one for which they are mentioned. Neither body was seen before day 7, so the report cannot show the entry condition of this statement. Its case 1 appears to be the 37-day case.
+    note: The team's forensic report on its two chosen cases, read in full. Green discoloration of the trunk is recorded on day 12 in one and on day 8, the first day of observation, in the other. By the endpoint of this statement neither body was free of putrefaction at fourteen days. What the report calls delayed is the later course, with odor only at the end in both bodies and bloating and purge fluid only at the end in the one for which they are reported. Neither body was seen before day 7, so the report cannot show the entry condition of this statement. Its case 1 appears to be the 37-day case.
   - item: r-tidwell-forensic-report-cases
     direction: context
     note: The two cases were chosen as two of the longer among 28 followed from 2019 to 2023, of which 26 came from a community with about 200 deaths in the period. The report has no comparison body and no rating stated to be blind.

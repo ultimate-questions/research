@@ -94,7 +94,7 @@ Records on the ordinary course, on EEG and on warmth are under the three questio
 **The forensic case report, added by session `20270101-0dc54f` after the owner supplied the paper.** It is the team's only published forensic description and covers two monks chosen as two of its longer cases.
 
 - Where the cases come from: 28 followed from 2019 to 2023, 26 of them in a community with about 200 deaths in that time. No comparison body (`r-tidwell-forensic-report-cases`).
-- What was seen and when: green discoloration of the trunk on day 12 in one body and on day 8, when observation began, in the other. Odor only at the end, on day 37 and on day 27, with bloating and purge fluid on day 27 in the second body and not mentioned for the first (`r-tidwell-forensic-report-timelines`).
+- What was seen and when: green discoloration of the trunk on day 12 in one body and on day 8, when observation began, in the other. Odor only at the end, on day 37 and on day 27, with bloating and purge fluid on day 27 in the second body and not reported for the first (`r-tidwell-forensic-report-timelines`).
 - Under what conditions: rooms at about 21 to 22 °C, antibiotics until death in one case, cotton in nose and mouth, bodies not turned (`r-tidwell-forensic-report-conditions`).
 
 So the report does not describe bodies without any sign of decay for weeks. It describes decay that began within the first two weeks and then went slowly. Whether that pace is unusual for such bodies in such rooms is the baseline question, and the report has no data on it.
