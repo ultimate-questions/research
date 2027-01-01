@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 173 | 1 | 38 | 113 | 18 | 3 |
+| Records | 183 | 1 | 38 | 123 | 18 | 3 |
 | Computed | 47 | 1 | 0 | 31 | 8 | 7 |
-| Hypotheses | 87 | 41 | 46 | 0 | 0 | 0 |
+| Hypotheses | 90 | 44 | 46 | 0 | 0 | 0 |
 | Arguments | 14 | 0 | 3 | 8 | 3 | 0 |
 
-- Questions: 50
-- Sources: 464
-- Forecasts: 8 open, 0 resolved
-- Tasks: 43 open, 0 claimed
-- Sessions logged: 32, contributors: 2
+- Questions: 54
+- Sources: 472
+- Forecasts: 10 open, 0 resolved
+- Tasks: 47 open, 0 claimed
+- Sessions logged: 33, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -41,7 +41,7 @@ flowchart LR
     q_agency_creator["q-agency-creator<br/>mapped, 17 items"]
     q_agency_message["q-agency-message<br/>mapped, 8 items"]
     q_agency_simulation["q-agency-simulation<br/>mapped, 1 item"]
-    q_anomalies["q-anomalies<br/>mapped, 51 items"]
+    q_anomalies["q-anomalies<br/>mapped, 64 items"]
     q_anomalies_mediums["q-anomalies-mediums<br/>mapped, 22 items"]
     q_anomalies_nde["q-anomalies-nde<br/>mapped, 20 items"]
     q_anomalies_obe_volunteers["q-anomalies-obe-volunteers<br/>mapped, 8 items"]
@@ -49,6 +49,10 @@ flowchart LR
     q_anomalies_psi["q-anomalies-psi<br/>mapped, 3 items"]
     q_anomalies_revelation["q-anomalies-revelation<br/>posed, 3 items"]
     q_anomalies_spirits["q-anomalies-spirits<br/>mapped, 2 items"]
+    q_anomalies_tukdam["q-anomalies-tukdam<br/>posed, 13 items"]
+    q_anomalies_tukdam_awareness["q-anomalies-tukdam-awareness<br/>posed, 3 items"]
+    q_anomalies_tukdam_baseline["q-anomalies-tukdam-baseline<br/>posed, 2 items"]
+    q_anomalies_tukdam_brain["q-anomalies-tukdam-brain<br/>posed, 3 items"]
     q_cosmos["q-cosmos<br/>mapped, 56 items"]
     q_cosmos_fabric["q-cosmos-fabric<br/>mapped, 6 items"]
     q_cosmos_laws["q-cosmos-laws<br/>mapped, 22 items"]
@@ -99,6 +103,10 @@ flowchart LR
     q_anomalies --> q_anomalies_psi
     q_anomalies --> q_anomalies_revelation
     q_anomalies --> q_anomalies_spirits
+    q_anomalies --> q_anomalies_tukdam
+    q_anomalies_tukdam --> q_anomalies_tukdam_awareness
+    q_anomalies_tukdam --> q_anomalies_tukdam_baseline
+    q_anomalies_tukdam --> q_anomalies_tukdam_brain
     root --> q_cosmos
     q_cosmos --> q_cosmos_fabric
     q_cosmos --> q_cosmos_laws
@@ -145,13 +153,17 @@ flowchart LR
   - **q-agency-creator** Does a creator or designer of the laws of our universe exist? (mixed; decidable: no-known-method; mapped; 12 claims, 5 arguments)
   - **q-agency-message** Is there a message or signature in the structure of the universe? (empirical; decidable: now; mapped; 8 claims, 0 arguments)
   - **q-agency-simulation** Is our universe a simulation run by other minds? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments)
-- **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 51 more under its sub-questions)
+- **q-anomalies** Does any claimed contact with an unseen world survive controlled testing? (empirical; decidable: now; mapped; 64 more under its sub-questions)
   - **q-anomalies-mediums** Do mediums obtain information they could not have by ordinary means? (empirical; decidable: now; mapped; 22 claims, 0 arguments)
   - **q-anomalies-nde** Has anyone accurately perceived something without the senses during cardiac arrest or an out-of-body experience? (empirical; decidable: now; mapped; 12 claims, 0 arguments; 8 more under its sub-questions)
     - **q-anomalies-obe-volunteers** Has anyone who reported an out-of-body experience outside a medical emergency identified a concealed random target more often than chance? (empirical; decidable: now; mapped; 8 claims, 0 arguments)
   - **q-anomalies-revelation** Has any revelation delivered checkable information its recipient could not have had? (empirical; decidable: now; posed; 3 claims, 0 arguments)
   - **q-anomalies-prayer** Do prayer or claimed miracles produce effects that controlled studies can detect? (empirical; decidable: now; mapped; 1 claim, 0 arguments)
   - **q-anomalies-psi** Is telepathy, clairvoyance or precognition real? (empirical; decidable: now; mapped; 3 claims, 0 arguments)
+  - **q-anomalies-tukdam** Among bodies free of putrefaction three days after death, are more of those recognised as being in tukdam than of matched bodies still free of it at fourteen days? (empirical; decidable: now; posed; 5 claims, 0 arguments; 8 more under its sub-questions)
+    - **q-anomalies-tukdam-awareness** Does a form of awareness that does not depend on brain activity continue for a day or more in a person recognised as being in tukdam? (mixed; decidable: no-known-method; posed; 3 claims, 0 arguments)
+    - **q-anomalies-tukdam-baseline** Among ordinary bodies kept indoors and free of putrefaction three days after death, what share is still free of it at one, two and five weeks? (empirical; decidable: now; posed; 2 claims, 0 arguments)
+    - **q-anomalies-tukdam-brain** Does scalp EEG show brain activity more than one hour after the heart has stopped in any person recognised as being in tukdam? (empirical; decidable: now; posed; 3 claims, 0 arguments)
   - **q-anomalies-spirits** Do spirits, jinn or angels interact with people in ways that leave a trace? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
 - **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 56 more under its sub-questions)
   - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 22 claims, 0 arguments)
@@ -210,6 +222,9 @@ Pooled credence is the median of contributor medians. Levels here describe revie
 | [h-revelation-foreknowledge](claims/anomalies/h-revelation-foreknowledge.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-revelation-matches-comparison](claims/anomalies/h-revelation-matches-comparison.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-spirits-contact](claims/anomalies/h-spirits-contact.md) | L1 | 1.5% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
+| [h-tukdam-brain-activity](claims/anomalies/h-tukdam-brain-activity.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-tukdam-decay-delayed](claims/anomalies/h-tukdam-decay-delayed.md) | L0 | not assessed | | | 0 | 0 | 0 |
+| [h-tukdam-mind-remains](claims/anomalies/h-tukdam-mind-remains.md) | L0 | not assessed | | | 0 | 0 | 0 |
 | [h-veridical-perception-without-senses](claims/anomalies/h-veridical-perception-without-senses.md) | L1 | 3% | ░░░░░░░░░░ |  | 1 | 1 | 0 |
 | [h-common-descent](claims/cosmos/h-common-descent.md) | L1 | 99.9% | ██████████ |  | 1 | 1 | 0 |
 | [h-compact-extra-dimensions](claims/cosmos/h-compact-extra-dimensions.md) | L1 | 30% | ███░░░░░░░ |  | 1 | 1 | 0 |
@@ -379,9 +394,11 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-buballa-njl-model-parameters](claims/purpose/r-buballa-njl-model-parameters.md) | record | L2 |
 | [r-buballa-njl-printed-numbers](claims/purpose/r-buballa-njl-printed-numbers.md) | record | L2 |
 | [r-buballa-njl-vector-term](claims/purpose/r-buballa-njl-vector-term.md) | record | L2 |
+| [r-ceciliason-indoor-desiccation](claims/anomalies/r-ceciliason-indoor-desiccation.md) | record | L2 |
 | [r-chaisson-energy-rate-density](claims/purpose/r-chaisson-energy-rate-density.md) | record | L1 |
 | [r-cieply-kaon-potential-depth](claims/purpose/r-cieply-kaon-potential-depth.md) | record | L2 |
 | [r-claassen-outcome](claims/mind/r-claassen-outcome.md) | record | L2 |
+| [r-coleman-tukdam-team-remarks](claims/anomalies/r-coleman-tukdam-team-remarks.md) | record | L2 |
 | [r-consistency-checks-2023](claims/access/r-consistency-checks-2023.md) | record | L2 |
 | [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L2 |
@@ -437,12 +454,16 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-lattimer-prakash-two-solar-mass](claims/purpose/r-lattimer-prakash-two-solar-mass.md) | record | L2 |
 | [r-lee-park-brown-binary-mergers](claims/purpose/r-lee-park-brown-binary-mergers.md) | record | L2 |
 | [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
+| [r-lott-tukdam-case-selection](claims/anomalies/r-lott-tukdam-case-selection.md) | record | L2 |
+| [r-lott-tukdam-eeg-null](claims/anomalies/r-lott-tukdam-eeg-null.md) | record | L2 |
 | [r-madsen-bag-model-strange-matter](claims/purpose/r-madsen-bag-model-strange-matter.md) | record | L2 |
 | [r-madsen-strange-star-mass](claims/purpose/r-madsen-strange-star-mass.md) | record | L2 |
 | [r-maor-entropy-critique](claims/purpose/r-maor-entropy-critique.md) | record | L2 |
 | [r-martel-lambda-likely](claims/cosmos/r-martel-lambda-likely.md) | record | L2 |
 | [r-martinez-asymmetric-binary](claims/purpose/r-martinez-asymmetric-binary.md) | record | L2 |
 | [r-maruyama-maxwell-effectively-justified](claims/purpose/r-maruyama-maxwell-effectively-justified.md) | record | L2 |
+| [r-matory-eeg-cardiac-death](claims/anomalies/r-matory-eeg-cardiac-death.md) | record | L2 |
+| [r-namdul-tukdam-2008-case](claims/anomalies/r-namdul-tukdam-2008-case.md) | record | L2 |
 | [r-noirhomme-binomial-null](claims/mind/r-noirhomme-binomial-null.md) | record | L2 |
 | [r-norsen-reddy-finite-size-mixed-phase](claims/purpose/r-norsen-reddy-finite-size-mixed-phase.md) | record | L2 |
 | [r-okeeffe-wiseman-mediums](claims/anomalies/r-okeeffe-wiseman-mediums.md) | record | L3 |
@@ -502,6 +523,10 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-thorsson-kaon-condensate-masses](claims/purpose/r-thorsson-kaon-condensate-masses.md) | record | L2 |
 | [r-thorsson-kaon-model-thresholds](claims/purpose/r-thorsson-kaon-model-thresholds.md) | record | L2 |
 | [r-thorsson-kaon-other-forms](claims/purpose/r-thorsson-kaon-other-forms.md) | record | L2 |
+| [r-tidwell-tukdam-37-day-case](claims/anomalies/r-tidwell-tukdam-37-day-case.md) | record | L2 |
+| [r-tidwell-tukdam-forensic-comparison](claims/anomalies/r-tidwell-tukdam-forensic-comparison.md) | record | L2 |
+| [r-tidwell-tukdam-heart-warmth](claims/anomalies/r-tidwell-tukdam-heart-warmth.md) | record | L2 |
+| [r-tidwell-usual-postmortem-sequence](claims/anomalies/r-tidwell-usual-postmortem-sequence.md) | record | L2 |
 | [r-tressoldi-100-readings](claims/anomalies/r-tressoldi-100-readings.md) | record | L2 |
 | [r-tressoldi-38-readings](claims/anomalies/r-tressoldi-38-readings.md) | record | L3 |
 | [r-tressoldi-pets](claims/anomalies/r-tressoldi-pets.md) | record | L2 |
@@ -523,6 +548,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 
 | Forecast | Resolves by | Pooled |
 |---|---|---|
+| [fc-tukdam-brain-signal-2029](forecasts/fc-tukdam-brain-signal-2029.md) | 2029-12-31 |  |
+| [fc-tukdam-decay-comparison-2029](forecasts/fc-tukdam-decay-comparison-2029.md) | 2029-12-31 |  |
 | [fc-radio-neutron-star-above-2-2030](forecasts/fc-radio-neutron-star-above-2-2030.md) | 2030-12-31 |  |
 | [fc-neutron-star-above-2p5-2032](forecasts/fc-neutron-star-above-2p5-2032.md) | 2032-12-31 | 8% |
 | [fc-psi-multilab-replication-2032](forecasts/fc-psi-multilab-replication-2032.md) | 2032-12-31 | 3% |
@@ -571,11 +598,15 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-formalize-goedel](tasks/t-formalize-goedel.md) Formalise the Goedel and Scott ontological argument | formalize | 2 | open |
 | [t-formalize-kalam-second-stage](tasks/t-formalize-kalam-second-stage.md) Add the second stage of the kalam argument | formalize | 2 | open |
 | [t-ground-common-time](tasks/t-ground-common-time.md) Which time premise would the Third Way need to rule out overlapping lives? | formalize | 2 | open |
+| [t-map-tibetan-claims](tasks/t-map-tibetan-claims.md) Decide which other claims from Tibetan Buddhist practice to pose as questions | pose | 2 | open |
 | [t-model-evidential-evil](tasks/t-model-evidential-evil.md) Model the evidential problem of evil | calc | 2 | open |
 | [t-mystic-first-person](tasks/t-mystic-first-person.md) Does Plotinus describe observer and observed becoming indistinguishable in his own account of returning? | map | 2 | open |
 | [t-nucleon-mass-scale-reading](tasks/t-nucleon-mass-scale-reading.md) Read the runs in which the nucleon mass follows the strange quark mass against the mass scale of stars | calc | 2 | open |
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
+| [t-tukdam-comparison-class](tasks/t-tukdam-comparison-class.md) Record how ordinary bodies kept indoors decay and apply the same standard to preserved bodies in other traditions | map | 2 | open |
+| [t-tukdam-forensic-report](tasks/t-tukdam-forensic-report.md) Open the forensic case report on delayed decay in Tibetan monastic communities and extract what was measured | verify | 2 | open |
+| [t-tukdam-red-team](tasks/t-tukdam-red-team.md) Attack the tukdam questions and hypotheses from a session that did not write them | red-team | 2 | open |
 | [t-independent-lean-replay](tasks/t-independent-lean-replay.md) Replay the Lean proofs with an independent checker | infra | 3 | open |
 | [t-verified-identity](tasks/t-verified-identity.md) Tie sessions to verified identities | infra | 3 | open |
 | [t-weight-by-calibration](tasks/t-weight-by-calibration.md) Weight pooled credences by measured calibration | infra | 3 | open |
@@ -590,14 +621,14 @@ Routine verification work is not written as tasks. It is computed from the ledge
 
 - **L0, 1 items** need: add a reproducible script under calc/ and reference it (skill: `add-calc`)
 - **L0, 1 items** need: add evidence: a source plus a locator or quote for each entry (skill: `add-claim`)
-- **L0, 41 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
+- **L0, 44 items** need: list cruxes and add a first assessment with a rationale (skill: `assess-blind`)
 - **L1, 46 items** need: a blind assessment from another session (skill: `assess-blind`)
 - **L1, 1 items** need: a failed check is unresolved: correct the record (and add yourself to revisions) or have another session recheck it (skill: `verify-sources`)
 - **L1, 3 items** need: a failed faithfulness or red-team check is unresolved (skill: `formalize-argument`)
 - **L1, 37 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 8 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 7 items** need: a red-team pass from another session (skill: `red-team`)
-- **L2, 106 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 116 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
 - **L2, 31 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 3 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 8 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
