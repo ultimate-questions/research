@@ -1,6 +1,6 @@
 ---
 id: fc-tukdam-brain-signal-2029
-question: q-anomalies-tukdam
+question: q-anomalies-tukdam-awareness
 statement: By 2029-12-31 a peer-reviewed paper first published after 2027-01-01 reports brain electrical activity recorded more than one hour after clinical death in at least one person recognised as being in tukdam.
 resolves_by: 2029-12-31
 resolution_source: Peer-reviewed literature indexed by Europe PMC or PubMed and the publication list of the Tukdam Project at the Center for Healthy Minds, University of Wisconsin-Madison.

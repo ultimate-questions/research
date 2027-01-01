@@ -38,3 +38,16 @@ tidwell2024forensic:
   url: https://www.sciencedirect.com/science/article/pii/S2665910724000197
   doi: 10.1016/j.fsir.2024.100370
   note: Not opened. The citation is copied from the reference list of namdul2025 and no record may cite this entry until someone has read the paper. On 2027-01-01 the publisher page answered with a robot check and the DOI resolver forwards to a host that the network policy of that session refused. Europe PMC does not index the paper.
+coleman2025:
+  cite: 'Coleman D (2025). Tukdam, Different Ontological Bodies, and Making Tibetan Deaths Visible. Cult Med Psychiatry 49(2):486-516.'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12325436/
+  doi: 10.1007/s11013-024-09889-x
+  pmid: '40668496'
+  pmcid: PMC12325436
+  note: Open full text read on 2027-01-01 through the Europe PMC full-text service (www.ebi.ac.uk/europepmc/webservices/rest/PMC12325436/fullTextXML). The PubMed Central page answered that request with a browser check. The author made the documentary film about the study from which the paper quotes. The film was not seen.
+matory2021:
+  cite: 'Matory AL, Alkhachroum A, Chiu WT, Eliseyev A, Doyle K, Rohaut B, Egbebike JA, Velazquez AG, Der-Nigoghossian C, Paniker L, Prager KM, Agarwal S, Roh D, Park S, Claassen J (2021). Electrocerebral Signature of Cardiac Death. Neurocrit Care 35(3):853-861.'
+  url: https://pubmed.ncbi.nlm.nih.gov/34184175/
+  pmid: '34184175'
+  pmcid: PMC10008517
+  note: MEDLINE abstract read on 2027-01-01 through the Europe PMC search service. The full text (author manuscript, PMC10008517) was not opened. MEDLINE lists no comment or correction.

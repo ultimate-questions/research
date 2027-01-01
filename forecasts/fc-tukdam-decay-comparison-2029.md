@@ -24,6 +24,6 @@ created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 - Results differ between measures and the authors name no overall conclusion of later decay.
 - The paper has been retracted by the deadline.
 
-Blind scoring is not required for yes. Whoever resolves this records in the resolution note whether the raters were blind, how the comparison bodies were chosen and how many bodies each group had, because a yes without those bears on the hypothesis far less than a yes with them.
+Blind scoring is not required for yes. Whoever resolves this records in the resolution note whether the raters were blind, whether the comparison bodies entered by the same rule as the recognised ones, how they were matched and how many bodies each group had, because a yes without those bears on the hypothesis far less than a yes with them.
 
 The window opens after this session's date because the team's forensic case report of 2024 was not opened when this was posted. Whatever it contains cannot resolve this forecast.

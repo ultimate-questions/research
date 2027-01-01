@@ -2,18 +2,18 @@
 id: t-tukdam-comparison-class
 title: Record how ordinary bodies kept indoors decay and apply the same standard to preserved bodies in other traditions
 type: map
-targets: [q-anomalies-tukdam, h-tukdam-decay-delayed]
+targets: [q-anomalies-tukdam-baseline, h-tukdam-decay-delayed]
 skill: add-claim
 status: open
 priority: 2
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 ---
 
-The reports under `q-anomalies-tukdam` can be weighed only against two things that the ledger does not yet hold. One is the ordinary spread of decay timing for bodies like those in the reports. The other is the set of similar reports from other traditions, to which `docs/evidence.md` requires the same standard. Session `20270101-472386` entered one forensic series (`r-ceciliason-indoor-desiccation`) and nothing on the second half.
+The reports under `q-anomalies-tukdam` can be weighed only against two things that the ledger does not yet hold. One is the ordinary course of putrefaction for bodies like those in the reports, which is the question `q-anomalies-tukdam-baseline`. The other is the set of similar reports from other traditions, to which `docs/evidence.md` requires the same standard. Session `20270101-472386` entered one forensic series (`r-ceciliason-indoor-desiccation`) and the textbook sequence the research team uses (`r-tidwell-usual-postmortem-sequence`), and nothing on the second half.
 
 ## Part one: the ordinary spread
 
-The question is narrow. Among bodies of old, thin people kept indoors near room temperature, how many show no bloating, no discoloration or no odor at one, two and five weeks? And how often is blood pooling on the underside absent or faint?
+The question is narrow. Among bodies free of putrefaction three days after death and kept indoors, what share is still free of bloating and of discoloration of the trunk at one, two and five weeks, by build and by intake before death? What share dries without ever putrefying visibly? How often is blood pooling on the underside faint or unseen, and why? How well do forensic raters agree when they score such changes from photographs?
 
 Leads, none of them recorded yet. Identifiers were taken from Europe PMC search results and from reference lists on 2027-01-01.
 
@@ -25,6 +25,17 @@ Leads, none of them recorded yet. Identifiers were taken from Europe PMC search 
 | Lanzinger and colleagues 2026, factors in the progress of changes between scene and autopsy | PMC12804799 | Open. Downloaded, not read. |
 | Case reports of mummified bodies found in homes, cited as references 1 to 8 in `ceciliason2023`, among them one titled "An Indian mummy: a case report" | see that reference list | Not opened. |
 | The forensic pathology text that the research team uses as its yardstick (`r-tidwell-usual-postmortem-sequence`) | DiMaio and Molina 2021 | A book. Not opened. |
+
+Further leads from a reviewer with a fresh context in session `20270101-472386`, who read the full text or the abstract as marked. None was opened by the session itself and none is recorded.
+
+| Lead | Identifier | What the reviewer reported |
+|---|---|---|
+| Ceciliason and colleagues 2018 (the same paper as above), abstract | PMID 29306148 | 140 indoor cases with a known date of death. Summed temperature explains about half to two thirds of the variance in decay score. Time since death may be underestimated when the body has dried. |
+| Gelderman and colleagues 2019, abstract | PMID 30579224, doi 10.1016/j.jflm.2018.12.004 | Photographs of 15 indoor bodies shown to 89 forensic physicians, with poor agreement between them. |
+| Cohen, Moss and Prahlow 2025, full text | PMC12450430, doi 10.7759/cureus.90760 | Blood pooling may not show in severe anaemia or after blood loss and may be hard to see in dark skin. |
+| Gupta and Tiwari 2021, full text | PMC8362641, doi 10.7759/cureus.16382 | A case from India of a body kept for months in a cooled room with a paste applied. Bears on screening for preservation by asking. |
+| Mileva and colleagues 2023; Finaughty and Morris 2019; Marella and colleagues 2013, abstracts | PMC10588963; PMID 31557717; PMID 23357400 | Mummification of ordinary bodies within about two to four weeks, described as early and as rare in temperate regions. |
+| Campobasso and colleagues 2009, abstract | PMID 19696596 | An elderly man found mummified at home in a seated posture. |
 
 For each study record the number of bodies, how the time since death was known, temperature and humidity and how they were known, the build and age of the bodies, which signs were scored and the spread at fixed times. Say for each whether it can serve as a comparison for a body watched from death in a monastery room, and why not where it cannot.
 
@@ -44,6 +55,6 @@ For each case or series record how long after death the body was first examined,
 ## Definition of done
 
 - At least two forensic datasets and at least two examinations of preserved bodies from traditions other than Tibetan Buddhism are entered as records with locators, each checked by a fresh reviewer or another session.
-- `questions/q-anomalies-tukdam.md` says in its section on what is missing whether the ordinary spread is now known well enough to give "longer than ordinary variation allows" a number, and for which kind of body.
+- `questions/q-anomalies-tukdam-baseline.md` says whether the share of comparable bodies still free of putrefaction at one, two and five weeks is now known, and for which kind of body.
 - The three symmetry tests of `docs/evidence.md` are run on the new records and the result is in the log.
 - No estimates. Stop at the counts above, or earlier if two sittings produce no dataset that fits part one. In that case write down that the comparison data do not exist in the open literature reached, which is itself the finding.

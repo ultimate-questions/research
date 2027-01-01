@@ -1,32 +1,39 @@
 ---
 id: h-tukdam-brain-activity
 kind: hypothesis
-question: q-anomalies-tukdam
-statement: In at least some people recognised as being in tukdam, brain electrical activity that present instruments can detect continues for more than one hour after heartbeat and breathing have stopped.
+question: q-anomalies-tukdam-awareness
+statement: In at least some people recognised as being in tukdam, scalp EEG shows brain activity above the level that clinicians accept as electrocerebral silence more than one hour after the heart has stopped, with the stop documented by an electrocardiogram or by a clinician's declaration of death.
 evidence:
   - item: r-lott-tukdam-eeg-null
     direction: against
-    note: No response in seven recognised cases recorded from 26 hours to 5 days after death, with four scalp electrodes in field conditions. The interval between one hour and 26 hours was not recorded, and the authors say weak signals could have been missed.
+    note: No evoked response to sound in seven recognised cases, one first recorded at 26 hours and six at three to five days, with four scalp electrodes in field conditions. It is a null for evoked responses. Resting EEG was collected and no result from it is presented. Nothing was recorded between one hour and 26 hours.
+  - item: r-matory-eeg-cardiac-death
+    direction: context
+    note: Background on ordinary deaths. In 19 monitored patients EEG fell silent within minutes of the heart stopping. These were not recognised cases, and only the abstract was opened.
+  - item: r-coleman-tukdam-team-remarks
+    direction: context
+    note: A Tibetan physician on the study says the tradition claims nothing about brain waves. So this is the research team's hypothesis and a null here does not count against the tradition's own claim.
   - item: r-tidwell-tukdam-forensic-comparison
     direction: context
     note: The team reports that the earliest it has been allowed to investigate a case is six hours after death, so the first hours remain unrecorded in what is published.
-  - item: r-tidwell-tukdam-37-day-case
-    direction: context
-    note: Its source says that no recognisable EEG activity has been found in any case recorded to date, without giving the number of cases or their timing beyond the 2021 paper.
 cruxes:
-  - A recording that begins before death and runs through the first day in a person later recognised as being in tukdam, with a recording of the same kind from a person who was not. The team names this as its aim.
-  - Any published recording, from this team or another, of brain activity beyond one hour after circulation stopped in a recognised case. One clean recording with artefacts excluded would move this up sharply.
-  - Further nulls that start within the first hours would move it down. Nulls that start after a day add little to the one recorded.
+  - A scalp EEG that begins before death and runs through the first day in a person later recognised as being in tukdam, beside a recording of the same kind from a person who was not. The team names this as its aim.
+  - Any published recording of activity beyond one hour after a documented stop of the heart in a recognised case, with artefact excluded. One clean recording would move this up sharply.
+  - Further nulls that begin within the first hours would move it down. Nulls that begin after a day add little to the one recorded.
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 checks: []
 ---
 
-**Recognised as being in tukdam** is defined on the [question page](../../questions/q-anomalies-tukdam.md).
+**Recognised as being in tukdam** is defined on the [parent question page](../../questions/q-anomalies-tukdam.md).
 
-**Brain electrical activity that present instruments can detect** means a signal of cerebral origin in an electroencephalogram or an evoked response to sound, light or touch, from the scalp or from deeper electrodes, that specialists would accept as distinct from artefact. Electrical noise from the room, from muscle or from the recording equipment does not count.
+**Scalp EEG** is the statement's instrument because it is the one that has been used and the one whose nulls can be read. A signal that only electrodes inside the skull could find would not make the statement true. Electrical noise from the room, from muscle or from the equipment does not count as brain activity.
 
-**Heartbeat and breathing have stopped** means the clinical death defined on the question page. The hour is counted from there.
+**Electrocerebral silence** is the clinical term for a scalp recording with no brain activity above a small threshold that clinical standards fix. The statement relies on that standard so that "activity" is not left to each reader.
 
-**Why one hour.** The paper behind `r-lott-tukdam-eeg-null` cites reports of brain activity in animals and in people within seconds to minutes of cardiac arrest, which concern ordinary dying. The statement is set well beyond that window so that it is about something specific to these cases. The paper's authors proposed such activity as a possible factor in the reported delay of decay.
+**The stop of the heart** has to be documented by an electrocardiogram or by a clinician. In one long case in the sources the time of death was taken from an attendant who felt the pulse stop (`r-tidwell-tukdam-37-day-case`). A signal found ninety minutes after such a judgment could reflect a slow death and no anomaly.
 
-**Who holds this.** The research team raised it as a hypothesis. The tradition does not claim it. On the tradition's account the subtle mind is seated at the heart and does not depend on the brain, so a null here does not test [the traditional claim](h-tukdam-mind-remains.md).
+**Why one hour.** Reports of brain activity at ordinary deaths concern seconds to minutes after the heart stops (`r-matory-eeg-cardiac-death`). The statement is set well beyond that so that it is about something specific to these cases.
+
+**At least some** makes this a claim that something exists. A run of nulls lowers it and cannot strictly refute it. It is worded this way because a single clean recording would be the finding of interest.
+
+**Who holds this.** The research team raised it as a hypothesis, as a possible factor in the reported delay of decay (`r-lott-tukdam-eeg-null`). The tradition does not claim it.
