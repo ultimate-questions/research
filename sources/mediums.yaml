@@ -43,3 +43,8 @@ babynames_r:
   cite: 'Wickham H (2022). babynames: US baby names 1880-2017. R package version 1.0.1, with name counts and cohort life tables of the US Social Security Administration.'
   url: https://conda.anaconda.org/conda-forge/noarch/r-babynames-1.0.1-r41hc72bb7e_1.tar.bz2
   note: The conda-forge build was opened. The original tables at ssa.gov were not.
+tressoldi_repository2022:
+  cite: 'Tressoldi P, Liberale L, Sinesio F (2022). Mediumship information: retrieved from a repository or by an interaction with the deceased? PsyArXiv preprint.'
+  url: https://europepmc.org/article/PPR/PPR569681
+  doi: 10.31234/osf.io/w798e
+  note: Abstract opened through the Europe PMC web service (PPR569681). The full text was not opened.

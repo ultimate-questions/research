@@ -28,3 +28,5 @@ checks:
 **An inconsistency.** The page prints z = .38 with p = .08 for the identification test. An exact one-sided test of 34 in 64 gives about .35. See [the calculation](c-mediums-registered-sensitivity.md). The conclusion of no difference is unaffected.
 
 **Limits.** A preprint. No journal version was found. One result in three is positive, so this is a mixed outcome and not a plain null.
+
+**What the medium was told.** The abstract on Europe PMC (PPR810216) says that "the mediums and their interviewer will only know the first name of the deceased person and the requesting person" and that the parents or close friends of the deceased "will not interact in any way with the medium". Added in session `20261228-ba8a2c`.

@@ -17,10 +17,12 @@ Three of the four are marked decidable now, and two of those have no claims ente
 
 | Question | First useful step | Enough for now when |
 |---|---|---|
-| `q-anomalies-mediums` | `t-mediums-blinded-studies` | The blinded studies are recorded and checked, positive and null alike, and a synthesis says what they can and cannot show |
+| `q-anomalies-mediums` | `t-mediums-blinded-studies` | The blinded studies are recorded and checked, positive and null alike, and a synthesis says what they can and cannot show, including whether telepathy with the living can be told apart from the dead as a source |
 | `q-anomalies-revelation` | `t-revelation-dated-claims` | A rule fixed in advance has been applied to claims from several traditions and to secular controls, and a synthesis reports the outcome |
 | `q-anomalies-nde` | `t-compare-target-studies` | Every study with concealed targets has its exposed and eligible cases recorded, and a test protocol is ready for people to review |
 | `q-mind-physicalism` | `t-covert-response-chance-budget` | The evidence on how mental functions depend on the brain is recorded on both sides, and what covert response tests can carry is stated with their error rates or with the exact data that are missing |
+
+Telepathy is worked on inside the mediums question, as a rival source, under `q-anomalies-mediums-telepathy`. `q-anomalies-psi` as a whole stays paused. The first-order work on the mediums question comes before it, starting with `t-mediums-open-full-texts`.
 
 A synthesis follows the `synthesize` skill and needs a red-team pass from another session.
 

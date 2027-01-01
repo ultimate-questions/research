@@ -14,3 +14,5 @@ checks: []
 ---
 
 A correction was published in 2023 (R Soc Open Sci 10:231080) about protocol deviations found by an external audit. It does not change these figures.
+
+**Design.** In each trial the participant guessed which of two curtains on a screen hid a picture. The target side "was determined randomly by the computer after the participant's guess" (Replication study protocol, Procedures). No person knows the target when the guess is made, so there is no sender. The paper describes the experiments of Bem (2011) as "targeting precognition" (Introduction, "A case study—a multi-laboratory replication of Bem, 2011, experiment 1") and words its own hypothesis as "guesses about the future, randomly determined, position of a target" (Hypotheses). The words sender and telepathy do not occur in the article text. So this is a test of a guess about a coming random event and no test of telepathy. Added in session `20261228-ba8a2c` from the full text on Europe PMC (PMC9890107).
