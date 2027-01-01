@@ -19,6 +19,15 @@ evidence:
   - item: c-target-design
     direction: context
     note: The sample size worked out for the same choice structure. It applies to flagged attempts as it does to hospital opportunities.
+  - item: r-weiler-obe-targets-full-text
+    direction: context
+    note: Added by session 20270101-0dc54f from the full text. Eight participants stated after the session that they had had the experience and had seen the target, which is the nearest thing to a flagged attempt in a recent blinded test. The correct image ranked 16th to 92nd of 100 for them and was never among the ten most similar. Nobody made a single choice among ten, and the scoring of people's words against machine captions is untested.
+  - item: r-tart-miss-z-own-account
+    direction: context
+    note: Added by session 20270101-0dc54f from the experimenter's own later account. One exact match in four nights by one person. The experimenter knew the number, and the checks against ordinary sight were made afterwards.
+  - item: r-tart-five-other-studies
+    direction: context
+    note: Added by session 20270101-0dc54f. No identification in five further studies by the same experimenter, among them about seven hypnotised people who each reported visiting the target room.
 cruxes:
   - Excesses at both laboratories that appear in flagged attempts and are absent in unflagged attempts by the same people and in attempts by guessers who claim no such experience.
   - Upper bounds below the benchmark over enough flagged attempts, under conditions the participants accepted in writing before the first attempt.

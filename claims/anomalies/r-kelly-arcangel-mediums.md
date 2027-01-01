@@ -29,6 +29,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer read the whole paper from the PDF the owner supplied, with p. 14 as an image. Matched every figure on pp. 12-14 and reproduced z = -3.89 and -2.69 from the printed ranks. Body corrected afterwards on the reviewer's points.
+  - type: source-verified
+    result: pass
+    of: s3c62676f4
+    session: 20270101-0dc54f
+    by: founder
+    date: '2027-01-01'
+    note: 'Second session. Read the published article (J Nerv Ment Dis 199(1):11-17) from a PDF the owner supplied, text and both tables. Study 1, pp. 12-13: 4 mediums, 12 readings, each sitter sent their own and 3 others, ''only 2 of the 12 sitters were able to identify their own reading correctly, where 3 are expected by chance''. Study 2, p. 13: ''9 mediums and 40 sitters''. P. 14: ''Thirty-eight sets of ratings were returned'', six transcripts each, Table 1 ''Ranked 1 (i.e. chosen correctly) 14'', ''z score of -3.89 (p < 0.0001)'', ''all of this person''s 6 readings were ranked as number 1'', and without that medium ''z score of -2.69'' with ''p < 0.0074''. Locator right for every part. Recomputed here: the ranks in Table 1 and in Table 2 both sum to 91.5 over 38 readings, and the rank-sum formula with a continuity correction of one half, z = (S + 0.5 - 3.5n) / sqrt(35n/12), gives -3.894 for all 38 and -2.691 for the 32 without the top medium. Without the correction the values would be -3.94 and -2.74. MEDLINE lists one comment with an author reply (PMID 21629025), not opened, and no erratum or retraction. Europe PMC lists 18 citing articles, titles read, none a correction.'
 ---
 
 Both results belong together: the first null and the second positive come from one paper. The full text was read from a copy the owner supplied.

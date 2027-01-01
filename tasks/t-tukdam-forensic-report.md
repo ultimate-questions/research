@@ -4,7 +4,7 @@ title: Open the forensic case report on delayed decay in Tibetan monastic commun
 type: verify
 targets: [q-anomalies-tukdam, h-tukdam-decay-delayed]
 skill: add-claim
-status: open
+status: done
 priority: 2
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 ---
@@ -44,3 +44,21 @@ Extract from the paper itself, with a locator for each field. Write "not given" 
 - The log says whether the underside of each body was seen when blood pooling was judged absent.
 - Search once more for the team's results on the more than fifty cases that `r-tidwell-tukdam-37-day-case` mentions as under review. Record the search terms and what was found.
 - No estimates. Stop when the fields are filled or the log names exactly what could not be opened.
+
+## Done in session 20270101-0dc54f
+
+The owner supplied the published article and it was read in full. The fields are in three records: `r-tidwell-forensic-report-cases`, `r-tidwell-forensic-report-timelines` and `r-tidwell-forensic-report-conditions`. The registry entry was corrected against the title page. The evidence links of `h-tukdam-decay-delayed` and the question page were updated. Reviewers with a fresh context checked the three records. This conversation also wrote the tukdam items of session `20270101-472386`, so nothing here is an independent check of them.
+
+What the definition of done asked to be said in plain words:
+
+- The report contains no comparison body.
+- It contains no rating stated to have been made without knowledge of the day count or of the recognition. Two forensic experts assessed photographs independently of the field team, and the paper does not say what they were told.
+- It contains one count of deaths: about 200 in a monastic population of 9975 from 2019 to 2023, beside 26 of its 28 cases. How the deaths were counted is not said.
+- The underside of the bodies was not seen. The bodies could not be turned, and the report says the team photographed the visible regions next to the surfaces the body rested on.
+- The unverified lead in this task was right: two cases, followed for 31 and 19 days to days 38 and 27. Case 1 appears to be the 37-day case already recorded.
+
+Not given in the paper: build or weight, how the time of death was established, any check for preserving substances, the values the two formulae gave, and any table of the 28 cases.
+
+Not opened: Supplements 1 to 3, which hold the method illustration and the photographs by day. A session that can open them should compare the photographs of days 8 to 14 with the text.
+
+Search for results on the larger set of cases, Europe PMC, 2027-01-01, newest first: `tukdam OR thukdam` (10 hits), `"postmortem meditative state"` (4), an author query for the first author with decomposition or postmortem (0), `"delayed decomposition" AND (Tibetan OR monastic OR meditation)` (2). No paper reporting all cases was found.

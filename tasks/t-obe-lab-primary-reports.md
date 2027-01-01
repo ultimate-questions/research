@@ -28,3 +28,14 @@ Session 20261230-7804db framed [the question](../questions/q-anomalies-obe-volun
 - The two records that rest on the secondary article are either replaced as evidence by primary records or kept with a note of what the primary report changed.
 - The table in the question is updated, with a revision entry where checked content changes.
 - A null and a positive report get the same questions. A missed opportunity is neither a hit nor a miss.
+
+## Progress in session 20270101-0dc54f
+
+The owner supplied two of the documents and both were read.
+
+- `weiler2026`, full text: done, as `r-weiler-obe-targets-full-text`. Eight of the ten who reported the experience reported seeing the target, one session each, descriptions given in an interview after the session, no registration mentioned, ranks for every trial from Table 2, and no check of the two unprompted reports against ordinary hearing. No eye signal is described.
+- `tart1998`: done for pages 73 to 92, as `r-tart-miss-z-own-account` and `r-tart-five-other-studies`. It is the experimenter's account thirty years on. It names no second person present in the nights with Miss Z and does not say which episode the reading belonged to.
+- The first three rows of the table on the question page were rewritten from these records.
+- `r-weiler-review-tart` is kept. The primary account agrees with it on every point it makes and adds the counts of episodes, the sleep stage, that the experimenter knew the number and that the inspection of the room came afterwards.
+
+Still needed: `tart1968`, `osis1974`, `osis1980`, the three Palmer papers, `pederzoli2020` in full and the two reviews. The session that did this work had already read the existing records, so its extraction is not independent of them.

@@ -91,10 +91,18 @@ A case that fits every account: an emaciated man in his eighties who ate little 
 
 Records on the ordinary course, on EEG and on warmth are under the three questions linked above.
 
+**The forensic case report, added by session `20270101-0dc54f` after the owner supplied the paper.** It is the team's only published forensic description and covers two monks chosen as two of its longer cases.
+
+- Where the cases come from: 28 followed from 2019 to 2023, 26 of them in a community with about 200 deaths in that time. No comparison body (`r-tidwell-forensic-report-cases`).
+- What was seen and when: green discoloration of the trunk on day 12 in one body and on day 8, when observation began, in the other. Bloating, purge fluid and odor only at the end, on days 37 to 38 and on day 27 (`r-tidwell-forensic-report-timelines`).
+- Under what conditions: rooms at about 21 to 22 °C, antibiotics until death in one case, cotton in nose and mouth, bodies not turned (`r-tidwell-forensic-report-conditions`).
+
+So the report does not describe bodies without any sign of decay for weeks. It describes decay that began within the first two weeks and then went slowly. Whether that pace is unusual for such bodies in such rooms is the baseline question, and the report has no data on it.
+
 ## What is missing
 
-- The forensic case report by the same team (`tidwell2024forensic` in `sources/tukdam.yaml`) could not be opened. It is the only published forensic measurement of these cases that this session found. See `t-tukdam-forensic-report`.
-- No source opened here gives a matched body, a rater who was blind to the claim, a count of all deaths from which the recognised cases came or the durations of all recognised cases.
+- No source opened here gives a matched body, a rater stated to be blind to the claim or the durations of all recognised cases. The forensic case report gives one count of deaths beside a count of cases and does not say how either was made (`r-tidwell-forensic-report-cases`).
+- The supplements of the forensic case report, with the photographs by day, were not opened.
 - The time of death in the 37-day case rests on an attendant feeling the pulse stop. In the 2008 case it was declared in a hospital and the counts of days in the report do not agree with each other.
 - Other traditions report bodies that do not decay: Catholic and Orthodox saints, Hindu ascetics, self-mummified monks in Japan. The introduction to the 2025 journal collection names several as not examined (`r-tidwell-tukdam-forensic-comparison`). See `t-tukdam-comparison-class`.
 

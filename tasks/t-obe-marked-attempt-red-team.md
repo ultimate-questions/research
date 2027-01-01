@@ -32,9 +32,9 @@ Session `20270101-0dc54f` added a distinction to `q-anomalies-obe-volunteers`, b
 
 ## Documents that would sharpen the hypothesis
 
-- The journal version of the eye-signal pilot (J Conscious Stud 32:135-149, 2025) or its preprint at doi 10.31234/osf.io/wzhmq. Needed: how many experiences were signalled, in what state, and how the signal was told from ordinary eye movements.
+- The journal version of the eye-signal pilot was read later in the same session, after the owner supplied it (`r-weiler-obe-eye-signal-sessions`). It adds a weak point to try: by the one signalling participant's account the signal can be given only just before the experience, and her own times for her signals were off by many minutes.
 - The full text of `campilloferrer2026` or its preprint at doi 10.31234/osf.io/pz7x4_v1. Needed: how many of the 36 experiences were out-of-body experiences, how many were signalled and in which state each fell.
-- The full text of `weiler2026`, already asked for in `t-obe-lab-primary-reports`. One more field: whether an eye signal was recorded during the target trials.
+- The full text of `weiler2026` was read later in the same session (`r-weiler-obe-targets-full-text`). It describes no eye signal. EEG was recorded and is to be reported separately.
 - The supplementary table of `herrero2025` with the participants' reports.
 - Earlier work on signals from within lucid dreams and on out-of-body experiences in REM sleep by LaBerge and Levitan, cited in `weiler2025features` and `konkoly2021`. A reviewer found it on a host this session could not reach.
 - A paper which a reviewer reported as arguing that eye signals may be given in brief arousals (PMC7174658). Not opened.
