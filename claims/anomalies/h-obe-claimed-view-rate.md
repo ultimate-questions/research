@@ -27,7 +27,7 @@ evidence:
     note: Added by session 20270101-0dc54f from the experimenter's own later account. One exact match in four nights by one person. The experimenter knew the number, and the checks against ordinary sight were made afterwards.
   - item: r-tart-five-other-studies
     direction: context
-    note: Added by session 20270101-0dc54f. No identification in five further studies by the same experimenter, among them about seven hypnotised people who each reported visiting the target room.
+    note: Added by session 20270101-0dc54f. No identification in five further studies by the same experimenter, among them about seven hypnotised people whose reported experiences included journeys to the target room.
 cruxes:
   - Excesses at both laboratories that appear in flagged attempts and are absent in unflagged attempts by the same people and in attempts by guessers who claim no such experience.
   - Upper bounds below the benchmark over enough flagged attempts, under conditions the participants accepted in writing before the first attempt.
