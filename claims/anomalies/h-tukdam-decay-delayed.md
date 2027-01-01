@@ -27,7 +27,7 @@ evidence:
     note: The two cases were chosen as two of the longer among 28 followed from 2019 to 2023, of which 26 came from a community with about 200 deaths in the period. The report has no comparison body and no rating stated to be blind.
   - item: r-tidwell-forensic-report-conditions
     direction: context
-    note: Rooms at about 21 to 22 °C with indoor humidity given as 40% to 75% on average. Antibiotics until death in one case, cotton in nose and mouth in both, bodies covered and never turned. None of these is shown to explain the course and none is excluded.
+    note: Rooms at about 21 to 22 °C with indoor humidity the authors call relatively high. Antibiotics until death in one case, cotton in nose and mouth in both, bodies covered and never turned. None of these is shown to explain the course and none is excluded.
   - item: r-tidwell-tukdam-forensic-comparison
     direction: context
     note: The team's own summary that its cases go beyond the forensic literature, resting as printed on one case report that was not opened here, beside its statement that undisturbed bodies are poorly documented.
@@ -38,6 +38,8 @@ cruxes:
   - Whether recognised bodies differ from unrecognised ones in build, in intake before death, in final illness and in drugs. If they do, an unmatched difference in putrefaction says nothing about this statement.
   - An independent record of the time of death and of the handling of the body in the long cases.
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
+revisions:
+  - {session: 20270101-0dc54f, by: founder, date: 2027-01-01, note: "Three evidence links added, all as context, to records from the team's forensic case report, which the owner supplied and which was read in full. Statement, terms and cruxes unchanged."}
 checks: []
 ---
 

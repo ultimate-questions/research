@@ -33,6 +33,8 @@ cruxes:
   - Upper bounds below the benchmark over enough flagged attempts, under conditions the participants accepted in writing before the first attempt.
   - Evidence of a leak, of attempts dropped after scoring or of flags set after the key was opened would invalidate a result in either direction.
 created: {session: 20261230-7804db, by: founder, date: 2026-12-30}
+revisions:
+  - {session: 20270101-0dc54f, by: founder, date: 2027-01-01, note: "Three evidence links added, all as context, to records from the full text of the 2026 target study and from Tart's own account of his six studies. Statement, protocol and cruxes unchanged."}
 checks: []
 ---
 
