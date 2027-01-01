@@ -164,7 +164,7 @@ martel1998:
   cite: 'Martel H, Shapiro PR, Weinberg S (1998). Likely values of the cosmological constant. Astrophys J 492:29.'
   url: https://arxiv.org/abs/astro-ph/9701099
   doi: 10.1086/305016
-  note: Only the abstract was read. The text layer of the arXiv PDF lacks its Greek letters.
+  note: The first record used the abstract. For section 5.4 read the rendered PDF page 49 because the text layer loses symbols.
 glendenning1999:
   cite: 'Glendenning NK, Schaffner-Bielich J (1999). First order kaon condensate. Phys Rev C 60:025803.'
   url: https://arxiv.org/abs/astro-ph/9810290
@@ -250,3 +250,11 @@ flag2024:
   url: https://arxiv.org/abs/2411.04268
   doi: 10.1103/nfzp-p5dn
   note: Opened as the arXiv listing and the PDF of version 3, dated 6 February 2026, 437 pages in the file. The listing names 31 authors and says of this version "Minor changes, version as published in PRD". The DOI is the related DOI the listing gives. The journal page was not opened and no volume or page is given here. Page numbers in records are those printed on the pages of the arXiv PDF, which are the same as the pages of the file.
+graesser2004:
+  cite: 'Graesser ML, Hsu SDH, Jenkins A, Wise MB (2004). Anthropic Distribution for Cosmological Constant and Primordial Density Perturbations. arXiv:hep-th/0407174v3.'
+  url: https://arxiv.org/pdf/hep-th/0407174
+  doi: 10.1016/j.physletb.2004.08.061
+hong2012:
+  cite: 'Hong SE, Stewart ED, Zoe H (2012). Anthropic Likelihood for the Cosmological Constant and the Primordial Density Perturbation Amplitude. arXiv:1110.3119v2.'
+  url: https://arxiv.org/pdf/1110.3119
+  doi: 10.1103/PhysRevD.85.083510
