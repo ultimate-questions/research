@@ -45,3 +45,35 @@ greyson2014seizures:
   pmid: '24592228'
   pmcid: PMC3923147
   note: Open access. Full text opened as XML from the Europe PMC REST service on 2026-12-30. Cited so far only in the body of r-blanke-stimulation-obe, for one passage of its Discussion.
+# Entered in session 20270101-0dc54f: marking an experience while it happens.
+# The 2021 study of dialogue with lucid dreamers is the existing key konkoly2021 in legacy.yaml.
+herrero2025:
+  cite: 'Herrero NL, Corfdir Y, Vázquez-Chenlo AA, Capurro L, Forcato C (2025). Exploratory study of non-ordinary states of consciousness during sleep show distinct electrophysiological features from wakefulness and canonical sleep stages. Sci Rep 15(1):33586.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12479757/fullTextXML
+  doi: 10.1038/s41598-025-18748-7
+  pmid: '41023324'
+  pmcid: PMC12479757
+  note: Open full text read as XML from the Europe PMC REST service on 2027-01-01. The figures and the supplementary tables, which hold the participants' reports, were not opened. MEDLINE lists no comment or correction.
+weiler2024eyesignal:
+  cite: 'Weiler M, Casseb RF, Acunzo D (2024). Using eye movement to signal the onset of self-induced out-of-body experiences (OBEs). PsyArXiv preprint.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3APPR865258%20AND%20SRC%3APPR&resultType=core&format=json
+  doi: 10.31234/osf.io/wzhmq
+  note: Preprint. Abstract only, read as Europe PMC preprint record PPR865258 on 2027-01-01. The reference lists of herrero2025 and weiler2026review give a journal version, J Conscious Stud 32:135-149 (2025), which was not opened.
+campilloferrer2026:
+  cite: 'Campillo-Ferrer T, Iadarola A, Cordani R, Veneruso M, Demirel Ç, Nobili L, Oostenveld R (2026). Facilitating unusual bodily experiences and out-of-body experiences across wakefulness and sleep: A high-density EEG and neurophenomenology study. Conscious Cogn 139:104002.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A41678848%20AND%20SRC%3AMED&resultType=core&format=json
+  doi: 10.1016/j.concog.2026.104002
+  pmid: '41678848'
+  note: Abstract only, read as the MEDLINE record through Europe PMC on 2027-01-01. Europe PMC marks it as needing a subscription and also tags it CC BY. The publisher was not reached. The reference list of herrero2025 gives a preprint of it at doi 10.31234/osf.io/pz7x4_v1, not opened.
+weiler2025eyesignal:
+  cite: 'Weiler M, Casseb RF, Acunzo DJ (2025). Using eye movements to signal the onset of self-induced out-of-body experiences (OBEs). J Conscious Stud 32(3-4):135-149.'
+  url: https://doi.org/10.53765/20512201.32.3.135
+  doi: 10.53765/20512201.32.3.135
+  note: Journal version of the preprint entered as weiler2024eyesignal. Read in full on 2027-01-01 from a PDF of the published article that the owner of the repository supplied in conversation. The copy carries the publisher's notice that it is for personal use, and it is not in the repository. Figure 1 was seen as its caption only. Europe PMC does not index the journal article.
+weiler2025features:
+  cite: 'Weiler M, Moreira-Almeida A, Monti MM (2025). Distinguishing out-of-body experiences from lucid dreaming: a phenomenological analysis. Front Psychol 16:1600707.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12477129/fullTextXML
+  doi: 10.3389/fpsyg.2025.1600707
+  pmid: '41030339'
+  pmcid: PMC12477129
+  note: Open full text read as XML from the Europe PMC REST service on 2027-01-01. The supplementary first-person reports were not opened. MEDLINE links a preprint (PPR857458) and lists no comment or correction. Session 20261230-7804db named this paper as a lead without opening it.

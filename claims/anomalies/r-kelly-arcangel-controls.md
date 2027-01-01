@@ -29,6 +29,13 @@ checks:
     date: '2026-12-26'
     fresh_context: true
     note: Fresh reviewer read the whole paper from the PDF the owner supplied, with p. 14 as an image. Matched the four groups, their sizes and the assignment by appearance (p. 13) and the six transcripts from one group (p. 14). Body corrected afterwards on the reviewer's points.
+  - type: source-verified
+    result: pass
+    of: sff6298239
+    session: 20270101-0dc54f
+    by: founder
+    date: '2027-01-01'
+    note: 'Second session. Read the published article from a PDF the owner supplied. Study 2, Methods, p. 13: ''E.W.K. divided the deceased people into 4 groups: males over the age of 30, females over the age of 30, males under the age of 30, and females under the age of 30 (because E.W.K. knew the actual ages of few of these people, they were assigned to the categories based on their appearance in the photograph). There were 11 older males, 10 older females, 10 younger males, and 9 younger females.'' P. 14: ''Each sitter was sent 6 transcripts—the real one, as well as 5 intended for other persons, all 6 selected from the same age and gender group.'' Locator right for both parts. The same page adds that readings were distributed so that each served as a control an equal number of times, which the statement does not need. MEDLINE lists one comment with an author reply (PMID 21629025), not opened, and no erratum.'
 ---
 
 **How close the pairing was.** Not close. The only line drawn was at 30, and it was drawn mostly by eye. The paper gives no ages at death or birth years, so the spread inside a group is unknown. Nothing in the method would stop a person who looked 35 from serving as a control for one who looked 80.

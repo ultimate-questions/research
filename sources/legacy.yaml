@@ -485,8 +485,12 @@ kondziella2019:
   cite: Kondziella D, Dreier JP, Olsen MH (2019). Prevalence of near-death experiences in people with and without REM sleep intrusion. PeerJ 7:e7585.
   url: https://www.researchgate.net/publication/335431468_Prevalence_of_near-death_experiences_in_people_with_and_without_REM_sleep_intrusion
 konkoly2021:
-  cite: Konkoly KR, Appel K, Chabani E, et al. (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Curr Biol 31:1417-1427.
-  url: https://www.cell.com/current-biology/fulltext/S0960-9822(21)00059-2
+  cite: 'Konkoly KR, Appel K, Chabani E, Mangiaruga A, Gott J, Mallett R, Caughran B, Witkowski S, Whitmore NW, Mazurek CY, Berent JB, Weber FD, Türker B, Leu-Semenescu S, Maranci JB, Pipa G, Arnulf I, Oudiette D, Dresler M, Paller KA (2021). Real-time dialogue between experimenters and dreamers during REM sleep. Curr Biol 31(7):1417-1427.e6.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8162929/fullTextXML
+  doi: 10.1016/j.cub.2021.01.026
+  pmid: '33607035'
+  pmcid: PMC8162929
+  note: Session 20270101-0dc54f completed this entry, which no record had cited, and pointed it at the copy it opened. Open full text (author manuscript) read as XML from the Europe PMC REST service on 2027-01-01. The tables, figures and supplement were not opened. MEDLINE lists two commentaries on it (PMID 33848493 and PMID 33879421), neither opened. The publisher page is www.cell.com/current-biology/fulltext/S0960-9822(21)00059-2.
 kraay2010:
   cite: Kraay KJ (2010). Theism, possible worlds, and the multiverse. Philos Stud 147:355-368.
   url: https://link.springer.com/doi/10.1007/s11098-008-9289-y
@@ -922,6 +926,7 @@ tajarrud_ensani:
 tart1998:
   cite: Tart CT (1998). Six studies of out-of-body experiences. J Near-Death Stud 17:73-99 (includes the 1968 study).
   url: https://digital.library.unt.edu/ark:/67531/metadc799368/m2/1/high_res_d/vol17-no2-73.pdf
+  note: Read on 2027-01-01 from a PDF the owner of the repository supplied in conversation, whose file name is the one in this address (27 pages, scanned with a text layer, so line ends split some words). Pages 73 to 92 were read in full and pages 92 to 99 skimmed. The host digital.library.unt.edu is not on the network list of cloud sessions.
 tegmark2000:
   cite: Tegmark M (2000). Importance of quantum decoherence in brain processes. Phys Rev E 61:4194-4206.
   url: https://space.mit.edu/home/tegmark/brain1.html
@@ -963,6 +968,7 @@ tressoldi_katz2023:
 tressoldi_omega:
   cite: Tressoldi P, Liberale L, Sinesio F (2022, online). Is there someone in the hereafter? Mediumship accuracy of 100 readings obtained with a triple level of blinding protocol. Omega (Westport).
   url: https://pubmed.ncbi.nlm.nih.gov/36507932/
+  note: On 2027-01-01 a session read version 1 of the preprint, marked 'in press in OMEGA', from a PDF the owner supplied (11 pages). It has no journal page numbers. The journal version was not seen by that session.
 tressoldi_storm:
   cite: 'Tressoldi PE, Storm L (2024). Stage 2 Registered Report: anomalous perception in a Ganzfeld condition, a meta-analysis of more than 40 years of investigation. F1000Research 10:234 (version 4).'
   url: https://f1000research.com/articles/10-234/v3
@@ -1020,6 +1026,7 @@ webbhubble:
 weiler2026:
   cite: Weiler M, Abraham D, Acunzo DJP, Hermansson N (2026). Assessing correspondence between subjective reports and visual targets during attempted out-of-body experiences. Explore 22(6):103506.
   url: https://pubmed.ncbi.nlm.nih.gov/42617381/
+  note: The abstract is on MEDLINE. The full text was read on 2027-01-01 from a PDF of the published article that the owner of the repository supplied in conversation (8 pages, doi 10.1016/j.explore.2026.103506, not open access, copy not in the repository). Its supplementary tables were not opened.
 weinberg1987:
   cite: Weinberg S (1987). Anthropic bound on the cosmological constant. Phys Rev Lett 59:2607-2610.
   url: https://doi.org/10.1103/PhysRevLett.59.2607
