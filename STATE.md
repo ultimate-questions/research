@@ -15,8 +15,8 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 - Questions: 56
 - Sources: 483
 - Forecasts: 10 open, 0 resolved
-- Tasks: 54 open, 0 claimed
-- Sessions logged: 37, contributors: 2
+- Tasks: 56 open, 0 claimed
+- Sessions logged: 38, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -611,6 +611,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-death-matched-decoys](tasks/t-death-matched-decoys.md) Test whether interview answers distinguish people with the same demographic profile | calc | 1 | open |
 | [t-diversify-assessors](tasks/t-diversify-assessors.md) Get assessments that do not share one AI model | assess | 1 | open |
 | [t-factcheck-legacy-cosmos](tasks/t-factcheck-legacy-cosmos.md) Extract and verify the legacy section on dimensions, quantum mechanics and simulation | verify | 1 | open |
+| [t-guard-date-rule-waiting-changes](tasks/t-guard-date-rule-waiting-changes.md) Stop the guard from calling a session backdated because its pull request waited | infra | 1 | open |
 | [t-lucid-episodes-second-extraction](tasks/t-lucid-episodes-second-extraction.md) Extract the lucid-episode studies a second time and open the ones left unread | verify | 1 | open |
 | [t-mediums-open-full-texts](tasks/t-mediums-open-full-texts.md) Open the full texts behind the records of medium studies that rest on an abstract | verify | 1 | open |
 | [t-mediums-second-check-blocked](tasks/t-mediums-second-check-blocked.md) Check from a second session the six mediums records whose sources could not be reached | verify | 1 | open |
@@ -648,6 +649,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-psi-registered-telepathy-tests](tasks/t-psi-registered-telepathy-tests.md) Record every registered test of telepathy between living persons, positive and null alike | map | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
+| [t-test-helper-python-310](tasks/t-test-helper-python-310.md) Make the cleanup helper of the tests work on Python 3.10 and 3.11, or raise the stated minimum | infra | 2 | open |
 | [t-tukdam-comparison-class](tasks/t-tukdam-comparison-class.md) Record how ordinary bodies kept indoors decay and apply the same standard to preserved bodies in other traditions | map | 2 | open |
 | [t-tukdam-red-team](tasks/t-tukdam-red-team.md) Attack the tukdam questions and hypotheses from a session that did not write them | red-team | 2 | open |
 | [t-windows-hook-and-test-encoding](tasks/t-windows-hook-and-test-encoding.md) Make the model hook and the tests run on Windows without special settings | infra | 2 | open |
