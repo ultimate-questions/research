@@ -6,7 +6,14 @@ statement: On the six selected Figure 9 coordinates the Eq. (41) minus Eq. (42) 
 calc: {script: calc/hong_contours.py, key: min_margin, value: -1, rel_tol: 1.0e-9}
 depends_on: [r-hong-history-law, r-hong-history-curves, r-hong-contours]
 created: {session: 20270102-5dca25, by: founder, date: 2027-01-02}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s65c40fcb4
+    session: 20270102-375a42
+    by: founder
+    date: '2027-01-02'
+    note: Before reading the claim, script, task or contour record, I used the two history records, incomplete beta functions for growth and conformal time, Brent roots for the three variance differences and adaptive integration in log x. Froze 36 scores before scoring against r-hong-contours. Eq. (41) versus (42) hits were 2–0, 1–2 and 2–0 on 3, 4 and 3 differing cells (odds, red, blue). Then inspected the script including Gyr units, weights, inputs and final-time prefactor. Scores agreed within 5e-13 in absolute value. No score equals a cut. This checks arithmetic conditional on the plotted inputs.
 ---
 
 Run `python3 calc/hong_contours.py`. Commit `95730cf` fixes the [predictions and scoring rule](../../tasks/t-hong-contours.md) before the Figure 9 reading. The Figure 5 and Table 10 comparisons were already known. Only count a hit where predictions fall in different bands and one matches the [observed fill](r-hong-contours.md) exactly.
