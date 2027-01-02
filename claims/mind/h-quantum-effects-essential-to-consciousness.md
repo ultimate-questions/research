@@ -4,6 +4,9 @@ kind: hypothesis
 question: q-mind-physicalism
 statement: Non-trivial quantum effects play an essential role in consciousness.
 evidence:
+- item: r-hameroff-penrose-orch-or-review
+  direction: context
+  note: The best-known theory under this hypothesis, stated by its authors, with the collapse scheme it relies on named. A statement of a position, not evidence for it.
 - item: r-tegmark-brain-decoherence
   direction: against
   note: A calculation, not a measurement. If superpositions in neurons and microtubules last as briefly as it says, they end long before neural activity unfolds. It models a kink along the microtubule, which the reply below says is not the proposed mechanism.
@@ -39,7 +42,7 @@ evidence:
   note: Bears only on theories that need the parameter-free gravity-related collapse Penrose proposed. The paper excludes that version and does not mention consciousness. The step to Orch OR is made in the next record. The hypothesis is wider than any one theory.
 - item: r-derakhshani-orch-or-radiation
   direction: against
-  note: Known from the abstract only. Four authors of the Gran Sasso experiment conclude that Orch OR is highly implausible when based on the simplest gravity-related collapse. The condition matters, and the authors are not independent of the experiment.
+  note: Known from the abstract only. Four authors of the Gran Sasso experiment conclude that Orch OR is highly implausible when based on the simplest gravity-related collapse. The condition matters, and the authors are not independent of the experiment. Hameroff published a reply that has not been read.
 - item: r-curceanu-gran-sasso-scope
   direction: context
   note: Three authors of the Gran Sasso experiment state what it excluded and what it did not. One precise version of the collapse model is excluded. Penrose's criterion apart from a dynamics and modified models are not. It limits how far the three records around it reach.
@@ -56,7 +59,7 @@ revisions:
 - session: 20270102-6d16bd
   by: founder
   date: '2027-01-02'
-  note: Linked fourteen records, nine from papers the legacy report cites on quantum effects in the brain and five found through them or through fact-checkers' searches for critiques. The statement and the crux are unchanged. The directions are this session's judgment.
+  note: Linked fifteen records, eight from papers the legacy report cites on quantum effects in the brain and seven found through them or through fact-checkers' searches for critiques and replies. The statement and the crux are unchanged. The directions are this session's judgment.
 checks: []
 ---
 
