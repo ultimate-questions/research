@@ -4,9 +4,7 @@ title: Test the history exponents against the measured contour bands of Figure 9
 type: calc
 targets: [q-cosmos-laws, r-hong-history-law, r-hong-history-curves]
 skill: add-calc
-status: claimed
-claimed_by: founder
-claimed_on: 2027-01-02
+status: done
 priority: 3
 created: {session: 20270102-023eb8, by: founder, date: 2027-01-02}
 ---
@@ -31,3 +29,7 @@ Run `python3 calc/hong_contours.py`. Bands 0 through 4 count the thresholds exce
 | Blue | 42 | 00 | 24 | 34 |
 
 Use the plotted region containing each coordinate. If line thickness covers the point or the colour cannot be identified, exclude it. Count one for an exact band match only in resolved cells with different predicted bands. A miss by both gives neither a point. Compare total hits separately for each fit.
+
+## Outcome
+
+Stopped at six cells. [The plot](../claims/cosmos/r-hong-contours.md) gives 02, 44, 43. [The score](../claims/cosmos/c-hong-contours.md) favours different exponents under different calibrations, so the test is inconclusive.

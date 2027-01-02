@@ -13,6 +13,8 @@ BLUE = (144.69, 456.17)
 TIMES = (3, 5)
 EDGES = (0.01, 0.03, 0.1, 0.3)
 MEASURES = ("PB", "SFC", "CP")
+# r-hong-contours, bands in TIMES order. Used only for scoring.
+OBSERVED = {"PB": (0, 2), "SFC": (4, 4), "CP": (4, 3)}
 
 # Eight-point Gauss-Legendre rule, positive half by symmetry.
 RULE = ((0.1834346424956498, 0.3626837833783620),
@@ -124,4 +126,19 @@ if __name__ == '__main__':
     bands = {k: band(v) for k, v in scores.items()}
     assert bands == {k: band(v) for k, v in base.items()}
     drift = max(abs(scores[k]-base[k]) for k in scores)
-    print(json.dumps(dict(scores=scores, bands=bands, drift=drift), sort_keys=True))
+    hits = {}
+    for fit in ("odds", "red", "blue"):
+        final = printed = different = 0
+        for measure, observed in OBSERVED.items():
+            for t, target in zip(TIMES, observed):
+                a, b = (bands[f'{fit}_{eq}_{measure}_{t}'] for eq in (41, 42))
+                if a != b and target is not None:
+                    different += 1
+                    final += a == target
+                    printed += b == target
+        hits[fit] = dict(different=different, final=final, printed=printed,
+                         margin=final-printed)
+    margins = [result['margin'] for result in hits.values()]
+    print(json.dumps(dict(scores=scores, bands=bands, drift=drift, hits=hits,
+                          min_margin=min(margins), max_margin=max(margins)),
+                     sort_keys=True))
