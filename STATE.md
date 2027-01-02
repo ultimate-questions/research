@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 212 | 1 | 39 | 151 | 18 | 3 |
-| Computed | 48 | 1 | 0 | 32 | 8 | 7 |
+| Records | 213 | 1 | 39 | 152 | 18 | 3 |
+| Computed | 49 | 1 | 0 | 32 | 9 | 7 |
 | Hypotheses | 94 | 48 | 46 | 0 | 0 | 0 |
 | Arguments | 14 | 0 | 3 | 8 | 3 | 0 |
 
 - Questions: 56
 - Sources: 483
 - Forecasts: 10 open, 0 resolved
-- Tasks: 55 open, 0 claimed
-- Sessions logged: 39, contributors: 2
+- Tasks: 56 open, 0 claimed
+- Sessions logged: 40, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -54,9 +54,9 @@ flowchart LR
     q_anomalies_tukdam_awareness["q-anomalies-tukdam-awareness<br/>posed, 3 items"]
     q_anomalies_tukdam_baseline["q-anomalies-tukdam-baseline<br/>posed, 2 items"]
     q_anomalies_tukdam_brain["q-anomalies-tukdam-brain<br/>posed, 3 items"]
-    q_cosmos["q-cosmos<br/>mapped, 62 items"]
+    q_cosmos["q-cosmos<br/>mapped, 64 items"]
     q_cosmos_fabric["q-cosmos-fabric<br/>mapped, 6 items"]
-    q_cosmos_laws["q-cosmos-laws<br/>mapped, 28 items"]
+    q_cosmos_laws["q-cosmos-laws<br/>mapped, 30 items"]
     q_cosmos_life["q-cosmos-life<br/>mapped, 6 items"]
     q_cosmos_origin["q-cosmos-origin<br/>mapped, 21 items"]
     q_cosmos_quantum["q-cosmos-quantum<br/>posed, 1 item"]
@@ -170,8 +170,8 @@ flowchart LR
     - **q-anomalies-tukdam-baseline** Among ordinary bodies kept indoors and free of putrefaction three days after death, what share is still free of it at one, two and five weeks? (empirical; decidable: now; posed; 2 claims, 0 arguments)
     - **q-anomalies-tukdam-brain** Does scalp EEG show brain activity more than one hour after the heart has stopped in any person recognised as being in tukdam? (empirical; decidable: now; posed; 3 claims, 0 arguments)
   - **q-anomalies-spirits** Do spirits, jinn or angels interact with people in ways that leave a trace? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
-- **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 62 more under its sub-questions)
-  - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 28 claims, 0 arguments)
+- **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 64 more under its sub-questions)
+  - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 30 claims, 0 arguments)
   - **q-cosmos-fabric** Are space and time fundamental and are there more dimensions or other universes? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-life** How common is life and was its appearance to be expected? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 20 claims, 1 argument)
@@ -348,7 +348,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [c-ft-brute-measure-span](claims/cosmos/c-ft-brute-measure-span.md) | computed | L2 |
 | [c-ft-model-sensitivity](claims/cosmos/c-ft-model-sensitivity.md) | computed | L2 |
 | [c-genetic-code-table-bits](claims/agency/c-genetic-code-table-bits.md) | computed | L2 |
-| [c-hong-history](claims/cosmos/c-hong-history.md) | computed | L2 |
+| [c-hong-equality-curve](claims/cosmos/c-hong-equality-curve.md) | computed | L2 |
+| [c-hong-history](claims/cosmos/c-hong-history.md) | computed | L3 |
 | [c-hyperon-strange-quark-mass-limit](claims/purpose/c-hyperon-strange-quark-mass-limit.md) | computed | L2 |
 | [c-kaon-gibbs-strange-quark-mass-limit](claims/purpose/c-kaon-gibbs-strange-quark-mass-limit.md) | computed | L2 |
 | [c-kaon-meson-exchange-strange-quark-mass-limit](claims/purpose/c-kaon-meson-exchange-strange-quark-mass-limit.md) | computed | L2 |
@@ -455,6 +456,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-heger-remnants-by-metallicity](claims/purpose/r-heger-remnants-by-metallicity.md) | record | L2 |
 | [r-herrero-obe-rem-eye-signal](claims/anomalies/r-herrero-obe-rem-eye-signal.md) | record | L2 |
 | [r-hippke-cmb-search](claims/agency/r-hippke-cmb-search.md) | record | L1 |
+| [r-hong-equality-curve](claims/cosmos/r-hong-equality-curve.md) | record | L2 |
 | [r-hong-history-curves](claims/cosmos/r-hong-history-curves.md) | record | L2 |
 | [r-hong-history-law](claims/cosmos/r-hong-history-law.md) | record | L2 |
 | [r-hong-lambda-measures](claims/cosmos/r-hong-lambda-measures.md) | record | L2 |
@@ -655,6 +657,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-tukdam-comparison-class](tasks/t-tukdam-comparison-class.md) Record how ordinary bodies kept indoors decay and apply the same standard to preserved bodies in other traditions | map | 2 | open |
 | [t-tukdam-red-team](tasks/t-tukdam-red-team.md) Attack the tukdam questions and hypotheses from a session that did not write them | red-team | 2 | open |
 | [t-windows-hook-and-test-encoding](tasks/t-windows-hook-and-test-encoding.md) Make the model hook and the tests run on Windows without special settings | infra | 2 | open |
+| [t-hong-contours](tasks/t-hong-contours.md) Test the history exponents against the measured contour bands of Figure 9 | calc | 3 | open |
 | [t-independent-lean-replay](tasks/t-independent-lean-replay.md) Replay the Lean proofs with an independent checker | infra | 3 | open |
 | [t-verified-identity](tasks/t-verified-identity.md) Tie sessions to verified identities | infra | 3 | open |
 | [t-weight-by-calibration](tasks/t-weight-by-calibration.md) Weight pooled credences by measured calibration | infra | 3 | open |
@@ -676,9 +679,9 @@ Routine verification work is not written as tasks. It is computed from the ledge
 - **L1, 38 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 8 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 10 items** need: a red-team pass from another session (skill: `red-team`)
-- **L2, 141 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 142 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
 - **L2, 32 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 3 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
-- **L3, 8 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
+- **L3, 9 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
 - **L3, 18 items** need: a source-verified check by a different contributor (skill: `verify-sources`)
 
