@@ -51,7 +51,7 @@ ceciliason2021:
   doi: 10.1007/s00414-020-02436-4
   pmid: '33026504'
   pmcid: PMC7782407
-  note: Open full text read on 2027-01-02 through the Europe PMC full-text service. The supplementary spreadsheet (414_2020_2436_MOESM1_ESM.xlsx) could not be opened. The Europe PMC supplementary-files service returned a server error and the copies at europepmc.org and pmc.ncbi.nlm.nih.gov returned a robot check.
+  note: Open full text read on 2027-01-02 through the Europe PMC full-text service. The supplementary spreadsheet (414_2020_2436_MOESM1_ESM.xlsx) could not be opened from the session's machine: the Europe PMC supplementary-files service returned a server error and the copies at europepmc.org and pmc.ncbi.nlm.nih.gov returned a robot check. Later the same day the owner of the repository supplied the file in conversation (54503 bytes, one sheet named '412 fall'). It is not in the repository.
 ceciliason2018:
   cite: 'Ceciliason AS, Andersson MG, Lindström A, Sandler H (2018). Quantifying human decomposition in an indoor setting and implications for postmortem interval estimation. Forensic Sci Int 283:180-189.'
   url: https://pubmed.ncbi.nlm.nih.gov/29306148/
@@ -77,6 +77,17 @@ mcintyre2024:
   pmid: '38622312'
   pmcid: PMC11306653
   note: Open full text read on 2027-01-02 through the Europe PMC full-text service. Only the two passages on drugs were read closely.
+moffatt2016:
+  cite: 'Moffatt C, Simmons T, Lynch-Aird J (2016). An improved equation for TBS and ADD: establishing a reliable postmortem interval framework for casework and experimental studies. J Forensic Sci 61(Suppl 1):S201-S207.'
+  url: https://pubmed.ncbi.nlm.nih.gov/26293169/
+  doi: 10.1111/1556-4029.12931
+  pmid: '26293169'
+  note: Read on 2027-01-02 from a prepublication version that the owner of the repository supplied in conversation (7 pages, headed as having the same content as the published article without the publisher's formatting). The copy is not in the repository. Its page numbers are not the journal's.
+hayman2016:
+  cite: 'Hayman J, Oxenham M (2016). Peri-mortem disease treatment: a little known cause of error in the estimation of the time since death in decomposing human remains. Australian J Forensic Sci 48(2):171-185.'
+  url: https://doi.org/10.1080/00450618.2015.1042048
+  doi: 10.1080/00450618.2015.1042048
+  note: Read in full on 2027-01-02 from a PDF of the version published online in 2015, which the owner of the repository supplied in conversation (15 pages, paged 1 to 15). The copy is not in the repository. Volume and pages are taken from the reference list of mcintyre2024. Figures were seen as captions only and Table 1 was not legible in the extracted text.
 coleman2025:
   cite: 'Coleman D (2025). Tukdam, Different Ontological Bodies, and Making Tibetan Deaths Visible. Cult Med Psychiatry 49(2):486-516.'
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12325436/
