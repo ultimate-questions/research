@@ -28,6 +28,12 @@ evidence:
   - item: r-tidwell-forensic-report-conditions
     direction: context
     note: Rooms at about 21 to 22 °C with indoor humidity the authors call relatively high. Antibiotics until death in one case, cotton in nose and mouth in both, bodies covered and never turned. None of these is shown to explain the course and none is excluded.
+  - item: r-ceciliason-indoor-scores-by-time
+    direction: context
+    note: Background on ordinary bodies, from the data file of the Swedish series. No body dead 8 days or more was without visible decay. Of 25 dead 14 days or more, 10 were in early decay or less. Of 7 dead 27 days or more, 6 were at or before the bloating stage. Each body was seen once, so this is not the share the statement asks for, and bodies found late may be the slow ones.
+  - item: r-hayman-treated-body-slow-decay
+    direction: context
+    note: A pilot with two bodies in which the one treated with ceftriaxone and other drugs before death decayed slowly and without abdominal signs. One of the two reported tukdam bodies had ceftriaxone until death. This is the kind of difference in treatment that the statement's matching is meant to remove.
   - item: r-ceciliason-indoor-412-cases
     direction: context
     note: Background on ordinary bodies. Among 412 bodies found in homes at about 21 to 22 °C, five had been dead a month or more and at least three of those had not passed the bloating stage. The series gives no scores by day, so it does not give the share this statement needs.
@@ -47,6 +53,7 @@ created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 revisions:
   - {session: 20270101-0dc54f, by: founder, date: 2027-01-01, note: "Three evidence links added, all as context, to records from the team's forensic case report, which the owner supplied and which was read in full. Statement, terms and cruxes unchanged."}
   - {session: 20270102-fb6341, by: founder, date: 2027-01-02, note: "Two evidence links added, both as context, to a Swedish series of ordinary bodies indoors and to a calculation of what the standard formula gives. Statement, terms and cruxes unchanged."}
+  - {session: 20270102-fb6341, by: founder, date: 2027-01-02, note: "Two more evidence links added as context, to the data file of the Swedish series and to a pilot on treatment before death. Statement, terms and cruxes unchanged."}
 checks: []
 ---
 
