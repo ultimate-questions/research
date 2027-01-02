@@ -4,9 +4,7 @@ title: Record how ordinary bodies kept indoors decay and apply the same standard
 type: map
 targets: [q-anomalies-tukdam-baseline, h-tukdam-decay-delayed]
 skill: add-claim
-status: claimed
-claimed_by: founder
-claimed_on: 2027-01-02
+status: open
 priority: 2
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 ---
@@ -77,3 +75,17 @@ What part one still needs:
 - The leads on blood pooling (Cohen, Moss and Prahlow 2025), on agreement between raters (Gelderman and colleagues 2019) and on mummified bodies in homes were not opened in this session.
 
 The definition of done asked for at least two forensic datasets, which are entered, and for two examinations of preserved bodies from other traditions, which are not.
+
+## Second part of session 20270102-fb6341
+
+The owner supplied the spreadsheet and four of the papers named above, and part one was taken further.
+
+- The spreadsheet of `ceciliason2021` is recorded as `r-ceciliason-indoor-scores-by-time` and counted in `c-indoor-bodies-by-time`. Of seven ordinary bodies dead 27 days or more, six were at or before the bloating stage, and no body dead 8 days or more was without visible decay. The baseline page now says in what sense the share is known: for bodies found in Swedish homes and scored once, and not as a rate among all deaths.
+- `r-moffatt-indoor-cases-removed` confirms that the Swedish scale is the original lowered by three.
+- `r-hayman-treated-body-slow-decay` records the one paper cited for antibiotics before death.
+- `r-gelderman-physicians-disagree` records the study of 89 physicians.
+- `r-ceciliason-thesis-indoor-courses` records the thesis summary that covers the 140-case series.
+
+What part one still needs: blind scores of the two reported bodies on the same scale, the paper of Megyesi and colleagues (2005), and a check of all of the above from a session other than this one. The leads on blood pooling and on mummified bodies in homes are still unopened.
+
+Part two, on preserved bodies in other traditions, has not been started.

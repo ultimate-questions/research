@@ -53,3 +53,16 @@ The owner supplied three of the four documents. The session that checked did not
 **The 100 readings.** Every figure in the record is in the preprint: 28 mediums, 100 readings, three levels of blinding, 65 of 100, means of 2.4 and 1.74, and the scale from 0 to 6. The preprint's abstract prints 1.7 and its Results 1.74, and it gives the standard deviation of the control score as 1.2 in one place and 1.3 in the other. The record's locator names pages of the journal version, which was not seen, so no check was recorded. On the 38 earlier readings the preprint says only that "preliminary results obtained with the same protocol, related to 38 readings obtained by nine different mediums" were presented in the 2022 paper, and that the new scoring dropped one rating category. It does not say whether the 38 are among the 100. The data file at doi 10.6084/m9.figshare.13311710 would settle it.
 
 Still needed: the journal version of the 100 readings (Omega 91(2), pp. 955-960 or 955-963, the two records of it disagree), the Stage 2 preprint at doi 10.31234/osf.io/a756f, the comment on Kelly and Arcangel with the authors' reply (PMID 21629025), and a red-team of the six.
+
+## Progress in session 20270102-fb6341
+
+The owner supplied the Stage 2 preprint of the registered report, headed version 2/22/2024. `r-tressoldi-registered-report` was checked against it from a session that did not write it: pass. The fields this task asked for are in the check note:
+
+- Planned at Stage 1: eight mediums, eight deceased each, 64 readings, a number fixed by a power calculation.
+- Stated deviations: five further mediums and sixteen sitters were recruited, and an analysis of the share of correct information was added.
+- Readings for each deceased person: not given one by one. The paper says 50 of the 64 readings referred to 11 deceased persons, with two to eight consultations each.
+- Journal version: Europe PMC lists the Stage 1 and Stage 2 preprints and no journal article.
+
+Two things in the paper that the record does not carry: the printed probability for 34 of 64 correct does not agree with the exact binomial value, and the one confirmed difference, 0.391 on a scale of 0 to 6, is about a quarter of the 1.5 the authors named as the smallest effect of interest.
+
+Still needed: the journal version of the 100 readings, the comment on Kelly and Arcangel with the authors' reply, and a red-team of the six.

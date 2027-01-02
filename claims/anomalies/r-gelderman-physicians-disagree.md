@@ -19,6 +19,14 @@ checks:
     date: '2027-01-02'
     fresh_context: true
     note: 'Fresh-context reviewer. Read the owner''s PDF of the published article (J Forensic Leg Med 61, pp. 122-127) and the MEDLINE record (PMID 30579224). Every figure matches: abstract, p. 122, fifteen cases, ''presented to 89 forensic physicians in the Netherlands'' with ''knowing the remains were found indoors and in which season'', the quote, exact, and ''not advised''; section 3, first paragraph, p. 124, ''0.254 (95% CI 0.168, 0.355), which means that there is a poor correlation''. The fail is the locator: section 2.1 is ''Forensic physicians'' and holds neither fact the locator assigns to it. Right locator, all on p. 123: section 2, opening paragraph, for ''15 cases in which the bodies were in an advanced state of decomposition''; section 2.2 ''Selection of cases'', second paragraph, for inclusion at a score of 9 or more; section 2.2, third paragraph, for ''The true PMI in these 15 cases was unknown''. Body: a total of 9 need not mean putrefaction in every region, and the body''s reading of why the study matters leaves out the authors'' own limits, that the correlation ''would most likely be higher'' with fresh bodies and that on another scale it counts as fair agreement. MEDLINE lists no comment or correction.'
+  - type: source-verified
+    result: pass
+    of: s7363783d3
+    session: 20270102-fb6341
+    by: founder
+    date: '2027-01-02'
+    fresh_context: true
+    note: 'Second fresh-context reviewer, on the revised locator. Read the owner''s PDF of the published article (J Forensic Leg Med 61, pp. 122-127) on the page images, and the MEDLINE record (PMID 30579224), whose abstract is identical. Matched: Abstract, p. 122, ''Fifteen cases were selected'', ''presented to 89 forensic physicians in the Netherlands with the instruction to estimate the PMI based on their experience, knowing the remains were found indoors and in which season'', the quote, exact, and ''not advised that PMI estimations based on experience be used as evidence in court''. Section 2, its only paragraph before 2.1, p. 123, ''15 cases in which the bodies were in an advanced state of decomposition''. Section 2.2 ''Selection of cases'', third paragraph, p. 123, ''The true PMI in these 15 cases was unknown''. Section 3, first paragraph, p. 124, ''0.254 (95% CI 0.168, 0.355), which means that there is a poor correlation''. Every part of the locator is right. Nothing in the statement goes beyond the source. Body: ''looking only at photographs'' leaves out that the raters were told the season and that the bodies were found indoors. MEDLINE lists no comment or correction, and none of 31 citing titles is a comment or a replication.'
 ---
 
 [This study](https://doi.org/10.1016/j.jflm.2018.12.004) was named in `t-tukdam-comparison-class` as a lead on how well forensic raters agree. It was read from a copy the owner supplied. The abstract, the methods and the first results were read closely and the rest was searched.
@@ -31,8 +39,8 @@ checks:
 
 **By season.** The correlation was 0.257 for five summer cases, 0.346 for five autumn cases and 0.192 for four spring cases. One case was in winter.
 
-**Why it matters here.** The reading is mine. The forensic report on two tukdam cases rests on its authors' judgment that the decay they saw was late for the time elapsed (`r-tidwell-forensic-report-cases`). This study shows that forensic physicians, looking only at photographs of bodies in advanced decay found indoors, agree poorly about how long such a body has been dead. A judgment that a body looks too fresh for its age is of the same kind, and its reliability has not been measured. The authors set two limits themselves: the correlation "would most likely be higher" if fresh bodies were included, and on another published scale their value counts as fair agreement and not poor.
+**Why it matters here.** The reading is mine. The forensic report on two tukdam cases rests on its authors' judgment that the decay they saw was late for the time elapsed (`r-tidwell-forensic-report-cases`). This study shows that forensic physicians, given photographs of bodies in advanced decay and told only that they were found indoors and in which season, agree poorly about how long such a body has been dead. A judgment that a body looks too fresh for its age is of the same kind, and its reliability has not been measured. The authors set two limits themselves: the correlation "would most likely be higher" if fresh bodies were included, and on another published scale their value counts as fair agreement and not poor.
 
 **What it cannot show.** Whether the physicians were right, since the true times were unknown. How forensic raters would do with the tukdam photographs.
 
-**Grading.** An experiment with 89 raters and 15 cases, by the group that built the scale used to choose the cases. No comment or correction was looked up.
+**Grading.** An experiment with 89 raters and 15 cases, by the group that built the scale used to choose the cases. MEDLINE lists no comment or correction.
