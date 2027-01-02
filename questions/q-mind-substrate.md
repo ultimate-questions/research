@@ -11,4 +11,4 @@ resolution: A validated theory of consciousness applied to a specific artificial
 
 ## Sub-questions
 
-- [What evidence would justify concluding that a non-biological system feels pain?](q-mind-substrate-pain.md) Posed from issue 38.
+- [What evidence would justify concluding that a non-biological system feels pain, as distinct from producing the words and behaviour of pain?](q-mind-substrate-pain.md) Posed from issue 38.
