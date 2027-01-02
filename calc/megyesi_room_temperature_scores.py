@@ -30,6 +30,7 @@ SWEDEN_TEMP = 21.0
 SWEDEN_DAYS = 30
 SWEDEN_MAX_SCORE_FROM_ZERO = 18.0
 SWEDEN_SECOND_SCORE_FROM_ZERO = 14.5
+SWEDEN_TOP_BODY_DAYS = 106  # the body with the highest score, named in the paper's Discussion
 SCALE_OFFSET = 3.0  # the scale from 0 to 32 read as the scale from 3 to 35 lowered by three
 
 # r-tidwell-forensic-report-conditions and r-tidwell-forensic-report-timelines:
@@ -75,6 +76,10 @@ if __name__ == "__main__":
     # summed temperature below which the second-highest Swedish body would be inside the interval
     second = SWEDEN_SECOND_SCORE_FROM_ZERO + SCALE_OFFSET
     out["add_where_second_highest_enters_interval"] = round(10 ** (A * second ** 2 + B + T * SIGMA), 0)
+    # the highest-scoring Swedish body: its own summed temperature and the lowest score in the interval there
+    top_add = SWEDEN_TOP_BODY_DAYS * SWEDEN_TEMP
+    out["top_body_add"] = round(top_add, 1)
+    out["top_body_lowest_score_in_interval_on_scale_from_zero"] = round(lowest_score_in_interval(top_add) - SCALE_OFFSET, 2)
     # summed temperature above which the highest Swedish body is below the interval
     top = SWEDEN_MAX_SCORE_FROM_ZERO + SCALE_OFFSET
     out["add_where_highest_leaves_interval"] = round(10 ** (A * top ** 2 + B + T * SIGMA), 0)
