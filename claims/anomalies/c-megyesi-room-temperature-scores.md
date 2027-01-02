@@ -2,11 +2,21 @@
 id: c-megyesi-room-temperature-scores
 kind: computed
 question: q-anomalies-tukdam-baseline
-statement: Under the corrected model of Megyesi and colleagues, a body kept for 30 days at 21 °C has accumulated 630 degree-days. The central Total Body Score for that sum is 25.3 on the scale from 3 to 35, and the lowest score whose 95 in 100 prediction interval still reaches 630 degree-days is 19.5.
+statement: Under the corrected model of Megyesi and colleagues, a body kept for 30 days at 21 °C has accumulated 630 degree-days. The central Total Body Score for that sum is 25.3 on the scale from 3 to 35. The lowest score whose 95 in 100 prediction interval still reaches 630 degree-days is 19.5 when the interval is the point estimate multiplied and divided by 10 to the power 2 × 0.201, and 19.4 by interpolation in the source's printed table, whose intervals are slightly wider.
 calc: {script: calc/megyesi_room_temperature_scores.py, key: lower_score_30d_21c, value: 19.47, rel_tol: 0.002}
 depends_on: [r-smith-megyesi-corrected-model, r-ceciliason-indoor-412-cases, r-gelderman-dutch-decay-series, r-tidwell-forensic-report-conditions, r-tidwell-forensic-report-timelines]
 created: {session: 20270102-fb6341, by: founder, date: 2027-01-02}
-checks: []
+revisions:
+  - {session: 20270102-fb6341, by: founder, date: 2027-01-02, note: "After a reviewer recomputed the value: the statement now says which form of the interval gives 19.5 and gives the value from the source's printed table beside it. The script gained three outputs for cross-checks. The stated value of the calc field is unchanged."}
+checks:
+  - type: recomputed
+    result: pass
+    of: s172d02495
+    session: 20270102-fb6341
+    by: founder
+    date: '2027-01-02'
+    fresh_context: true
+    note: 'Fresh-context reviewer, working from the statement and the input records before opening the script. Own script gave 630 degree-days for 30 days at 21 °C, a central score of 25.264 and a lowest score of 19.476 with the factor of exactly 2.52, reading the interval as the point estimate divided and multiplied by the factor and solving for the score whose upper bound equals 630. The ledger script uses 2.00 × 0.201, a factor of 2.5235, and prints 19.47, which is 0.05 percent from the reviewer''s value. The body''s table matched to the printed digits for all five pairs of days and temperature except one rounding slip: case 1 on day 12 is 11.054 and was printed as 11.0. The script meets the rules: standard library only, no arguments, files, network, clock or randomness, one JSON object, identical output on two runs. Notes: the degree-day formula of the Dutch series and the multiplier of 2.00 are used by the script and stand in no record statement, and the reviewer confirmed both in the sources. The stated digit depends on leaving out the extra term for uncertainty in the fitted line: by interpolation in the source''s own table the crossing is about 19.4. The body says so and the statement does not. On the comparison with the Swedish series: the arithmetic holds, and the conclusion that at least four of five bodies lay below the interval could be reversed only by a much lower summed temperature than a month at room temperature.'
 ---
 
 The forensic report on two tukdam cases says that two published formulae did not give accurate assessments of its cases and prints no value (`r-tidwell-forensic-report-conditions`). This calculation supplies the values for one of them, the model of Megyesi and colleagues in its corrected form (`r-smith-megyesi-corrected-model`), and for the indoor formulae of a Dutch series (`r-gelderman-dutch-decay-series`). The second formula the report names, by Vass, was not opened and is not computed.
@@ -17,16 +27,18 @@ The forensic report on two tukdam cases says that two published formulae did not
 |---|---|---|---|---|
 | A month at 21 °C | 630 | 25.3 | 19.5 | |
 | Case 2, day 8 | 178 | 16.9 | 5.0 | 9.5 to 10.0 |
-| Case 1, day 12 | 252 | 19.5 | 11.0 | 10.3 to 10.7 |
+| Case 1, day 12 | 252 | 19.5 | 11.1 | 10.3 to 10.7 |
 | Case 1, day 20 | 420 | 22.9 | 16.3 | 11.3 to 11.6 |
 | Case 2, day 27 | 602 | 25.0 | 19.1 | 11.9 to 12.3 |
 | Case 1, day 38 | 798 | 26.5 | 21.1 | 12.5 to 12.8 |
 
 The two Dutch values come from the formula in days and the formula in degree-days.
 
-**Choices made.** The room is taken as constant at the mean the report gives, from the day of death. The first week of both bodies was not observed, and one body was moved from a hospital after death. Nothing is subtracted from the temperature, as in the model. The interval uses the factor of 2.52 and leaves out the small extra term for uncertainty in the fitted line, which the source says is under one part in twenty below a score of 32. At 18 °C, the low end of what the Swedish paper calls the typical range, the lowest score for a month is 18.3 and the conclusions below do not change.
+**Choices made.** The room is taken as constant at the mean the report gives, from the day of death. The first week of both bodies was not observed, and one body was moved from a hospital after death. Nothing is subtracted from the temperature, as in the model. The interval is the point estimate multiplied and divided by 10 to the power 2.00 × 0.201, which is 2.52, and leaves out the small extra term for uncertainty in the fitted line, which the source says is under one part in twenty below a score of 32. The source's printed table includes that term. Interpolating between its rows for scores of 19 and 20, whose upper ends are 594 and 683 degree-days, puts the lowest score for a month at 19.4. At the low end the difference is larger: for case 2 on day 8 the printed table would give about 4.6 where the formula gives 5.0. At 18 °C, the low end of what the Swedish paper calls the typical range, the lowest score for a month is 18.3 and the conclusions below do not change.
 
-**Set beside ordinary bodies indoors.** In the Swedish series of 412 bodies found in homes at about 21 to 22 °C, the highest score was 18 on a scale that starts at 0, which I read as 21 on the scale from 3 to 35 (`r-ceciliason-indoor-412-cases`). Five of those bodies had been dead 30 days or more. On the Swedish scale the lowest score inside the model's interval for a month is 16.5, and only one body in the whole series scored above that. So at least four of the five ordinary bodies that lay a month or more indoors fell below the model's interval. The model, built on 68 American cases from mixed settings, runs well ahead of ordinary bodies in heated homes.
+**Set beside ordinary bodies indoors.** In the Swedish series of 412 bodies found in homes at about 21 to 22 °C, the highest score was 18 on a scale that starts at 0, which I read as 21 on the scale from 3 to 35 (`r-ceciliason-indoor-412-cases`). Five of those bodies had been dead 30 days or more. On the Swedish scale the lowest score inside the model's interval for a month is 16.5, and only one body in the whole series scored above that. So at least four of the five ordinary bodies that lay a month or more indoors fell below the model's interval, provided each had at least 630 degree-days. Longer times only raise the bar. The model, built on 68 American cases from mixed settings, ran well ahead of these five bodies found in heated homes.
+
+**What could reverse that.** Only a much lower summed temperature than the paper implies. The second-highest body would be inside the interval below 486 degree-days, which means a mean under about 16 °C for 30 days or a true time under 23 days at 21 °C. The temperature was not measured, and the authors say the time since death may be overestimated. A reviewer in this session judged a reversal unlikely for most of the five and noted that the record cannot exclude it. The highest-scoring body is itself inside the interval only up to 786 degree-days, about 37 days at 21 °C.
 
 **What follows for the forensic report.** The reading is mine. That this model fails for the two reported bodies does not set them apart from ordinary bodies indoors, because it fails for those in the same direction. The report's sentence about the formulae is therefore no evidence of an unusual course. It is also no evidence of an ordinary one.
 

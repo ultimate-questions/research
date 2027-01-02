@@ -21,6 +21,8 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 
 **The authors' own caution.** They call the sample small and unrepresentative. They write that the interval is valid only if future cases come from the same distribution of circumstances, that this assumption "is likely to be violated in important ways", and that investigators should use it "with great care".
 
+**How the interval is built.** The bounds lie 2.00 residual standard deviations either side of the fitted logarithm, 2.00 being the value for 66 degrees of freedom. This leaves out the uncertainty of the fitted line itself, which the letter says is "less than 5% for TBS values less than 32". The printed table includes it, so its intervals are slightly wider: for a score of 19 it gives 234 degree-days with an interval of 92.4 to 594.
+
 **How wide the interval is.** A given score goes with a range of summed temperature of more than sixfold, since 2.52 squared is 6.35. Read the other way, bodies with the same summed temperature can differ by many points of score and still be ordinary for this sample. That restatement is mine.
 
 **A note in the letter.** It carries the line "Correction added on 29 December 2022, after first online publication: The authors have made further revisions."
