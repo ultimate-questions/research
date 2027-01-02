@@ -72,3 +72,11 @@ mashour2019:
   doi: 10.1016/j.jalz.2019.04.002
   pmid: '31229433'
   note: Abstract only. Europe PMC lists no open full text.
+# Added in session 20270102-6d16bd. The study that the abstract of epob2026 (sources/legacy.yaml) refers to without naming.
+li2025mtd:
+  cite: Li N, You Z, Ren Y, Kim HH, Yang J, Li G, Doheny JT, Ding W, Xia S, Wang S, Zhou X, Wu X, Shen S, Dong Y, Xie Z, Chen L, Mao J, Martyn JAJ (2025). Microtubule-modulating drugs alter sensitivity to isoflurane in mice. BMC Anesthesiol 25:109.
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11869693/
+  doi: 10.1186/s12871-025-02956-9
+  pmid: '40021968'
+  pmcid: PMC11869693
+  note: Open access. Read on 2027-01-02 as full-text XML from www.ebi.ac.uk/europepmc/webservices/rest/PMC11869693/fullTextXML. The supplementary material was not opened.

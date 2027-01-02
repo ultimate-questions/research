@@ -1,0 +1,32 @@
+# Sources on quantum effects in the brain and on gravity-related collapse that the legacy report did not cite.
+# Added in session 20270102-6d16bd. Each was found through a paper already in the ledger or through a
+# fact-checker's search for critiques, and opened on 2027-01-02 through arXiv or the Europe PMC REST service.
+derakhshani2022:
+  cite: Derakhshani M, Diósi L, Laubenstein M, Piscicchia K, Curceanu C (2022). At the crossroad of the search for spontaneous radiation and the Orch OR consciousness theory. Phys Life Rev 42:8-14.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:35617922%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1016/j.plrev.2022.05.004
+  pmid: '35617922'
+  note: Abstract only, from the MEDLINE record. Not open access. MEDLINE lists a comment on it at Phys Life Rev 47:93-94 (2023, PMID 37801932), which was not opened.
+curceanu2026dp:
+  cite: Curceanu C, Bortolotti N, Diósi L, Manti S, Piscicchia K (2026). Did the Gran Sasso experiment rule out the Diósi-Penrose theory? Musing on the 2021 result and the present experimental status. arXiv:2610.35608.
+  url: https://arxiv.org/abs/2610.35608
+  note: Read as arXiv:2610.35608v1 (26 October 2026). A preprint, marked as submitted to Quantum Rep. Not known to be peer reviewed.
+rosa_faber2004:
+  cite: 'Rosa LP, Faber J (2004). Quantum models of the mind: are they compatible with environment decoherence? Phys Rev E 70:031902.'
+  url: https://arxiv.org/abs/quant-ph/0403051
+  doi: 10.1103/PhysRevE.70.031902
+  pmid: '15524544'
+  note: Read as arXiv:quant-ph/0403051v1 (5 March 2004, 7 pages) and as the MEDLINE abstract of the printed paper. The journal page was not opened.
+mckemmish2009:
+  cite: McKemmish LK, Reimers JR, McKenzie RH, Mark AE, Hush NS (2009). Penrose-Hameroff orchestrated objective-reduction proposal for human consciousness is not biologically feasible. Phys Rev E 80:021912.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19792156%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1103/PhysRevE.80.021912
+  pmid: '19792156'
+  note: Abstract only, from the MEDLINE record. Not open access.
+reimers2009:
+  cite: Reimers JR, McKemmish LK, McKenzie RH, Mark AE, Hush NS (2009). Weak, strong, and coherent regimes of Fröhlich condensation and their applications to terahertz medicine and quantum consciousness. Proc Natl Acad Sci USA 106:4219-4224.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19251667%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1073/pnas.0806273106
+  pmid: '19251667'
+  pmcid: PMC2657444
+  note: Abstract only, from the MEDLINE record. A full text exists on PubMed Central and was not read in this session.

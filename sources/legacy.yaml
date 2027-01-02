@@ -374,7 +374,9 @@ gwtc4:
 hagan2002:
   cite: 'Hagan S, Hameroff SR, Tuszyński JA (2002). Quantum computation in brain microtubules: decoherence and biological feasibility. Phys Rev E 65:061901.'
   url: https://arxiv.org/abs/quant-ph/0005025
-  note: Read on 2027-01-02 as arXiv:quant-ph/0005025v1 (4 May 2000), the only version on arXiv. The version printed in Phys Rev E in 2002 was not opened and may differ.
+  doi: 10.1103/PhysRevE.65.061901
+  pmid: '12188753'
+  note: Read on 2027-01-02 as arXiv:quant-ph/0005025v1 (4 May 2000), the only version on arXiv, and as the MEDLINE abstract of the printed paper, which differs from the preprint's abstract. The full text of the version printed in Phys Rev E in 2002 was not opened.
 han2009:
   cite: Han JH, Kushner SA, Yiu AP, et al. (2009). Selective erasure of a fear memory. Science 323:1492-1496. Discussed in Josselyn SA, Kohler S, Frankland PW (2015), Nat Rev Neurosci 16:521-534.
   url: https://www.nature.com/articles/nrn4000
