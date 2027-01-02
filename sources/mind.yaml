@@ -72,3 +72,18 @@ mashour2019:
   doi: 10.1016/j.jalz.2019.04.002
   pmid: '31229433'
   note: Abstract only. Europe PMC lists no open full text.
+keeling2024:
+  cite: 'Keeling G, Street W, Stachaczyk M, Zakharova D, Comsa IM, Sakovych A, Logothetis I, Zhang Z, Agüera y Arcas B, Birch J (2024). Can LLMs make trade-offs involving stipulated pain and pleasure states? arXiv:2411.02432v1 [cs.CL], 1 November 2024.'
+  url: https://arxiv.org/abs/2411.02432
+  note: Preprint. PDF of version 1 read in full on 2027-01-02. The arXiv page listed one version and no journal reference on that date. Whether a peer-reviewed version exists was not checked. Authors are at Google, Google DeepMind and the London School of Economics. Cited in issue 38.
+lindsey2026:
+  cite: 'Lindsey J (2026). Emergent Introspective Awareness in Large Language Models. arXiv:2601.01828v1 [cs.CL], 5 January 2026.'
+  url: https://arxiv.org/abs/2601.01828
+  note: Preprint. PDF of version 1 opened on 2027-01-02. The abstract, the introduction, section 2.1, sections 5.1 and 5.3, the start of section 5.7, and section 10.4 with footnote 12 were read, the rest was not. The arXiv page listed one version and no journal reference on that date. The author is at Anthropic, the maker of the models tested. The source lindsey2025 in legacy.yaml has the same author and title and may be an earlier web version, which was not opened. Cited in issue 38.
+elwood2025:
+  cite: 'Elwood RW (2025). Changing priorities about protective shelters: a review of a key method to investigate possible pain in crustaceans. Biol Lett 21(9):20250342.'
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12440613/fullTextXML
+  doi: 10.1098/rsbl.2025.0342
+  pmid: '40957556'
+  pmcid: PMC12440613
+  note: Open full text through the Europe PMC service, read in full on 2027-01-02. A review by the senior author of the experiments it describes. Issue 38 cites a summary page of one of those experiments, Appel and Elwood (2009), Appl Anim Behav Sci 119:120-124, doi 10.1016/j.applanim.2009.03.013. That paper was not opened. The page the issue links, on tethys.pnnl.gov, was refused by the network policy of the session.
