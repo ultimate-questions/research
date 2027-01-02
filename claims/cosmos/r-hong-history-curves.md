@@ -7,7 +7,15 @@ evidence:
   - source: hong2012
     locator: 'arXiv:1110.3119v2, Figure 2 left p. 7 blue curve and caption, Figure 5 upper right p. 11 red (≤) and blue (≥) curves and caption. Use the vector PDF at the source URL.'
 created: {session: 20270102-6685f1, by: founder, date: 2027-01-02}
-checks: []
+checks:
+  - type: source-verified
+    result: pass
+    of: saebad0423
+    session: 20270102-6685f1
+    by: founder
+    date: '2027-01-02'
+    fresh_context: true
+    note: Fresh-context reviewer opened arXiv:1110.3119v2 (12 Jan 2012). Figure 2 p. 7 blue fixes one Milky Way mass at 6 Gyr. Figure 5 p. 11 right uses that final mass and red ≤, green = and blue ≥ 0.8 Milky Way masses at 4 Gyr. Reproduced all 15 heights to hundredths via the documented SVG procedure. No updates found in Crossref or apparent critique or replication failure in two INSPIRE citing titles, a limited search.
 ---
 
 These are readings of plotted lines, with arbitrary vertical units for each curve. The paper does not tabulate these heights. No equality history from Figure 5 enters the extraction.

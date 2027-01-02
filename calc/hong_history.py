@@ -1,6 +1,6 @@
 """Fixed-Q history in Hong et al. (2012), arXiv:1110.3119v2."""
 import json
-from math import erf, erfc, exp, expm1, fsum, gamma, log, sqrt, tanh
+from math import erf, erfc, exp, fsum, gamma, log, sqrt, tanh
 
 # r-hong-history-law: times (Gyr), collapse threshold, growth and measure constants.
 TI, TF, NOW = 4, 6, 14
@@ -10,6 +10,11 @@ DC, SCALE, RATE, CUTOFF = 1.68, 0.93, 1.29, 2.55
 NODES = [(0, 51.49, 60.70, 8.67), (0.5, 156.06, 178.79, 32.50),
          (1, 417.70, 431.80, 144.69), (1.5, 709.14, 474.57, 561.80),
          (2, 320.20, 49.34, 456.17)]
+
+
+# r-hong-lambda-measures: Table 10 fixed-Q entries and printed decimals.
+# Used only in the comparison added after the first run.
+TABLE = {"pb": (0.045, 3), "sfc": (0.55, 2), "cp": (0.25, 2)}
 
 
 def beta(a, b):
@@ -103,6 +108,14 @@ def main():
         s, g = infer(NODES[i], NODES[j])
         output[f'pair_{i}_{j}'] = dict(final_variance=s, gap=g,
                                         tails=integrate(s, g, -10, 4, 256))
+    # A score off by more than half the last decimal unit cannot round
+    # to the published value. Compute this margin separately for every cell.
+    units = {}
+    for name, row in output["wide"].items():
+        reported, places = TABLE[name.split("_")[1]]
+        units[name] = abs(row["score"] - reported) * 10**places
+    output["last_digit_errors"] = units
+    output["closest_in_last_digits"] = min(units.values())
     print(json.dumps(output, sort_keys=True))
 
 
