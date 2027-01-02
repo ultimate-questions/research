@@ -8,7 +8,15 @@ evidence:
     locator: arXiv:quant-ph/0403051v1 (5 March 2004, 7 pages). Abstract for the conclusions and the two disagreements. Table 1, rows 'Decoherence Model (MT - ion interaction)' and 'Decoherence Model (MT - dipole interaction)', for the two times. The abstract of the printed paper on MEDLINE (PMID 15524544) was also read and gives the same conclusions.
     quote: "Our conclusion is that the Hameroff-Penrose model is not compatible with decoherence, but nevertheless quantum brain can still be considered if we replace gravitational collapse orch .OR with decoherence."
 created: {session: 20270102-6d16bd, by: founder, date: 2027-01-02}
-checks: []             # never typed by hand: use 'uq.py check --write'
+checks:
+  - type: source-verified
+    result: pass
+    of: sfe5e4a305
+    session: 20270102-6d16bd
+    by: founder
+    date: '2027-01-02'
+    fresh_context: true
+    note: 'Fresh-context fact-checker opened arXiv:quant-ph/0403051v1 (PDF, 7 pages, the only version; the table region rendered as an image to confirm superscripts) and the MEDLINE record of the printed paper (PMID 15524544). Matched the abstract as printed in the PDF, including the quoted sentence (exact) and the two sentences of disagreement, and Table 1 (''Decoherence Model (MT - ion interaction) 10^-9 s'', ''(MT - dipole interaction) 10^-16 s''). The MEDLINE abstract gives the same conclusions. No discrepancy in any figure or name. Notes: the abstract on the arXiv listing page is shorter and lacks the last two sentences, so the locator means the abstract in the PDF; Table 1 also has a row for neural firing; the two times were verified in the preprint only. Several inconsistencies inside the preprint were reported and are now in the body. No erratum, retraction or comment linked. Printed full text not opened.'
 ---
 
 **What kind of work this is.** A theoretical paper by two authors in Brazil who belong to neither side of the exchange between [r-tegmark-brain-decoherence](r-tegmark-brain-decoherence.md) and [r-hagan-microtubule-decoherence](r-hagan-microtubule-decoherence.md). It contains no measurement. The [arXiv preprint](https://arxiv.org/abs/quant-ph/0403051) was read: the abstract, the introduction, Table 1 and the conclusions in full and the derivations by search. The derivations were not checked.
@@ -17,6 +25,12 @@ checks: []             # never typed by hand: use 'uq.py check --write'
 
 **What it concludes for the wider question.** On the one hand, both of its own times are far below a millisecond. On the other, the authors decline to conclude that quantum states play no part in the brain and propose, without detail, a model in which a sequence of short-lived coherent states matters (Section 6). So the paper is against the Hameroff-Penrose model as stated and not against every quantum account.
 
-**A problem in the text.** The sentence after the table says both values "are lower than the Tegmark [9] case and higher than Hagan, Hameroff and Tuszynski [1] for dipole approximation". The value of 10^-9 s is higher than Tegmark's 10^-13 s, so the sentence does not match the table as it stands in the preprint. Whether the printed version differs was not checked.
+**Problems in the text.** The preprint is not consistent with itself, which limits what its two numbers can carry.
 
-**Replies.** Not searched.
+- The last sentence of Section 5 says both values "are lower than the Tegmark [9] case and higher than Hagan, Hameroff and Tuszynski [1] for dipole approximation". Against Table 1, the value of 10^-9 s is higher than Tegmark's 10^-13 s, and both values are lower than the 10^-5 to 10^-4 s of Hagan and colleagues. The sentence fits the table in neither half.
+- Section 4 calls 10^-10 s "our previous result" where the table gives 10^-9 s, and gives the range of Hagan and colleagues as 10^-6 to 10^-4 s where the table gives 10^-5 to 10^-4 s.
+- The fact-checker of session 20270102-6d16bd reports that neither tabulated value is derived numerically in the text.
+
+The two times in the statement were read in the preprint only. Whether the printed version differs was not checked.
+
+**Replies.** The fact-checker found no erratum, comment or reply in MEDLINE or among the papers Europe PMC lists as citing it. The abstract shown on the arXiv listing page is shorter than the one in the PDF and lacks the two sentences of disagreement. The locator means the PDF.

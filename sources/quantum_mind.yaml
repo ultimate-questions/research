@@ -35,4 +35,4 @@ hameroff_penrose2014:
   url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24070914%20AND%20SRC:MED&resultType=core&format=json
   doi: 10.1016/j.plrev.2013.08.002
   pmid: '24070914'
-  note: Abstract only, from the MEDLINE record. Not open access. MEDLINE links eight published comments on it, each with a discussion by the authors, none of which was opened.
+  note: Abstract only, from the MEDLINE record, which flags the article as not open access and also lists a cc by-nc-nd licence and open-access links at the DOI. The publisher host was refused, so this was not settled. MEDLINE links eight published comments and two discussion pieces, none of which was opened.

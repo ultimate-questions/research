@@ -30,7 +30,7 @@ evidence:
   note: Weak and known from the abstract only. Same laboratory, same direction, smaller effect.
 - item: r-li-epothilone-d-mice
   direction: against
-  note: Weak, by the same reasoning that makes the two records above count for. An independent group, with randomised groups, blinded testing and a saline group, found mice given a related microtubule stabilizer for two weeks more sensitive to the anaesthetic. Drug, schedule and measure differ from the rat study, so it is not a failed replication. It does show that the direction of the effect is not settled. The paper draws no conclusion about quantum theories.
+  note: Weak, by the same reasoning that makes the two records above count for. An independent group, with randomised groups, blinded testing and a saline group, found mice given a related microtubule stabilizer for two weeks more sensitive to the anaesthetic. Drug, schedule and measure differ from the rat study, so it is not a failed replication. It does show that the direction of the effect is not settled. The paper says its data support microtubules as a target of anaesthetics and states no conclusion about quantum theories.
 - item: r-kerskens-mri-entanglement-claim
   direction: for
   note: The authors read an MRI signal tied to the heartbeat as entanglement mediated by brain functions related to consciousness. The link to consciousness rests on self-reported sleep in a few participants. A published comment disputes the reading and could not be opened, so this link is provisional.
