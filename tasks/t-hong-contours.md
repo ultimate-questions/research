@@ -4,7 +4,9 @@ title: Test the history exponents against the measured contour bands of Figure 9
 type: calc
 targets: [q-cosmos-laws, r-hong-history-law, r-hong-history-curves]
 skill: add-calc
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2027-01-02
 priority: 3
 created: {session: 20270102-023eb8, by: founder, date: 2027-01-02}
 ---
