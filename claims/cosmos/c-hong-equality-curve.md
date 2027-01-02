@@ -6,7 +6,14 @@ statement: The final-time exponent of Eq. (41) predicts both held-out Figure 5 h
 calc: {script: calc/hong_equality_curve.py, key: min_margin, value: 0.06354619, rel_tol: 1.0e-6}
 depends_on: [r-hong-history-law, r-hong-history-curves, r-hong-equality-curve]
 created: {session: 20270102-023eb8, by: founder, date: 2027-01-02}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: s8ec43dea0
+    session: 20270102-5dca25
+    by: founder
+    date: '2027-01-02'
+    note: Before reading the claim or script, used G(y)=y^(1/3) 2F1(1/3,1,11/6,-y), SciPy and Brent roots in excess variance from the three input records. V=3.759964. In odds, red, blue order S=0.231052,0.387400,0.252687. Ratios at 1,100 vs 10 for 6 Gyr (.09090,.22582),(.11415,.16112),(.09540,.21021), for 14 Gyr (.00134,1.35526),(.00922,.46916),(.00201,1.08214) against (.09346,.19405). Minimum error gain .06354619 at red x=1. Reviewed script for inputs, units and x factor. Check covers shape, not ancillary integrated scores.
 ---
 
 Run `python3 calc/hong_equality_curve.py`. Commit `e1a582a` fixes the predictions, comparison and stopping rule before extracting the green heights. The table discrepancy was already known. The test uses different data from the same theoretical paper, so shared modelling errors can survive it.
