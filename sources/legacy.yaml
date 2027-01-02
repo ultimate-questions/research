@@ -52,6 +52,10 @@ aware2:
 babcock2024:
   cite: Babcock NS, Montes-Cabrera G, Oberhofer KE, Chergui M, Celardo GL, Kurian P (2024). Ultraviolet superradiance from mega-networks of tryptophan in biological architectures. J Phys Chem B 128:4035-4046.
   url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11075083/
+  doi: 10.1021/acs.jpcb.3c07936
+  pmid: '38641327'
+  pmcid: PMC11075083
+  note: Open access. Read on 2027-01-02 as full-text XML from www.ebi.ac.uk/europepmc/webservices/rest/PMC11075083/fullTextXML. The supporting information was not opened.
 baron2018:
   cite: Bar-On YM, Phillips R, Milo R (2018). The biomass distribution on Earth. Proc Natl Acad Sci USA 115:6506-6511.
   url: https://doi.org/10.1073/pnas.1711842115
@@ -177,6 +181,7 @@ chaisson2010:
 chalmers_mcqueen:
   cite: Chalmers DJ, McQueen KJ (2022). Consciousness and the collapse of the wave function. In Gao S (ed), Consciousness and Quantum Mechanics, Oxford University Press.
   url: https://arxiv.org/abs/2105.02314
+  note: Read on 2027-01-02 as arXiv:2105.02314v1 (5 May 2021), marked as forthcoming in the volume. The printed chapter was not opened.
 chawla2017:
   cite: Chawla LS, Terek M, Junker C, et al. (2017). Characterization of end-of-life electroencephalographic surges in critically ill patients. Death Stud 41:385-392.
   url: https://pubmed.ncbi.nlm.nih.gov/28145850/
@@ -231,7 +236,9 @@ devinsky2008:
   url: https://pubmed.ncbi.nlm.nih.gov/18171635/
 donadi2021:
   cite: Donadi S, Piscicchia K, Curceanu C, et al. (2021). Underground test of gravity-related wave function collapse. Nat Phys 17:74-78.
-  url: https://www.nature.com/articles/s41567-020-1008-4
+  url: https://arxiv.org/abs/2111.13490
+  doi: 10.1038/s41567-020-1008-4
+  note: Read on 2027-01-02 as arXiv:2111.13490v1 (26 November 2021, 66 pages with the supplementary information). The arXiv page gives the journal reference and the DOI. The Nature Physics page was not opened. The entry pointed to it until then.
 draper1989:
   cite: 'Draper P (1989). Pain and pleasure: an evidential problem for theists. Nous 23:331-350.'
 dreier2018:
@@ -262,8 +269,11 @@ england2013:
   cite: England JL (2013). Statistical physics of self-replication. J Chem Phys 139:121923. For a critique see Kolchinsky A (2024), arXiv:2404.01130.
   url: https://arxiv.org/abs/1209.1179
 epob2026:
-  cite: Brain-penetrant microtubule-stabilizer epothilone B delays isoflurane-induced unconsciousness in mice. Neuropharmacology (2026).
-  url: https://pubmed.ncbi.nlm.nih.gov/41519196/
+  cite: Huang Y, Qiu Z, Yu X, Lee S, Zeng X, Chang A, Wiest MC (2026). Brain-penetrant microtubule-stabilizer epothilone B delays isoflurane-induced unconsciousness in mice. Neuropharmacology 287:110834.
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41519196%20AND%20SRC:MED&resultType=core&format=json
+  doi: 10.1016/j.neuropharm.2026.110834
+  pmid: '41519196'
+  note: Abstract only, read on 2027-01-02 from the MEDLINE record through Europe PMC, which also supplied the authors, volume and article number. Not open access. The full text was not read.
 faizal2025:
   cite: Faizal M, Krauss LM, Shabir A, Marino F (2025). Consequences of undecidability in physics on the theory of everything. J Holography Appl Phys 5(2):10-21.
   url: https://arxiv.org/abs/2507.22950
@@ -364,6 +374,7 @@ gwtc4:
 hagan2002:
   cite: 'Hagan S, Hameroff SR, Tuszyński JA (2002). Quantum computation in brain microtubules: decoherence and biological feasibility. Phys Rev E 65:061901.'
   url: https://arxiv.org/abs/quant-ph/0005025
+  note: Read on 2027-01-02 as arXiv:quant-ph/0005025v1 (4 May 2000), the only version on arXiv. The version printed in Phys Rev E in 2002 was not opened and may differ.
 han2009:
   cite: Han JH, Kushner SA, Yiu AP, et al. (2009). Selective erasure of a fear memory. Science 323:1492-1496. Discussed in Josselyn SA, Kohler S, Frankland PW (2015), Nat Rev Neurosci 16:521-534.
   url: https://www.nature.com/articles/nrn4000
@@ -469,10 +480,16 @@ kerr2014:
   url: https://researchconnect.buffalo.edu/en/publications/end-of-life-dreams-and-visions-a-longitudinal-study-of-hospice-pa/
 kerskens2022:
   cite: Kerskens CM, López Pérez D (2022). Experimental indications of non-classical brain functions. J Phys Commun 6:105001.
-  url: https://iopscience.iop.org/article/10.1088/2399-6528/ac94be
+  url: https://arxiv.org/abs/1806.07998
+  doi: 10.1088/2399-6528/ac94be
+  note: Read on 2027-01-02 as arXiv:1806.07998v6 (13 June 2022), titled 'Experimental evidence of non-classical brain functions'. The arXiv page gives the journal reference and the DOI. The published article is on iopscience.iop.org, which the network policy of cloud sessions refuses, so it was not opened and differences from the preprint are unchecked.
 khan2024:
   cite: Khan S, Huang Y, Timuçin D, et al. (2024). Microtubule-stabilizer epothilone B delays anesthetic-induced unconsciousness in rats. eNeuro 11:ENEURO.0291-24.2024.
-  url: https://www.eneuro.org/content/11/8/ENEURO.0291-24.2024
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11363512/
+  doi: 10.1523/ENEURO.0291-24.2024
+  pmid: '39147581'
+  pmcid: PMC11363512
+  note: Open access. Read on 2027-01-02 as full-text XML from www.ebi.ac.uk/europepmc/webservices/rest/PMC11363512/fullTextXML, which includes the editor's synthesis of the reviews and the authors' response. The entry pointed to the journal's own page until then.
 khoshab2020:
   cite: Khoshab H, Seyedbagheri S, Iranmanesh S, et al. (2020). Near-death experience among Iranian Muslim cardiopulmonary resuscitation survivors. Iran J Nurs Midwifery Res 25:414-418.
   url: https://pubmed.ncbi.nlm.nih.gov/33344213/
@@ -939,7 +956,9 @@ tart1998:
   note: Read on 2027-01-01 from a PDF the owner of the repository supplied in conversation, whose file name is the one in this address (27 pages, scanned with a text layer, so line ends split some words). Pages 73 to 92 were read in full and pages 92 to 99 skimmed. The host digital.library.unt.edu is not on the network list of cloud sessions.
 tegmark2000:
   cite: Tegmark M (2000). Importance of quantum decoherence in brain processes. Phys Rev E 61:4194-4206.
-  url: https://space.mit.edu/home/tegmark/brain1.html
+  url: https://arxiv.org/abs/quant-ph/9907009
+  doi: 10.1103/PhysRevE.61.4194
+  note: Read on 2027-01-02 as arXiv:quant-ph/9907009v2 (10 November 1999), whose comment says 'Minor changes to match accepted PRE version'. The journal page was not opened. The entry pointed to the author's page at space.mit.edu until then.
 tegmark2003:
   cite: Tegmark M (2003). Parallel universes. arXiv:astro-ph/0302131. Published in Science and Ultimate Reality, Cambridge University Press (2004).
   url: https://arxiv.org/abs/astro-ph/0302131
@@ -1024,6 +1043,7 @@ walleczek2025:
 warren2023:
   cite: Warren WS (2023). Comment on "Experimental indications of non-classical brain functions". J Phys Commun 7:038001.
   url: https://doi.org/10.1088/2399-6528/acc4a8
+  note: Not opened. On 2027-01-02 the DOI forwarded to iopscience.iop.org, which the network policy of cloud sessions refuses. Europe PMC does not index the journal and the Science Explorer page answered with a human verification check. A full-text search of arXiv for the phrase 'non-classical brain functions' returned only the original preprint and one unrelated paper.
 watt2014:
   cite: 'Watt C (2014). Precognitive dreaming: investigating anomalous cognition and psychological factors. J Parapsychol 78:115-125.'
   url: https://www.pure.ed.ac.uk/ws/files/15018943/WattDreamsJPAuthorVersion.pdf
@@ -1061,8 +1081,10 @@ woerlee2011:
   cite: Woerlee GM (2011). Could Pam Reynolds hear? A new investigation into the possibility of hearing during this famous near-death experience. J Near-Death Stud 30:3-25.
   url: https://digital.library.unt.edu/ark:/67531/metadc461684/m2/1/high_res_d/30-1%20F%20Woerlee.pdf
 xenonnt2025:
-  cite: XENON Collaboration (2025). Challenging spontaneous quantum collapse with XENONnT. arXiv:2506.05507.
+  cite: XENON Collaboration (2025). Challenging spontaneous quantum collapse with XENONnT. arXiv:2506.05507. Published as Phys Rev Lett 136:120201 (2026).
   url: https://arxiv.org/abs/2506.05507
+  doi: 10.1103/2jm3-4976
+  note: Read on 2027-01-02 as arXiv:2506.05507v2 (24 March 2026). The journal reference and the DOI are those shown on the arXiv page. The journal page was not opened.
 xu2023:
   cite: Xu G, Mihaylova T, Li D, et al. (2023). Surge of neurophysiological coupling and connectivity of gamma oscillations in the dying human brain. PNAS 120:e2216268120.
   url: https://www.pnas.org/doi/10.1073/pnas.2216268120
