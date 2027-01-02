@@ -19,11 +19,19 @@ checks:
     date: '2027-01-02'
     fresh_context: true
     note: 'Fresh-context reviewer. MEDLINE record of PMID 29306148 through Europe PMC, abstract only, ten sentences. Every figure matches: sentence 2 ''140 forensic cases with a known date of death, scored according to the Total Body Score (TBS) scale'', sentence 3 ''with or without the presence of blowfly larvae, approximately 45% or 66% respectively'', sentence 4 ''moderate to low'', sentence 7, the quote, exact, and sentence 9 ''might need to be slightly modified to better reflect indoor decomposition''. The fail is the locator: that the cases were found indoors is not in sentences two to four. It rests on sentence one, ''decomposing human remains discovered in indoor settings'', and on the title. Minor: the statement drops ''in our setting'' from sentence four. Body: three wordings state as findings what the abstract hedges. The sentence quoted from the review is confirmed in PMC11898555. MEDLINE lists no comment or correction.'
+  - type: source-verified
+    result: pass
+    of: seed0f9596
+    session: 20270102-fb6341
+    by: founder
+    date: '2027-01-02'
+    fresh_context: true
+    note: 'Second fresh-context reviewer, on the revised locator. MEDLINE record of PMID 29306148 through Europe PMC, abstract only, ten sentences. Matched: title ''in an indoor setting'' and sentence 1 ''decomposing human remains discovered in indoor settings''; sentence 2 ''140 forensic cases with a known date of death, scored according to the Total Body Score (TBS) scale''; sentence 3 ''in cases with or without the presence of blowfly larvae, approximately 45% or 66% respectively, of the variance in TBS can be derived from Accumulated Degree-Days (ADD)''; sentence 4 ''The precision in estimating ADD/PMI from TBS is, in our setting, moderate to low''; sentence 7, the quote, exact; sentence 9 ''might need to be slightly modified to better reflect indoor decomposition''. Locator right and complete. One judgment call: the statement drops ''In our model setting'' from sentence 3 and ''in our setting'' from sentence 4, judged not to change the meaning since the statement reports one study''s abstract. The abstract places the 140 cases indoors only through the title and the first sentence. Body: ''about half to two thirds'' rounds 45% up. The sentence quoted from the review is confirmed. MEDLINE holds no comment or correction for this paper.'
 ---
 
 Only the abstract of [this paper](https://doi.org/10.1016/j.forsciint.2017.12.026) was read. The full text is not open on Europe PMC and was named in `t-tukdam-comparison-class` as a document to obtain.
 
-**What the abstract adds to the baseline.** It is a series of bodies indoors with a known date of death, collected prospectively, which is what the baseline page asks for. Its authors estimate that summed temperature accounts for about half to two thirds of the variance in the standard score indoors, call the precision in their setting moderate to low, and say that time since death may be underestimated when a body has dried.
+**What the abstract adds to the baseline.** It is a series of bodies indoors with a known date of death, collected prospectively, which is what the baseline page asks for. Its authors estimate that summed temperature accounts for 45% or 66% of the variance in the standard score indoors, with and without fly larvae, call the precision in their setting moderate to low, and say that time since death may be underestimated when a body has dried.
 
 **A second-hand description.** A review of methods for estimating time since death (Weisensee and Atwell, PMC11898555, read in this session and not recorded) describes the same study as 140 indoor forensic cases with a time since death of 0.5 to 217 days and says it "reported poor precision with wide confidence intervals" for the score.
 

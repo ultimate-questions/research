@@ -4,9 +4,7 @@ title: Record how ordinary bodies kept indoors decay and apply the same standard
 type: map
 targets: [q-anomalies-tukdam-baseline, h-tukdam-decay-delayed]
 skill: add-claim
-status: claimed
-claimed_by: founder
-claimed_on: 2027-01-02
+status: open
 priority: 2
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 ---
@@ -60,3 +58,20 @@ For each case or series record how long after death the body was first examined,
 - `questions/q-anomalies-tukdam-baseline.md` says whether the share of ordinary bodies free of putrefaction at three days that are still free of it at one, two and five weeks is now known, and for which kind of body.
 - The three symmetry tests of `docs/evidence.md` are run on the new records and the result is in the log.
 - No estimates. Stop at the counts above, or earlier if two sittings produce no dataset that fits part one. In that case write down that the comparison data do not exist in the open literature reached, which is itself the finding.
+
+## Progress in session 20270102-fb6341
+
+Part one was worked at the owner's request. Part two was not started.
+
+Entered under `q-anomalies-tukdam-baseline`: three forensic series of bodies found indoors (`r-ceciliason-indoor-412-cases` from the full text, `r-ceciliason-indoor-140-cases` from the abstract, `r-gelderman-dutch-decay-series` from the full text), one abstract on home deaths in Japan (`r-kakimoto-home-deaths-thresholds`), the corrected form of the standard formula (`r-smith-megyesi-corrected-model`), a review on treatment before death (`r-mcintyre-treatment-effects-unknown`) and one calculation (`c-megyesi-room-temperature-scores`). Each was checked by a reviewer with a fresh context. The baseline page has a new section, "Is the share known?".
+
+The answer to the narrow question of part one: the share is not known for any kind of body. No series found follows bodies from a documented death or gives scores by day. What was found instead is on the baseline page.
+
+What part one still needs:
+
+- The spreadsheet of `ceciliason2021` (supplementary file 1). It may hold score, time since death and summed temperature for each of 412 bodies in homes at about 21 to 22 °C. Three official routes failed from the session's machine.
+- The full text of `ceciliason2018`, as before.
+- The paper of Megyesi and colleagues (2005) for what each score means.
+- The leads on blood pooling (Cohen, Moss and Prahlow 2025), on agreement between raters (Gelderman and colleagues 2019) and on mummified bodies in homes were not opened in this session.
+
+The definition of done asked for at least two forensic datasets, which are entered, and for two examinations of preserved bodies from other traditions, which are not.
