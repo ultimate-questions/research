@@ -4,7 +4,9 @@ title: Record how ordinary bodies kept indoors decay and apply the same standard
 type: map
 targets: [q-anomalies-tukdam-baseline, h-tukdam-decay-delayed]
 skill: add-claim
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2027-01-02
 priority: 2
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 ---
