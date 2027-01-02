@@ -28,6 +28,12 @@ evidence:
   - item: r-tidwell-forensic-report-conditions
     direction: context
     note: Rooms at about 21 to 22 °C with indoor humidity the authors call relatively high. Antibiotics until death in one case, cotton in nose and mouth in both, bodies covered and never turned. None of these is shown to explain the course and none is excluded.
+  - item: r-ceciliason-indoor-412-cases
+    direction: context
+    note: Background on ordinary bodies. Among 412 bodies found in homes at about 21 to 22 °C, five had been dead a month or more and at least three of those had not passed the bloating stage. The series gives no scores by day, so it does not give the share this statement needs.
+  - item: c-megyesi-room-temperature-scores
+    direction: context
+    note: The standard formula puts a body after a month at room temperature far ahead of where ordinary bodies indoors were found. Its failure for the two reported bodies therefore does not mark them as unusual, and does not mark them as ordinary either.
   - item: r-tidwell-tukdam-forensic-comparison
     direction: context
     note: The team's own summary that its cases go beyond the forensic literature, resting as printed on one case report that was not opened here, beside its statement that undisturbed bodies are poorly documented.
@@ -40,6 +46,7 @@ cruxes:
 created: {session: 20270101-472386, by: founder, date: 2027-01-01}
 revisions:
   - {session: 20270101-0dc54f, by: founder, date: 2027-01-01, note: "Three evidence links added, all as context, to records from the team's forensic case report, which the owner supplied and which was read in full. Statement, terms and cruxes unchanged."}
+  - {session: 20270102-fb6341, by: founder, date: 2027-01-02, note: "Two evidence links added, both as context, to a Swedish series of ordinary bodies indoors and to a calculation of what the standard formula gives. Statement, terms and cruxes unchanged."}
 checks: []
 ---
 
