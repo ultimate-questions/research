@@ -7,16 +7,16 @@ Levels: L0 stated, L1 supported, L2 checked, L3 challenged, L4 converged. See [d
 
 | Kind | Total | L0 | L1 | L2 | L3 | L4 |
 |---|---|---|---|---|---|---|
-| Records | 225 | 1 | 39 | 164 | 18 | 3 |
+| Records | 243 | 1 | 39 | 182 | 18 | 3 |
 | Computed | 52 | 1 | 0 | 33 | 11 | 7 |
 | Hypotheses | 94 | 48 | 46 | 0 | 0 | 0 |
 | Arguments | 14 | 0 | 3 | 8 | 3 | 0 |
 
 - Questions: 56
-- Sources: 493
+- Sources: 503
 - Forecasts: 10 open, 0 resolved
-- Tasks: 55 open, 0 claimed
-- Sessions logged: 43, contributors: 2
+- Tasks: 57 open, 0 claimed
+- Sessions logged: 45, contributors: 2
 - Coherence violations: 0
 
 ## Map
@@ -54,20 +54,20 @@ flowchart LR
     q_anomalies_tukdam_awareness["q-anomalies-tukdam-awareness<br/>posed, 3 items"]
     q_anomalies_tukdam_baseline["q-anomalies-tukdam-baseline<br/>posed, 15 items"]
     q_anomalies_tukdam_brain["q-anomalies-tukdam-brain<br/>posed, 3 items"]
-    q_cosmos["q-cosmos<br/>mapped, 66 items"]
+    q_cosmos["q-cosmos<br/>mapped, 72 items"]
     q_cosmos_fabric["q-cosmos-fabric<br/>mapped, 6 items"]
-    q_cosmos_laws["q-cosmos-laws<br/>mapped, 32 items"]
+    q_cosmos_laws["q-cosmos-laws<br/>mapped, 34 items"]
     q_cosmos_life["q-cosmos-life<br/>mapped, 6 items"]
     q_cosmos_origin["q-cosmos-origin<br/>mapped, 21 items"]
-    q_cosmos_quantum["q-cosmos-quantum<br/>posed, 1 item"]
+    q_cosmos_quantum["q-cosmos-quantum<br/>posed, 5 items"]
     q_death["q-death<br/>mapped, 24 items"]
     q_death_identity["q-death-identity<br/>mapped, 21 items"]
     q_ground["q-ground<br/>posed, 10 items"]
     q_ground_occupancy["q-ground-occupancy<br/>mapped, 9 items"]
     q_ground_options["q-ground-options<br/>posed, 9 items"]
-    q_mind["q-mind<br/>mapped, 45 items"]
+    q_mind["q-mind<br/>mapped, 57 items"]
     q_mind_copy["q-mind-copy<br/>mapped, 9 items"]
-    q_mind_physicalism["q-mind-physicalism<br/>mapped, 34 items"]
+    q_mind_physicalism["q-mind-physicalism<br/>mapped, 46 items"]
     q_mind_physicalism_lucidity["q-mind-physicalism-lucidity<br/>mapped, 9 items"]
     q_mind_self["q-mind-self<br/>mapped, 10 items"]
     q_mind_substrate["q-mind-substrate<br/>posed, 1 item"]
@@ -170,19 +170,19 @@ flowchart LR
     - **q-anomalies-tukdam-baseline** Among ordinary bodies kept indoors and free of putrefaction three days after death, what share is still free of it at one, two and five weeks? (empirical; decidable: now; posed; 15 claims, 0 arguments)
     - **q-anomalies-tukdam-brain** Does scalp EEG show brain activity more than one hour after the heart has stopped in any person recognised as being in tukdam? (empirical; decidable: now; posed; 3 claims, 0 arguments)
   - **q-anomalies-spirits** Do spirits, jinn or angels interact with people in ways that leave a trace? (empirical; decidable: now; mapped; 2 claims, 0 arguments)
-- **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 66 more under its sub-questions)
-  - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 32 claims, 0 arguments)
+- **q-cosmos** How did our universe begin, what is it made of at bottom and why does it have these laws? (empirical; decidable: in-principle; mapped; 72 more under its sub-questions)
+  - **q-cosmos-laws** Why do the laws and constants have values that permit complex structure? (mixed; decidable: in-principle; mapped; 34 claims, 0 arguments)
   - **q-cosmos-fabric** Are space and time fundamental and are there more dimensions or other universes? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-life** How common is life and was its appearance to be expected? (empirical; decidable: in-principle; mapped; 6 claims, 0 arguments)
   - **q-cosmos-origin** What happened at and before the hot big bang? (empirical; decidable: in-principle; mapped; 20 claims, 1 argument)
-  - **q-cosmos-quantum** What does quantum mechanics say about what is real? (mixed; decidable: in-principle; posed; 1 claim, 0 arguments)
+  - **q-cosmos-quantum** What does quantum mechanics say about what is real? (mixed; decidable: in-principle; posed; 5 claims, 0 arguments)
 - **q-death** Does anything of a person continue after bodily death? (mixed; decidable: in-principle; mapped; 3 claims, 0 arguments; 21 more under its sub-questions)
   - **q-death-identity** Under what conditions could answers alone establish that a respondent after death is the same person? (mixed; decidable: in-principle; mapped; 19 claims, 2 arguments)
 - **q-ground** Why is there something rather than nothing and what, if anything, is fundamental? (mixed; decidable: no-known-method; posed; 1 claim, 0 arguments; 9 more under its sub-questions)
   - **q-ground-options** What are the possible ultimate explanations and is the list exhaustive? (conceptual; decidable: in-principle; posed; 9 more under its sub-questions)
     - **q-ground-occupancy** Which pattern of existence holds across the ways reality could have been? (conceptual; decidable: no-known-method; mapped; 7 claims, 2 arguments)
-- **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 45 more under its sub-questions)
-  - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 25 claims, 0 arguments; 9 more under its sub-questions)
+- **q-mind** What is consciousness and how is it related to the physical world? (mixed; decidable: in-principle; mapped; 57 more under its sub-questions)
+  - **q-mind-physicalism** Is consciousness fully explained by physical processes? (mixed; decidable: no-known-method; mapped; 37 claims, 0 arguments; 9 more under its sub-questions)
     - **q-mind-physicalism-lucidity** Do lucid episodes in advanced dementia occur without a matching improvement in brain activity? (empirical; decidable: now; mapped; 9 claims, 0 arguments)
   - **q-mind-self** Is the self a persisting substance or a pattern the brain maintains? (mixed; decidable: in-principle; mapped; 1 claim, 0 arguments; 9 more under its sub-questions)
     - **q-mind-copy** If a single conscious reconstruction wakes from my archive after my death, do I wake up? (conceptual; decidable: in-principle; mapped; 7 claims, 2 arguments)
@@ -386,6 +386,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-autonomous-math-2026](claims/access/r-autonomous-math-2026.md) | record | L1 |
 | [r-aware1-awareness](claims/anomalies/r-aware1-awareness.md) | record | L4 |
 | [r-aware2-targets](claims/anomalies/r-aware2-targets.md) | record | L4 |
+| [r-babcock-tryptophan-superradiance](claims/mind/r-babcock-tryptophan-superradiance.md) | record | L2 |
 | [r-bangerter-lucid-episodes-lewy](claims/mind/r-bangerter-lucid-episodes-lewy.md) | record | L2 |
 | [r-barnes-multiverse-likelihood](claims/cosmos/r-barnes-multiverse-likelihood.md) | record | L2 |
 | [r-barnes-tuned-likelihood](claims/cosmos/r-barnes-tuned-likelihood.md) | record | L2 |
@@ -419,16 +420,20 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-ceciliason-indoor-scores-by-time](claims/anomalies/r-ceciliason-indoor-scores-by-time.md) | record | L2 |
 | [r-ceciliason-thesis-indoor-courses](claims/anomalies/r-ceciliason-thesis-indoor-courses.md) | record | L2 |
 | [r-chaisson-energy-rate-density](claims/purpose/r-chaisson-energy-rate-density.md) | record | L1 |
+| [r-chalmers-mcqueen-collapse](claims/cosmos/r-chalmers-mcqueen-collapse.md) | record | L2 |
 | [r-cieply-kaon-potential-depth](claims/purpose/r-cieply-kaon-potential-depth.md) | record | L2 |
 | [r-claassen-outcome](claims/mind/r-claassen-outcome.md) | record | L2 |
 | [r-coleman-tukdam-team-remarks](claims/anomalies/r-coleman-tukdam-team-remarks.md) | record | L2 |
 | [r-consistency-checks-2023](claims/access/r-consistency-checks-2023.md) | record | L2 |
 | [r-cruse2012-nofollow-control](claims/mind/r-cruse2012-nofollow-control.md) | record | L2 |
+| [r-curceanu-gran-sasso-scope](claims/cosmos/r-curceanu-gran-sasso-scope.md) | record | L2 |
 | [r-debate-helps-judges-2024](claims/access/r-debate-helps-judges-2024.md) | record | L2 |
 | [r-delorme-2013-mediums-accuracy](claims/anomalies/r-delorme-2013-mediums-accuracy.md) | record | L3 |
 | [r-delorme-cause-of-death](claims/anomalies/r-delorme-cause-of-death.md) | record | L3 |
+| [r-derakhshani-orch-or-radiation](claims/mind/r-derakhshani-orch-or-radiation.md) | record | L2 |
 | [r-dhca-interviews](claims/anomalies/r-dhca-interviews.md) | record | L4 |
 | [r-dogen-forgetting](claims/access/r-dogen-forgetting.md) | record | L1 |
+| [r-donadi-diosi-penrose-bound](claims/cosmos/r-donadi-diosi-penrose-bound.md) | record | L2 |
 | [r-dufner-concern](claims/mind/r-dufner-concern.md) | record | L1 |
 | [r-eckankar-compilation](claims/access/r-eckankar-compilation.md) | record | L1 |
 | [r-eckankar-sant-mat](claims/access/r-eckankar-sant-mat.md) | record | L1 |
@@ -462,6 +467,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-ground-carroll-whole](claims/ground/r-ground-carroll-whole.md) | record | L1 |
 | [r-gurian-metal-free-efficiency](claims/purpose/r-gurian-metal-free-efficiency.md) | record | L2 |
 | [r-gurian-worked-examples](claims/purpose/r-gurian-worked-examples.md) | record | L2 |
+| [r-hagan-microtubule-decoherence](claims/mind/r-hagan-microtubule-decoherence.md) | record | L2 |
+| [r-hameroff-penrose-orch-or-review](claims/mind/r-hameroff-penrose-orch-or-review.md) | record | L2 |
 | [r-hayman-treated-body-slow-decay](claims/anomalies/r-hayman-treated-body-slow-decay.md) | record | L2 |
 | [r-heger-remnants-by-metallicity](claims/purpose/r-heger-remnants-by-metallicity.md) | record | L2 |
 | [r-herrero-obe-rem-eye-signal](claims/anomalies/r-herrero-obe-rem-eye-signal.md) | record | L2 |
@@ -471,7 +478,10 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-hong-history-curves](claims/cosmos/r-hong-history-curves.md) | record | L2 |
 | [r-hong-history-law](claims/cosmos/r-hong-history-law.md) | record | L2 |
 | [r-hong-lambda-measures](claims/cosmos/r-hong-lambda-measures.md) | record | L2 |
+| [r-hong-source-archive](claims/cosmos/r-hong-source-archive.md) | record | L2 |
+| [r-hong-thesis-table](claims/cosmos/r-hong-thesis-table.md) | record | L2 |
 | [r-hsu-zee-cmb-capacity](claims/agency/r-hsu-zee-cmb-capacity.md) | record | L2 |
+| [r-huang-epothilone-mice](claims/mind/r-huang-epothilone-mice.md) | record | L2 |
 | [r-jain-repeat-visits](claims/mind/r-jain-repeat-visits.md) | record | L2 |
 | [r-james-transmission-exceptions](claims/mind/r-james-transmission-exceptions.md) | record | L2 |
 | [r-james-transmission-function](claims/mind/r-james-transmission-function.md) | record | L2 |
@@ -481,6 +491,8 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-kelly-arcangel-controls](claims/anomalies/r-kelly-arcangel-controls.md) | record | L2 |
 | [r-kelly-arcangel-mediums](claims/anomalies/r-kelly-arcangel-mediums.md) | record | L2 |
 | [r-kelly-arcangel-proxies](claims/anomalies/r-kelly-arcangel-proxies.md) | record | L2 |
+| [r-kerskens-mri-entanglement-claim](claims/mind/r-kerskens-mri-entanglement-claim.md) | record | L2 |
+| [r-khan-epothilone-rats](claims/mind/r-khan-epothilone-rats.md) | record | L2 |
 | [r-kiyuna-global-collapse](claims/purpose/r-kiyuna-global-collapse.md) | record | L2 |
 | [r-klessen-primordial-mass-function](claims/purpose/r-klessen-primordial-mass-function.md) | record | L2 |
 | [r-knorren-hyperon-benchmarks](claims/purpose/r-knorren-hyperon-benchmarks.md) | record | L2 |
@@ -493,6 +505,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-lattimer-prakash-two-solar-mass](claims/purpose/r-lattimer-prakash-two-solar-mass.md) | record | L2 |
 | [r-lee-park-brown-binary-mergers](claims/purpose/r-lee-park-brown-binary-mergers.md) | record | L2 |
 | [r-lesnefsky-averages](claims/cosmos/r-lesnefsky-averages.md) | record | L3 |
+| [r-li-epothilone-d-mice](claims/mind/r-li-epothilone-d-mice.md) | record | L2 |
 | [r-lott-tukdam-case-selection](claims/anomalies/r-lott-tukdam-case-selection.md) | record | L2 |
 | [r-lott-tukdam-eeg-null](claims/anomalies/r-lott-tukdam-eeg-null.md) | record | L2 |
 | [r-madsen-bag-model-strange-matter](claims/purpose/r-madsen-bag-model-strange-matter.md) | record | L2 |
@@ -505,6 +518,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-mashour-paradoxical-lucidity](claims/mind/r-mashour-paradoxical-lucidity.md) | record | L2 |
 | [r-matory-eeg-cardiac-death](claims/anomalies/r-matory-eeg-cardiac-death.md) | record | L2 |
 | [r-mcintyre-treatment-effects-unknown](claims/anomalies/r-mcintyre-treatment-effects-unknown.md) | record | L2 |
+| [r-mckemmish-orch-or-feasibility](claims/mind/r-mckemmish-orch-or-feasibility.md) | record | L2 |
 | [r-moffatt-indoor-cases-removed](claims/anomalies/r-moffatt-indoor-cases-removed.md) | record | L2 |
 | [r-nahm-terminal-lucidity-review](claims/mind/r-nahm-terminal-lucidity-review.md) | record | L2 |
 | [r-namdul-tukdam-2008-case](claims/anomalies/r-namdul-tukdam-2008-case.md) | record | L2 |
@@ -539,8 +553,10 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-pons-gibbs-depends-on-interaction](claims/purpose/r-pons-gibbs-depends-on-interaction.md) | record | L2 |
 | [r-psr-j0740-mass](claims/purpose/r-psr-j0740-mass.md) | record | L2 |
 | [r-psr-j0952-mass](claims/purpose/r-psr-j0952-mass.md) | record | L2 |
+| [r-reimers-frohlich-condensation](claims/mind/r-reimers-frohlich-condensation.md) | record | L2 |
 | [r-romani-2025-mass-bound](claims/purpose/r-romani-2025-mass-bound.md) | record | L2 |
 | [r-romani-maximum-mass-bound](claims/purpose/r-romani-maximum-mass-bound.md) | record | L1 |
+| [r-rosa-faber-decoherence](claims/mind/r-rosa-faber-decoherence.md) | record | L2 |
 | [r-sarraf-mediums-meta](claims/anomalies/r-sarraf-mediums-meta.md) | record | L3 |
 | [r-schiller-brain-inhibits-memory](claims/mind/r-schiller-brain-inhibits-memory.md) | record | L2 |
 | [r-scott-zibin-cmb-capacity](claims/agency/r-scott-zibin-cmb-capacity.md) | record | L2 |
@@ -567,6 +583,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-tart-miss-z-own-account](claims/anomalies/r-tart-miss-z-own-account.md) | record | L2 |
 | [r-tauris-heavy-pulsar-birth-mass](claims/purpose/r-tauris-heavy-pulsar-birth-mass.md) | record | L2 |
 | [r-tauris-janka-white-dwarf-challenge](claims/purpose/r-tauris-janka-white-dwarf-challenge.md) | record | L2 |
+| [r-tegmark-brain-decoherence](claims/mind/r-tegmark-brain-decoherence.md) | record | L2 |
 | [r-thorsson-kaon-benchmark-masses](claims/purpose/r-thorsson-kaon-benchmark-masses.md) | record | L2 |
 | [r-thorsson-kaon-condensate-masses](claims/purpose/r-thorsson-kaon-condensate-masses.md) | record | L2 |
 | [r-thorsson-kaon-model-thresholds](claims/purpose/r-thorsson-kaon-model-thresholds.md) | record | L2 |
@@ -598,6 +615,7 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [r-weissenborn-hybrid-stars-a4](claims/purpose/r-weissenborn-hybrid-stars-a4.md) | record | L2 |
 | [r-weissenborn-hyperon-phi-model](claims/purpose/r-weissenborn-hyperon-phi-model.md) | record | L2 |
 | [r-weissenborn-quark-stars-a4](claims/purpose/r-weissenborn-quark-stars-a4.md) | record | L2 |
+| [r-xenonnt-collapse-bounds](claims/cosmos/r-xenonnt-collapse-bounds.md) | record | L2 |
 | [r-yokoo-oshima-search](claims/agency/r-yokoo-oshima-search.md) | record | L0 |
 | [r-young-untested-checks](claims/mind/r-young-untested-checks.md) | record | L2 |
 
@@ -667,11 +685,13 @@ This report reads Lean files statically. Run `python3 tools/uq.py validate --lea
 | [t-nucleon-mass-scale-reading](tasks/t-nucleon-mass-scale-reading.md) Read the runs in which the nucleon mass follows the strange quark mass against the mass scale of stars | calc | 2 | open |
 | [t-port-constants-capacity](tasks/t-port-constants-capacity.md) Port the "message capacity of the constants" calculation | calc | 2 | open |
 | [t-psi-registered-telepathy-tests](tasks/t-psi-registered-telepathy-tests.md) Record every registered test of telepathy between living persons, positive and null alike | map | 2 | open |
+| [t-quantum-brain-unopened-sources](tasks/t-quantum-brain-unopened-sources.md) Open the sources on quantum effects in the brain that session 20270102-6d16bd could not reach | verify | 2 | open |
 | [t-sandbox-calc](tasks/t-sandbox-calc.md) Run calc scripts in a sandbox | infra | 2 | open |
 | [t-test-helper-python-310](tasks/t-test-helper-python-310.md) Make the cleanup helper of the tests work on Python 3.10 and 3.11, or raise the stated minimum | infra | 2 | open |
 | [t-tukdam-comparison-class](tasks/t-tukdam-comparison-class.md) Record how ordinary bodies kept indoors decay and apply the same standard to preserved bodies in other traditions | map | 2 | open |
 | [t-tukdam-red-team](tasks/t-tukdam-red-team.md) Attack the tukdam questions and hypotheses from a session that did not write them | red-team | 2 | open |
 | [t-windows-hook-and-test-encoding](tasks/t-windows-hook-and-test-encoding.md) Make the model hook and the tests run on Windows without special settings | infra | 2 | open |
+| [t-hong-original-run](tasks/t-hong-original-run.md) Trace the fixed-Q likelihood if a Hong working archive becomes available | map | 3 | open |
 | [t-independent-lean-replay](tasks/t-independent-lean-replay.md) Replay the Lean proofs with an independent checker | infra | 3 | open |
 | [t-verified-identity](tasks/t-verified-identity.md) Tie sessions to verified identities | infra | 3 | open |
 | [t-weight-by-calibration](tasks/t-weight-by-calibration.md) Weight pooled credences by measured calibration | infra | 3 | open |
@@ -693,7 +713,7 @@ Routine verification work is not written as tasks. It is computed from the ledge
 - **L1, 38 items** need: a source-verified check by a fresh-context subagent or another session (skill: `verify-sources`)
 - **L2, 8 items** need: a faithfulness check from another session (skill: `check-faithfulness`)
 - **L2, 11 items** need: a red-team pass from another session (skill: `red-team`)
-- **L2, 153 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
+- **L2, 171 items** need: a source-verified check from another session and a red-team pass from another session (skill: `verify-sources`)
 - **L2, 33 items** need: an independent recomputation from another session (skill: `add-calc`)
 - **L3, 3 items** need: a faithfulness check by a different contributor (skill: `check-faithfulness`)
 - **L3, 11 items** need: a recomputation by a different contributor and all inputs at L2 or higher (skill: `add-calc`)
