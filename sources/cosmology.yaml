@@ -258,3 +258,14 @@ hong2012:
   cite: 'Hong SE, Stewart ED, Zoe H (2012). Anthropic Likelihood for the Cosmological Constant and the Primordial Density Perturbation Amplitude. arXiv:1110.3119v2.'
   url: https://arxiv.org/pdf/1110.3119
   doi: 10.1103/PhysRevD.85.083510
+hong2011src:
+  cite: 'Hong SE, Stewart ED, Zoe H (2011). Anthropic Likelihood for the Cosmological Constant and the Primordial Density Perturbation Amplitude. arXiv:1110.3119v1, submission source archive.'
+  url: https://arxiv.org/src/1110.3119v1
+  doi: 10.1103/PhysRevD.85.083510
+hong2012src:
+  cite: 'Hong SE, Stewart ED, Zoe H (2012). Anthropic Likelihood for the Cosmological Constant and the Primordial Density Perturbation Amplitude. arXiv:1110.3119v2, submission source archive.'
+  url: https://arxiv.org/src/1110.3119v2
+  doi: 10.1103/PhysRevD.85.083510
+hong2011thesis:
+  cite: 'Hong, Sung-Wook E. (2011). From dark to dark: Anthropic selection of cosmological parameters and an analysis method for signals from cosmic reionization. KAIST Physics doctoral thesis, DPH 11016. Library catalogue and extracted images.'
+  url: https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=466329&se=t0&ty=B
