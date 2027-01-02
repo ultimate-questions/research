@@ -4,7 +4,9 @@ title: Reproduce the fixed-Q mass history row under three observer measures
 type: calc
 targets: [q-cosmos-laws, r-hong-lambda-measures]
 skill: add-calc
-status: open
+status: claimed
+claimed_by: founder
+claimed_on: 2027-01-02
 priority: 2
 created: {session: 20270101-3d9d22, by: founder, date: 2027-01-01}
 ---
