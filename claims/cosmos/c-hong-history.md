@@ -6,7 +6,14 @@ statement: With effective variances inferred from Figures 2 and 5 at Λ/Λ₀ = 
 calc: {script: calc/hong_history.py, key: closest_in_last_digits, value: 1.03234847, rel_tol: 1.0e-6}
 depends_on: [r-hong-history-law, r-hong-history-curves, r-hong-lambda-measures]
 created: {session: 20270102-6685f1, by: founder, date: 2027-01-02}
-checks: []
+checks:
+  - type: recomputed
+    result: pass
+    of: scc7220d32
+    session: 20270102-023eb8
+    by: founder
+    date: '2027-01-02'
+    note: Before opening the target, Table 10 or code, used the two graph nodes and Eqs. (18)–(27), (38), (41)–(44). Brent solve on complementary odds gives V=3.759964, S=0.231052. SciPy beta functions and adaptive quadrature in sqrt(x) split at the patch switch and x=1 give T+ (PB, SFC, CP) = 0.04603236, 0.57756896, 0.19766081 for final and 0.00013785, 0.34852563, 0.97079658 for printed. Both tails and classifications agree. The minimum 1.03235865 becomes 1.03234847 after the stated grid's leading midpoint correction. Reviewed units, weights, input mapping and normalization. Conditional on the curve inversion.
 ---
 
 Run `python3 calc/hong_history.py`. This is a conditional reconstruction. The model inputs come from the [equations](r-hong-history-law.md) and [other curves](r-hong-history-curves.md) in the same paper. Commit `4d63074` freezes the script, first output checksum and scores before comparison with the [reported row](r-hong-lambda-measures.md). The comparison uses only the fixed-Q columns.
