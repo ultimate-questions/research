@@ -25,17 +25,21 @@ Posed from issue 38. The question and the four rival answers are the issue's. Th
 2. *Internal states*: conditions of the system's own workings, found by inspecting them.
 3. *Origin and build*: what the system is made of, how it was made and how it came to behave as it does. That a system learned its words from human text is evidence of this kind, and so is the fact that a dog is built much as we are.
 
-**To conclude** that a system feels pain is to hold it firmly enough to say so without reservation, as the issue's author does for a dog. Leaning that way, as the author does for an ant, is not concluding. To conclude that a system does not feel pain asks the same firmness. Between the two lies a middle ground in which a careful person concludes neither.
+**To conclude** that a system feels pain is to hold it firmly enough to say so without reservation, as one holds that another person who says they are in pain is in pain. Holding it "less confidently", the words the issue uses for ants, is not concluding. To conclude that a system does not feel pain asks the same firmness. Between the two lies a middle ground in which a careful person concludes neither.
 
-**Evidence justifies a conclusion** when a careful person who has the evidence should draw the conclusion and, without it, should not. Justification in this sense can be overturned by further evidence, and a justified conclusion can be false.
+**The background** is what is generally known today about minds, animals and machines, and nothing about the particular system.
 
-These two readings are the session's, and they matter. The issue says "we should believe it" and contrasts dogs with ants. A first draft of this page set the bar at "more likely than not". A reviewer showed that this left the fourth answer no room, since whatever is not more likely than not is less likely than not, apart from a knife edge. With a middle ground the fourth answer says something: that for a machine a careful person stays in it. How wide the middle ground is taken to be decides how much room that answer has, so assessors who read "conclude" differently will differ for that reason alone and should say how they read it.
+**Evidence justifies a conclusion** when a careful person who has the background and the evidence should draw the conclusion, and a careful person with the background alone should not. Justification in this sense can be overturned by further evidence, and a justified conclusion can be false.
+
+**Shows the behaviour of pain** means that a system reports or signals that it is in pain and gives up other things to avoid or end it, more when it is stronger. A recording or a toy that says "ouch" does not.
+
+These readings are the session's, and they matter. The issue says "we should believe it", says its author trusts other people's reports and extends this to dogs "and less confidently to ants". A first draft of this page set the bar at "more likely than not". A reviewer showed that this left the fourth answer no room, since whatever is not more likely than not is less likely than not, apart from a knife edge. With a middle ground the fourth answer says something: that for a machine a careful person stays in it. How wide the middle ground is taken to be decides how much room that answer has, so assessors who read "conclude" differently will differ for that reason alone and should say how they read it.
 
 How to act toward a system that is in the middle ground is a question of value and is not posed on this page.
 
 ## Where the question comes from
 
-The issue's author writes that they cannot feel another person's pain and trust the report because the other person is built like them and the two learned the word in similar ways. The author extends this to dogs and less confidently to ants. A present language model, the author says, reverses the case of the ant: it describes pain fluently, it is not built like us, and it learned the words from human text. The author asks whether speech, video or a body would add real evidence or only a more convincing display.
+The issue's author writes that they cannot feel another person's pain and trust the report because the other person is built like them and the two learned the word in similar ways. The author extends this to dogs "and less confidently to ants". A present language model, the author says, reverses the case of the ant: it describes pain fluently, it is not built like us, and it learned the words from human text. The author asks whether speech, video or a body would add real evidence or only a more convincing display.
 
 In the author's account, then, likeness of build and likeness of how the word was learned carry the belief for other people. For the dog only the first is available, since a dog learns no word. The ledger holds no record on how children learn the word. The authors of `r-keeling-llm-pain-tradeoffs` make the related point about language models: because such models are trained on large bodies of text and tuned to answer like a helpful person, any test that relies on what they say risks being gamed.
 
@@ -53,15 +57,15 @@ What was changed in entering them, so that a reader can judge whether the transl
 
 - Each statement says one thing. The issue's second answer also denies the first. In the ledger it is the second hypothesis together with the denial of the first.
 - The issue words the second answer as a claim about what pain is ("An AI is in pain if..."). It is entered as a claim about evidence, and as two claims in one: that the state can be established from outside and that establishing it justifies the conclusion.
-- The first answer is entered as covering systems that learned their behaviour from human examples. The issue does not say so in terms.
+- The first answer is entered as covering a system known to contain no living cells and to have learned its behaviour from human examples, whose insides nobody has examined. The issue does not say so in terms. It is also entered as two claims in one: that such a system can match a person, and that the match justifies the conclusion.
 - The third answer is entered twice, as the issue gives it and as the matching claim about evidence. Without the second entry there would be two answers on which evidence can justify "it feels pain" and none on which evidence can justify "it does not".
-- The fourth answer is entered as covering both directions and as limited to systems that show the behaviour of pain. "Settle" is read as settling either way. The limit keeps the statement from covering a pocket calculator.
+- The fourth answer is entered as covering both directions, as limited to systems that show the behaviour of pain and as holding whatever comes to be known later. "Settle" is read as settling either way and "never" as in principle. The limit keeps the statement from covering a pocket calculator.
 
 ## Do the answers divide the ground?
 
 They do not, and no partition is entered in `constraints/`.
 
-**Which can hold together.** The claim about what pain is can be true together with any of the others, because evidence can justify a conclusion that is false, and because living cells could be required without anyone being able to show it. The first and second answers can both be true. Among the four claims about evidence, six pairs cannot both be true, and those exclusions are entered: the fourth answer against each of the other three, and the evidential form of the third against the first and the second.
+**Which can hold together.** The claim about what pain is can be true together with any of the others, because evidence can justify a conclusion that is false, and because living cells could be required without anyone being able to show it. The first and second answers can both be true. Among the four claims about evidence, five pairs cannot both be true, and those exclusions are entered: the fourth answer against each of the other three, and the evidential form of the third against the first and the second. They rest on the wording of the statements and on the assumption that a system without living cells that shows the behaviour of pain exists or can be built. A reviewer found two of the five unsound in an earlier wording. The wording was repaired and the repair has not been attacked.
 
 **Answers that are missing.** None of these is entered as a hypothesis yet. For most, no source has been opened. See `t-machine-pain-map-positions`.
 
@@ -69,13 +73,13 @@ They do not, and no partition is entered in `constraints/`.
 - *Convergence.* No single kind of evidence is enough and enough kinds together are. The authors of `r-keeling-llm-pain-tradeoffs` write that trade-off behaviour in animals is "usually only one component of a broader case for sentience drawing on convergent lines of evidence", and the review behind `r-elwood-hermit-crab-shell-tradeoff` says that "it is the accumulation of studies that support various pain criteria that add to the possibility of pain".
 - *A physical property that is neither function nor life.* The conclusion turns on how the hardware is physically organised, so that the same program could feel on one machine and not on another.
 - *Life-like organisation without cells.* What matters is a body that must keep itself going, which a built system might have.
-- *A theory decides.* No list of behaviour or function is enough by itself. What justifies the conclusion is a theory of consciousness tested in people and applied to the machine. The parent question's resolution takes this view.
+- *A theory decides.* No list of behaviour or function is enough with what is known today. What would justify a conclusion is a theory of consciousness tested in people and applied to the machine. The parent question's resolution takes this view. It is a rival to the fourth answer, which says that no later knowledge would help.
 - *No further fact.* Once everything the system does and every role its states play have been described, nothing is left to ask, so the contrast in the title between feeling pain and only producing its behaviour is empty.
 - *Evidence that is not from outside.* A person whose own nervous system is altered or partly replaced could report from the inside. A reviewer notes that the source the issue cites and this session could not open is listed as discussing a test of this kind.
 
 An answer on which evidence never justifies a conclusion and still shifts how likely pain is belongs to the fourth answer. It is not a rival to it.
 
-**A case that separates some of them.** A system whose behaviour matches a person's and in which no state with the three roles of `h-machine-pain-function-suffices` can be found. On the first answer the conclusion that it feels pain is justified. On the evidential form of the third, the conclusion that it does not. On the fourth, neither. The issue's second answer, which includes the denial of the first, says the conclusion is not justified. The second hypothesis as entered is silent on the case.
+**A case that separates some of them.** A system without living cells whose behaviour matches a person's and whose insides nobody has examined. On the first answer the conclusion that it feels pain is justified. On the evidential form of the third, the conclusion that it does not. On the fourth, neither. The issue's second answer, which includes the denial of the first, says the conclusion is not justified. The second hypothesis as entered is silent on the case. What the first answer says once someone has looked inside and found no state with the three roles is not settled by its wording.
 
 **A case nothing here separates.** A system in which the state has been established. The second answer concludes pain and the evidential third concludes its absence, on the same observations. They differ on a premise about what pain is, and no observation of the machine bears on that premise. This is the issue's own limit.
 
@@ -119,7 +123,7 @@ Three facts that bear on independence. The issue's test and text came from an AI
 
 ## Sub-questions
 
-- [Do simulated agents that evolve and learn with no human example of pain come to have an internal state, separable from their detection of damage, on which their pain-like behaviour depends?](q-mind-substrate-pain-evolved.md)
+- [Can simulated agents that evolve and learn with no human example of pain come to have an internal state, separable from their detection of damage, on which their pain-like behaviour depends?](q-mind-substrate-pain-evolved.md)
 - Still to pose: whether the pain reports of present language models depend on an internal state or continue without it.
 - Still to pose: whether a body, a voice or video adds evidence beyond text. The issue asks this. On the first answer they add behaviour to be matched. On the others they add nothing by themselves. A body that can be damaged also changes what a system could have learned for itself, which is what the sub-question above is about.
 - Still to pose, as a question of value under `q-practice`: how to act toward a system that is in the middle ground.

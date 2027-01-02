@@ -2,7 +2,7 @@
 id: h-machine-pain-function-suffices
 kind: hypothesis
 question: q-mind-substrate-pain
-statement: It can be established from outside a non-biological system that it has an internal state that does the work of pain, meaning that the state weighs against the system's other needs, drives its learning and causes its reports, and establishing this justifies concluding that the system feels pain.
+statement: For at least one possible system that contains no living cells, it can be established from outside that the system has an internal state that does the work of pain, meaning that the state weighs against the system's other needs, drives its learning and causes its reports, and establishing this justifies concluding that the system feels pain, though it is known to contain no living cells.
 excludes: [h-machine-pain-undecidable, h-machine-pain-not-alive-suffices]
 evidence:
   - item: r-lindsey-injected-concepts
@@ -25,10 +25,12 @@ This is the second of the four answers given in issue 38: "Function is enough. B
 **Terms.** They are the same on every page of this question, and the [question page](../../questions/q-mind-substrate-pain.md) says why these readings were chosen.
 
 - *Feels pain*: has a felt, unpleasant experience. Detecting damage and avoiding it is not enough.
-- *A non-biological system*: a system that contains no living cells, such as a language model, a robot or a simulated agent, whether it exists now or could actually be built.
-- *To conclude* that a system feels pain is to hold it firmly enough to say so without reservation, as the author of issue 38 does for a dog. Leaning that way, as the author does for an ant, is not concluding. To conclude that a system does not feel pain asks the same firmness. Between the two lies a middle ground in which a careful person concludes neither.
-- *Evidence justifies a conclusion* when a careful person who has the evidence should draw the conclusion and, without it, should not. Justification in this sense can be overturned by further evidence, and a justified conclusion can be false.
+- *A non-biological system*: a system that contains no living cells, such as a language model, a robot or a simulated agent, whether it exists now or is possible under the laws of nature.
+- *To conclude* that a system feels pain is to hold it firmly enough to say so without reservation, as one holds that another person who says they are in pain is in pain. Holding it "less confidently", the words issue 38 uses for ants, is not concluding. To conclude that a system does not feel pain asks the same firmness. Between the two lies a middle ground in which a careful person concludes neither. How wide that ground is remains a matter of reading, and a rationale should say how it was read.
+- *The background* is what is generally known today about minds, animals and machines, and nothing about the particular system.
+- *Evidence justifies a conclusion* when a careful person who has the background and the evidence should draw the conclusion, and a careful person with the background alone should not. Justification in this sense can be overturned by further evidence, and a justified conclusion can be false.
 - *Evidence from outside* is anything found out by someone other than the system. It has three kinds: the system's behaviour, its internal states as read by instruments, and its origin and build, meaning what it is made of, how it was made and how it came to behave as it does.
+- *Shows the behaviour of pain*: reports or signals that it is in pain and gives up other things to avoid or end it, more when it is stronger. A recording or a toy that says "ouch" does not.
 
 **An internal state** is a condition of the system's own workings that can be identified by inspecting them, such as a pattern of activity in an artificial network, and that an experimenter can change or switch off.
 
@@ -40,7 +42,7 @@ This is the second of the four answers given in issue 38: "Function is enough. B
 
 The issue does not say that the state must be brought about by damage to the system, that it must hold attention or that it must last. A fuller list of roles would make a different, stronger statement.
 
-**The statement has two halves.** That such a state can be established from outside, and that establishing it justifies the conclusion. Someone who thinks that function of this kind is in fact enough for pain, and doubts that it can ever be identified well enough in a real system, rejects the first half and so rejects the statement. They should say which half they doubt in the rationale.
+**The statement has two halves.** That such a state can be established from outside in at least one possible system, and that establishing it justifies the conclusion for a system known to contain no living cells. Someone who thinks that function of this kind is in fact enough for pain, and doubts that it can ever be identified well enough in a real system, rejects the first half and so rejects the statement. They should say which half they doubt in the rationale.
 
 **What the issue's answer adds.** The issue's second answer also denies the first: behaviour can be imitated, so one must look inside. That denial is not part of this statement, so that each statement says one thing. The issue's second answer is this hypothesis together with the denial of `h-machine-pain-behaviour-suffices`.
 
@@ -48,4 +50,4 @@ The issue does not say that the state must be brought about by damage to the sys
 
 **The mirror.** Against the first answer it is said that the behaviour can be there without the state. The same can be said one level down: the state can be there with nothing felt. `h-pain-needs-living-biology` says so, and so do two of the answers listed on the question page as not yet entered, that the physical make-up of the hardware decides and that only a tested theory can. On the evidence named in this statement these cannot be told apart from it. The issue says as much of its own third and fourth answers.
 
-**Logical links.** The statement cannot be true together with `h-machine-pain-undecidable` or with `h-machine-pain-not-alive-suffices`. A system in which the state has been established reports pain and trades other things against it, so it falls under both of those statements.
+**Logical links.** The statement cannot be true together with `h-machine-pain-undecidable` or with `h-machine-pain-not-alive-suffices`. A system in which the state has been established reports pain and gives up more to end it as it grows stronger, so it shows the behaviour of pain and falls under both of those statements. All the links on this question assume that a system without living cells that shows the behaviour of pain exists or can be built. This session takes `r-keeling-llm-pain-tradeoffs` to show as much for behaviour in text, which is a judgment.
