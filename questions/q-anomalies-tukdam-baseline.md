@@ -51,10 +51,10 @@ Partly, for one kind of body, and not in the form the parent hypothesis needs. N
 **What else this session established.**
 
 - The formula the team uses as its yardstick runs ahead of ordinary bodies indoors. All seven Swedish bodies dead 27 days or more fall below its interval (`c-indoor-bodies-by-time`, `c-megyesi-room-temperature-scores`).
-- Forensic work itself treats indoor bodies as slower. The authors who refitted that formula removed all indoor cases for this reason (`r-moffatt-indoor-cases-removed`).
-- Drying with discoloured skin, mould and few insects is a described course for ordinary bodies in homes, at 19, 30 and 50 days in one thesis's examples (`r-ceciliason-thesis-indoor-courses`).
+- The authors who refitted that formula removed all indoor cases, writing that these decay more slowly (`r-moffatt-indoor-cases-removed`). The forensic report itself says the formulae do not apply indoors. A thesis notes that studies differ on whether indoor decay is slower.
+- Drying with discoloured intact skin and few insects is a described category of ordinary decay in homes. One thesis shows examples at 19, 30 and 50 days, one of them with mould (`r-ceciliason-thesis-indoor-courses`).
 - Treatment before death is a named ordinary factor. In one pilot a body given ceftriaxone and other drugs decayed slowly, with no abdominal signs and no flies, beside an untreated body in the same shed (`r-hayman-treated-body-slow-decay`). One of the two reported bodies had ceftriaxone until death.
-- Experienced forensic physicians agree poorly on how long a decayed body found indoors has been dead (`r-gelderman-physicians-disagree`).
+- Forensic physicians shown photographs agree poorly on how long a body in advanced decay found indoors has been dead (`r-gelderman-physicians-disagree`).
 
 **What is still not known.** How often an ordinary body reaches day 27 or day 37 at about 21 °C with no odor. How the two reported bodies would score beside these. Whether any of the ordinary factors named here accounts for their course.
 
